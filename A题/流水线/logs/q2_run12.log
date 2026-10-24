@@ -1,0 +1,21 @@
+============================== Q2 pipeline v2 ==============================
+[复现] 重算 231×231 Spearman vs 2.csv ...
+  偏差 max=0.067415 mean=0.000679
+[建图] τ=0.4: 节点=231 边=1571 负强对=89
+[Leiden] 社区(≥2)=46 大小=[14, 11, 9, 6, 6, 6, 6, 6] | 代表数=119
+  τ=0.3: 边=3476 社区=35
+  τ=0.5: 边=628 社区=34
+[恢复] 阶段2检查点命中
+[恢复] reps bootstrap 检查点命中
+[恢复] 全特征 bootstrap 检查点命中
+[重要性] 全数据三法（含 permutation）...
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    5.2s
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed:   19.9s finished
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    8.1s
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed:   37.1s finished
+[Jaccard] 去共线前 {'EN~MDI': 0.172, 'EN~PERM': 0.15, 'MDI~PERM': 0.688} | 去共线后 {'EN~MDI': 0.23799999999999996, 'EN~PERM': 0.23800000000000002, 'MDI~PERM': 0.6819999999999999}
+[6.csv] 复算 2200 格 | 偏差 max=0.02152 mean=0.00020
+[Q2 DONE] {"tau_stats": {"0.3": {"edges": 3476, "n_comm": 35}, "0.4": {"edges": 1571, "n_comm": 46}, "0.5": {"edges": 628, "n_comm": 34}}, "n_communities": 46, "n_reps": 119, "jaccard_pre": {"EN~MDI": 0.172, "EN~PERM": 0.15, "MDI~PERM": 0.688}, "jaccard_post": {"EN~MDI": 0.23799999999999996, "EN~PERM": 0.23800000000000002, "MDI~PERM": 0.6819999999999999}, "spearman_repro_max": 0.06741493339629745, "spearman_repro_mean": 0.0006793247985613607, "sixcsv_cells": 2200, "sixcsv_dev_max": 0.02152479666919002, "mdi_overlap_top20": 0, "mdi_rankcorr": null, "note": "SHAP 依 M4 砍序砍除（B1）；permutation 为全数据版（B1 技术适配披露）"}
+exit 0

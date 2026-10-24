@@ -1,0 +1,14 @@
+============================== Q2 pipeline v2 ==============================
+[复现] 重算 231×231 Spearman vs 2.csv ...
+  偏差 max=0.067415 mean=0.000679
+[建图] τ=0.4: 节点=231 边=1571 负强对=89
+[Leiden] 社区(≥2)=0 大小=[] | 代表数=231
+  τ=0.3: 边=3476 社区=0
+  τ=0.5: 边=628 社区=0
+Traceback (most recent call last):
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q2_pipeline.py", line 323, in <module>
+    main()
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q2_pipeline.py", line 223, in main
+    pickle.dump(dict(reps=reps, part=part, comms=comms, tau_stats=tau_stats), f)
+TypeError: cannot pickle 'PyCapsule' object
+Q2 exit code: 1

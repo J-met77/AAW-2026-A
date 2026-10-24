@@ -1,0 +1,17 @@
+\documentclass{article}
+\usepackage{booktabs,longtable}
+\begin{document}
+\begin{longtable}{llll}
+\caption{test}\
+\toprule
+a & b & c & d \
+\midrule
+\endfirsthead
+\toprule
+a & b & c & d \
+\midrule
+\endhead
+\input{_top3_rows.tex}
+\bottomrule
+\end{longtable}
+\end{document}

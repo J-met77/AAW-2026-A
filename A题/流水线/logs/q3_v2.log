@@ -1,0 +1,45 @@
+============================== Q3 pipeline ==============================
+[生成] 22 风格 copula（λ 分档）...
+  Blond              n=31 λ=0.5 NN=1.04 KS%=1.00 过门
+  Tripel             n=28 λ=0.5 NN=0.93 KS%=1.00 过门
+  Strong ale         n=18 λ=0.5 NN=0.83 KS%=1.00 过门
+  Hoppy              n=17 λ=0.5 NN=0.79 KS%=1.00 过门
+  Stout/Porter       n=13 λ=0.7 NN=0.94 KS%=1.00 过门
+  Amber              n=12 λ=0.7 NN=0.87 KS%=1.00 过门
+  Brown              n=12 λ=0.7 NN=0.76 KS%=1.00 过门
+  Wheat              n=12 λ=0.7 NN=0.94 KS%=1.00 过门
+  Lambic             n=11 λ=0.7 NN=0.70 KS%=1.00 过门
+  Pils/Lager         n=11 λ=0.7 NN=0.76 KS%=1.00 过门
+  Dubbel             n=10 λ=0.7 NN=0.86 KS%=1.00 过门
+  Kriek              n=10 λ=0.7 NN=0.76 KS%=1.00 过门
+  Saison             n=10 λ=0.7 NN=0.71 KS%=1.00 过门
+  Christmas          n= 9 λ=0.85 NN=0.75 KS%=1.00 过门
+  Fruitbeer          n= 8 λ=0.85 NN=0.80 KS%=1.00 过门
+  Low/No alcohol     n= 8 λ=0.85 NN=0.86 KS%=1.00 过门
+  West Flanders ale  n= 7 λ=0.85 NN=0.70 KS%=1.00 过门
+  Brett/cofermented  n= 6 λ=0.85 NN=0.94 KS%=1.00 过门
+  Flanders old brown n= 5 λ=0.85 NN=0.80 KS%=1.00 过门
+  Scotch             n= 5 λ=0.85 NN=0.85 KS%=1.00 过门
+  Brut               n= 4 λ=0.85 NN=1.18 KS%=1.00 过门
+  Faro               n= 3 λ=0.85 NN=0.61 KS%=1.00 过门
+Traceback (most recent call last):
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q3_pipeline.py", line 388, in <module>
+    main()
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q3_pipeline.py", line 176, in main
+    gen_all.loc[gen_all["section"] == "GEN", sc] = lr.predict(
+                                                   ^^^^^^^^^^^
+  File "C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_base.py", line 355, in predict
+    return super().predict(X)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_base.py", line 316, in predict
+    return self._decision_function(X)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_base.py", line 294, in _decision_function
+    X = validate_data(self, X, accept_sparse=["csr", "csc", "coo"], reset=False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py", line 3062, in validate_data
+    _check_n_features(_estimator, X, reset=reset)
+  File "C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py", line 2926, in _check_n_features
+    raise ValueError(
+ValueError: X has 230 features, but LinearRegression is expecting 231 features as input.
+exit 1

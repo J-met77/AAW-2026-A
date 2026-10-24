@@ -1,0 +1,232 @@
+﻿name_2csv,col_1csv,match_type,max_abs_dev,mean_abs_dev,diag_dev
+Acetaldehyde,acetaldehyde,direct,5.551115123125783e-16,1.3144472883878805e-16,0.0
+Carbon disulfide,CS2,chemrow,4.996003610813204e-16,1.0665545527082512e-16,0.0
+Diethyl sulfide,DES,chemrow,5.273559366969494e-16,1.6162403606425036e-16,0.0
+Dimethyl sulfide,DMS,chemrow,4.996003610813204e-16,1.578175946708056e-16,0.0
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,direct,5.551115123125783e-16,1.7812866738239308e-16,0.0
+Ethyl acetate,ethyl_acetate,direct,5.551115123125783e-16,1.5691937306578648e-16,0.0
+Ethyl decanoate,ethyl_decanoate,direct,5.551115123125783e-16,1.6433031733115575e-16,0.0
+Ethyl hexanoate,ethyl_hexanoate,direct,5.273559366969494e-16,1.5586603076033168e-16,0.0
+Ethyl 3-methylbutyrate,ethyl_isovalerate,chemrow,5.273559366969494e-16,1.658514858337642e-16,0.0
+Ethyl octanoate,ethyl_octanoate,direct,5.551115123125783e-16,1.6422471322344612e-16,0.0
+Ethyl propionate,ethyl_propionate,direct,5.273559366969494e-16,1.1568484115579315e-16,0.0
+Hydrogen sulfide,H2S,chemrow,5.551115123125783e-16,1.411572559627399e-16,0.0
+Isoamyl alcohol,isoamyl_alcohol,direct,4.996003610813204e-16,1.4765331664165146e-16,0.0
+Isobutanol,isobutanol,direct,5.273559366969494e-16,1.5772090824330255e-16,0.0
+Isobutyl acetate,isobutyl_acetate,direct,5.551115123125783e-16,1.5341366870351925e-16,0.0
+Isoamyl acetate,isopentyl_acetate,chemrow,5.551115123125783e-16,1.6881825723301998e-16,0.0
+Methanethiol,MeSH,chemrow,5.273559366969494e-16,1.8251616604403572e-16,0.0
+Octyl acetate,octyl_acetate,direct,5.551115123125783e-16,1.2646256171284278e-16,0.0
+Phenethyl acetate,phenethyl_acetate,direct,5.273559366969494e-16,1.4512538897887788e-16,0.0
+Phenethyl alcohol,phenethyl_alcohol,direct,5.134781488891349e-16,6.094882407512398e-17,0.0
+4-vinylguaiacol,X4VG,manual,4.996003610813204e-16,1.0981982368939536e-16,0.0
+Sulfur dioxide,SO2.mg.L.,chemrow,5.134781488891349e-16,9.665310354015907e-17,0.0
+Acetic acid,acetic_acid.g.L.,chemrow,5.551115123125783e-16,1.2275092934054175e-16,0.0
+Ammonia,ammonia.mg.L.,manual,4.996003610813204e-16,1.311734436198718e-16,0.0
+Color,color.EBC.,chemrow,6.661338147750939e-16,1.3883466962051287e-16,0.0
+Betaglucan,betaglucan.mg.L.,manual,5.551115123125783e-16,1.3752236257537456e-16,0.0
+Lactic acid,lactic_acid.mg.L.,manual,5.551115123125783e-16,1.3322075525466909e-16,0.0
+Glycerol,glycerol,direct,5.273559366969494e-16,1.858838810388957e-16,0.0
+Iron,iron,direct,5.273559366969494e-16,1.7217505980341667e-16,0.0
+pH,pH,direct,4.996003610813204e-16,1.425514648603019e-16,0.0
+Protein,protein.g.L.,chemrow,5.551115123125783e-16,1.3459765681235644e-16,0.0
+Iso-alpha acids,bitterness,chemrow,5.551115123125783e-16,1.794542336099438e-16,0.0
+Sugars,GFS,chemrow,5.273559366969494e-16,1.1373327724531924e-16,0.0
+Ethanol,ethanol..v.v.,chemrow,5.551115123125783e-16,1.7193129032145363e-16,0.0
+Carbon dioxide,CO2.PSI.,chemrow,5.551115123125783e-16,1.5943685765568654e-16,0.0
+Unfermentables,unfermentables,direct,5.273559366969494e-16,1.5811797968829075e-16,0.0
+Caloric value,kcalperc,chemrow,4.996003610813204e-16,1.6715393649551626e-16,0.0
+1-propanol,X1.propanol,direct,5.551115123125783e-16,1.751791446540632e-16,0.0
+Diacetyl,X2.3.butanedione,chemrow,4.996003610813204e-16,1.381099907658299e-16,0.0
+3-methylbutanal,X3.methylbutanal,direct,4.996003610813204e-16,1.50181244304425e-16,0.0
+Propylene glycol,propylene.glycol,direct,5.273559366969494e-16,6.664534432077617e-17,0.0
+N-propyl acetate,propyl.acetate,chemrow,5.551115123125783e-16,1.4559474056869845e-16,0.0
+N-pentanol,n.pentanol,direct,5.273559366969494e-16,1.469126798329146e-16,0.0
+2-methyl-1-butanol,X2.methyl.1.butanol,direct,5.273559366969494e-16,1.7838927485264094e-16,0.0
+Isopentyl formate,isopentyl.formate,direct,5.551115123125783e-16,1.7351177313122563e-16,0.0
+Ethyl isobutyrate,ethyl.isobutyrate,direct,5.551115123125783e-16,1.7208306689181183e-16,0.0
+3-methyl-2-butenal,X3.methyl.2.butenal,direct,5.551115123125783e-16,1.5056892871761679e-16,0.0
+2-methyltetrahydrofuran-3-one,X2.methyltetrahydrofuran.3.one,direct,4.996003610813204e-16,1.1059613121895858e-16,0.0
+Ethyl butyrate,ethyl.butyrate,direct,5.551115123125783e-16,1.4437348773198534e-16,0.0
+Butyl acetate,butyl.acetate,direct,5.828670879282072e-16,1.7288753551676428e-16,0.0
+Methylpyrazine,methylpyrazine,direct,6.661338147750939e-16,1.3301793669891788e-16,0.0
+Furfural,furfural,direct,4.996003610813204e-16,1.6567201751960657e-16,0.0
+Ethyl lactate,ethyl.lactate,direct,4.996003610813204e-16,7.377168551586799e-17,0.0
+Cis-3-hexenol,X3Z.hexenol,chemrow,5.273559366969494e-16,1.6156395906075335e-16,0.0
+N-hexanol,n.hexanol,direct,5.134781488891349e-16,1.8449589104989886e-16,0.0
+Styrene,styrene,direct,4.85722573273506e-16,1.1153107958588114e-16,0.0
+Furfuryl alcohol,X2.furanmethanol,chemrow,5.273559366969494e-16,1.5884732272439755e-16,0.0
+3-methyl-2-hexanol,X3.methyl.2.hexanol,direct,5.551115123125783e-16,1.8855167547543581e-16,0.0
+3-furanmethanol,X3.furanmethanol,direct,5.551115123125783e-16,1.8680944237402187e-16,0.0
+2-acetylfuran,X2.acetylfuran,direct,6.661338147750939e-16,1.7810954130510788e-16,0.0
+"2,6-dimethylpyrazine",X2.6.dimethyl.pyrazine,direct,5.551115123125783e-16,1.7403650820864502e-16,0.0
+Amyl acetate,amyl.acetate,direct,5.273559366969494e-16,1.4078858028893586e-16,0.0
+Ethyl tiglate,ethyl.tiglate,direct,5.551115123125783e-16,1.6140062470749578e-16,0.0
+Benzaldehyde,benzaldehyde,direct,5.273559366969494e-16,1.3775680369448993e-16,0.0
+5-methylfurfural,X5.methylfurfural,direct,4.996003610813204e-16,1.2842210460034363e-16,0.0
+N-heptanol,n.heptanol,direct,5.551115123125783e-16,1.9976073014353054e-16,0.0
+1-octen-3-ol,X1.octen.3.ol,direct,6.106226635438361e-16,2.0004234109742288e-16,0.0
+Methionol,X3.methylthio.propanol,chemrow,4.996003610813204e-16,1.6390320738441903e-16,0.0
+Isomaltol,isomaltol,direct,5.551115123125783e-16,1.8887271196287307e-16,0.0
+Methyl heptenone,X6.methyl.5.hepten.2.one,chemrow,4.996003610813204e-16,1.304938225178116e-16,0.0
+2-pentyl furan,X2.pentyl.furan,direct,5.273559366969494e-16,1.6800299352150168e-16,0.0
+Ethyl 3-hexanoate,ethyl.hex..3E..enoate,chemrow,5.551115123125783e-16,1.819535308257383e-16,0.0
+α-phellandrene,alpha.phellandrene,direct,4.996003610813204e-16,1.1576181481652372e-16,0.0
+Dehydroxy-cis-linalool oxide,dehydroxy.cis.linalool.oxide,direct,5.273559366969494e-16,1.565418970496733e-16,0.0
+Hexyl acetate,hexyl.acetate,direct,5.273559366969494e-16,1.6052634003355754e-16,0.0
+Isopentyl butanoate,isopentyl.butanoate,direct,5.551115123125783e-16,1.6587307600689596e-16,0.0
+2-ethyl-1-hexanol,X2.ethyl.1.hexanol,direct,5.551115123125783e-16,1.9494776426571555e-16,0.0
+Beta-phellandrene,beta.phellandrene,direct,4.996003610813204e-16,1.3274483274259103e-16,0.0
+Limonene,limonene,direct,4.996003610813204e-16,8.061207425486163e-17,0.0
+Eucalyptol,eucalyptol,direct,4.996003610813204e-16,1.3558440986100544e-16,0.0
+Benzyl alcohol,benzyl.alcohol,direct,5.551115123125783e-16,1.593993095285009e-16,0.0
+Ethyl 2-hexenoate,ethyl.hex..2E..enoate,chemrow,5.551115123125783e-16,1.983695720313024e-16,0.0
+Phenylacetaldehyde,phenylacetaldehyde,direct,4.996003610813204e-16,1.5282087764557587e-16,0.0
+E-β-ocimene,X.E..beta.ocimene,fuzzy_待复核,5.551115123125783e-16,1.3353029262815575e-16,0.0
+Prenyl isobutyrate,prenyl.isobutyrate,direct,5.551115123125783e-16,1.7954669587313845e-16,0.0
+Ethyl furoate,ethyl.furoate,direct,5.551115123125783e-16,1.6700573873103041e-16,0.0
+O-cresol,ortho.cresol,chemrow,6.661338147750939e-16,1.8543611962220692e-16,0.0
+Ethyl 5-methylhexanoate,ethyl.5.methylhexanoate,direct,5.551115123125783e-16,1.8283309570506205e-16,0.0
+2-acetylpyrrole,X2.acetylpyrrole,direct,5.551115123125783e-16,1.756998902429691e-16,0.0
+Isoamyl lactate,isoamyl.lactate,direct,5.551115123125783e-16,1.646750120721674e-16,0.0
+N-octanol,n.octanol,direct,4.996003610813204e-16,1.7502120784408857e-16,0.0
+Cis-linalool oxide,cis.linalool.oxide,direct,4.996003610813204e-16,1.8367605116037979e-16,0.0
+Meta-cymenene,meta.cymenene,direct,4.996003610813204e-16,1.3759323466543745e-16,0.0
+Terpinolene,terpinolene,direct,5.551115123125783e-16,1.5400552105828297e-16,0.0
+Linalool,linalool,direct,5.551115123125783e-16,1.6465792474085052e-16,0.0
+2-nonanol,nonan.2.ol,chemrow,5.551115123125783e-16,1.749376632611005e-16,0.0
+N-nonanal,n.nonanal,direct,5.273559366969494e-16,1.3720555025224567e-16,0.0
+2-methyl-benzofuran,X2.methyl.benzofuran,direct,5.551115123125783e-16,1.8075199075579766e-16,0.0
+Heptyl acetate,heptyl.acetate,direct,5.551115123125783e-16,1.3886893228656976e-16,0.0
+4-methyl-1-pentanol,X4.methyl.1.pentanol,direct,5.551115123125783e-16,1.812334281490561e-16,0.0
+Neo-allo-ocimene,neo.allo.ocimene,direct,5.273559366969494e-16,1.4317077428307014e-16,0.0
+X-methyl-1-octanol,x.methyl.1.octanol,direct,5.551115123125783e-16,1.6477244652876672e-16,0.0
+Trans-dihydro-β-terpineol,trans.dihydro.beta.terpineol,direct,5.551115123125783e-16,1.8348971857922103e-16,0.0
+Cis-β-terpineol,cis.beta.terpineol,direct,5.273559366969494e-16,1.4102701089656472e-16,0.0
+Y-methyl-1-octanol,y.methyl.1.octanol,direct,5.551115123125783e-16,1.4597585405963275e-16,0.0
+Camphor,camphor,direct,4.996003610813204e-16,1.2351174826764088e-16,0.0
+Isobutyl hexanoate,isobutyl.hexanoate,direct,6.106226635438361e-16,1.9186342029320971e-16,0.0
+Nerol oxide,nerol.oxide,direct,5.551115123125783e-16,1.9911584105911709e-16,0.0
+E-2-nonenal,X.E..2.nonenal,direct,5.551115123125783e-16,1.8950927005656722e-16,0.0
+Cis-dihydro-β-terpineol,cis.dihydro.beta.terpineol,direct,5.551115123125783e-16,1.554534707128794e-16,0.0
+4-ethyl-phenol,X4.ethyl.phenol,direct,5.551115123125783e-16,1.8302667390138866e-16,0.0
+Isoborneol,isoborneol,direct,5.551115123125783e-16,1.9194250603609448e-16,0.0
+Ethyl benzoate,ethyl.benzoate,direct,5.551115123125783e-16,1.749235827134059e-16,0.0
+N-nonanol,n.nonanol,direct,5.551115123125783e-16,1.8776128739817798e-16,0.0
+Terpinen-4-ol,terpinen.4.ol,direct,5.551115123125783e-16,1.7454082649190723e-16,0.0
+Diethyl succinate,diethyl.succinate,direct,5.551115123125783e-16,1.3603281663613028e-16,0.0
+Vinyl caprylate,vinyl.caprylate,direct,4.996003610813204e-16,1.4049429684211836e-16,0.0
+Alpha-terpineol,X1.alpha.terpineol,chemrow,4.996003610813204e-16,1.325306910797354e-16,0.0
+Ethyl linalool,ethyl..E..linalool,chemrow,5.551115123125783e-16,2.021929100819807e-16,0.0
+Ethyl nicotinate,ethyl.nicotinate,direct,5.134781488891349e-16,1.2420732732375495e-16,0.0
+Citronellol,citronellol,direct,4.996003610813204e-16,1.7485834284242083e-16,0.0
+Nerol,nerol,direct,5.551115123125783e-16,1.6995221067402647e-16,0.0
+5-hydroxymethylfurfural,hydroxy.methyl.furfural,chemrow,4.996003610813204e-16,1.7229615251359038e-16,0.0
+Ocimenone,E.ocimenone,chemrow,5.551115123125783e-16,1.8484989948652102e-16,0.0
+Cumin aldehyde,cumin.aldehyde,direct,5.551115123125783e-16,1.6970439303460122e-16,0.0
+Ethyl phenylacetate,ethyl.phenylacetate,direct,5.551115123125783e-16,1.8168975523225916e-16,0.0
+Isopentyl hexanoate,isopentyl.hexanoate,direct,5.551115123125783e-16,1.778363786798323e-16,0.0
+Geraniol,geraniol,direct,5.551115123125783e-16,1.4963679646023314e-16,0.0
+β-cyclohomocitral,beta.cyclohomocitral,direct,6.661338147750939e-16,1.7466637804218422e-16,0.0
+Cinnamaldehyde,E.cinnamaldehyde,chemrow,5.551115123125783e-16,1.4600119904548305e-16,0.0
+N-decanol,n.decanol,direct,6.661338147750939e-16,1.8313840891424032e-16,0.0
+Neryl formate,neryl.formate,direct,5.551115123125783e-16,1.809763408157319e-16,0.0
+4-ethyl-guaiacol,X4.ethyl.guaiacol,direct,4.996003610813204e-16,1.8263033581825957e-16,0.0
+2-undecanone,X2.undecanone,direct,5.134781488891349e-16,1.3238624812796812e-16,0.0
+Trans-dihydro-α-terpinyl acetate,trans.dihydro.alpha.terpinyl.acetate,direct,5.551115123125783e-16,1.9322418788999698e-16,0.0
+Terpinen-4-ol acetate,terpinen.4.ol.acetate,direct,6.661338147750939e-16,1.6517421148965312e-16,0.0
+2-undecanol,X2.undecanol,direct,6.661338147750939e-16,1.9114249625124532e-16,0.0
+Terpiryl acetate,delta.terpinyl.acetate,chemrow,5.551115123125783e-16,1.8576372703190165e-16,0.0
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,fuzzy_待复核,5.273559366969494e-16,1.505147186089925e-16,0.0
+Methyl geranate,methyl.geranate,direct,5.551115123125783e-16,1.5110633628796134e-16,0.0
+Car-3-en-2-one,car.3.en.2.one,direct,5.273559366969494e-16,1.3947580389220775e-16,0.0
+Dimethoxy-E-citral,dimethoxy..E..citral,direct,5.273559366969494e-16,1.5146233946884023e-16,0.0
+2-butyl octanoate,X2.butyloctanoate,direct,5.551115123125783e-16,1.6730618241746432e-16,0.0
+4-methoxysalicylaldehyde,X4.methoxysalicylaldehyde,direct,4.996003610813204e-16,1.9694755405204352e-16,0.0
+Ethyl hydrocinnamate,ethyl.hydrocinnamate,direct,5.551115123125783e-16,1.7323110088051294e-16,0.0
+Eugenol,eugenol,direct,5.551115123125783e-16,1.4419771556159755e-16,0.0
+Gamma-nonalactone,gamma.nonalactone,direct,5.273559366969494e-16,1.4047505342693572e-16,0.0
+Methyl para-anisate,methyl.para.anisate,direct,5.551115123125783e-16,1.727439139302792e-16,0.0
+E-β-damascenone,X.E..beta.damascenone,fuzzy_待复核,5.273559366969494e-16,1.2889075216277946e-16,0.0
+Ethyl 9-decenoate,ethyl..9..decenoate,direct,5.551115123125783e-16,1.8940307925937032e-16,0.0
+Vanillin,vanillin,direct,5.134781488891349e-16,1.9600685612814567e-16,0.0
+Geosmin,geosmin,direct,5.551115123125783e-16,1.6109554617411243e-16,0.0
+Dodecanal,dodecanal,direct,5.551115123125783e-16,1.2924704868840199e-16,0.0
+"4,8-α-epoxy-caryophyllane",X4.8.alpha.epoxy.caryophyllane,direct,4.996003610813204e-16,1.3283553493732386e-16,0.0
+Caryophyllene,E.caryophyllene,chemrow,4.996003610813204e-16,1.3155209301495953e-16,0.0
+E-α-ionone,X.E..alpha.ionone,fuzzy_待复核,5.551115123125783e-16,1.7564450675537029e-16,0.0
+Perillyl acetate,perillyl.acetate,direct,5.273559366969494e-16,2.041942252609756e-16,0.0
+β-humulene,beta.humulene,direct,4.996003610813204e-16,1.114639623085368e-16,0.0
+2-phenyl ethyl butyrate,X2.phenyl.ethyl.butyrate,direct,5.551115123125783e-16,1.6371476272110608e-16,0.0
+Z-β-farnesene,X.Z..beta.farnesene,fuzzy_待复核,5.551115123125783e-16,1.5509676350461578e-16,0.0
+Pentyl octanoate,pentyl.octanoate,direct,5.551115123125783e-16,1.815010758931513e-16,0.0
+E-β-farnesene,X.E..beta.farnesene,fuzzy_待复核,5.551115123125783e-16,1.6049172535380826e-16,0.0
+2-methylbutyl octanoate,X2.methylbutyl.octanoate,direct,5.551115123125783e-16,1.8166910376230706e-16,0.0
+Alpha-humulene,alpha.humulene,direct,5.134781488891349e-16,1.4497331906377602e-16,0.0
+Neryl propanoate,neryl.propanoate,direct,5.551115123125783e-16,1.8995691413535857e-16,0.0
+9-epi-E-caryophyllene,X9.epi..E..caryophyllene,direct,5.551115123125783e-16,1.765625584650593e-16,0.0
+Ethyl cinnamate,ethyl..E..cinnamate,chemrow,5.551115123125783e-16,1.594576264635361e-16,0.0
+Linalool isovalerate,linalool.isovalerate,direct,5.551115123125783e-16,1.60066023461841e-16,0.0
+α-terpinyl isobutanoate,alpha.terpinyl.isobutanoate,direct,4.996003610813204e-16,1.6868683878787024e-16,0.0
+N-dodecanol,n.dodecanol,direct,5.551115123125783e-16,1.7643243073678156e-16,0.0
+Germacrene D,germacrene.D,direct,5.551115123125783e-16,1.8916934216763968e-16,0.0
+E-β-ionone,X.E..beta.ionone,fuzzy_待复核,5.551115123125783e-16,1.9878166272716484e-16,0.0
+Valencene,valencene,direct,4.996003610813204e-16,1.2292224267082625e-16,0.0
+Neryl isobutanoate,neryl.isobutanoate,direct,5.551115123125783e-16,1.7842031072651784e-16,0.0
+Methyl isoeugenol,E.methyl.isoeugenol,chemrow,4.996003610813204e-16,8.296798455996596e-17,0.0
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,fuzzy_待复核,5.551115123125783e-16,1.7416323313789658e-16,0.0
+Butylated hydroxytoluene,butylated.hydroxytoluene,direct,4.996003610813204e-16,7.173006476909725e-17,0.0
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,fuzzy_待复核,5.273559366969494e-16,1.5419185363944174e-16,0.0
+Z-nerolidol,Z.nerolidol,direct,5.551115123125783e-16,1.3929469284748574e-16,0.0
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,fuzzy_待复核,5.828670879282072e-16,1.8275987685705005e-16,0.0
+α-calacorene,alpha.calacorene,direct,5.551115123125783e-16,1.8748155385064493e-16,0.0
+E-nerolidol,E.nerolidol,direct,4.996003610813204e-16,1.6821044692420236e-16,0.0
+Tobacarol,dihydroisocaryophyllene.epoxide,chemrow,5.273559366969494e-16,1.5567359660850525e-16,0.0
+Caryophyllene alcohol,caryophyllene.alcohol,direct,5.551115123125783e-16,1.8366901088653248e-16,0.0
+Neryl isovalerate,neryl.isovalerate,direct,5.551115123125783e-16,1.9420360732005506e-16,0.0
+Spathulenol,spathulenol,direct,4.996003610813204e-16,1.7027254313407901e-16,0.0
+Caryophyllene oxide,caryophyllene.oxide,direct,5.551115123125783e-16,1.945424791679055e-16,0.0
+Humulene epoxide II,humulene.epoxide.II,direct,6.106226635438361e-16,1.951315154131303e-16,0.0
+Allo-aromadendrene epoxide,alloaromadendrene.epoxide,direct,6.661338147750939e-16,1.9236656519749735e-16,0.0
+Epicubenol,X1.10.di.epi.cubenol,chemrow,5.551115123125783e-16,1.8532816875654817e-16,0.0
+Isopropyl laurate,isopropyl.laurate,direct,5.551115123125783e-16,1.2091341786639424e-16,0.0
+"Caryophylla-4,8-dien-5-ol",caryophylla.4.12..8.13..dien.5.alpha.ol,chemrow,5.551115123125783e-16,1.7903345990966967e-16,0.0
+Gamma-eudesmol,gamma.eudesmol,direct,4.996003610813204e-16,1.5944812209384224e-16,0.0
+α-muurolol,alpha.muurolol,direct,6.661338147750939e-16,1.9520520361273213e-16,0.0
+"1,2-dihydro-8-hydroxy-2E-linalool",X1.2.dihydro.8.hydroxy..2E..linalool,direct,5.551115123125783e-16,1.6464102808361696e-16,0.0
+Tau-cadinol,tau.cadinol,direct,4.996003610813204e-16,1.3171038183862652e-16,0.0
+Kongol,selin.11.en.4.alpha.ol,chemrow,6.106226635438361e-16,1.694255981902478e-16,0.0
+α-eudesmol,alpha.eudesmol,direct,5.551115123125783e-16,1.5346341997204021e-16,0.0
+14-hydroxy-9-epi-(E)-caryophyllene,X14.hydroxy.9.epi..E..caryophyllene,direct,5.551115123125783e-16,1.7425147123678284e-16,0.0
+Tau-muurolol,tau.muurolol,direct,5.551115123125783e-16,1.703021122842377e-16,0.0
+N-tetradecanol,n.tetradecanol,direct,4.996003610813204e-16,1.6667425917071964e-16,0.0
+Eoeniculin,foeniculin,chemrow,4.579669976578771e-16,7.242752123157062e-17,0.0
+Cadalene,cadalene,direct,5.551115123125783e-16,1.7607232072949172e-16,0.0
+"2,3-dihydro-farnesol",X2.3.dihydro.farnesol,direct,5.551115123125783e-16,1.8625392076575769e-16,0.0
+"E,Z-farnesal",X2E.6Z.farnesal,chemrow,5.551115123125783e-16,1.5241911268468945e-16,0.0
+Caryophyllene acetate,caryophyllene.acetate,direct,5.551115123125783e-16,1.5950913780051891e-16,0.0
+14-hydroxy-α-humulene,X14.hydroxy.alpha.humulene,direct,5.551115123125783e-16,1.5600683623727787e-16,0.0
+"Z,E-farnesal",X2Z.6E.farnesal,chemrow,5.551115123125783e-16,1.392829003887915e-16,0.0
+"Z,Z-farnesol",X2Z.6Z.farnesol,chemrow,5.273559366969494e-16,1.366812845264161e-16,0.0
+"Z,E-farnesol",X2Z.6E.farnesol,chemrow,5.551115123125783e-16,1.7265567583139293e-16,0.0
+Ambroxide,ambroxide,direct,5.551115123125783e-16,1.957956479127264e-16,0.0
+Benzyl benzoate,benzyl.benzoate,direct,4.996003610813204e-16,1.7027324716146373e-16,0.0
+"2E,6E-methyl farnesoate",X2E.6E.methyl.farnesoate,direct,5.551115123125783e-16,1.5607723897575093e-16,0.0
+Ethyl tetradecanoate,ethyl.tetradecanoate,direct,5.551115123125783e-16,1.7976541371399483e-16,0.0
+2-ethylhexyl acrylate,X2.ethylhexylsalicylate,chemrow,4.996003610813204e-16,1.2991464265597301e-16,0.0
+Isopropyl tetradecanoate,isopropyl.tetradecanoate,direct,5.551115123125783e-16,1.5903039917890194e-16,0.0
+Ethyl pentadecanoate,ethyl.pentadecanoate,direct,5.551115123125783e-16,1.7061118030613454e-16,0.0
+Methyl hexadecanoate,methyl.hexadecanoate,direct,5.273559366969494e-16,1.329952318157603e-16,0.0
+"Z,Z-geranyl linalool",Z.Z.geranyl.linalool,direct,5.551115123125783e-16,1.6557973126325808e-16,0.0
+Ethyl hexadecanoate,ethyl.hexadecanoate,direct,5.551115123125783e-16,1.725571119975306e-16,0.0
+Manool oxide,manool.oxide,direct,5.551115123125783e-16,1.0654750440516639e-16,0.0
+13-epi manool oxide,X13.epi.manool.oxide,direct,5.551115123125783e-16,1.3022640944951134e-16,0.0
+Isopropyl hexadecanoate,isopropyl.hexadecanoate,direct,5.551115123125783e-16,1.1383113705179683e-16,0.0
+Manool,manool,direct,5.551115123125783e-16,1.765236022831042e-16,0.0
+Ethyl octadecanoate,ethyl.octadecanoate,direct,5.273559366969494e-16,1.756632808189631e-16,0.0
+Ethyl pentanoate,ethyl.pentanoate,direct,5.273559366969494e-16,1.284344250795764e-16,0.0
+2-ethyl-3-methylpyrazine,X2.ethyl.3.methylpyrazine,direct,5.551115123125783e-16,1.5631050671589176e-16,0.0
+Total ester compounds,esters_sum,chemrow,5.551115123125783e-16,1.7319449145650694e-16,0.0
+Total hop aroma compounds,aroma_hops_sum,chemrow,5.551115123125783e-16,1.570485620908846e-16,0.0
+Total acids,acids_sum,chemrow,5.551115123125783e-16,1.3531969556434666e-16,0.0
+Total sulfur compounds,sulfur_sum,chemrow,5.551115123125783e-16,1.5123575998885435e-16,0.0

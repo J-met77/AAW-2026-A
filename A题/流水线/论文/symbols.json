@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "owner": "L04",
+    "updated": "2026-10-24",
+    "source_of_truth": "A题/三问技术方案-DG-A决策.md（已定稿）；量纲字典=阶段0-数据核查报告.md §二 + M2-原始论文档案.md §六（73 列对账修正）",
+    "convention": "样品索引 i，感官维度索引 d，化合物/理化特征索引 j,k；量纲类型标记 L/R/P/S 与量纲字典逐列一致；log 空间一律 log10",
+    "alignment": "与 L12/L15 对齐；任何新增/变更符号须回写本文件并在 logs/L04_log.md 记录"
+  },
+  "symbols": [
+    {"latex": "N", "name_zh": "样品数", "meaning": "啤酒样品数，实测 250", "dimension": "计数", "scope": "通用", "source": "阶段0 §一#1；实测复核"},
+    {"latex": "p", "name_zh": "特征数", "meaning": "1.csv 化合物/理化特征列数（标识列 beer/beer_id 除外），=231，与 2.csv 节点一一对应", "dimension": "计数", "scope": "通用", "source": "阶段0 §三（映射 231/231）；实测复核"},
+    {"latex": "D", "name_zh": "感官维度数", "meaning": "数据侧感官维度数=50（协议 52 维，含乙醛维度对）", "dimension": "计数", "scope": "通用", "source": "阶段0 §五"},
+    {"latex": "x_{ij}", "name_zh": "特征测量值", "meaning": "样品 i 特征 j 的测量值（1.csv）", "dimension": "按列属 L/R/P/S", "scope": "通用", "source": "量纲字典"},
+    {"latex": "L,R,P,S", "name_zh": "量纲类型标记", "meaning": "L=log10 浓度列；R=原始浓度列；P=理化 log10 列（pH/苦度/乙醇/色度/CO2/甘油）；S=派生汇总列（总酯/酒花香气/总酸/硫化合物等）", "dimension": "量纲类型标记", "scope": "通用", "source": "阶段0 §二 + M2 §六（理化列 log10 修正）"},
+    {"latex": "c_{ij}", "name_zh": "原始浓度", "meaning": "特征 j 在样品 i 的原始浓度；L 列由 10^x 还原，R 列即 x；校准集 0 值=低于检出限", "dimension": "浓度（逐列 μg/L、mg/L、g/L 等）", "scope": "通用", "source": "DG-A §一层1'；铁律 4"},
+    {"latex": "LOD_j", "name_zh": "检出限", "meaning": "L 列检出限；−1.824=log10(0.015) 为删失指纹；处理=LOD/√2 或删失模型", "dimension": "与 c 同单位", "scope": "通用", "source": "量纲字典；DG-A §四-5"},
+    {"latex": "T_j", "name_zh": "感官阈值（三档）", "meaning": "T^(1) 官方（8.xlsx threshold_mean）；T^(2) 文献（Meilgaard 系/Santos 2003，仅限官方缺值者）；T^(3)=q_{0.9,j} A.U. 相对法伪阈值（仅辅助验证，禁入独立切点与缺陷约束）", "dimension": "与 c 同单位", "scope": "通用", "source": "DG-A §〇-1"},
+    {"latex": "q_{α,j}", "name_zh": "特征分位数", "meaning": "特征 j 的 α 分位数；α=0.9 用于 A.U. 相对法伪阈值，α=0.95 用于 Q3 风格典型口径上界", "dimension": "与 c 同单位", "scope": "通用（Q1/Q3 用）", "source": "DG-A §〇-1/§三-D3"},
+    {"latex": "OAV_{ij}", "name_zh": "气味活度值", "meaning": "OAV=c/T；缺陷化合物以 OAV>1（超阈值）界定", "dimension": "无量纲", "scope": "通用", "source": "DG-A §〇-1；赛题问题 3 注"},
+    {"latex": "z_{id}", "name_zh": "感官标准化评分", "meaning": "4.csv 单元格；品评员个人 z 分之平均；均值≈0、逐维 std 0.37~0.86", "dimension": "无量纲（z 分）", "scope": "通用", "source": "M2 事实 2；阶段0.5 §二"},
+    {"latex": "y_i", "name_zh": "细风格标签", "meaning": "tasting_category_fine，22 个取值，样本量 3~31", "dimension": "类别标签", "scope": "通用（Q3 主用）", "source": "阶段0.5 §三（实测）"},
+    {"latex": "ρ_{jk}", "name_zh": "Spearman 秩相关系数", "meaning": "2.csv 单元格与边权；5/6.csv 同口径；均在本 250 样品上计算（重算偏差 0.0000）", "dimension": "无量纲，[-1,1]", "scope": "通用（Q2 主用）", "source": "阶段0 §一#2/#7；铁律 2"},
+    {"latex": "μ_d, σ_d", "name_zh": "量表位置/尺度参数", "meaning": "维度 d 在 0–6 量表上的位置与尺度（统计锚：0 膨胀+右偏正部模型约束 MLE 反解）", "dimension": "0–6 分制", "scope": "问题1", "source": "DG-A §一层1"},
+    {"latex": "\\hat s_{id}", "name_zh": "连续评分估计", "meaning": "ŝ=clip(μ_d+σ_d·z_{id}, 0, 6)；Q3 生成画像同用", "dimension": "0–6 分", "scope": "问题1/问题3", "source": "DG-A §一层1"},
+    {"latex": "g_{id}", "name_zh": "整数等级评分", "meaning": "0–6 整数（融合等级化输出；交付主列）", "dimension": "0–6 级", "scope": "问题1", "source": "DG-A §一层2/四裁定④"},
+    {"latex": "[ℓ_{id}, u_{id}]", "name_zh": "bootstrap 置信区间", "meaning": "等级评分的 bootstrap 区间（三列组第三列；置信水平待 M4/M6 定）", "dimension": "0–6 级", "scope": "问题1", "source": "DG-A §一层2；黑板交付物规格"},
+    {"latex": "R^2_d", "name_zh": "逐维决定系数", "meaning": "层0 重建逐维交叉验证 R²（对论文 Table S3 基线表）", "dimension": "无量纲", "scope": "问题1", "source": "DG-A §一层0"},
+    {"latex": "κ_w", "name_zh": "加权 kappa", "meaning": "标定机制间等级一致性（验证族）", "dimension": "无量纲", "scope": "问题1", "source": "DG-A §一层3"},
+    {"latex": "r_{\\mathrm{flip}}", "name_zh": "等级翻转率", "meaning": "bootstrap 重采样下等级翻转频率（验证族）", "dimension": "无量纲", "scope": "问题1", "source": "DG-A §一层3（bootstrap 等级翻转率，符号由 L04 引入）"},
+    {"latex": "G=(V,E), τ", "name_zh": "共表达图与边阈值", "meaning": "|V|=231，边权 ρ_{jk}，2.csv 唯一图源；τ∈{0.3,0.4,0.5} 敏感性", "dimension": "图/无量纲", "scope": "问题2", "source": "DG-A §二-A"},
+    {"latex": "C_m, v_m", "name_zh": "社区与簇代表", "meaning": "Leiden 共识社区 m；v_m=按度中心性准则的簇代表特征", "dimension": "集/索引", "scope": "问题2", "source": "DG-A §二-B/§二-C"},
+    {"latex": "I_j^{(M)}", "name_zh": "特征重要性", "meaning": "方法 M（弹性网/GBM-MDI/permutation/SHAP）下特征 j 的标准化重要性", "dimension": "无量纲", "scope": "问题2", "source": "DG-A §二-C"},
+    {"latex": "f_j^{(d)}", "name_zh": "Top-3 入选频率", "meaning": "bootstrap（B=500）下特征 j 进入维度 d Top-3 的频率", "dimension": "无量纲，[0,1]", "scope": "问题2", "source": "DG-A §二-C（符号由 L04 引入）"},
+    {"latex": "𝒯_d, J(A,B)", "name_zh": "Top-3 集合与 Jaccard 系数", "meaning": "维度 d 的 Top-3 集合；J=|A∩B|/|A∪B|（方法间、去共线前后两版）", "dimension": "集合/无量纲", "scope": "问题2", "source": "DG-A §二-C；赛题问题 2 注"},
+    {"latex": "λ, \\hat{R}_y, \\hat{F}_{j|y}", "name_zh": "copula 参数", "meaning": "收缩强度（向对角，按风格样本量自适应+附录扫 λ）；风格 y 收缩相关矩阵；风格条件经验边际", "dimension": "无量纲/相关矩阵/分布", "scope": "问题3", "source": "DG-A §三-D1；D6 原型"},
+    {"latex": "r_{\\mathrm{NN}}", "name_zh": "最近邻判别比", "meaning": "median(d(生成→真实))/median(真实留一 NN 距离)，接近 1 为佳；原型 0.45~0.67 vs 收缩高斯 10~23", "dimension": "无量纲", "scope": "问题3", "source": "DG-A §三-D7；D6 原型 nn_metrics"},
+    {"latex": "MMD^2", "name_zh": "最大均值差异", "meaning": "生成谱 vs 真实风格谱的 MMD²（置换 p 值）", "dimension": "无量纲", "scope": "问题3", "source": "DG-A §三-D7"},
+    {"latex": "KS_j", "name_zh": "KS 统计量", "meaning": "逐特征 Kolmogorov–Smirnov 统计量，中位数聚合，配真实对真实对半分裂基准", "dimension": "无量纲", "scope": "问题3", "source": "DG-A §三-D7"},
+    {"latex": "Δ(·,·)", "name_zh": "迁移距离", "meaning": "稳健标度特征空间等权欧氏为主；Q2 重要性加权为稳健性（符号由 L04 引入，避免与维度索引 d 冲突）", "dimension": "无量纲（标度后）", "scope": "问题3", "source": "DG-A §三-D4"},
+    {"latex": "OAV^{ub}_j", "name_zh": "缺陷约束上界", "meaning": "严格口径：生成 OAV≤源 OAV（主）；风格典型口径上界=max{OAV_src, q_{0.95,yj}}（敏感性）；4 化合物级+1 感官级", "dimension": "无量纲", "scope": "问题3", "source": "DG-A §三-D3"}
+  ]
+}

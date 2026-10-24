@@ -1,0 +1,19 @@
+# ===== 本地工具配置 =====
+.zcode/
+
+# ===== Python 构建产物 =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== LaTeX 编译产物（论文源与 PDF 均保留，仅排除可再生中间文件） =====
+*.aux
+*.out
+*.toc
+texput.log
+A题/流水线/论文/paper_merged.log
+A题/流水线/论文/模板版/paper.log
+
+# ===== 操作系统杂物 =====
+Thumbs.db
+Desktop.ini

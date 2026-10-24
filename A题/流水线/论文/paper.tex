@@ -1,0 +1,85 @@
+% !TEX program = xelatex
+% 2026 MathorCup 大数据 A 题 —— 论文主文件（L15 编译骨架）
+% 官方规范：首页=题目+摘要+关键词；第2页目录；正文页码从1起、页脚居中；无页眉；中文；正文≤30页附录不限
+\documentclass[zihao=-4,a4paper]{ctexart}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{left=2.5cm,right=2.5cm,top=2.54cm,bottom=2.54cm}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs,longtable,tabularx,array,multirow}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\usepackage{fancyhdr}
+\usepackage{appendix}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{float}
+
+% ——官方格式硬约束——
+\pagestyle{fancy}
+\fancyhf{}                              % 无页眉
+\fancyfoot[C]{\thepage}                 % 页脚居中页码
+\renewcommand{\headrulewidth}{0pt}      % 无页眉线
+\setlength{\parskip}{0.3em}
+
+% 图表编号全局连续
+\counterwithout{figure}{section}
+\counterwithout{table}{section}
+\renewcommand{\thefigure}{\arabic{figure}}
+\renewcommand{\thetable}{\arabic{table}}
+
+\graphicspath{{figures/}}
+
+\begin{document}
+
+% ========== 首页：题目+摘要+关键词（不计正文页码） ==========
+\begin{center}
+{\zihao{2}\bfseries 啤酒风味的化学解码：无真值条件下的感官评分重建、\\关键因素识别与约束式风格生成}\\[2em]
+{\zihao{4}\bfseries 摘要}\\[0.8em]
+\end{center}
+\noindent
+{\zihao{5}
+⟪ABSTRACT-PLACEHOLDER⟫
+}
+
+\vspace{0.5em}
+\noindent\textbf{关键词：}⟪KEYWORDS-PLACEHOLDER⟫
+\newpage
+
+% ========== 第2页：目录 ==========
+\setcounter{tocdepth}{1}
+\tableofcontents
+\newpage
+
+% ========== 正文（页码从 1 起） ==========
+\setcounter{page}{1}
+
+⟪SECTIONS-PLACEHOLDER⟫
+
+% ========== 参考文献（手排，按正文引用次序） ==========
+\begin{thebibliography}{99}\zihao{5}
+\bibitem{meilgaard1979} Meilgaard M C, Dalgliesh C E, Clapperton J F. Beer flavour terminology[J]. Journal of the Institute of Brewing, 1979, 85(1): 38-42.
+\bibitem{schreurs2024} Schreurs M, van den Driessche B, Blanckenberg A, et al. Predicting and improving complex beer flavor through machine learning[J]. Nature Communications, 2024, 15: 6176.
+\bibitem{santos2003} Santos J R, Carneiro J R, Guido L F, et al. Determination of E-2-nonenal by high-performance liquid chromatography with UV detection: assay for the evaluation of beer ageing[J]. Journal of Chromatography A, 2003, 985(1-2): 395-402.
+\bibitem{wold1975} Wold H. Path models with latent variables: The NIPALS approach[M]//Quantitative Sociology. New York: Academic Press, 1975: 307-357.
+\bibitem{zou2005} Zou H, Hastie T. Regularization and variable selection via the elastic net[J]. Journal of the Royal Statistical Society: Series B, 2005, 67(2): 301-320.
+\bibitem{efron1979} Efron B. Bootstrap methods: another look at the jackknife[J]. The Annals of Statistics, 1979, 7(1): 1-26.
+\bibitem{cohen1968} Cohen J. Weighted kappa: nominal scale agreement provision for scaled disagreement or partial credit[J]. Psychological Bulletin, 1968, 70(4): 213-220.
+\bibitem{chigo2023} Chigo-Hernandez M M, et al. Aroma perception of limonene, linalool and $\alpha$-terpineol[J]. Foods, 2023.
+\bibitem{traag2019} Traag V A, Waltman L, van Eck N J. From Louvain to Leiden: guaranteeing well-connected communities[J]. Scientific Reports, 2019, 9: 5233.
+\bibitem{friedman2001} Friedman J H. Greedy function approximation: a gradient boosting machine[J]. The Annals of Statistics, 2001, 29(5): 1189-1232.
+\bibitem{ledoit2004} Ledoit O, Wolf M. A well-conditioned estimator for large-dimensional covariance matrices[J]. Journal of Multivariate Analysis, 2004, 88(2): 365-411.
+\bibitem{nelsen2006} Nelsen R B. An Introduction to Copulas[M]. 2nd ed. New York: Springer, 2006.
+\bibitem{liegeois2002} Li\'egois C, Meurens N, Badot C, et al. Release of deuterated (E)-2-nonenal during beer aging from labeled precursors synthesized before boiling[J]. Journal of Agricultural and Food Chemistry, 2002, 50(26): 7634-7638.
+\bibitem{beeraroma2025} Beer aroma compounds: key odorants, off-flavour[J]. Foods, 2025, 14(24): 4287.
+\end{thebibliography}
+
+% ========== 附录（不限页） ==========
+\appendix
+⟪APPENDIX-PLACEHOLDER⟫
+
+\end{document}

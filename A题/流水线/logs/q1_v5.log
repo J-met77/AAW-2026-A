@@ -1,0 +1,21 @@
+============================== Q1 pipeline v2 ==============================
+  PLS nc=3: 0.1148
+  PLS nc=5: 0.1445
+  PLS nc=8: 0.1726
+  PLS nc=10: 0.1794
+  PLS nc=15: 0.1373
+  PLS nc=25: 0.0511
+[层0] 主模型（CV 择优）= enet
+[层0] PLS mean R2=0.113 | Ridge=-0.017 | ENet=0.167 | 论文GB基线(n=50)=0.189
+  类 OAV 类别: [('Yeast', 25), ('Bacteria', 3), ('Malt', 6), ('Hops', 4)]
+[锚定] 化学 27 维 | 统计 23 维
+  断链/统计回退维度: ['A_malt_grain', 'A_hops_woody', 'A_esters_all', 'A_esters_ethac', 'A_esters_isoaa', 'A_esters_fruity', 'F_malt_grain', 'F_malt_bread', 'F_malt_burn', 'F_esters_ethac', 'F_esters_flower', 'F_esters_fruity', 'acidity', 'sweetness', 'diacetyl', 'dms', 'stale_hops', 't2n', 'barnyard', 'aftertaste', 'body', 'co2', 'overall']
+[层2] 融合 + bootstrap B=1000（层0+标定层逐次重拟合）...
+  boot 200/1000
+  boot 400/1000
+  boot 600/1000
+  boot 800/1000
+  boot 1000/1000
+[交付] 问题1_感官评分表.csv (250, 201) | 区间中位宽度=2.0
+[层3] 验证族...
+[Q1 DONE] {"n_chem_anchor": "25", "n_stat_anchor": "25", "V1_化学vs统计_加权κ_均值": "0.1277121894710963", "V2_等级翻转率": "0.31629056", "V6_区间中位宽度": "2.0", "V6_宽度≤2占比": "0.57984"}

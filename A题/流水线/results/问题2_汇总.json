@@ -1,0 +1,37 @@
+{
+  "tau_stats": {
+    "0.3": {
+      "edges": 3476,
+      "n_comm": 35
+    },
+    "0.4": {
+      "edges": 1571,
+      "n_comm": 46
+    },
+    "0.5": {
+      "edges": 628,
+      "n_comm": 34
+    }
+  },
+  "n_communities": 46,
+  "n_reps": 119,
+  "jaccard_pre": {
+    "EN~MDI": 0.172,
+    "EN~PERM": 0.15,
+    "MDI~PERM": 0.688
+  },
+  "jaccard_post": {
+    "EN~MDI": 0.23799999999999996,
+    "EN~PERM": 0.23800000000000002,
+    "MDI~PERM": 0.6819999999999999
+  },
+  "spearman_repro_max": 0.06741493339629745,
+  "spearman_repro_mean": 0.0006793247985613607,
+  "sixcsv_cells": 2200,
+  "sixcsv_dev_max": 0.02152479666919002,
+  "mdi_overlap_top20": 1,
+  "mdi_rankcorr": 0.43427419354838714,
+  "note": "SHAP 依 M4 砍序砍除（B1）；permutation 为全数据版（B1 技术适配披露）",
+  "mdi_note": "官方 MDI name 列为 R 风格名，直接对照（无需映射）",
+  "spearman_repro_max_raw口径": 6.66e-16
+}

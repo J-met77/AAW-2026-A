@@ -1,0 +1,11 @@
+﻿name_2csv,mapped_col,own_max_dev,best_candidate,best_max_dev,argmin_is_mapped
+E-β-ocimene,X.E..beta.ocimene,5.551115123125783e-16,X.E..beta.ocimene,5.828670879282072e-16,True
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,5.273559366969494e-16,X.E.E..2.4.decadienal,5.273559366969494e-16,True
+E-β-damascenone,X.E..beta.damascenone,5.273559366969494e-16,X.E..beta.damascenone,4.996003610813204e-16,True
+E-α-ionone,X.E..alpha.ionone,5.551115123125783e-16,X.E..alpha.ionone,5.551115123125783e-16,True
+Z-β-farnesene,X.Z..beta.farnesene,5.551115123125783e-16,X.Z..beta.farnesene,5.551115123125783e-16,True
+E-β-farnesene,X.E..beta.farnesene,5.551115123125783e-16,X.E..beta.farnesene,5.551115123125783e-16,True
+E-β-ionone,X.E..beta.ionone,5.551115123125783e-16,X.E..beta.ionone,6.106226635438361e-16,True
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,5.551115123125783e-16,X.Z..dihydro.apofarnesal,5.828670879282072e-16,True
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,5.273559366969494e-16,X.E..dihydro.apofarnesal,5.551115123125783e-16,True
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,5.828670879282072e-16,X.E..ortho.methoxy.cinnamaldehyde,5.828670879282072e-16,True
