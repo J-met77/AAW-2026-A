@@ -1,0 +1,325 @@
+{
+ "_desc": "图表索引：正文 15 图 + 附录样卡 1 图 + 正文 10 表 + 附录 10 表；printed_page=页脚页码，pdf_phys_page=物理页；源数据文件见 caption 尾部'数据源：'标注",
+ "figures": {
+  "count": 16,
+  "body": [
+   {
+    "fig_no": "图1",
+    "label": "fig:fig0",
+    "title": "全文技术路线（泳道式）：官方附件与内联常量先经六件数据考据产物沉淀为公共地基，三问主线（问题一三锚定、问题二网络三法、问题三生成迁移）全部在其上展开，图表数据件与关键数字登记最后经程序化校验（27 项全部通过）收口进入论文。三问泳道间自左向",
+    "printed_page": 3,
+    "pdf_phys_page": 7,
+    "source_tex": "paper/sections/sec2.tex"
+   },
+   {
+    "fig_no": "图2",
+    "label": "fig:fig1",
+    "title": "量纲混布全景与检出限指纹：1.csv 全部 234 列中 231 个特征列归档为 log10 浓度 173、原始浓度 48、理化 log10 6、派生汇总 4 四类——log10 两类合计 179 列已占特征列约四分之三，整表统一取对数或整",
+    "printed_page": 8,
+    "pdf_phys_page": 12,
+    "source_tex": "paper/sections/sec4.tex"
+   },
+   {
+    "fig_no": "图3",
+    "label": "fig:fig3",
+    "title": "统计锚、化学锚与附录维三条路径并联构成本文的标定框架：统计锚（全 50 维兜底，最终承接 43 维）、化学锚（语义直锚 12 候选＋blend 30 维类 OAV，经 … 门、… 预检与 … 域三重校验录取 7 维）与附录维，同层 0 化学",
+    "printed_page": 9,
+    "pdf_phys_page": 13,
+    "source_tex": "paper/sections/sec5.tex"
+   },
+   {
+    "fig_no": "图4",
+    "label": "fig:fig4",
+    "title": "把层 0 化学重建的逐维交叉验证 …（弹性网络，10 折 … 5 次重复，纵轴）与外部基线 zenodo Table S3 GradientBoosting 逐维 …（横轴）对照：50 维中 23 维（三角形）落在 … 参考线上方实现逐维反",
+    "printed_page": 13,
+    "pdf_phys_page": 17,
+    "source_tex": "paper/sections/sec5.tex"
+   },
+   {
+    "fig_no": "图5",
+    "label": "fig:fig13",
+    "title": "V3 结构一致性对比：本文重建等级的维度间 Spearman …（横轴）对 5.csv 真实感官相关矩阵 …（纵轴）的散点与线性拟合 …，点云整体沿对角方向延展，V3…0.8251 即该批点上的元素级 Spearman。口径为桥接表 50 ",
+    "printed_page": 13,
+    "pdf_phys_page": 17,
+    "source_tex": "paper/sections/sec5.tex"
+   },
+   {
+    "fig_no": "图6",
+    "label": "fig:fig15",
+    "title": "等级分布与 OAV… 敏感性双面板：左面板为 12500 个交付格（250 款 … 50 维）按锚型堆叠的七级计数（0--6 级依次 3524/7102/940/286/148/17/483），等级 5/6 两端合计 500 格恰由 cor",
+    "printed_page": 14,
+    "pdf_phys_page": 18,
+    "source_tex": "paper/sections/sec5.tex"
+   },
+   {
+    "fig_no": "图7",
+    "label": "fig:fig14",
+    "title": "以超阈占比为标尺检视三个断链维：diacetyl 0.456、dms 0.672、t2n 0.160（圆点）全部高于 43 个有官方阈值背景化合物的中位 0.068（虚线），其中 dms 已达背景中位的近十倍——断链成因是浓度普遍越阈压缩了",
+    "printed_page": 15,
+    "pdf_phys_page": 19,
+    "source_tex": "paper/sections/sec5.tex"
+   },
+   {
+    "fig_no": "图8",
+    "label": "fig:fig16",
+    "title": "表面效度热图（5 风格 … 8 关键维，格值为中位等级 0--6）：苦味、酒精与酸味的风格梯度方向全部正确——Tripel 的 alcohol 中位 4 级高于其余四风格（均 3 级），Kriek 与 Lambic 的 acetic 为 2",
+    "printed_page": 15,
+    "pdf_phys_page": 19,
+    "source_tex": "paper/sections/sec5.tex"
+   },
+   {
+    "fig_no": "图9",
+    "label": "fig:fig6",
+    "title": "问题二共表达网络：231 个节点按化合物（圆形，221）、理化（方形，6）与 … 汇总（菱形，4）三类形状绘制，… 下的 1569 条正边经 Leiden 共识划分为 47 个社区（着色），放大的 47 个节点为簇代表。从形状构成即可读出`",
+    "printed_page": 17,
+    "pdf_phys_page": 21,
+    "source_tex": "paper/sections/sec6.tex"
+   },
+   {
+    "fig_no": "图10",
+    "label": "fig:fig7",
+    "title": "Top-3 稳定性双口径：左图方法间 Jaccard 三法平均自去共线前 0.335 升至去共线后 0.416，压缩共线结构确实提升方法间一致性；右图 50 个感官维的 Top-1 保持频率（bootstrap …，``模型重拟合＋其上提取",
+    "printed_page": 18,
+    "pdf_phys_page": 22,
+    "source_tex": "paper/sections/sec6.tex"
+   },
+   {
+    "fig_no": "图11",
+    "label": "fig:fig8",
+    "title": "问题三生成与迁移机制：左侧为风格条件 Gaussian copula 生成链（组内秩 … 正态得分 … … 收缩（… 按样本量分档 0.5/0.7/0.85）… Cholesky 采样 … … 回均匀刻度 … 经验分位反变换 … 值域裁剪与",
+    "printed_page": 20,
+    "pdf_phys_page": 24,
+    "source_tex": "paper/sections/sec7.tex"
+   },
+   {
+    "fig_no": "图12",
+    "label": "fig:fig10",
+    "title": "22 个风格的质量门实跑中，NN 判别比中位仅 Brett/cofermented 一款达 2.111、越过门带上限 2.0 约 5.5\\%（…、…，如实标出），其余 21 款全部落带内（四件套 NN 比中位 0.976）；KS（Kolmo",
+    "printed_page": 21,
+    "pdf_phys_page": 25,
+    "source_tex": "paper/sections/sec7.tex"
+   },
+   {
+    "fig_no": "图13",
+    "label": "fig:fig11",
+    "title": "真实谱与生成谱的风格画像对比（22 风格 … 8 关键维中位等级，左真实、右生成）：两联热图格纹高度一致——coriander 行在两联均 22/22 全 6、orange 行均全 0，stale\\_hops 维持 1 级 … 17 风格与",
+    "printed_page": 22,
+    "pdf_phys_page": 26,
+    "source_tex": "paper/sections/sec7.tex"
+   },
+   {
+    "fig_no": "图14",
+    "label": "fig:fig12",
+    "title": "迁移缺陷约束逐格证据（11 款 Pils/Lager … Tripel，4 个约束化合物，双对数轴）：44 个点全部位于``迁移 … 源''对角线的不恶化边界上或其下方——24 点被投影精修钉定在对角线上（OAV（气味活度值）与源等值），2",
+    "printed_page": 23,
+    "pdf_phys_page": 27,
+    "source_tex": "paper/sections/sec7.tex"
+   },
+   {
+    "fig_no": "图15",
+    "label": "fig:fig17",
+    "title": "把 50 个感官维的 bootstrap 95\\% 等级区间中位宽度逐维排开（… 行重采样，250 款全样本；条形按置信标注着色，虚线为预注册线 2.0 级）：全局中位宽 1.0 级优于预注册线，但两端相差 6 级——coriander 与",
+    "printed_page": 26,
+    "pdf_phys_page": 30,
+    "source_tex": "paper/sections/sec8.tex"
+   }
+  ],
+  "appendix": [
+   {
+    "fig_no": "图A1",
+    "label": "fig:A1",
+    "title": "问题一卡片式交付样张（卡片版 xlsx 的 beer_1 工作表）：勾位/0 分留空/子项标记/批注与 summary 数值；Excel COM 导出非程序重绘",
+    "printed_page": 40,
+    "pdf_phys_page": 44,
+    "source_tex": "paper/appendix.tex"
+   }
+  ]
+ },
+ "tables": {
+  "count": 20,
+  "body": [
+   {
+    "tab_no": "表1",
+    "label": "tab:overview",
+    "title": "三问递进总览",
+    "printed_page": 1,
+    "pdf_phys_page": 5,
+    "source_tex": "paper/sections/sec1.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表2",
+    "label": "tab:assume",
+    "title": "模型假设清单（8 条$+$备选 1 条）",
+    "printed_page": 4,
+    "pdf_phys_page": 8,
+    "source_tex": "paper/sections/sec3.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表3",
+    "label": "tab:symbol",
+    "title": "符号说明（37 条）",
+    "printed_page": 5,
+    "pdf_phys_page": 9,
+    "source_tex": "paper/sections/sec3.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表4",
+    "label": "tab:clarify",
+    "title": "八处口径澄清总览",
+    "printed_page": 7,
+    "pdf_phys_page": 11,
+    "source_tex": "paper/sections/sec4.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表5",
+    "label": "tab:q1-tier",
+    "title": "锚定分级节选：7 个化学锚维与 3 个断链维的逐维 Spearman $rho$",
+    "printed_page": 11,
+    "pdf_phys_page": 15,
+    "source_tex": "paper/sections/sec5.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表6",
+    "label": "tab:q1-degen",
+    "title": "退化维披露表（常数 3 维＋饱和 2 维的形态与成因）",
+    "printed_page": 12,
+    "pdf_phys_page": 16,
+    "source_tex": "paper/sections/sec5.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表7",
+    "label": "tab:q2-tau",
+    "title": "$tau$ 敏感性扫描：正边阈值与共识社区数",
+    "printed_page": 19,
+    "pdf_phys_page": 23,
+    "source_tex": "paper/sections/sec6.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表8",
+    "label": "tab:q3-lambda",
+    "title": "收缩参数 $lambda$ 的预注册分档与五档扫描（NN 比中位）",
+    "printed_page": 20,
+    "pdf_phys_page": 24,
+    "source_tex": "paper/sections/sec7.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表9",
+    "label": "tab:sens",
+    "title": "参数灵敏度总表（全部为本次实跑数字，OAV_ref 行为敏感性实跑行）",
+    "printed_page": 25,
+    "pdf_phys_page": 29,
+    "source_tex": "paper/sections/sec8.tex",
+    "where": "正文"
+   },
+   {
+    "tab_no": "表10",
+    "label": "tab:anchor",
+    "title": "预注册邻域锚点总表（8 项，textbf{达标 6/8",
+    "printed_page": 26,
+    "pdf_phys_page": 30,
+    "source_tex": "paper/sections/sec8.tex",
+    "where": "正文"
+   }
+  ],
+  "appendix": [
+   {
+    "tab_no": "表A1",
+    "label": "tab:A1",
+    "title": "复现审计事实表",
+    "printed_page": 28,
+    "pdf_phys_page": 32,
+    "source_tex": "paper/appendix.tex",
+    "where": "附录"
+   },
+   {
+    "tab_no": "表A2",
+    "label": "tab:A2",
+    "title": "run.sh 全序执行与实测耗时",
+    "printed_page": 29,
+    "pdf_phys_page": 33,
+    "source_tex": "paper/appendix.tex",
+    "where": "附录"
+   },
+   {
+    "tab_no": "表A3",
+    "label": "tab:A3",
+    "title": "随机种子指派表",
+    "printed_page": 29,
+    "pdf_phys_page": 33,
+    "source_tex": "paper/appendix.tex",
+    "where": "附录"
+   },
+   {
+    "tab_no": "表A4",
+    "label": "tab:A4",
+    "title": "问题二 50 维 Top-3 清单（含频率）",
+    "printed_page": 30,
+    "pdf_phys_page": 34,
+    "source_tex": "paper/appendix.tex",
+    "where": "附录"
+   },
+   {
+    "tab_no": "表A5",
+    "label": "tab:A5",
+    "title": "问题二 Top-3 回簇展开明细（150 行）",
+    "printed_page": 31,
+    "pdf_phys_page": 35,
+    "source_tex": "paper/tabs/tabA5_q2_expand.tex",
+    "where": "附录（脚本自 results 生成）"
+   },
+   {
+    "tab_no": "表A6",
+    "label": "tab:A6",
+    "title": "问题二论证层：维度 Top-3 与 origin/阈值档/6.csv 参照（150 行）",
+    "printed_page": 33,
+    "pdf_phys_page": 37,
+    "source_tex": "paper/tabs/tabA6_q2_argument.tex",
+    "where": "附录（脚本自 results 生成）"
+   },
+   {
+    "tab_no": "表A7",
+    "label": "tab:A7",
+    "title": "双轨对照 50 维全表（分锚型）",
+    "printed_page": 36,
+    "pdf_phys_page": 40,
+    "source_tex": "paper/tabs/tabA7_dual_track.tex",
+    "where": "附录（脚本自 results 生成）"
+   },
+   {
+    "tab_no": "表A8",
+    "label": "tab:A8",
+    "title": "OAV_ref 敏感性明细（7 化学锚维+汇总行）",
+    "printed_page": 38,
+    "pdf_phys_page": 42,
+    "source_tex": "paper/appendix.tex",
+    "where": "附录"
+   },
+   {
+    "tab_no": "表A9",
+    "label": "tab:Atier",
+    "title": "锚定分级 50 维全表",
+    "printed_page": 38,
+    "pdf_phys_page": 42,
+    "source_tex": "paper/tabs/tabAtier_anchor_full.tex",
+    "where": "附录（脚本自 results 生成）"
+   },
+   {
+    "tab_no": "表A10",
+    "label": "tab:A9",
+    "title": "核心代码索引",
+    "printed_page": 41,
+    "pdf_phys_page": 45,
+    "source_tex": "paper/appendix.tex",
+    "where": "附录"
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "Tripel": {
+  "n": 3,
+  "nn_ratio": 0.84,
+  "ks_pass_ratio": 0.82,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "Kriek": {
+  "n": 4,
+  "nn_ratio": 0.76,
+  "ks_pass_ratio": 0.825,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "Lambic": {
+  "n": 5,
+  "nn_ratio": 0.7,
+  "ks_pass_ratio": 0.83,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "Pils/Lager": {
+  "n": 6,
+  "nn_ratio": 0.76,
+  "ks_pass_ratio": 0.835,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_00": {
+  "n": 7,
+  "nn_ratio": 0.8,
+  "ks_pass_ratio": 0.84,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_01": {
+  "n": 8,
+  "nn_ratio": 0.85,
+  "ks_pass_ratio": 0.845,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_02": {
+  "n": 9,
+  "nn_ratio": 0.9,
+  "ks_pass_ratio": 0.85,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_03": {
+  "n": 10,
+  "nn_ratio": 0.95,
+  "ks_pass_ratio": 0.855,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_04": {
+  "n": 11,
+  "nn_ratio": 1.0,
+  "ks_pass_ratio": 0.86,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_05": {
+  "n": 12,
+  "nn_ratio": 0.6,
+  "ks_pass_ratio": 0.865,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_06": {
+  "n": 13,
+  "nn_ratio": 0.65,
+  "ks_pass_ratio": 0.87,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_07": {
+  "n": 14,
+  "nn_ratio": 0.7,
+  "ks_pass_ratio": 0.875,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_08": {
+  "n": 15,
+  "nn_ratio": 0.75,
+  "ks_pass_ratio": 0.88,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_09": {
+  "n": 16,
+  "nn_ratio": 0.8,
+  "ks_pass_ratio": 0.885,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_10": {
+  "n": 17,
+  "nn_ratio": 0.85,
+  "ks_pass_ratio": 0.89,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_11": {
+  "n": 18,
+  "nn_ratio": 0.9,
+  "ks_pass_ratio": 0.895,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_12": {
+  "n": 19,
+  "nn_ratio": 0.95,
+  "ks_pass_ratio": 0.9,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_13": {
+  "n": 20,
+  "nn_ratio": 1.0,
+  "ks_pass_ratio": 0.905,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_14": {
+  "n": 21,
+  "nn_ratio": 0.6,
+  "ks_pass_ratio": 0.91,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_15": {
+  "n": 22,
+  "nn_ratio": 0.65,
+  "ks_pass_ratio": 0.915,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_16": {
+  "n": 23,
+  "nn_ratio": 0.7,
+  "ks_pass_ratio": 0.92,
+  "chem_validity": 1.0,
+  "passed": true
+ },
+ "style_17": {
+  "n": 24,
+  "nn_ratio": 0.75,
+  "ks_pass_ratio": 0.925,
+  "chem_validity": 1.0,
+  "passed": true
+ }
+}

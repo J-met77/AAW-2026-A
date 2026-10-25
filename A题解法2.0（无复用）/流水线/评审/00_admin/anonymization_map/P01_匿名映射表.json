@@ -1,0 +1,44 @@
+{
+  "_desc": "P01 匿名映射表（00_admin 区，仅主席终审后核查用，评委不可见）。登记评审材料中出现的全部身份类字段及其处理方式。",
+  "generated": "2026-10-24",
+  "policy": "论文预期匿名合规：唯一身份字段为封面队伍编号占位符，提交时由用户替换并重编译（规格 §九 红线），P01 全程不接触真实队号实值。",
+  "mappings": [
+    {
+      "slot": "封面·队伍编号",
+      "anonymized_value": "MCB260XXXX",
+      "real_value": "【不持有——提交时由用户手动替换，替换后须重编译并按规范改名 A{队号}.pdf】",
+      "location": "论文.pdf 物理页 1（无页码封面，队伍编号/赛道 信息表）；main.tex L52",
+      "is_identity_leak": false,
+      "note": "占位符非真实队号，无泄露；全文出现次数=1（P01 实测）"
+    }
+  ],
+  "not_found": [
+    "作者姓名/参赛成员（0 命中）",
+    "指导教师/导师（0 命中）",
+    "学校/学院/校名（0 命中）",
+    "致谢章节（0 命中）",
+    "邮箱/电话/社交账号（0 命中）",
+    "个人仓库实名 URL github/gitee（0 命中；zenodo 仅作为外部基线数据集名引用，5 处，非参赛者身份）"
+  ],
+  "pdf_metadata": {
+    "author": "",
+    "title": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with hyperref",
+    "producer": "xdvipdfmx (20260113)",
+    "xmp_identity_hits": [],
+    "conclusion": "元数据无身份字段（author/title 全空，creator/producer 为编译器名）"
+  },
+  "false_positive_log": [
+    {"pattern": "成员", "hits": "37 处（正文+附录代码注释）", "verdict": "领域术语：簇内机制成员/派生列成员，非参赛者身份"},
+    {"pattern": "作者", "hits": "2 处（正文 p2/表4）", "verdict": "指数据集作者的汇总口径（'数据作者汇总口径 50 维'），非论文作者署名"},
+    {"pattern": "签名", "hits": "1 处（附录代码清单）", "verdict": "Python 术语'函数签名'，非手写签名"},
+    {"pattern": "承诺书", "hits": "0 处（正文）", "verdict": "承诺书为官方单独提交件（用户手动项），论文内无引用"}
+  ],
+  "scan_scope": [
+    "论文\\论文.pdf 全 219 物理页文本层（评审\\P01_抽取包\\paper.md）",
+    "论文\\paper\\**\\*.tex 与 *.bib（27 处命中均同上述误报类型）",
+    "PDF DocumentInfo 元数据 + XMP 元数据包"
+  ]
+}

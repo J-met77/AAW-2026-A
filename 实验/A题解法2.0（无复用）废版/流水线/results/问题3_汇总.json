@@ -1,0 +1,67 @@
+﻿{
+  "n_styles": 22,
+  "gate_passed": 21,
+  "must_pass_styles": {
+    "Tripel": true,
+    "Kriek": true,
+    "Lambic": true,
+    "Pils/Lager": true
+  },
+  "sum_rebuild_r2": {
+    "acids_sum": 0.9953498888943172,
+    "aroma_hops_sum": 0.9930488505112727,
+    "esters_sum": 0.9940190489902314,
+    "sulfur_sum": 0.9683315821398164
+  },
+  "nn_ratio_named": {
+    "Tripel": 1.0288548783289455,
+    "Kriek": 0.8425688433569359,
+    "Lambic": 0.74838766863132,
+    "Pils/Lager": 0.9026350788485427
+  },
+  "transfer": {
+    "n_source_beers": 11,
+    "n_direct": 5,
+    "n_projected": 6,
+    "compound_level_strict_ok_all": true,
+    "compound_level_rows": 44,
+    "d_src_centroid_median": 32.42790400082164,
+    "d_tra_centroid_median": 19.426933960080948,
+    "shrink_pct_median": 40.09192219272415,
+    "improved": 11,
+    "src_mutual_median": 30.5604459317839,
+    "tra_mutual_median": 26.76824817044674
+  },
+  "t2n_thresholds_immunity": {
+    "0.035": true,
+    "0.05": true,
+    "0.1": true
+  },
+  "corr_fidelity": {
+    "rho_gen_range": [
+      0.5576910057780383,
+      0.9533180895202232
+    ],
+    "baseline_note": "列独立/均值噪声两基线 ρ≈0（如实落盘）"
+  },
+  "profile": "画像段落盘",
+  "stale_hops": "8/11 达标",
+  "限制披露": [
+    "对拟合样本评估、无留出集（内禀限制）；MMD 不拒绝≠生成=真实",
+    "边际保形族内 KS 近自动通过、列独立基线 NN 比亦在带内——真判别证据=相关结构保真",
+    "拒绝重采耗尽取 NN 比最优批次并披露（rejection_exhausted 标记）"
+  ],
+  "参数": {
+    "N_SAMPLES": 1000,
+    "N_BATCH": 10,
+    "REJECT_RATIO": 3.0,
+    "MAX_TRIES": 10,
+    "GATE_NN": [
+      0.45,
+      2.0
+    ],
+    "GATE_KS_SHARE": 0.8,
+    "LAMBDA_LADDER": "缺省(λ(n))+[0.5,0.7,0.85,0.95] 去重保序，取首个过门者，否则 NN 比距 1.0 最近并标记 tuned",
+    "种子": "生成 seed_of(3,风格序)；迁移 seed_of(4,i)；MMD seed+777"
+  }
+}

@@ -1,0 +1,9 @@
+[PASS] P06 交付物硬校验全部通过
+[PASS] P06b 卡片版主交付（问题1_感官评分表_卡片版.xlsx）：251 sheet 结构 / Beer# 序列 / 52 显示格（强度=等级、子项=投影） / 强度行勾位 / 子项出现标记 / summary 公式镜像（文本+缓存值双层） 全部通过
+[信息] P04: 负值未删（log 列保留 10^x 还原）/原始大值未截断（仅 log 变换）/−1.824 未当异常——代码级确认通过；组内中位数插补在场；7.csv 三列 palate 政策=bridge_7csv keep 250 非空列（排除+披露）
+[DONE] P11 扫描完成
+Traceback (most recent call last):
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\p_first_round.py", line 266, in <module>
+    with open(C.PIPE + r"\评审\P首轮_程序化校验.md", "w", encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\21732\\Desktop\\mathorcup正赛\\A题解法2.0\\工作\\评审\\P首轮_程序化校验.md'

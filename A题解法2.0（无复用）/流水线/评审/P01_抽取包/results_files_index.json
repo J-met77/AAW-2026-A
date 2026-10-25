@@ -1,0 +1,456 @@
+{
+ "_desc": "结果文件索引：results 根 29 件（Q1 5+Q2 10+Q3 11+公共 3）+figures_data 19 件+data_derived 6 件；与任务简报口径（Q1 六/Q2 十/Q3 十三）差异见 P01 报告 §对账",
+ "results_root": {
+  "count": 29,
+  "files": [
+   {
+    "file": "P_first_round_校验报告.json",
+    "path": "results/P_first_round_校验报告.json",
+    "group": "公共",
+    "desc": "首轮校验门 P04/P06/P06b/P11（27 项全 PASS）",
+    "bytes": 3688,
+    "kind": "json"
+   },
+   {
+    "file": "m7_关键数字底表.json",
+    "path": "results/m7_关键数字底表.json",
+    "group": "公共",
+    "desc": "关键数字底表（机读）",
+    "bytes": 9154,
+    "kind": "json"
+   },
+   {
+    "file": "m7_关键数字底表.md",
+    "path": "results/m7_关键数字底表.md",
+    "group": "公共",
+    "desc": "关键数字底表（人读）",
+    "bytes": 5472,
+    "kind": "md"
+   },
+   {
+    "file": "问题1_内部_三列组.csv",
+    "path": "results/问题1_内部_三列组.csv",
+    "group": "Q1",
+    "desc": "内部件：等级+ŝ+区间全量（敏感性分析用）",
+    "bytes": 317064,
+    "kind": "csv"
+   },
+   {
+    "file": "问题1_感官评分表.csv",
+    "path": "results/问题1_感官评分表.csv",
+    "group": "Q1",
+    "desc": "机读层：250×51 整数等级（官方投递口径）",
+    "bytes": 26709,
+    "kind": "csv"
+   },
+   {
+    "file": "问题1_感官评分表_卡片版.xlsx",
+    "path": "results/问题1_感官评分表_卡片版.xlsx",
+    "group": "Q1",
+    "desc": "卡片层：251 sheet 品评卡样式",
+    "bytes": 3091848,
+    "kind": "xlsx"
+   },
+   {
+    "file": "问题1_连续分与区间.csv",
+    "path": "results/问题1_连续分与区间.csv",
+    "group": "Q1",
+    "desc": "区间层：连续分+bootstrap 95% 区间（161 列）",
+    "bytes": 290948,
+    "kind": "csv"
+   },
+   {
+    "file": "问题1_验证族.json",
+    "path": "results/问题1_验证族.json",
+    "group": "Q1",
+    "desc": "验证族 V1–V6 落盘",
+    "bytes": 8303,
+    "kind": "json"
+   },
+   {
+    "file": "问题2_6csv复算对照.csv",
+    "path": "results/问题2_6csv复算对照.csv",
+    "group": "Q2",
+    "desc": "",
+    "bytes": 186073,
+    "kind": "csv"
+   },
+   {
+    "file": "问题2_Top3回簇展开.csv",
+    "path": "results/问题2_Top3回簇展开.csv",
+    "group": "Q2",
+    "desc": "Top-3 回簇展开 150 行",
+    "bytes": 9219,
+    "kind": "csv"
+   },
+   {
+    "file": "问题2_Top3清单.csv",
+    "path": "results/问题2_Top3清单.csv",
+    "group": "Q2",
+    "desc": "50 维 Top-3 清单（含三档频率）",
+    "bytes": 5224,
+    "kind": "csv"
+   },
+   {
+    "file": "问题2_bootstrap检查点.pkl",
+    "path": "results/问题2_bootstrap检查点.pkl",
+    "group": "Q2",
+    "desc": "bootstrap 检查点（续跑用，非评审数据件）",
+    "bytes": 3665831,
+    "kind": "pkl"
+   },
+   {
+    "file": "问题2_复现证明_原始值口径.json",
+    "path": "results/问题2_复现证明_原始值口径.json",
+    "group": "Q2",
+    "desc": "Spearman 口径复现证明（26565 格 max_dev 6.661e-16）",
+    "bytes": 201,
+    "kind": "json"
+   },
+   {
+    "file": "问题2_方法间Jaccard.csv",
+    "path": "results/问题2_方法间Jaccard.csv",
+    "group": "Q2",
+    "desc": "方法间 Jaccard（0.335→0.416）",
+    "bytes": 175,
+    "kind": "csv"
+   },
+   {
+    "file": "问题2_汇总.json",
+    "path": "results/问题2_汇总.json",
+    "group": "Q2",
+    "desc": "",
+    "bytes": 1625,
+    "kind": "json"
+   },
+   {
+    "file": "问题2_稳定性表.csv",
+    "path": "results/问题2_稳定性表.csv",
+    "group": "Q2",
+    "desc": "bootstrap 500 稳定性",
+    "bytes": 6004,
+    "kind": "csv"
+   },
+   {
+    "file": "问题2_论证层_维度Top3与origin.csv",
+    "path": "results/问题2_论证层_维度Top3与origin.csv",
+    "group": "Q2",
+    "desc": "论证层：origin/阈值档/6csv 参照 150 行",
+    "bytes": 7577,
+    "kind": "csv"
+   },
+   {
+    "file": "问题2_负强对披露.csv",
+    "path": "results/问题2_负强对披露.csv",
+    "group": "Q2",
+    "desc": "负强对 91 条披露（不入图）",
+    "bytes": 4745,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_t2n阈值敏感性.csv",
+    "path": "results/问题3_t2n阈值敏感性.csv",
+    "group": "Q3",
+    "desc": "t2n 阈值三档敏感性",
+    "bytes": 566,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_四件套评估.csv",
+    "path": "results/问题3_四件套评估.csv",
+    "group": "Q3",
+    "desc": "评估四件套",
+    "bytes": 1324,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_基线对照.csv",
+    "path": "results/问题3_基线对照.csv",
+    "group": "Q3",
+    "desc": "列独立/均值噪声两基线",
+    "bytes": 2265,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_汇总.json",
+    "path": "results/问题3_汇总.json",
+    "group": "Q3",
+    "desc": "",
+    "bytes": 3127,
+    "kind": "json"
+   },
+   {
+    "file": "问题3_生成画像.csv",
+    "path": "results/问题3_生成画像.csv",
+    "group": "Q3",
+    "desc": "22 风格×50 维生成画像（1100 行）",
+    "bytes": 49175,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_相关结构保真对照.csv",
+    "path": "results/问题3_相关结构保真对照.csv",
+    "group": "Q3",
+    "desc": "相关结构保真（中位 0.9308 对基线）",
+    "bytes": 3192,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_缺陷约束严格口径.csv",
+    "path": "results/问题3_缺陷约束严格口径.csv",
+    "group": "Q3",
+    "desc": "缺陷约束严格口径 44 行逐格复核",
+    "bytes": 2713,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_缺陷约束感官级stale_hops.csv",
+    "path": "results/问题3_缺陷约束感官级stale_hops.csv",
+    "group": "Q3",
+    "desc": "感官级 stale_hops 约束（10/11）",
+    "bytes": 307,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_质量门覆盖.json",
+    "path": "results/问题3_质量门覆盖.json",
+    "group": "Q3",
+    "desc": "质量门覆盖 22 风格（21/22 过门）",
+    "bytes": 4363,
+    "kind": "json"
+   },
+   {
+    "file": "问题3_迁移结果.csv",
+    "path": "results/问题3_迁移结果.csv",
+    "group": "Q3",
+    "desc": "11 款 Pils/Lager→Tripel 迁移（含缩短比）",
+    "bytes": 1291,
+    "kind": "csv"
+   },
+   {
+    "file": "问题3_迁移谱.csv",
+    "path": "results/问题3_迁移谱.csv",
+    "group": "Q3",
+    "desc": "迁移谱（补充件）",
+    "bytes": 49069,
+    "kind": "csv"
+   }
+  ]
+ },
+ "counts_by_group": {
+  "Q1": 5,
+  "Q2": 10,
+  "Q3": 11,
+  "公共": 3
+ },
+ "figures_data": {
+  "count": 19,
+  "files": [
+   {
+    "file": "D1_OAVref敏感性.csv",
+    "path": "results/figures_data/D1_OAVref敏感性.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 324,
+    "kind": "csv"
+   },
+   {
+    "file": "D2_V3结构对比.csv",
+    "path": "results/figures_data/D2_V3结构对比.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 89381,
+    "kind": "csv"
+   },
+   {
+    "file": "D3_双轨对照.csv",
+    "path": "results/figures_data/D3_双轨对照.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 2713,
+    "kind": "csv"
+   },
+   {
+    "file": "D4_断链OAV证据.csv",
+    "path": "results/figures_data/D4_断链OAV证据.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 1708,
+    "kind": "csv"
+   },
+   {
+    "file": "D5_表面效度热图.csv",
+    "path": "results/figures_data/D5_表面效度热图.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 772,
+    "kind": "csv"
+   },
+   {
+    "file": "D6_等级分布分锚.csv",
+    "path": "results/figures_data/D6_等级分布分锚.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 579,
+    "kind": "csv"
+   },
+   {
+    "file": "F11_真实风格谱对比.csv",
+    "path": "results/figures_data/F11_真实风格谱对比.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 4014,
+    "kind": "csv"
+   },
+   {
+    "file": "F12_迁移缺陷OAV对照.csv",
+    "path": "results/figures_data/F12_迁移缺陷OAV对照.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 3014,
+    "kind": "csv"
+   },
+   {
+    "file": "F1a_量纲全景.csv",
+    "path": "results/figures_data/F1a_量纲全景.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 186,
+    "kind": "csv"
+   },
+   {
+    "file": "F1b_校准对账.csv",
+    "path": "results/figures_data/F1b_校准对账.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 3914,
+    "kind": "csv"
+   },
+   {
+    "file": "F2_网络节点.csv",
+    "path": "results/figures_data/F2_网络节点.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 12340,
+    "kind": "csv"
+   },
+   {
+    "file": "F2_网络边.csv",
+    "path": "results/figures_data/F2_网络边.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 85118,
+    "kind": "csv"
+   },
+   {
+    "file": "F3_Jaccard.csv",
+    "path": "results/figures_data/F3_Jaccard.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 119,
+    "kind": "csv"
+   },
+   {
+    "file": "F3_稳定性频率.csv",
+    "path": "results/figures_data/F3_稳定性频率.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 4129,
+    "kind": "csv"
+   },
+   {
+    "file": "F4_锚定分级表.csv",
+    "path": "results/figures_data/F4_锚定分级表.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 5081,
+    "kind": "csv"
+   },
+   {
+    "file": "F5_四件套.csv",
+    "path": "results/figures_data/F5_四件套.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 1442,
+    "kind": "csv"
+   },
+   {
+    "file": "S1_层0逐维性能对S3.csv",
+    "path": "results/figures_data/S1_层0逐维性能对S3.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 4189,
+    "kind": "csv"
+   },
+   {
+    "file": "S2_区间信息量.csv",
+    "path": "results/figures_data/S2_区间信息量.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 1587,
+    "kind": "csv"
+   },
+   {
+    "file": "S4_质量门覆盖.csv",
+    "path": "results/figures_data/S4_质量门覆盖.csv",
+    "group": "figures_data",
+    "desc": "论文图表数据契约件（图 N 数据源）",
+    "bytes": 1545,
+    "kind": "csv"
+   }
+  ]
+ },
+ "data_derived": {
+  "count": 6,
+  "files": [
+   {
+    "file": "7csv_NaN处理报告.md",
+    "path": "data_derived/7csv_NaN处理报告.md",
+    "group": "data_derived",
+    "desc": "数据考据产物（六件之一）",
+    "bytes": 2415,
+    "kind": "md"
+   },
+   {
+    "file": "OAV_ref锚点表.csv",
+    "path": "data_derived/OAV_ref锚点表.csv",
+    "group": "data_derived",
+    "desc": "数据考据产物（六件之一）",
+    "bytes": 595,
+    "kind": "csv"
+   },
+   {
+    "file": "命名映射-终版.csv",
+    "path": "data_derived/命名映射-终版.csv",
+    "group": "data_derived",
+    "desc": "数据考据产物（六件之一）",
+    "bytes": 61029,
+    "kind": "csv"
+   },
+   {
+    "file": "感官标签桥接表.csv",
+    "path": "data_derived/感官标签桥接表.csv",
+    "group": "data_derived",
+    "desc": "数据考据产物（六件之一）",
+    "bytes": 20681,
+    "kind": "csv"
+   },
+   {
+    "file": "文献阈值表.csv",
+    "path": "data_derived/文献阈值表.csv",
+    "group": "data_derived",
+    "desc": "数据考据产物（六件之一）",
+    "bytes": 1219,
+    "kind": "csv"
+   },
+   {
+    "file": "量纲字典-正式版.csv",
+    "path": "data_derived/量纲字典-正式版.csv",
+    "group": "data_derived",
+    "desc": "数据考据产物（六件之一）",
+    "bytes": 7034,
+    "kind": "csv"
+   }
+  ]
+ }
+}

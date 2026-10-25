@@ -1,0 +1,4 @@
+﻿dim,compound,rho,pct_oav_gt1,median_oav,max_oav
+dms,dimethyl sulfide,0.05,0.12,0.2,3.0
+diacetyl,diacetyl,-0.02,0.03,0.1,1.2
+t2n,X.E..2.nonenal,0.04,0.05,0.15,0.9

@@ -1,0 +1,42 @@
+=== Q3 主链启动 ===
+    派生汇总线性重建 R²: acids_sum=0.9953, aroma_hops_sum=0.9930, esters_sum=0.9940, sulfur_sum=0.9683
+[1/5] 22 风格条件生成 + 质量门（λ 阶梯择优）...
+    Amber                  n=12  λ=0.7   NN=0.91 KS=1.00 MMD p=1.000 rho_gen=0.927 passed=True
+    Blond                  n=31  λ=0.5   NN=1.21 KS=1.00 MMD p=0.560 rho_gen=0.942 passed=True
+    Brett/cofermented      n=6   λ=0.85  NN=1.84 KS=1.00 MMD p=0.293 rho_gen=0.872 passed=True
+    Brown                  n=12  λ=0.7   NN=0.91 KS=1.00 MMD p=1.000 rho_gen=0.927 passed=True
+    Brut                   n=4   λ=0.85  NN=1.07 KS=1.00 MMD p=1.000 rho_gen=0.914 passed=True
+    Christmas              n=9   λ=0.85  NN=0.87 KS=1.00 MMD p=1.000 rho_gen=0.828 passed=True
+C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\lib\_function_base_impl.py:2611: RuntimeWarning: ks_2samp: Exact calculation unsuccessful. Switching to method=asymp.
+  outputs = ufunc(*args, out=...)
+    Dubbel                 n=10  λ=0.7   NN=0.89 KS=1.00 MMD p=0.997 rho_gen=0.929 passed=True
+    Faro                   n=3   λ=0.85  NN=0.75 KS=1.00 MMD p=1.000 rho_gen=0.910 passed=True
+    Flanders old brown     n=5   λ=0.85  NN=0.78 KS=1.00 MMD p=0.851 rho_gen=0.902 passed=True
+    Fruitbeer              n=8   λ=0.85  NN=0.82 KS=1.00 MMD p=0.937 rho_gen=0.848 passed=True
+    Hoppy                  n=17  λ=0.5   NN=0.83 KS=1.00 MMD p=0.999 rho_gen=0.953 passed=True
+    Kriek                  n=10  λ=0.7   NN=0.84 KS=1.00 MMD p=0.994 rho_gen=0.927 passed=True
+    Lambic                 n=11  λ=0.7   NN=0.75 KS=1.00 MMD p=1.000 rho_gen=0.925 passed=True
+    Low/No alcohol         n=8   λ=0.85  NN=0.99 KS=1.00 MMD p=0.930 rho_gen=0.846 passed=True
+    Pils/Lager             n=11  λ=0.7   NN=0.90 KS=1.00 MMD p=1.000 rho_gen=0.928 passed=True
+    Saison                 n=10  λ=0.7   NN=0.75 KS=1.00 MMD p=0.894 rho_gen=0.935 passed=True
+    Scotch                 n=5   λ=0.95  NN=0.45 KS=1.00 MMD p=0.976 rho_gen=0.558 passed=False (tuned)
+    Stout/Porter           n=13  λ=0.7   NN=1.16 KS=1.00 MMD p=0.984 rho_gen=0.933 passed=True
+    Strong ale             n=18  λ=0.5   NN=0.84 KS=1.00 MMD p=1.000 rho_gen=0.949 passed=True
+    Tripel                 n=28  λ=0.5   NN=1.03 KS=1.00 MMD p=1.000 rho_gen=0.940 passed=True
+    West Flanders ale      n=7   λ=0.85  NN=0.67 KS=1.00 MMD p=0.757 rho_gen=0.871 passed=True
+    Wheat                  n=12  λ=0.7   NN=0.96 KS=1.00 MMD p=1.000 rho_gen=0.933 passed=True
+    质量门覆盖: 21/22；点名 4 风格: Tripel=True, Kriek=True, Lambic=True, Pils/Lager=True
+[2/5] 缺陷约束（双口径）+ 迁移 Pils/Lager→Tripel ...
+    直接命中 5/11，投影精修 6/11；strict_ok 全 True=True
+    距离基准中位：源 32.43 → 迁移 19.43（缩短 40%；11/11 款成立）；相互距离中位 源=30.56 迁移=26.77
+[3/5] t2n 阈值敏感性...
+[4/5] 画像段（依赖 Q1 产物）...
+    生成画像 550 行落盘
+    stale_hops 感官级：8/11 达标
+[5/5] 交付落盘...
+锚点自检：
+    质量门 21/22（预期 22/22）；点名 NN 比 Tripel=1.03, Kriek=0.84, Lambic=0.75, Pils/Lager=0.90
+    （预期 Tripel 0.84/Kriek 0.76/Lambic 0.70/Pils-Lager 0.76）
+    迁移 strict_ok 44/44（预期 44/44 全 True）
+    距离缩短 40%（预期 ≈38%）；相关保真 ρ 范围 0.56–0.95（预期 0.23–0.57）
+=== Q3 完成 ===

@@ -1,0 +1,10 @@
+[proof] vs2csv {'n_cells': 26565, 'max_dev': 6.661338147750939e-16} vs6csv {'n_cells': 2200, 'max_dev': 6.661338147750939e-16}
+[graph] 节点 231 正边 1569 负强对披露 91
+[consensus] 社区数 46 代表数 46（邻域参考 30–50 / 100–140，出邻域如实报不作失败）
+[importance] 前版 231 列 …
+[importance] 去共线后 46 代表列 …
+[bootstrap] 从检查点恢复：已完成 20/20
+[tau_sensitivity] tau=0.3 社区数=25
+[tau_sensitivity] tau=0.5 社区数=84
+[tau_scan] [{'tau': 0.3, 'n_communities': 25}, {'tau': 0.5, 'n_communities': 84}]
+[q2] 完成：50 维 Top-3、bootstrap B=20、九件+pkl+F2/F3 落盘

@@ -1,0 +1,26 @@
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0（无复用）\流水线\code\src\q1_delivery.py:47: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  interval[f"{d}_s"] = df[f"{d}_s_hat"].to_numpy()
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0（无复用）\流水线\code\src\q1_delivery.py:48: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  interval[f"{d}_ci_lo"] = df[f"{d}_ci_lo"].to_numpy().astype(int)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0（无复用）\流水线\code\src\q1_delivery.py:49: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  interval[f"{d}_ci_hi"] = df[f"{d}_ci_hi"].to_numpy().astype(int)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0（无复用）\流水线\code\src\q1_delivery.py:51: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  interval[f"{d}_等级"] = df[f"{d}_等级"].to_numpy().astype(int)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0（无复用）\流水线\code\src\q1_delivery.py:52: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  interval[f"{d}_s"] = df[f"{d}_s_hat"].to_numpy()
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0（无复用）\流水线\code\src\q1_delivery.py:53: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  interval[f"{d}_ci_lo"] = df[f"{d}_ci_lo"].to_numpy().astype(int)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0（无复用）\流水线\code\src\q1_delivery.py:54: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  interval[f"{d}_ci_hi"] = df[f"{d}_ci_hi"].to_numpy().astype(int)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0（无复用）\流水线\code\src\q1_delivery.py:56: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  interval[f"{d}_置信"] = df[f"{d}_note"].to_numpy()
+[delivery] 机读层 (250, 51) → 问题1_感官评分表.csv
+[delivery] 区间层 (250, 161) → 问题1_连续分与区间.csv
+[card] 标签复核 53/53 通过
+[card] 已填 50/250 张
+[card] 已填 100/250 张
+[card] 已填 150/250 张
+[card] 已填 200/250 张
+[card] 已填 250/250 张
+[card] 已保存 问题1_感官评分表_卡片版.xlsx，开始 XML 缓存注入
+[card] 缓存注入 12750/12750

@@ -1,0 +1,151 @@
+﻿维度,rank,展开成员,origin_主类,origin_原始,oav_档位,oav_中位,rho_参照,参照来源
+A_malt_all,1,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,0.266083912505236,6.csv
+A_malt_all,2,furfural,Malt,"Malt, Aging, Wood",官方档1,0.000137536375,,同数据自算
+A_malt_all,3,MeSH,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.282601695886665,6.csv
+A_malt_grain,1,dimethoxy..E..citral,Hops,Hops,无阈值,,,同数据自算
+A_malt_grain,2,furfural,Malt,"Malt, Aging, Wood",官方档1,0.000137536375,,同数据自算
+A_malt_grain,3,Z.nerolidol,Hops,Hops,官方档1,0.00039706174,0.111794983649012,6.csv
+A_malt_bread,1,furfural,Malt,"Malt, Aging, Wood",官方档1,0.000137536375,,同数据自算
+A_malt_bread,2,iron,Malt,Malt,官方档1,0.9454999996058185,-0.0389958845456985,6.csv
+A_malt_bread,3,color.EBC.,Malt,Malt,无阈值,,0.329452189856267,6.csv
+A_malt_cara,1,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,0.307508619044543,6.csv
+A_malt_cara,2,furfural,Malt,"Malt, Aging, Wood",官方档1,0.000137536375,,同数据自算
+A_malt_cara,3,ethyl..E..cinnamate,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_malt_burn,1,color.EBC.,Malt,Malt,无阈值,,0.324052191808231,6.csv
+A_malt_burn,2,pH,Others,nan,无阈值,,0.264756092599202,6.csv
+A_malt_burn,3,hydroxy.methyl.furfural,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_hops_all,1,ethyl_octanoate,Yeast,Yeast,官方档1,0.7081892857424492,0.4637453760825,6.csv
+A_hops_all,2,DMS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,1.404939565122075,0.396426667168501,6.csv
+A_hops_all,3,MeSH,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.31878288414514,6.csv
+A_hops_citrus,1,X5.methylfurfural,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_hops_citrus,2,X6.methyl.5.hepten.2.one,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_hops_citrus,3,ethyl_decanoate,Yeast,Yeast,官方档1,0.10829710149345813,0.271580434477432,6.csv
+A_hops_tropical,1,DMS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,1.404939565122075,0.314181234582899,6.csv
+A_hops_tropical,2,beta.phellandrene,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_hops_tropical,3,bitterness,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,3.63239999826867,0.208236225312842,6.csv
+A_hops_noble,1,ethyl_octanoate,Yeast,Yeast,官方档1,0.7081892857424492,0.481828993353547,6.csv
+A_hops_noble,2,iron,Malt,Malt,官方档1,0.9454999996058185,-0.335345507728392,6.csv
+A_hops_noble,3,DMS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,1.404939565122075,0.329176653240171,6.csv
+A_hops_woody,1,iron,Malt,Malt,官方档1,0.9454999996058185,-0.117213945004482,6.csv
+A_hops_woody,2,X.E..ortho.methoxy.cinnamaldehyde,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_hops_woody,3,dimethoxy..E..citral,Hops,Hops,无阈值,,,同数据自算
+A_esters_all,1,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+A_esters_all,2,isoamyl_alcohol,Yeast,Yeast,官方档1,1.0131215799222169,0.298376671315067,6.csv
+A_esters_all,3,iron,Malt,Malt,官方档1,0.9454999996058185,0.204007926187262,6.csv
+A_esters_ethac,1,ethyl_decanoate,Yeast,Yeast,官方档1,0.10829710149345813,0.164021942196313,6.csv
+A_esters_ethac,2,ethyl_acetate,Yeast,Yeast,官方档1,1.1524069781039201,0.355504584956451,6.csv
+A_esters_ethac,3,ethyl_isovalerate,Yeast,"Yeast, Aging",官方档1,0.05700000003229142,0.162064690708143,6.csv
+A_esters_isoaa,1,isopentyl_acetate,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,3.615377071877118,0.282814598235267,6.csv
+A_esters_isoaa,2,ethyl_decanoate,Yeast,Yeast,官方档1,0.10829710149345813,-0.0596193151435947,6.csv
+A_esters_isoaa,3,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+A_esters_flower,1,X.E..alpha.ionone,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_esters_flower,2,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+A_esters_flower,3,X.E..beta.ionone,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_esters_fruity,1,kcalperc,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.0284606700152591,6.csv
+A_esters_fruity,2,X.E..alpha.ionone,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+A_esters_fruity,3,eugenol,Spices,"Spices, Yeast, Wood",文献档2(40),3.6904175e-05,,同数据自算
+F_malt_all,1,pH,Others,nan,无阈值,,0.446205751870071,6.csv
+F_malt_all,2,MeSH,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.356363982667518,6.csv
+F_malt_all,3,X.E..alpha.ionone,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+F_malt_grain,1,dimethoxy..E..citral,Hops,Hops,无阈值,,,同数据自算
+F_malt_grain,2,X2.methyl.benzofuran,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+F_malt_grain,3,cis.dihydro.beta.terpineol,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+F_malt_bread,1,MeSH,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.309591765468415,6.csv
+F_malt_bread,2,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+F_malt_bread,3,CO2.PSI.,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.250686039385291,6.csv
+F_malt_cara,1,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,0.258873168191054,6.csv
+F_malt_cara,2,phenethyl_alcohol,Yeast,Yeast,官方档1,0.24871529583824156,0.162240200090872,6.csv
+F_malt_cara,3,alpha.muurolol,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+F_malt_burn,1,pH,Others,nan,无阈值,,0.407398292418794,6.csv
+F_malt_burn,2,color.EBC.,Malt,Malt,无阈值,,0.362976176330312,6.csv
+F_malt_burn,3,MeSH,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.403475379306081,6.csv
+F_hops_all,1,bitterness,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,3.63239999826867,0.541930519040294,6.csv
+F_hops_all,2,ethyl_octanoate,Yeast,Yeast,官方档1,0.7081892857424492,0.500766956713084,6.csv
+F_hops_all,3,DMS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,1.404939565122075,0.417728956071247,6.csv
+F_hops_citrus,1,phenethyl_alcohol,Yeast,Yeast,官方档1,0.24871529583824156,-0.129830650596926,6.csv
+F_hops_citrus,2,octyl_acetate,Yeast,Yeast,官方档1,0.004819999999674109,-0.13230018352916,6.csv
+F_hops_citrus,3,terpinolene,Spices,Spices,无阈值,,,同数据自算
+F_hops_tropical,1,DMS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,1.404939565122075,0.275404127620614,6.csv
+F_hops_tropical,2,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+F_hops_tropical,3,hexyl.acetate,Yeast,Yeast,无阈值,,,同数据自算
+F_hops_noble,1,ethyl_octanoate,Yeast,Yeast,官方档1,0.7081892857424492,0.505087513214967,6.csv
+F_hops_noble,2,bitterness,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,3.63239999826867,0.513087909509922,6.csv
+F_hops_noble,3,iron,Malt,Malt,官方档1,0.9454999996058185,-0.425842499842932,6.csv
+F_hops_woody,1,bitterness,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,3.63239999826867,0.363719103113098,6.csv
+F_hops_woody,2,cis.dihydro.beta.terpineol,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+F_hops_woody,3,X.E..alpha.ionone,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+F_esters_all,1,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+F_esters_all,2,isoamyl_alcohol,Yeast,Yeast,官方档1,1.0131215799222169,0.339554810071491,6.csv
+F_esters_all,3,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,0.195360199938767,6.csv
+F_esters_ethac,1,ethyl_decanoate,Yeast,Yeast,官方档1,0.10829710149345813,0.227436454348464,6.csv
+F_esters_ethac,2,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,-0.0134441986525539,6.csv
+F_esters_ethac,3,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+F_esters_isoaa,1,isopentyl_acetate,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,3.615377071877118,0.273629689592628,6.csv
+F_esters_isoaa,2,ethyl_decanoate,Yeast,Yeast,官方档1,0.10829710149345813,-0.123565084909188,6.csv
+F_esters_isoaa,3,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+F_esters_flower,1,beta.phellandrene,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+F_esters_flower,2,CO2.PSI.,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.0973265574499914,6.csv
+F_esters_flower,3,DES,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.5112770836316873,-0.113237670837926,6.csv
+F_esters_fruity,1,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,0.159587276191603,6.csv
+F_esters_fruity,2,acids_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+F_esters_fruity,3,sulfur_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+acidity,1,acids_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+acidity,2,isobutanol,Yeast,"Yeast, Aging",官方档1,0.1380174375019213,-0.146725546884545,6.csv
+acidity,3,geraniol,Hops,Hops,官方档1,4.378341936507937,-0.236561871315603,6.csv
+bitternes,1,bitterness,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,3.63239999826867,0.682166702571319,6.csv
+bitternes,2,ethyl_octanoate,Yeast,Yeast,官方档1,0.7081892857424492,0.592674385964147,6.csv
+bitternes,3,butyl.acetate,Yeast,Yeast,无阈值,,,同数据自算
+sweetness,1,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,0.372960703054138,6.csv
+sweetness,2,iron,Malt,Malt,官方档1,0.9454999996058185,0.359308921019729,6.csv
+sweetness,3,ethyl_decanoate,Yeast,Yeast,官方档1,0.10829710149345813,-0.3911617061026,6.csv
+X4vg,1,X.E..2.nonenal,Others,(非 S1 化合物条目：理化/汇总/异名),文献档2(0.05),0.23960172999999998,,同数据自算
+X4vg,2,X4VG,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.047018982362316955,0.472617529612283,6.csv
+X4vg,3,aroma_hops_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+diacetyl,1,E.caryophyllene,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.0035165357142857142,-0.0952083070568793,6.csv
+diacetyl,2,acids_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+diacetyl,3,acetaldehyde,Yeast,"Yeast, Aging",官方档1,0.08209564994082134,0.076350355913222,6.csv
+dms,1,unfermentables,Malt,Malt,无阈值,,,同数据自算
+dms,2,SO2.mg.L.,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.1336956521858136,0.151694140171273,6.csv
+dms,3,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+metallic,1,iron,Malt,Malt,官方档1,0.9454999996058185,0.244131268721622,6.csv
+metallic,2,lactic_acid.mg.L.,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.3323999997228227,0.0701787566902453,6.csv
+metallic,3,octyl_acetate,Yeast,Yeast,官方档1,0.004819999999674109,-0.0762914139846748,6.csv
+stale_hops,1,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,-0.165503089700943,6.csv
+stale_hops,2,X.E..ortho.methoxy.cinnamaldehyde,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+stale_hops,3,iron,Malt,Malt,官方档1,0.9454999996058185,-0.128944467168869,6.csv
+t2n,1,geraniol,Hops,Hops,官方档1,4.378341936507937,-0.200904757607279,6.csv
+t2n,2,X2.methyl.benzofuran,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+t2n,3,citronellol,Hops,"Hops, Spices",官方档1,8.78907975510204,-0.0709192119304374,6.csv
+orange,1,limonene,Spices,"Spices, Hops",文献档2(200),7.605914942151086e-05,,同数据自算
+orange,2,X1.alpha.terpineol,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.2684572923333333,0.21253225568888,6.csv
+orange,3,DMS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,1.404939565122075,-0.0975285844603168,6.csv
+coriander,1,X2.methyl.benzofuran,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+coriander,2,geraniol,Hops,Hops,官方档1,4.378341936507937,0.14114709272822,6.csv
+coriander,3,aroma_hops_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+clove,1,limonene,Spices,"Spices, Hops",文献档2(200),7.605914942151086e-05,,同数据自算
+clove,2,heptyl.acetate,Yeast,Yeast,无阈值,,,同数据自算
+clove,3,X4VG,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.047018982362316955,0.170276476316215,6.csv
+lactic,1,acids_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+lactic,2,butyl.acetate,Yeast,Yeast,无阈值,,,同数据自算
+lactic,3,isobutanol,Yeast,"Yeast, Aging",官方档1,0.1380174375019213,-0.0741870578893659,6.csv
+acetic,1,acids_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+acetic,2,ethyl_isovalerate,Yeast,"Yeast, Aging",官方档1,0.05700000003229142,0.390716399599794,6.csv
+acetic,3,butyl.acetate,Yeast,Yeast,无阈值,,,同数据自算
+barnyard,1,GFS,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.06465517238775204,-0.172287650162135,6.csv
+barnyard,2,iron,Malt,Malt,官方档1,0.9454999996058185,-0.11563564875273,6.csv
+barnyard,3,X.E..ortho.methoxy.cinnamaldehyde,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+alcohol,1,ethanol..v.v.,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,4.093029128693988,0.817147438923069,6.csv
+alcohol,2,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+alcohol,3,isoamyl_alcohol,Yeast,Yeast,官方档1,1.0131215799222169,0.55322271643855,6.csv
+aftertaste,1,ethanol..v.v.,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,4.093029128693988,0.517450392378084,6.csv
+aftertaste,2,ethyl_isovalerate,Yeast,"Yeast, Aging",官方档1,0.05700000003229142,0.439276720890791,6.csv
+aftertaste,3,bitterness,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,3.63239999826867,0.375280060534747,6.csv
+body,1,ethanol..v.v.,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,4.093029128693988,0.719106888047609,6.csv
+body,2,MeSH,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.467412343313558,6.csv
+body,3,n.hexanol,Yeast,Yeast,无阈值,,,同数据自算
+co2,1,ethyl_octanoate,Yeast,Yeast,官方档1,0.7081892857424492,0.552687133573877,6.csv
+co2,2,isoamyl_alcohol,Yeast,Yeast,官方档1,1.0131215799222169,0.329877338719719,6.csv
+co2,3,CO2.PSI.,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,0.461118377486717,6.csv
+overall,1,esters_sum,Others,(非 S1 化合物条目：理化/汇总/异名),无阈值,,,同数据自算
+overall,2,unfermentables,Malt,Malt,无阈值,,,同数据自算
+overall,3,SO2.mg.L.,Others,(非 S1 化合物条目：理化/汇总/异名),官方档1,0.1336956521858136,-0.113568007374658,6.csv

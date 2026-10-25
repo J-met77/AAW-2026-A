@@ -1,0 +1,33 @@
+============================== Q3 pipeline ==============================
+[生成] 22 风格 copula（λ 分档）...
+  Blond              n=31 λ=0.5 NN=1.04 KS%=1.00 过门
+  Tripel             n=28 λ=0.5 NN=0.93 KS%=1.00 过门
+  Strong ale         n=18 λ=0.5 NN=0.83 KS%=1.00 过门
+  Hoppy              n=17 λ=0.5 NN=0.79 KS%=1.00 过门
+  Stout/Porter       n=13 λ=0.7 NN=0.94 KS%=1.00 过门
+  Amber              n=12 λ=0.7 NN=0.87 KS%=1.00 过门
+  Brown              n=12 λ=0.7 NN=0.76 KS%=1.00 过门
+  Wheat              n=12 λ=0.7 NN=0.94 KS%=1.00 过门
+  Lambic             n=11 λ=0.7 NN=0.70 KS%=1.00 过门
+  Pils/Lager         n=11 λ=0.7 NN=0.76 KS%=1.00 过门
+  Dubbel             n=10 λ=0.7 NN=0.86 KS%=1.00 过门
+  Kriek              n=10 λ=0.7 NN=0.76 KS%=1.00 过门
+  Saison             n=10 λ=0.7 NN=0.71 KS%=1.00 过门
+  Christmas          n= 9 λ=0.85 NN=0.75 KS%=1.00 过门
+  Fruitbeer          n= 8 λ=0.85 NN=0.80 KS%=1.00 过门
+  Low/No alcohol     n= 8 λ=0.85 NN=0.86 KS%=1.00 过门
+  West Flanders ale  n= 7 λ=0.85 NN=0.70 KS%=1.00 过门
+  Brett/cofermented  n= 6 λ=0.85 NN=0.94 KS%=1.00 过门
+  Flanders old brown n= 5 λ=0.85 NN=0.80 KS%=1.00 过门
+  Scotch             n= 5 λ=0.85 NN=0.85 KS%=1.00 过门
+  Brut               n= 4 λ=0.85 NN=1.18 KS%=1.00 过门
+  Faro               n= 3 λ=0.85 NN=0.61 KS%=1.00 过门
+[恒等式] 汇总列线性重建 R²: {'esters_sum': 0.9968, 'aroma_hops_sum': 0.9979, 'acids_sum': 0.9863, 'sulfur_sum': 0.9861}
+[基线] λ=1.0（列独立）与 风格均值+噪声 对照 ...
+  基线: {"Blond": {"indep_nn": 1.16, "indep_ks": 1.0, "meannoise_nn": 1.37, "meannoise_ks": 0.62}, "Tripel": {"indep_nn": 1.13, "indep_ks": 1.0, "meannoise_nn": 1.27, "meannoise_ks": 0.74}, "Strong ale": {"indep_nn": 0.88, "indep_ks": 1.0, "meannoise_nn": 1.09, "meannoise_ks": 0.91}, "Hoppy": {"indep_nn": 0.74, "indep_ks": 1.0, "meannoise_nn": 0.93, "meannoise_ks": 0.9}, "Stout/Porter": {"indep_nn": 1.04, "indep_ks": 1.0, "meannoise_nn": 1.31, "meannoise_ks": 0.91}, "Amber": {"indep_nn": 0.81, "indep_ks": 1.0, "meannoise_nn": 1.0, "meannoise_ks": 0.95}, "Brown": {"indep_nn": 0.81, "indep_ks": 1.0, "meannoise_nn": 0.92, "meannoise_ks": 0.94}, "Wheat": {"indep_nn": 0.95, "indep_ks": 1.0, "meannoise_nn": 1.06, "meannoise_ks": 0.94}}
+[评估] 四件套 ...
+[迁移] Pils/Lager 11 款 → Tripel ...
+[画像] 复用 Q1 层0（重新拟合 ENet 主模型于全样本）...
+[画像] 区间中位宽度=1.0
+[Q3 DONE] must_fail = []
+exit 0

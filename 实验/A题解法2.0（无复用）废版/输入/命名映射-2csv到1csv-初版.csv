@@ -1,0 +1,232 @@
+﻿name_2csv,col_1csv,match_type
+Acetaldehyde,acetaldehyde,direct
+Carbon disulfide,CS2,chemrow
+Diethyl sulfide,DES,chemrow
+Dimethyl sulfide,DMS,chemrow
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,direct
+Ethyl acetate,ethyl_acetate,direct
+Ethyl decanoate,ethyl_decanoate,direct
+Ethyl hexanoate,ethyl_hexanoate,direct
+Ethyl 3-methylbutyrate,ethyl_isovalerate,chemrow
+Ethyl octanoate,ethyl_octanoate,direct
+Ethyl propionate,ethyl_propionate,direct
+Hydrogen sulfide,H2S,chemrow
+Isoamyl alcohol,isoamyl_alcohol,direct
+Isobutanol,isobutanol,direct
+Isobutyl acetate,isobutyl_acetate,direct
+Isoamyl acetate,isopentyl_acetate,chemrow
+Methanethiol,MeSH,chemrow
+Octyl acetate,octyl_acetate,direct
+Phenethyl acetate,phenethyl_acetate,direct
+Phenethyl alcohol,phenethyl_alcohol,direct
+4-vinylguaiacol,X4VG,manual
+Sulfur dioxide,SO2.mg.L.,chemrow
+Acetic acid,acetic_acid.g.L.,chemrow
+Ammonia,ammonia.mg.L.,manual
+Color,color.EBC.,chemrow
+Betaglucan,betaglucan.mg.L.,manual
+Lactic acid,lactic_acid.mg.L.,manual
+Glycerol,glycerol,direct
+Iron,iron,direct
+pH,pH,direct
+Protein,protein.g.L.,chemrow
+Iso-alpha acids,bitterness,chemrow
+Sugars,GFS,chemrow
+Ethanol,ethanol..v.v.,chemrow
+Carbon dioxide,CO2.PSI.,chemrow
+Unfermentables,unfermentables,direct
+Caloric value,kcalperc,chemrow
+1-propanol,X1.propanol,direct
+Diacetyl,X2.3.butanedione,chemrow
+3-methylbutanal,X3.methylbutanal,direct
+Propylene glycol,propylene.glycol,direct
+N-propyl acetate,propyl.acetate,chemrow
+N-pentanol,n.pentanol,direct
+2-methyl-1-butanol,X2.methyl.1.butanol,direct
+Isopentyl formate,isopentyl.formate,direct
+Ethyl isobutyrate,ethyl.isobutyrate,direct
+3-methyl-2-butenal,X3.methyl.2.butenal,direct
+2-methyltetrahydrofuran-3-one,X2.methyltetrahydrofuran.3.one,direct
+Ethyl butyrate,ethyl.butyrate,direct
+Butyl acetate,butyl.acetate,direct
+Methylpyrazine,methylpyrazine,direct
+Furfural,furfural,direct
+Ethyl lactate,ethyl.lactate,direct
+Cis-3-hexenol,X3Z.hexenol,chemrow
+N-hexanol,n.hexanol,direct
+Styrene,styrene,direct
+Furfuryl alcohol,X2.furanmethanol,chemrow
+3-methyl-2-hexanol,X3.methyl.2.hexanol,direct
+3-furanmethanol,X3.furanmethanol,direct
+2-acetylfuran,X2.acetylfuran,direct
+"2,6-dimethylpyrazine",X2.6.dimethyl.pyrazine,direct
+Amyl acetate,amyl.acetate,direct
+Ethyl tiglate,ethyl.tiglate,direct
+Benzaldehyde,benzaldehyde,direct
+5-methylfurfural,X5.methylfurfural,direct
+N-heptanol,n.heptanol,direct
+1-octen-3-ol,X1.octen.3.ol,direct
+Methionol,X3.methylthio.propanol,chemrow
+Isomaltol,isomaltol,direct
+Methyl heptenone,X6.methyl.5.hepten.2.one,chemrow
+2-pentyl furan,X2.pentyl.furan,direct
+Ethyl 3-hexanoate,ethyl.hex..3E..enoate,chemrow
+α-phellandrene,alpha.phellandrene,direct
+Dehydroxy-cis-linalool oxide,dehydroxy.cis.linalool.oxide,direct
+Hexyl acetate,hexyl.acetate,direct
+Isopentyl butanoate,isopentyl.butanoate,direct
+2-ethyl-1-hexanol,X2.ethyl.1.hexanol,direct
+Beta-phellandrene,beta.phellandrene,direct
+Limonene,limonene,direct
+Eucalyptol,eucalyptol,direct
+Benzyl alcohol,benzyl.alcohol,direct
+Ethyl 2-hexenoate,ethyl.hex..2E..enoate,chemrow
+Phenylacetaldehyde,phenylacetaldehyde,direct
+E-β-ocimene,X.E..beta.ocimene,fuzzy_待复核
+Prenyl isobutyrate,prenyl.isobutyrate,direct
+Ethyl furoate,ethyl.furoate,direct
+O-cresol,ortho.cresol,chemrow
+Ethyl 5-methylhexanoate,ethyl.5.methylhexanoate,direct
+2-acetylpyrrole,X2.acetylpyrrole,direct
+Isoamyl lactate,isoamyl.lactate,direct
+N-octanol,n.octanol,direct
+Cis-linalool oxide,cis.linalool.oxide,direct
+Meta-cymenene,meta.cymenene,direct
+Terpinolene,terpinolene,direct
+Linalool,linalool,direct
+2-nonanol,nonan.2.ol,chemrow
+N-nonanal,n.nonanal,direct
+2-methyl-benzofuran,X2.methyl.benzofuran,direct
+Heptyl acetate,heptyl.acetate,direct
+4-methyl-1-pentanol,X4.methyl.1.pentanol,direct
+Neo-allo-ocimene,neo.allo.ocimene,direct
+X-methyl-1-octanol,x.methyl.1.octanol,direct
+Trans-dihydro-β-terpineol,trans.dihydro.beta.terpineol,direct
+Cis-β-terpineol,cis.beta.terpineol,direct
+Y-methyl-1-octanol,y.methyl.1.octanol,direct
+Camphor,camphor,direct
+Isobutyl hexanoate,isobutyl.hexanoate,direct
+Nerol oxide,nerol.oxide,direct
+E-2-nonenal,X.E..2.nonenal,direct
+Cis-dihydro-β-terpineol,cis.dihydro.beta.terpineol,direct
+4-ethyl-phenol,X4.ethyl.phenol,direct
+Isoborneol,isoborneol,direct
+Ethyl benzoate,ethyl.benzoate,direct
+N-nonanol,n.nonanol,direct
+Terpinen-4-ol,terpinen.4.ol,direct
+Diethyl succinate,diethyl.succinate,direct
+Vinyl caprylate,vinyl.caprylate,direct
+Alpha-terpineol,X1.alpha.terpineol,chemrow
+Ethyl linalool,ethyl..E..linalool,chemrow
+Ethyl nicotinate,ethyl.nicotinate,direct
+Citronellol,citronellol,direct
+Nerol,nerol,direct
+5-hydroxymethylfurfural,hydroxy.methyl.furfural,chemrow
+Ocimenone,E.ocimenone,chemrow
+Cumin aldehyde,cumin.aldehyde,direct
+Ethyl phenylacetate,ethyl.phenylacetate,direct
+Isopentyl hexanoate,isopentyl.hexanoate,direct
+Geraniol,geraniol,direct
+β-cyclohomocitral,beta.cyclohomocitral,direct
+Cinnamaldehyde,E.cinnamaldehyde,chemrow
+N-decanol,n.decanol,direct
+Neryl formate,neryl.formate,direct
+4-ethyl-guaiacol,X4.ethyl.guaiacol,direct
+2-undecanone,X2.undecanone,direct
+Trans-dihydro-α-terpinyl acetate,trans.dihydro.alpha.terpinyl.acetate,direct
+Terpinen-4-ol acetate,terpinen.4.ol.acetate,direct
+2-undecanol,X2.undecanol,direct
+Terpiryl acetate,delta.terpinyl.acetate,chemrow
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,fuzzy_待复核
+Methyl geranate,methyl.geranate,direct
+Car-3-en-2-one,car.3.en.2.one,direct
+Dimethoxy-E-citral,dimethoxy..E..citral,direct
+2-butyl octanoate,X2.butyloctanoate,direct
+4-methoxysalicylaldehyde,X4.methoxysalicylaldehyde,direct
+Ethyl hydrocinnamate,ethyl.hydrocinnamate,direct
+Eugenol,eugenol,direct
+Gamma-nonalactone,gamma.nonalactone,direct
+Methyl para-anisate,methyl.para.anisate,direct
+E-β-damascenone,X.E..beta.damascenone,fuzzy_待复核
+Ethyl 9-decenoate,ethyl..9..decenoate,direct
+Vanillin,vanillin,direct
+Geosmin,geosmin,direct
+Dodecanal,dodecanal,direct
+"4,8-α-epoxy-caryophyllane",X4.8.alpha.epoxy.caryophyllane,direct
+Caryophyllene,E.caryophyllene,chemrow
+E-α-ionone,X.E..alpha.ionone,fuzzy_待复核
+Perillyl acetate,perillyl.acetate,direct
+β-humulene,beta.humulene,direct
+2-phenyl ethyl butyrate,X2.phenyl.ethyl.butyrate,direct
+Z-β-farnesene,X.Z..beta.farnesene,fuzzy_待复核
+Pentyl octanoate,pentyl.octanoate,direct
+E-β-farnesene,X.E..beta.farnesene,fuzzy_待复核
+2-methylbutyl octanoate,X2.methylbutyl.octanoate,direct
+Alpha-humulene,alpha.humulene,direct
+Neryl propanoate,neryl.propanoate,direct
+9-epi-E-caryophyllene,X9.epi..E..caryophyllene,direct
+Ethyl cinnamate,ethyl..E..cinnamate,chemrow
+Linalool isovalerate,linalool.isovalerate,direct
+α-terpinyl isobutanoate,alpha.terpinyl.isobutanoate,direct
+N-dodecanol,n.dodecanol,direct
+Germacrene D,germacrene.D,direct
+E-β-ionone,X.E..beta.ionone,fuzzy_待复核
+Valencene,valencene,direct
+Neryl isobutanoate,neryl.isobutanoate,direct
+Methyl isoeugenol,E.methyl.isoeugenol,chemrow
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,fuzzy_待复核
+Butylated hydroxytoluene,butylated.hydroxytoluene,direct
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,fuzzy_待复核
+Z-nerolidol,Z.nerolidol,direct
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,fuzzy_待复核
+α-calacorene,alpha.calacorene,direct
+E-nerolidol,E.nerolidol,direct
+Tobacarol,dihydroisocaryophyllene.epoxide,chemrow
+Caryophyllene alcohol,caryophyllene.alcohol,direct
+Neryl isovalerate,neryl.isovalerate,direct
+Spathulenol,spathulenol,direct
+Caryophyllene oxide,caryophyllene.oxide,direct
+Humulene epoxide II,humulene.epoxide.II,direct
+Allo-aromadendrene epoxide,alloaromadendrene.epoxide,direct
+Epicubenol,X1.10.di.epi.cubenol,chemrow
+Isopropyl laurate,isopropyl.laurate,direct
+"Caryophylla-4,8-dien-5-ol",caryophylla.4.12..8.13..dien.5.alpha.ol,chemrow
+Gamma-eudesmol,gamma.eudesmol,direct
+α-muurolol,alpha.muurolol,direct
+"1,2-dihydro-8-hydroxy-2E-linalool",X1.2.dihydro.8.hydroxy..2E..linalool,direct
+Tau-cadinol,tau.cadinol,direct
+Kongol,selin.11.en.4.alpha.ol,chemrow
+α-eudesmol,alpha.eudesmol,direct
+14-hydroxy-9-epi-(E)-caryophyllene,X14.hydroxy.9.epi..E..caryophyllene,direct
+Tau-muurolol,tau.muurolol,direct
+N-tetradecanol,n.tetradecanol,direct
+Eoeniculin,foeniculin,chemrow
+Cadalene,cadalene,direct
+"2,3-dihydro-farnesol",X2.3.dihydro.farnesol,direct
+"E,Z-farnesal",X2E.6Z.farnesal,chemrow
+Caryophyllene acetate,caryophyllene.acetate,direct
+14-hydroxy-α-humulene,X14.hydroxy.alpha.humulene,direct
+"Z,E-farnesal",X2Z.6E.farnesal,chemrow
+"Z,Z-farnesol",X2Z.6Z.farnesol,chemrow
+"Z,E-farnesol",X2Z.6E.farnesol,chemrow
+Ambroxide,ambroxide,direct
+Benzyl benzoate,benzyl.benzoate,direct
+"2E,6E-methyl farnesoate",X2E.6E.methyl.farnesoate,direct
+Ethyl tetradecanoate,ethyl.tetradecanoate,direct
+2-ethylhexyl acrylate,X2.ethylhexylsalicylate,chemrow
+Isopropyl tetradecanoate,isopropyl.tetradecanoate,direct
+Ethyl pentadecanoate,ethyl.pentadecanoate,direct
+Methyl hexadecanoate,methyl.hexadecanoate,direct
+"Z,Z-geranyl linalool",Z.Z.geranyl.linalool,direct
+Ethyl hexadecanoate,ethyl.hexadecanoate,direct
+Manool oxide,manool.oxide,direct
+13-epi manool oxide,X13.epi.manool.oxide,direct
+Isopropyl hexadecanoate,isopropyl.hexadecanoate,direct
+Manool,manool,direct
+Ethyl octadecanoate,ethyl.octadecanoate,direct
+Ethyl pentanoate,ethyl.pentanoate,direct
+2-ethyl-3-methylpyrazine,X2.ethyl.3.methylpyrazine,direct
+Total ester compounds,esters_sum,chemrow
+Total hop aroma compounds,aroma_hops_sum,chemrow
+Total acids,acids_sum,chemrow
+Total sulfur compounds,sulfur_sum,chemrow

@@ -1,0 +1,41 @@
+def copula_sample(S, lam, size, rng):
+    """经验边际 Gaussian copula：正态得分→收缩相关→采样→经验分位反变换。返回新样本。"""
+    n, p = S.shape
+    Z = norm_scores(S)
+    Cz = np.cov(Z, rowvar=False)
+    Czs = (1 - lam) * Cz + lam * np.diag(np.diag(Cz))
+    Czs += np.eye(p) * 1e-8
+    L = np.linalg.cholesky(Czs)
+    Zs = rng.standard_normal((size, p)) @ L.T
+    U = np.clip(stats.norm.cdf(Zs), 0.5 / n, 1 - 0.5 / n)
+    out = np.empty_like(U)
+    for k in range(p):
+        out[:, k] = np.quantile(S[:, k], U[:, k])
+    return out
+
+def nn_ratio(real, synth, gmed, gq):
+    """NN 判别比（IQR 尺度，同 D6 原型口径）。"""
+    R = (real - gmed) / gq
+    Sy = (synth - gmed) / gq
+
+    def dmin(A, B):
+        D = np.sqrt(((A[:, None, :] - B[None, :, :]) ** 2).sum(-1))
+        return D.min(1)
+    dd = np.sqrt(((R[:, None] - R[None]) ** 2).sum(-1)) + np.eye(len(R)) * 1e9
+    d_real = np.median(dd.min(1))
+    return float(np.median(dmin(Sy, R)) / d_real)
+
+def generate_style_tuned(S, lam_default, size, rng, gmed, gq):
+    """门驱动 lambda 选择：先按分档缺省；若门未过（NN 比出 [0.45,2.0] 带），在 lambda 阶梯内择优。
+    返回 (syn, r, lam_used, retries, tuned:bool)。"""
+    lam_list = [lam_default] + [l for l in [0.5, 0.7, 0.85, 0.95] if l != lam_default]
+    best = None
+    for lam in lam_list:
+        syn, r, att = generate_style(S, lam, size, rng, gmed, gq)
+        ok = 0.45 <= r <= 2.0
+        if ok:
+            return syn, r, lam, att, (lam != lam_default)
+        if best is None or abs(r - 1.0) < abs(best[1] - 1.0):
+            best = (syn, r, lam, att)
+    syn, r, lam, att = best
+    return syn, r, lam, att, True

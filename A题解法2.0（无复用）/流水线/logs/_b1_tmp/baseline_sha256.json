@@ -1,0 +1,27 @@
+{
+ "results\\figures_data\\F4_锚定分级表.csv": {
+  "sha256": "c316b94d919ff7d007b94b91bfa5f732f24ae9aa64b708eda441efda2fa8674a",
+  "size": 5081,
+  "mtime": 1792864045.2236097
+ },
+ "results\\figures_data\\S1_层0逐维性能对S3.csv": {
+  "sha256": "71c82ab3409fe34584e26cd731eb8a4b5cda04161d7b50ed1ee85c53f744d38e",
+  "size": 4189,
+  "mtime": 1792864045.066428
+ },
+ "results\\figures_data\\S2_区间信息量.csv": {
+  "sha256": "0e932ac9ead4c57b42c344084d5ba8a7f13ec9dfe492b9047225b857fbbb1f7d",
+  "size": 1587,
+  "mtime": 1792865324.3816333
+ },
+ "results\\问题1_内部_三列组.csv": {
+  "sha256": "2850cdf39c0354d30eee91746a3edbb38df5e90b6abb21553550959ba1c8453a",
+  "size": 317064,
+  "mtime": 1792865324.3816333
+ },
+ "results\\问题1_验证族.json": {
+  "sha256": "437128d4b89722e72b5fc30f9d0e5c0b6495b7c33588f7a06f6dbe3ca4cbd984",
+  "size": 8303,
+  "mtime": 1792865324.3816333
+ }
+}

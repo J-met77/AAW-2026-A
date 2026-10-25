@@ -1,0 +1,1570 @@
+﻿源,目标,权重
+Acetaldehyde,Ethyl acetate,0.576088705419287
+Acetaldehyde,Ethyl hexanoate,0.550359525752412
+Acetaldehyde,Ethyl octanoate,0.413280547838638
+Acetaldehyde,Isoamyl alcohol,0.458931975026548
+Acetaldehyde,Isobutanol,0.416352196430647
+Acetaldehyde,Isobutyl acetate,0.477124577120469
+Acetaldehyde,Isoamyl acetate,0.471455479287669
+Acetaldehyde,Glycerol,0.516953555724492
+Acetaldehyde,Ethanol,0.690747954062581
+Acetaldehyde,Caloric value,0.63964863437815
+Acetaldehyde,Ethyl butyrate,0.487332400454085
+Acetaldehyde,N-hexanol,0.414906205485331
+Acetaldehyde,Total ester compounds,0.56728882062113
+Diethyl sulfide,Isoamyl alcohol,0.447435077443891
+Diethyl sulfide,Methanethiol,0.50740015325389
+Diethyl sulfide,Total sulfur compounds,0.519203722818634
+Dimethyl sulfide,Ethyl hexanoate,0.430385254164067
+Dimethyl sulfide,Ethyl octanoate,0.430227126237636
+Dimethyl sulfide,Total sulfur compounds,0.693797340757452
+Ethyl 2-methylbutyrate,Ethyl 3-methylbutyrate,0.737056676778286
+Ethyl 2-methylbutyrate,Lactic acid,0.519046395082858
+Ethyl 2-methylbutyrate,Prenyl isobutyrate,0.502854790187291
+Ethyl 2-methylbutyrate,Isoamyl lactate,0.429421525291063
+Ethyl 2-methylbutyrate,4-ethyl-phenol,0.426808173521977
+Ethyl 2-methylbutyrate,Ethyl benzoate,0.415679407862971
+Ethyl 2-methylbutyrate,Ethyl phenylacetate,0.6109192103842
+Ethyl 2-methylbutyrate,Neryl formate,0.479495384925909
+Ethyl 2-methylbutyrate,4-ethyl-guaiacol,0.432669753515455
+Ethyl 2-methylbutyrate,Germacrene D,0.413406874553916
+Ethyl 2-methylbutyrate,Total acids,0.426484296316597
+Ethyl acetate,Ethyl decanoate,0.427004546057618
+Ethyl acetate,Ethyl hexanoate,0.679884030144482
+Ethyl acetate,Ethyl octanoate,0.598556251822841
+Ethyl acetate,Ethyl propionate,0.416636681436455
+Ethyl acetate,Hydrogen sulfide,0.449789510189566
+Ethyl acetate,Isoamyl alcohol,0.515205782212035
+Ethyl acetate,Isobutanol,0.457641463610012
+Ethyl acetate,Isobutyl acetate,0.579632062494291
+Ethyl acetate,Isoamyl acetate,0.55155685690971
+Ethyl acetate,Glycerol,0.564965429382514
+Ethyl acetate,Ethanol,0.719391515847365
+Ethyl acetate,Caloric value,0.664618249891998
+Ethyl acetate,Ethyl isobutyrate,0.404101288925928
+Ethyl acetate,Ethyl butyrate,0.466615261024471
+Ethyl acetate,N-hexanol,0.415984495359064
+Ethyl acetate,Total ester compounds,0.767193203091249
+Ethyl decanoate,Ethyl hexanoate,0.500165026672121
+Ethyl decanoate,Ethyl octanoate,0.85313084169571
+Ethyl decanoate,Isobutanol,0.428131328329618
+Ethyl decanoate,Methanethiol,0.447106119542296
+Ethyl decanoate,Ethanol,0.461711678852804
+Ethyl decanoate,E-2-nonenal,0.477304259437857
+Ethyl decanoate,Isopentyl hexanoate,0.651313724667866
+Ethyl decanoate,Trans-dihydro-α-terpinyl acetate,0.56805425393449
+Ethyl decanoate,2-butyl octanoate,0.624168241444848
+Ethyl decanoate,2-phenyl ethyl butyrate,0.545067742335641
+Ethyl decanoate,Z-β-farnesene,0.588238394160349
+Ethyl decanoate,Pentyl octanoate,0.68086773459828
+Ethyl decanoate,2-methylbutyl octanoate,0.620797983231496
+Ethyl decanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.66699248797948
+Ethyl decanoate,Ethyl tetradecanoate,0.591974677781326
+Ethyl decanoate,Ethyl pentadecanoate,0.520713003109364
+Ethyl decanoate,"Z,Z-geranyl linalool",0.42145935758163
+Ethyl decanoate,Ethyl hexadecanoate,0.562288588758075
+Ethyl hexanoate,Ethyl octanoate,0.723697350107506
+Ethyl hexanoate,Hydrogen sulfide,0.419862963276791
+Ethyl hexanoate,Isoamyl alcohol,0.405885356095693
+Ethyl hexanoate,Isobutanol,0.439118472113724
+Ethyl hexanoate,Isobutyl acetate,0.495824441912157
+Ethyl hexanoate,Isoamyl acetate,0.504842509480152
+Ethyl hexanoate,Glycerol,0.617262109412569
+Ethyl hexanoate,Ethanol,0.740166747927893
+Ethyl hexanoate,Caloric value,0.61307003312053
+Ethyl hexanoate,Ethyl butyrate,0.578536198737123
+Ethyl hexanoate,Total ester compounds,0.726433254932079
+Ethyl hexanoate,Total sulfur compounds,0.442956079297269
+Ethyl 3-methylbutyrate,Acetic acid,0.446427961028608
+Ethyl 3-methylbutyrate,Lactic acid,0.509063725405723
+Ethyl 3-methylbutyrate,Prenyl isobutyrate,0.535391899564491
+Ethyl 3-methylbutyrate,Ethyl furoate,0.437181487561148
+Ethyl 3-methylbutyrate,Isoamyl lactate,0.485593209865707
+Ethyl 3-methylbutyrate,4-ethyl-phenol,0.402894486460227
+Ethyl 3-methylbutyrate,Ethyl phenylacetate,0.579897868602545
+Ethyl 3-methylbutyrate,Neryl formate,0.517060783067194
+Ethyl 3-methylbutyrate,4-ethyl-guaiacol,0.437667926031343
+Ethyl 3-methylbutyrate,Perillyl acetate,0.405693887098598
+Ethyl 3-methylbutyrate,Total acids,0.500050066358799
+Ethyl octanoate,Isobutanol,0.48653582628891
+Ethyl octanoate,Methanethiol,0.476353953123218
+Ethyl octanoate,Glycerol,0.525974099595297
+Ethyl octanoate,Ethanol,0.654534946689899
+Ethyl octanoate,Caloric value,0.506982673063452
+Ethyl octanoate,Ethyl butyrate,0.444529992529164
+Ethyl octanoate,E-2-nonenal,0.408296766320208
+Ethyl octanoate,Isopentyl hexanoate,0.585642155168677
+Ethyl octanoate,Trans-dihydro-α-terpinyl acetate,0.438210999512512
+Ethyl octanoate,2-butyl octanoate,0.499452798826851
+Ethyl octanoate,2-phenyl ethyl butyrate,0.402836838058226
+Ethyl octanoate,Z-β-farnesene,0.459027623123095
+Ethyl octanoate,Pentyl octanoate,0.547828782814352
+Ethyl octanoate,2-methylbutyl octanoate,0.472001774521137
+Ethyl octanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.512065939376917
+Ethyl octanoate,Ethyl tetradecanoate,0.479645004605739
+Ethyl octanoate,Ethyl pentadecanoate,0.450066571830252
+Ethyl octanoate,"Z,Z-geranyl linalool",0.439767301332822
+Ethyl octanoate,Ethyl hexadecanoate,0.481602130169862
+Ethyl octanoate,Total ester compounds,0.598740958813616
+Ethyl octanoate,Total sulfur compounds,0.403396995804163
+Ethyl propionate,Isoamyl alcohol,0.45655050319348
+Hydrogen sulfide,Isoamyl acetate,0.434460651301882
+Hydrogen sulfide,Methanethiol,0.555717504889512
+Hydrogen sulfide,Ethanol,0.533567611590094
+Hydrogen sulfide,Caloric value,0.432980644734426
+Hydrogen sulfide,Total ester compounds,0.488103016996798
+Hydrogen sulfide,Total sulfur compounds,0.775228131266335
+Isoamyl alcohol,Isobutanol,0.708955769806698
+Isoamyl alcohol,Isobutyl acetate,0.604938207679689
+Isoamyl alcohol,Isoamyl acetate,0.599667565817237
+Isoamyl alcohol,Phenethyl acetate,0.449503854366418
+Isoamyl alcohol,Phenethyl alcohol,0.400293073545454
+Isoamyl alcohol,Glycerol,0.629093257222821
+Isoamyl alcohol,Ethanol,0.645702754501269
+Isoamyl alcohol,Caloric value,0.560581108929326
+Isoamyl alcohol,Isopentyl formate,0.420160787243475
+Isoamyl alcohol,Ethyl butyrate,0.464713367088781
+Isoamyl alcohol,N-hexanol,0.485204423907816
+Isoamyl alcohol,Total ester compounds,0.635643188334517
+Isobutanol,Isobutyl acetate,0.688677698411452
+Isobutanol,Isoamyl acetate,0.441526967898299
+Isobutanol,Glycerol,0.64392884233798
+Isobutanol,Ethanol,0.572153801284637
+Isobutanol,Caloric value,0.47781875992772
+Isobutanol,N-hexanol,0.422948538919624
+Isobutanol,Total ester compounds,0.523799832192533
+Isobutyl acetate,Isoamyl acetate,0.826423735449258
+Isobutyl acetate,Phenethyl acetate,0.552462421584534
+Isobutyl acetate,Glycerol,0.557425127004596
+Isobutyl acetate,Ethanol,0.538988701748154
+Isobutyl acetate,Caloric value,0.490594193874068
+Isobutyl acetate,Ethyl butyrate,0.42884363861753
+Isobutyl acetate,N-hexanol,0.639764154924293
+Isobutyl acetate,Cinnamaldehyde,0.435596698680126
+Isobutyl acetate,Total ester compounds,0.822047530849987
+Isoamyl acetate,Methanethiol,0.402295204723276
+Isoamyl acetate,Phenethyl acetate,0.727000816013056
+Isoamyl acetate,Glycerol,0.465213309144255
+Isoamyl acetate,Ethanol,0.56403904520287
+Isoamyl acetate,Caloric value,0.537500696011136
+Isoamyl acetate,Ethyl butyrate,0.490558053303182
+Isoamyl acetate,N-hexanol,0.676886100064107
+Isoamyl acetate,Cinnamaldehyde,0.54730903741216
+Isoamyl acetate,Total ester compounds,0.922277924446791
+Methanethiol,Iso-alpha acids,0.405249825805187
+Methanethiol,Ethanol,0.520446809004844
+Methanethiol,Caloric value,0.436702923246772
+Methanethiol,N-hexanol,0.440103551156537
+Methanethiol,Isopentyl hexanoate,0.412807853472637
+Methanethiol,Total ester compounds,0.463292276676427
+Methanethiol,Total sulfur compounds,0.556917582681323
+Octyl acetate,Furfural,0.54912395948838
+Phenethyl acetate,N-hexanol,0.493837945857872
+Phenethyl acetate,Heptyl acetate,0.418647606086222
+Phenethyl acetate,Cinnamaldehyde,0.518616830955894
+Phenethyl acetate,E-nerolidol,0.447438887374768
+Phenethyl acetate,Total ester compounds,0.626555560888974
+4-vinylguaiacol,Terpiryl acetate,0.482149648620191
+Acetic acid,Prenyl isobutyrate,0.448744618413925
+Acetic acid,Ethyl phenylacetate,0.457163860591778
+Acetic acid,Total acids,0.96625558611341
+Color,Protein,0.788272799657229
+Color,Methylpyrazine,0.535448664226227
+Color,2-acetylfuran,0.574755683640684
+Color,5-methylfurfural,0.562123970893223
+Color,Ethyl furoate,0.546333620555502
+Color,2-acetylpyrrole,0.530309669023456
+Lactic acid,Iron,0.487169525335001
+Lactic acid,Prenyl isobutyrate,0.490197414995471
+Lactic acid,Isoamyl lactate,0.440963391166
+Lactic acid,4-ethyl-phenol,0.446078979232501
+Lactic acid,Ethyl benzoate,0.424040224534499
+Lactic acid,Ethyl phenylacetate,0.524954729849409
+Lactic acid,Neryl formate,0.433512410160797
+Lactic acid,Perillyl acetate,0.43109414039176
+Lactic acid,Total acids,0.546904121986745
+Glycerol,Ethanol,0.733055998327051
+Glycerol,Caloric value,0.61882542243825
+Glycerol,Ethyl butyrate,0.546915153335961
+Glycerol,N-hexanol,0.472905150750577
+Glycerol,Isopentyl hexanoate,0.414362085758653
+Glycerol,Total ester compounds,0.593745979943974
+Iron,Protein,0.400170531852269
+Iron,Total acids,0.435847285884709
+pH,Iso-alpha acids,0.569796420098484
+pH,Caryophyllene oxide,0.403304345878624
+Protein,Caloric value,0.438610268941902
+Protein,Methylpyrazine,0.433437141750332
+Protein,2-acetylfuran,0.521985253166692
+Protein,5-methylfurfural,0.519631887835336
+Protein,Ethyl furoate,0.557925903605052
+Iso-alpha acids,E-2-nonenal,0.43355421383709
+Iso-alpha acids,Cis-dihydro-β-terpineol,0.485293082625856
+Iso-alpha acids,Methyl geranate,0.420158563770446
+Iso-alpha acids,Caryophyllene oxide,0.434598441984605
+Iso-alpha acids,Humulene epoxide II,0.469922693283273
+Iso-alpha acids,α-muurolol,0.438665488179251
+Sugars,Furfural,0.42300052435564
+Ethanol,Caloric value,0.853566697739768
+Ethanol,Ethyl butyrate,0.628963951025104
+Ethanol,N-hexanol,0.506681363958437
+Ethanol,Total ester compounds,0.720357680685624
+Ethanol,Total sulfur compounds,0.509678448752683
+Unfermentables,Caloric value,0.511583558681538
+Caloric value,Ethyl butyrate,0.527161149008304
+Caloric value,N-hexanol,0.521626950488418
+Caloric value,Total ester compounds,0.663756540104642
+Caloric value,Total sulfur compounds,0.43303720059521
+1-propanol,N-propyl acetate,0.531914080285934
+1-propanol,N-pentanol,0.712321008052783
+1-propanol,2-methyl-1-butanol,0.632660380967082
+1-propanol,Isopentyl formate,0.58268144392767
+1-propanol,3-methyl-2-butenal,0.521227511908528
+1-propanol,Neo-allo-ocimene,0.400724884883526
+1-propanol,14-hydroxy-9-epi-(E)-caryophyllene,0.450359118055081
+1-propanol,Cadalene,0.402701607231471
+Diacetyl,3-methylbutanal,0.538518416854352
+Diacetyl,N-pentanol,0.411759889818584
+Diacetyl,2-methyl-1-butanol,0.576614132151785
+Diacetyl,Isopentyl formate,0.45024324021953
+Diacetyl,Amyl acetate,0.503770770923371
+Diacetyl,Benzaldehyde,0.510564546256887
+Diacetyl,E-2-nonenal,0.551580183700185
+Diacetyl,Alpha-terpineol,0.457567335804254
+Diacetyl,"E,E-2,4-decadienal",0.594167630783846
+Diacetyl,2-butyl octanoate,0.436615136407462
+3-methylbutanal,N-hexanol,0.440476474226209
+3-methylbutanal,E-2-nonenal,0.447647673515675
+N-propyl acetate,N-pentanol,0.505384665484577
+N-propyl acetate,3-methyl-2-butenal,0.606532418561472
+N-pentanol,2-methyl-1-butanol,0.745241107857726
+N-pentanol,Isopentyl formate,0.640438151010416
+N-pentanol,3-methyl-2-butenal,0.50090798252772
+N-pentanol,14-hydroxy-9-epi-(E)-caryophyllene,0.456401161325605
+N-pentanol,Cadalene,0.420093256528274
+2-methyl-1-butanol,Isopentyl formate,0.922268708299333
+2-methyl-1-butanol,3-methyl-2-butenal,0.545888158210531
+2-methyl-1-butanol,N-hexanol,0.416672250759298
+2-methyl-1-butanol,Neo-allo-ocimene,0.417860497881591
+2-methyl-1-butanol,N-decanol,0.411050619079347
+2-methyl-1-butanol,"E,E-2,4-decadienal",0.402418779758218
+2-methyl-1-butanol,Valencene,0.419534919805687
+2-methyl-1-butanol,14-hydroxy-9-epi-(E)-caryophyllene,0.628988683110502
+2-methyl-1-butanol,Cadalene,0.447616697861483
+2-methyl-1-butanol,"E,Z-farnesal",0.405360580421274
+Isopentyl formate,3-methyl-2-butenal,0.55853732059713
+Isopentyl formate,N-hexanol,0.417739020442072
+Isopentyl formate,Neo-allo-ocimene,0.443942785427665
+Isopentyl formate,N-decanol,0.404691434598532
+Isopentyl formate,Valencene,0.406662734500556
+Isopentyl formate,14-hydroxy-9-epi-(E)-caryophyllene,0.553536706143157
+Ethyl butyrate,Cis-3-hexenol,0.472698000958105
+Ethyl butyrate,N-hexanol,0.432541479903507
+Ethyl butyrate,Ethyl nicotinate,0.420117720549997
+Ethyl butyrate,Total ester compounds,0.572112925498214
+Ethyl butyrate,Total sulfur compounds,0.433418685131769
+Butyl acetate,3-methyl-2-hexanol,0.406998976374505
+Butyl acetate,3-furanmethanol,0.505546377385682
+Butyl acetate,Prenyl isobutyrate,0.441042802108696
+Butyl acetate,Ethyl furoate,0.466921376577472
+Butyl acetate,O-cresol,0.446299227265416
+Methylpyrazine,2-acetylfuran,0.591839500488591
+Methylpyrazine,"2,6-dimethylpyrazine",0.54549699443948
+Methylpyrazine,5-methylfurfural,0.421117073075204
+Methylpyrazine,Ethyl furoate,0.530900593364256
+Methylpyrazine,2-acetylpyrrole,0.41757618659667
+Furfural,2-acetylfuran,0.404394952656408
+Furfural,5-methylfurfural,0.545710984950443
+Cis-3-hexenol,Benzyl alcohol,0.403649851434558
+N-hexanol,Cinnamaldehyde,0.438906668062154
+N-hexanol,Total ester compounds,0.65302663256957
+Furfuryl alcohol,3-methyl-2-hexanol,0.616702436866643
+Furfuryl alcohol,N-heptanol,0.429767334338789
+Furfuryl alcohol,O-cresol,0.455654831906025
+Furfuryl alcohol,N-octanol,0.41872791722984
+Furfuryl alcohol,4-methyl-1-pentanol,0.462321983873541
+3-methyl-2-hexanol,3-furanmethanol,0.780257092113474
+3-methyl-2-hexanol,N-heptanol,0.65382153314453
+3-methyl-2-hexanol,1-octen-3-ol,0.409019553631155
+3-methyl-2-hexanol,Methionol,0.414952061785522
+3-methyl-2-hexanol,Isomaltol,0.475048519044759
+3-methyl-2-hexanol,2-ethyl-1-hexanol,0.579255002140033
+3-methyl-2-hexanol,O-cresol,0.730453939510202
+3-methyl-2-hexanol,N-octanol,0.708217539480632
+3-methyl-2-hexanol,4-methyl-1-pentanol,0.754098889453489
+3-methyl-2-hexanol,X-methyl-1-octanol,0.574081162719621
+3-methyl-2-hexanol,Trans-dihydro-β-terpineol,0.427916450966991
+3-methyl-2-hexanol,Isoborneol,0.411141938271012
+3-methyl-2-hexanol,N-nonanol,0.557174713570144
+3-methyl-2-hexanol,Ethyl linalool,0.435958719339509
+3-methyl-2-hexanol,Ocimenone,0.454887237534158
+3-methyl-2-hexanol,Cumin aldehyde,0.603833164054427
+3-methyl-2-hexanol,E-α-ionone,0.44411799437086
+3-methyl-2-hexanol,Neryl propanoate,0.442244031794388
+3-methyl-2-hexanol,α-terpinyl isobutanoate,0.480409034643947
+3-methyl-2-hexanol,N-dodecanol,0.450035079364457
+3-methyl-2-hexanol,E-β-ionone,0.458107425718811
+3-methyl-2-hexanol,Ambroxide,0.476308915894869
+3-methyl-2-hexanol,Benzyl benzoate,0.41882063489916
+3-furanmethanol,2-acetylfuran,0.651672367242446
+3-furanmethanol,N-heptanol,0.518786540584649
+3-furanmethanol,Isomaltol,0.597877277126641
+3-furanmethanol,2-ethyl-1-hexanol,0.51004721460413
+3-furanmethanol,Prenyl isobutyrate,0.528973093820993
+3-furanmethanol,Ethyl furoate,0.54898007203428
+3-furanmethanol,O-cresol,0.746053040090839
+3-furanmethanol,Isoamyl lactate,0.419785649311314
+3-furanmethanol,N-octanol,0.627328949263188
+3-furanmethanol,4-methyl-1-pentanol,0.554520913015783
+3-furanmethanol,X-methyl-1-octanol,0.462579653053466
+3-furanmethanol,4-ethyl-phenol,0.401338688030051
+3-furanmethanol,Ethyl benzoate,0.469887966207459
+3-furanmethanol,Cumin aldehyde,0.495694314578856
+3-furanmethanol,Ethyl phenylacetate,0.545270676330821
+3-furanmethanol,Neryl formate,0.461664419557616
+3-furanmethanol,4-ethyl-guaiacol,0.47422145574551
+3-furanmethanol,Vanillin,0.417169093672261
+3-furanmethanol,E-α-ionone,0.541759124779548
+3-furanmethanol,Perillyl acetate,0.485685978975664
+3-furanmethanol,9-epi-E-caryophyllene,0.431300180609053
+3-furanmethanol,α-terpinyl isobutanoate,0.493573361589155
+3-furanmethanol,N-dodecanol,0.406271732604875
+3-furanmethanol,E-β-ionone,0.45196716747468
+3-furanmethanol,Z-dihydro-apofarnesal,0.40626628802432
+3-furanmethanol,E-ortho-methoxy cinnamaldehyde,0.423648574860536
+3-furanmethanol,Ambroxide,0.500777910279265
+2-acetylfuran,"2,6-dimethylpyrazine",0.627642237270929
+2-acetylfuran,5-methylfurfural,0.58931198102701
+2-acetylfuran,Isomaltol,0.528601943798945
+2-acetylfuran,Prenyl isobutyrate,0.419007027707238
+2-acetylfuran,Ethyl furoate,0.651474200730363
+2-acetylfuran,O-cresol,0.641122681440783
+2-acetylfuran,2-acetylpyrrole,0.689502907122979
+2-acetylfuran,Ethyl benzoate,0.415969982984797
+2-acetylfuran,Ethyl phenylacetate,0.470513489570332
+2-acetylfuran,4-ethyl-guaiacol,0.426465974507329
+2-acetylfuran,Ethyl hydrocinnamate,0.48827109032184
+2-acetylfuran,E-α-ionone,0.420519445168177
+2-acetylfuran,Perillyl acetate,0.418634219658719
+2-acetylfuran,α-terpinyl isobutanoate,0.459365895354684
+"2,6-dimethylpyrazine",Ethyl furoate,0.442626420971926
+"2,6-dimethylpyrazine",O-cresol,0.4736599118247
+"2,6-dimethylpyrazine",2-acetylpyrrole,0.535315989858122
+Amyl acetate,Benzaldehyde,0.485444242177974
+Amyl acetate,Alpha-terpineol,0.431053079377634
+Amyl acetate,"E,E-2,4-decadienal",0.466942679759992
+Ethyl tiglate,Ethyl 3-hexanoate,0.462439847163045
+Ethyl tiglate,Ethyl 5-methylhexanoate,0.506179765183685
+Ethyl tiglate,Ethyl benzoate,0.509515378501257
+Benzaldehyde,Alpha-terpineol,0.446675055941047
+Benzaldehyde,"E,E-2,4-decadienal",0.48732305665975
+Benzaldehyde,Eugenol,0.444969211283347
+5-methylfurfural,Prenyl isobutyrate,0.408432555854256
+5-methylfurfural,Ethyl furoate,0.617105518200145
+5-methylfurfural,2-acetylpyrrole,0.512666171682091
+5-methylfurfural,Ethyl phenylacetate,0.427590703743576
+N-heptanol,1-octen-3-ol,0.616538792376296
+N-heptanol,Isomaltol,0.400048928565591
+N-heptanol,2-pentyl furan,0.40087690069719
+N-heptanol,2-ethyl-1-hexanol,0.472305564451517
+N-heptanol,Ethyl 2-hexenoate,0.45645125129397
+N-heptanol,O-cresol,0.544912119217044
+N-heptanol,Ethyl 5-methylhexanoate,0.436420762524995
+N-heptanol,N-octanol,0.619997503960063
+N-heptanol,Terpinolene,0.40283434934959
+N-heptanol,2-nonanol,0.467262132194115
+N-heptanol,2-methyl-benzofuran,0.445678501124091
+N-heptanol,4-methyl-1-pentanol,0.489710919620582
+N-heptanol,Nerol oxide,0.418784454380246
+N-heptanol,Isoborneol,0.539462967407479
+N-heptanol,N-nonanol,0.621044838227411
+N-heptanol,Ethyl linalool,0.496560264964239
+N-heptanol,Nerol,0.407906739650335
+N-heptanol,Ocimenone,0.412843932768967
+N-heptanol,Cumin aldehyde,0.478871708818234
+N-heptanol,2-undecanol,0.410738084806601
+N-heptanol,Neryl propanoate,0.495992964971364
+N-heptanol,E-β-ionone,0.447058032928527
+N-heptanol,α-calacorene,0.497882877719565
+N-heptanol,Caryophyllene alcohol,0.439934027618586
+N-heptanol,Allo-aromadendrene epoxide,0.43002481309735
+N-heptanol,Epicubenol,0.470298750618818
+N-heptanol,Ambroxide,0.42222918150801
+1-octen-3-ol,Isomaltol,0.40495613875176
+1-octen-3-ol,Isopentyl butanoate,0.445368781687099
+1-octen-3-ol,Ethyl 2-hexenoate,0.566796297524942
+1-octen-3-ol,Prenyl isobutyrate,0.468483763024874
+1-octen-3-ol,O-cresol,0.457553887216688
+1-octen-3-ol,Ethyl 5-methylhexanoate,0.435033031318913
+1-octen-3-ol,N-octanol,0.524785340154263
+1-octen-3-ol,2-nonanol,0.545514031612452
+1-octen-3-ol,Trans-dihydro-β-terpineol,0.431876348400161
+1-octen-3-ol,Y-methyl-1-octanol,0.462712334881456
+1-octen-3-ol,Isobutyl hexanoate,0.447172106325852
+1-octen-3-ol,Nerol oxide,0.615667759072862
+1-octen-3-ol,Cis-dihydro-β-terpineol,0.436547463795737
+1-octen-3-ol,Isoborneol,0.617504569683027
+1-octen-3-ol,N-nonanol,0.551430978650527
+1-octen-3-ol,Terpinen-4-ol,0.427201563679023
+1-octen-3-ol,Ethyl linalool,0.456735096693775
+1-octen-3-ol,Nerol,0.409409767861397
+1-octen-3-ol,Ethyl phenylacetate,0.416784940786907
+1-octen-3-ol,Neryl formate,0.561847955937046
+1-octen-3-ol,4-ethyl-guaiacol,0.44668751569659
+1-octen-3-ol,Trans-dihydro-α-terpinyl acetate,0.442888192557227
+1-octen-3-ol,Terpinen-4-ol acetate,0.469245722397265
+1-octen-3-ol,2-undecanol,0.606855039932997
+1-octen-3-ol,Methyl geranate,0.53311444448655
+1-octen-3-ol,Ethyl 9-decenoate,0.414789313816233
+1-octen-3-ol,Vanillin,0.419533876979419
+1-octen-3-ol,Z-β-farnesene,0.420625017883476
+1-octen-3-ol,2-methylbutyl octanoate,0.477480542894542
+1-octen-3-ol,Neryl propanoate,0.579691083594978
+1-octen-3-ol,Germacrene D,0.475974825690912
+1-octen-3-ol,E-β-ionone,0.639824201650873
+1-octen-3-ol,Neryl isobutanoate,0.426283548462353
+1-octen-3-ol,E-ortho-methoxy cinnamaldehyde,0.41045644480961
+1-octen-3-ol,α-calacorene,0.667676348955029
+1-octen-3-ol,Caryophyllene alcohol,0.474861133244884
+1-octen-3-ol,Neryl isovalerate,0.418193722286726
+1-octen-3-ol,Humulene epoxide II,0.41708104625846
+1-octen-3-ol,Allo-aromadendrene epoxide,0.568129457861907
+1-octen-3-ol,Epicubenol,0.582305751987396
+1-octen-3-ol,"Caryophylla-4,8-dien-5-ol",0.490721213923342
+1-octen-3-ol,α-muurolol,0.515307554864093
+1-octen-3-ol,Kongol,0.51199713924871
+1-octen-3-ol,Tau-muurolol,0.461948349116291
+Methionol,β-cyclohomocitral,0.512423463251351
+Methionol,N-decanol,0.435380420551563
+Methionol,E-nerolidol,0.410629463335588
+Isomaltol,2-pentyl furan,0.474246439015082
+Isomaltol,Ethyl 3-hexanoate,0.435900820363956
+Isomaltol,Benzyl alcohol,0.459641712331095
+Isomaltol,Ethyl 2-hexenoate,0.42693853293936
+Isomaltol,Prenyl isobutyrate,0.529066185610011
+Isomaltol,Ethyl furoate,0.403384636090162
+Isomaltol,O-cresol,0.619072631669172
+Isomaltol,Ethyl 5-methylhexanoate,0.521673756614238
+Isomaltol,N-octanol,0.594198701627724
+Isomaltol,4-ethyl-phenol,0.41569604410599
+Isomaltol,Ethyl benzoate,0.501249722593144
+Isomaltol,Ethyl phenylacetate,0.481215090550778
+Isomaltol,Neryl formate,0.506009112515458
+Isomaltol,4-ethyl-guaiacol,0.488483457755212
+Isomaltol,Vanillin,0.471960493313436
+Isomaltol,Perillyl acetate,0.583488097871475
+Isomaltol,Neryl propanoate,0.400001656869588
+Isomaltol,α-terpinyl isobutanoate,0.445337331023505
+Isomaltol,N-dodecanol,0.425687473783936
+Isomaltol,E-β-ionone,0.506925919847532
+Isomaltol,Z-dihydro-apofarnesal,0.429740410124214
+Isomaltol,E-ortho-methoxy cinnamaldehyde,0.425419432898
+Isomaltol,α-calacorene,0.434275290043644
+Isomaltol,N-tetradecanol,0.429094755204352
+Isomaltol,Ambroxide,0.451702119503974
+Methyl heptenone,Isopentyl butanoate,0.441719171905966
+Methyl heptenone,Y-methyl-1-octanol,0.440457312523456
+Methyl heptenone,Methyl geranate,0.409137716898316
+2-pentyl furan,Ethyl 3-hexanoate,0.460393073436482
+2-pentyl furan,2-ethyl-1-hexanol,0.420587686385922
+2-pentyl furan,O-cresol,0.559560088820366
+2-pentyl furan,2-acetylpyrrole,0.45892933236582
+2-pentyl furan,β-cyclohomocitral,0.41730100916183
+2-pentyl furan,E-β-farnesene,0.542135012868977
+2-pentyl furan,Caryophyllene alcohol,0.41830889325142
+2-pentyl furan,Allo-aromadendrene epoxide,0.419773232550984
+2-pentyl furan,Epicubenol,0.491157473189098
+Ethyl 3-hexanoate,Ethyl 2-hexenoate,0.571680379129
+Ethyl 3-hexanoate,O-cresol,0.454610369051104
+Ethyl 3-hexanoate,Ethyl 5-methylhexanoate,0.600485499061212
+Ethyl 3-hexanoate,2-nonanol,0.416614025824413
+Ethyl 3-hexanoate,Ethyl benzoate,0.500841933470936
+Ethyl 3-hexanoate,Isopentyl hexanoate,0.401888603187994
+Ethyl 3-hexanoate,Trans-dihydro-α-terpinyl acetate,0.400254596073537
+Ethyl 3-hexanoate,Z-dihydro-apofarnesal,0.427237899268515
+Ethyl 3-hexanoate,"Z,E-farnesol",0.452051853667235
+Ethyl 3-hexanoate,Isopropyl tetradecanoate,0.403122251020217
+α-phellandrene,Beta-phellandrene,0.568716244318231
+α-phellandrene,Limonene,0.500445917209189
+α-phellandrene,E-β-ocimene,0.458702586196158
+α-phellandrene,Terpinolene,0.522057260938081
+α-phellandrene,2-methyl-benzofuran,0.487935812405095
+α-phellandrene,Terpinen-4-ol,0.401070545537763
+Dehydroxy-cis-linalool oxide,E-β-ionone,0.487556961793333
+Dehydroxy-cis-linalool oxide,E-ortho-methoxy cinnamaldehyde,0.430933182422058
+Dehydroxy-cis-linalool oxide,α-calacorene,0.441364121394669
+Hexyl acetate,Isopentyl butanoate,0.409515666452371
+Hexyl acetate,2-ethyl-3-methylpyrazine,0.412132606639548
+Isopentyl butanoate,Nerol oxide,0.49419480856761
+Isopentyl butanoate,Terpinen-4-ol acetate,0.411019504475136
+Isopentyl butanoate,2-undecanol,0.517703154605692
+Isopentyl butanoate,Methyl geranate,0.537897960679874
+Isopentyl butanoate,α-calacorene,0.417346627137176
+Isopentyl butanoate,Allo-aromadendrene epoxide,0.476930459577306
+Isopentyl butanoate,Epicubenol,0.513683053545283
+Isopentyl butanoate,α-muurolol,0.425622876199299
+Isopentyl butanoate,Tau-muurolol,0.469565096630686
+2-ethyl-1-hexanol,O-cresol,0.666023009680138
+2-ethyl-1-hexanol,N-octanol,0.492344161682373
+2-ethyl-1-hexanol,4-methyl-1-pentanol,0.53707405194075
+2-ethyl-1-hexanol,X-methyl-1-octanol,0.414546905475188
+2-ethyl-1-hexanol,Ethyl cinnamate,0.518713813883683
+2-ethyl-1-hexanol,E-β-ionone,0.468865181816558
+2-ethyl-1-hexanol,Ambroxide,0.426716385173145
+Beta-phellandrene,Limonene,0.547329128094476
+Beta-phellandrene,E-β-ocimene,0.606370873630931
+Beta-phellandrene,Terpinolene,0.646808415389653
+Beta-phellandrene,Linalool,0.483318781464328
+Beta-phellandrene,2-methyl-benzofuran,0.543360506362651
+Beta-phellandrene,Camphor,0.491306038092544
+Beta-phellandrene,Isoborneol,0.49089757069257
+Beta-phellandrene,Terpinen-4-ol,0.691852247511699
+Beta-phellandrene,Alpha-terpineol,0.423682120887937
+Beta-phellandrene,Ethyl linalool,0.54550813725245
+Beta-phellandrene,Geraniol,0.458005684135779
+Beta-phellandrene,Terpinen-4-ol acetate,0.422951284756496
+Beta-phellandrene,Total hop aroma compounds,0.422933376999882
+Limonene,Eucalyptol,0.458429644901648
+Limonene,Meta-cymenene,0.459810287775336
+Limonene,Terpinolene,0.440884606074528
+Limonene,Camphor,0.489875868008379
+Limonene,Terpinen-4-ol,0.510766325810372
+Limonene,Alpha-terpineol,0.429046611550716
+Limonene,Ethyl linalool,0.4712184102318
+Limonene,Total hop aroma compounds,0.412510138991041
+Eucalyptol,Terpinolene,0.408795162628275
+Eucalyptol,2-methyl-benzofuran,0.438221295941694
+Eucalyptol,Terpinen-4-ol,0.457878320145409
+Eucalyptol,Ethyl linalool,0.420199156693716
+Benzyl alcohol,Cis-linalool oxide,0.407693337054491
+Benzyl alcohol,Diethyl succinate,0.546531795081564
+Benzyl alcohol,Ethyl nicotinate,0.467501840511747
+Benzyl alcohol,Ethyl phenylacetate,0.408895946125129
+Benzyl alcohol,Gamma-nonalactone,0.455539077321046
+Benzyl alcohol,Perillyl acetate,0.429369755290535
+Benzyl alcohol,E-ortho-methoxy cinnamaldehyde,0.404138827794254
+Benzyl alcohol,Ethyl pentanoate,0.478739928899452
+Ethyl 2-hexenoate,Prenyl isobutyrate,0.425206732884265
+Ethyl 2-hexenoate,O-cresol,0.420076401898437
+Ethyl 2-hexenoate,Ethyl 5-methylhexanoate,0.58022007341912
+Ethyl 2-hexenoate,N-octanol,0.412205040102207
+Ethyl 2-hexenoate,2-nonanol,0.507049805785226
+Ethyl 2-hexenoate,Trans-dihydro-β-terpineol,0.467426268097436
+Ethyl 2-hexenoate,Isobutyl hexanoate,0.583737684045192
+Ethyl 2-hexenoate,Nerol oxide,0.695167868354815
+Ethyl 2-hexenoate,Isoborneol,0.42114251362307
+Ethyl 2-hexenoate,Ethyl benzoate,0.479870398714821
+Ethyl 2-hexenoate,Ethyl phenylacetate,0.484968034459173
+Ethyl 2-hexenoate,Isopentyl hexanoate,0.509382434026819
+Ethyl 2-hexenoate,Neryl formate,0.438011169062317
+Ethyl 2-hexenoate,Trans-dihydro-α-terpinyl acetate,0.515274166576166
+Ethyl 2-hexenoate,Terpinen-4-ol acetate,0.432412837691464
+Ethyl 2-hexenoate,2-undecanol,0.533790620282394
+Ethyl 2-hexenoate,Methyl geranate,0.430324773464577
+Ethyl 2-hexenoate,2-butyl octanoate,0.413717489189102
+Ethyl 2-hexenoate,4-methoxysalicylaldehyde,0.405410123073269
+Ethyl 2-hexenoate,Ethyl 9-decenoate,0.458369839941257
+Ethyl 2-hexenoate,2-phenyl ethyl butyrate,0.418592788334544
+Ethyl 2-hexenoate,Z-β-farnesene,0.452804969492383
+Ethyl 2-hexenoate,Pentyl octanoate,0.455595555381297
+Ethyl 2-hexenoate,2-methylbutyl octanoate,0.498046134520791
+Ethyl 2-hexenoate,Neryl propanoate,0.57970312315597
+Ethyl 2-hexenoate,Germacrene D,0.507707933286984
+Ethyl 2-hexenoate,E-β-ionone,0.505715520103127
+Ethyl 2-hexenoate,E-ortho-methoxy cinnamaldehyde,0.438485678409339
+Ethyl 2-hexenoate,α-calacorene,0.649823134157003
+Ethyl 2-hexenoate,Humulene epoxide II,0.438253005175058
+Ethyl 2-hexenoate,Allo-aromadendrene epoxide,0.523765183553054
+Ethyl 2-hexenoate,Epicubenol,0.541252633578344
+Ethyl 2-hexenoate,"Caryophylla-4,8-dien-5-ol",0.504134226856108
+Ethyl 2-hexenoate,α-muurolol,0.450986037234535
+Ethyl 2-hexenoate,Kongol,0.46207814698039
+Ethyl 2-hexenoate,Ethyl pentadecanoate,0.407759796121118
+Phenylacetaldehyde,E-β-ocimene,0.585381641451276
+Phenylacetaldehyde,Neo-allo-ocimene,0.485088656008856
+Phenylacetaldehyde,Ethyl nicotinate,0.423423269177629
+Prenyl isobutyrate,Ethyl furoate,0.572443842684642
+Prenyl isobutyrate,O-cresol,0.446654487260178
+Prenyl isobutyrate,Ethyl 5-methylhexanoate,0.637350585466035
+Prenyl isobutyrate,Isoamyl lactate,0.611727526922503
+Prenyl isobutyrate,N-octanol,0.463868642149528
+Prenyl isobutyrate,2-nonanol,0.48917927455822
+Prenyl isobutyrate,Trans-dihydro-β-terpineol,0.410003572653733
+Prenyl isobutyrate,4-ethyl-phenol,0.551216849617301
+Prenyl isobutyrate,Ethyl benzoate,0.561188162003266
+Prenyl isobutyrate,Ethyl phenylacetate,0.768752858448157
+Prenyl isobutyrate,Neryl formate,0.621293684430852
+Prenyl isobutyrate,4-ethyl-guaiacol,0.569874825324937
+Prenyl isobutyrate,Vanillin,0.433000471496315
+Prenyl isobutyrate,E-α-ionone,0.463107965488097
+Prenyl isobutyrate,Perillyl acetate,0.686803580322637
+Prenyl isobutyrate,Germacrene D,0.495118815743538
+Prenyl isobutyrate,E-β-ionone,0.447482319383663
+Prenyl isobutyrate,E-ortho-methoxy cinnamaldehyde,0.479125720550034
+Prenyl isobutyrate,α-calacorene,0.404908755252556
+Prenyl isobutyrate,Ambroxide,0.42772727580736
+Prenyl isobutyrate,Total acids,0.517221357993734
+Ethyl furoate,O-cresol,0.580074709584847
+Ethyl furoate,Isoamyl lactate,0.433690552270239
+Ethyl furoate,4-ethyl-phenol,0.432140580381173
+Ethyl furoate,Ethyl benzoate,0.435123936229114
+Ethyl furoate,Ethyl phenylacetate,0.634159146160731
+Ethyl furoate,Neryl formate,0.434687946922383
+Ethyl furoate,4-ethyl-guaiacol,0.513381594696355
+Ethyl furoate,E-α-ionone,0.4237096932333
+Ethyl furoate,Perillyl acetate,0.522451996266788
+O-cresol,Ethyl 5-methylhexanoate,0.40007868288914
+O-cresol,N-octanol,0.63564971644022
+O-cresol,4-methyl-1-pentanol,0.563343387276271
+O-cresol,X-methyl-1-octanol,0.475300253597147
+O-cresol,Trans-dihydro-β-terpineol,0.488730964629907
+O-cresol,Isoborneol,0.40880764341337
+O-cresol,N-nonanol,0.417574003137224
+O-cresol,Cumin aldehyde,0.484596203434372
+O-cresol,Neryl formate,0.438240902739983
+O-cresol,4-ethyl-guaiacol,0.499332116672782
+O-cresol,Vanillin,0.442849683267312
+O-cresol,E-α-ionone,0.459528928736607
+O-cresol,Perillyl acetate,0.419520648878354
+O-cresol,Neryl propanoate,0.427073849125131
+O-cresol,Ethyl cinnamate,0.435952900562147
+O-cresol,α-terpinyl isobutanoate,0.501548050096667
+O-cresol,N-dodecanol,0.40235336903161
+O-cresol,E-β-ionone,0.525638079131787
+O-cresol,Z-dihydro-apofarnesal,0.422489070890175
+O-cresol,α-calacorene,0.412967470059029
+O-cresol,Ambroxide,0.449141244193189
+Ethyl 5-methylhexanoate,Isoamyl lactate,0.464081327625672
+Ethyl 5-methylhexanoate,N-octanol,0.406195249113481
+Ethyl 5-methylhexanoate,2-nonanol,0.580927294374761
+Ethyl 5-methylhexanoate,Trans-dihydro-β-terpineol,0.431082418050893
+Ethyl 5-methylhexanoate,Isobutyl hexanoate,0.54214861372059
+Ethyl 5-methylhexanoate,Nerol oxide,0.581827789875794
+Ethyl 5-methylhexanoate,Ethyl benzoate,0.58759671436601
+Ethyl 5-methylhexanoate,Ethyl phenylacetate,0.597632332862745
+Ethyl 5-methylhexanoate,Isopentyl hexanoate,0.437092199354767
+Ethyl 5-methylhexanoate,Neryl formate,0.432585440337251
+Ethyl 5-methylhexanoate,Trans-dihydro-α-terpinyl acetate,0.426665084561057
+Ethyl 5-methylhexanoate,2-undecanol,0.409830104431692
+Ethyl 5-methylhexanoate,4-methoxysalicylaldehyde,0.434612787678637
+Ethyl 5-methylhexanoate,Ethyl hydrocinnamate,0.403333944543766
+Ethyl 5-methylhexanoate,Vanillin,0.435643467824146
+Ethyl 5-methylhexanoate,Perillyl acetate,0.506728460947249
+Ethyl 5-methylhexanoate,Neryl propanoate,0.410418811524555
+Ethyl 5-methylhexanoate,Germacrene D,0.432223945351834
+Ethyl 5-methylhexanoate,α-calacorene,0.470923427609438
+2-acetylpyrrole,Ethyl nicotinate,0.412236081602757
+2-acetylpyrrole,Ethyl hydrocinnamate,0.61442267851609
+2-acetylpyrrole,Gamma-nonalactone,0.406144488210587
+2-acetylpyrrole,E-β-farnesene,0.460643764780765
+2-acetylpyrrole,α-terpinyl isobutanoate,0.434014149380658
+Isoamyl lactate,2-nonanol,0.58961575107472
+Isoamyl lactate,Ethyl benzoate,0.506240517902294
+Isoamyl lactate,Ethyl phenylacetate,0.669471181431527
+Isoamyl lactate,Neryl formate,0.415998362156907
+Isoamyl lactate,E-α-ionone,0.436291785917004
+Isoamyl lactate,Perillyl acetate,0.449723945935742
+Isoamyl lactate,Germacrene D,0.434973433665692
+Isoamyl lactate,E-ortho-methoxy cinnamaldehyde,0.454791251242598
+Isoamyl lactate,Total acids,0.419376531218647
+N-octanol,4-methyl-1-pentanol,0.56288919097534
+N-octanol,X-methyl-1-octanol,0.401019855403912
+N-octanol,Isoborneol,0.422984687755004
+N-octanol,N-nonanol,0.559769854995518
+N-octanol,Ocimenone,0.442122102841097
+N-octanol,Cumin aldehyde,0.463358569037426
+N-octanol,Ethyl phenylacetate,0.4471248499976
+N-octanol,N-decanol,0.550564444836618
+N-octanol,Neryl formate,0.458321715049719
+N-octanol,4-ethyl-guaiacol,0.433664231681965
+N-octanol,E-α-ionone,0.428175104148034
+N-octanol,Perillyl acetate,0.425783324533193
+N-octanol,Neryl propanoate,0.439733382752385
+N-octanol,9-epi-E-caryophyllene,0.408686110358835
+N-octanol,Ethyl cinnamate,0.42442141886422
+N-octanol,α-terpinyl isobutanoate,0.448246465320737
+N-octanol,N-dodecanol,0.431877537612851
+N-octanol,Germacrene D,0.449673910177578
+N-octanol,E-β-ionone,0.514330533288533
+N-octanol,α-calacorene,0.417301092939305
+N-octanol,Ambroxide,0.419723214212082
+Cis-linalool oxide,Meta-cymenene,0.418869420334491
+Cis-linalool oxide,Isoborneol,0.404494846718405
+Cis-linalool oxide,Terpinen-4-ol,0.411553080628322
+Cis-linalool oxide,Ethyl linalool,0.401370556187776
+Cis-linalool oxide,E-ortho-methoxy cinnamaldehyde,0.44586839125189
+Cis-linalool oxide,Spathulenol,0.437320107676291
+Terpinolene,Linalool,0.42212124127119
+Terpinolene,2-methyl-benzofuran,0.504910304733417
+Terpinolene,Camphor,0.426277760111998
+Terpinolene,Isoborneol,0.462948207171315
+Terpinolene,Terpinen-4-ol,0.612247899483487
+Terpinolene,Ethyl linalool,0.539984447751164
+Terpinolene,Nerol,0.455882101651643
+Terpinolene,Terpinen-4-ol acetate,0.496822937113411
+Terpinolene,α-muurolol,0.4238287992474
+Terpinolene,Tau-muurolol,0.436396456064686
+Terpinolene,Total hop aroma compounds,0.400608301677247
+Linalool,Camphor,0.47478726033377
+Linalool,E-2-nonenal,0.450637643426703
+Linalool,Isoborneol,0.491782353473583
+Linalool,Terpinen-4-ol,0.59893057779875
+Linalool,Alpha-terpineol,0.694422993402073
+Linalool,Ethyl linalool,0.461659335019924
+Linalool,Citronellol,0.60772963314725
+Linalool,Geraniol,0.500570640165336
+Linalool,Total hop aroma compounds,0.958414990111041
+2-nonanol,N-nonanal,0.495860068994236
+2-nonanol,Isobutyl hexanoate,0.415808103169493
+2-nonanol,Nerol oxide,0.590106816347454
+2-nonanol,Isoborneol,0.499514808236932
+2-nonanol,Ethyl benzoate,0.440002304036865
+2-nonanol,Ethyl linalool,0.477220947535161
+2-nonanol,Ocimenone,0.406532022566517
+2-nonanol,Ethyl phenylacetate,0.570513704219268
+2-nonanol,Neryl formate,0.458176011370754
+2-nonanol,Trans-dihydro-α-terpinyl acetate,0.517565401046417
+2-nonanol,2-undecanol,0.544943375780081
+2-nonanol,Methyl geranate,0.422424555566774
+2-nonanol,2-butyl octanoate,0.414350019642629
+2-nonanol,Perillyl acetate,0.40783410934575
+2-nonanol,Pentyl octanoate,0.40979671435436
+2-nonanol,2-methylbutyl octanoate,0.436039438700432
+2-nonanol,Neryl propanoate,0.52759649900437
+2-nonanol,Germacrene D,0.533981334589802
+2-nonanol,E-ortho-methoxy cinnamaldehyde,0.423196042205224
+2-nonanol,α-calacorene,0.483184271719737
+2-nonanol,Neryl isovalerate,0.493735308323847
+2-nonanol,"2E,6E-methyl farnesoate",0.460976209271779
+2-nonanol,Ethyl tetradecanoate,0.408834245569479
+2-nonanol,Ethyl pentadecanoate,0.402825259088241
+2-methyl-benzofuran,Camphor,0.413667706540293
+2-methyl-benzofuran,Isoborneol,0.510710925936593
+2-methyl-benzofuran,N-nonanol,0.435918412189118
+2-methyl-benzofuran,Terpinen-4-ol,0.468676724086469
+2-methyl-benzofuran,Ethyl linalool,0.534808592058303
+2-methyl-benzofuran,Nerol,0.435948158957414
+2-methyl-benzofuran,Epicubenol,0.402321848319461
+Heptyl acetate,Cinnamaldehyde,0.505009884860316
+Heptyl acetate,E-β-farnesene,0.411836454465261
+Heptyl acetate,E-nerolidol,0.451739862774624
+Heptyl acetate,Tobacarol,0.488171410241614
+Heptyl acetate,"Z,E-farnesol",0.49064595713539
+4-methyl-1-pentanol,X-methyl-1-octanol,0.814038485603805
+4-methyl-1-pentanol,Trans-dihydro-β-terpineol,0.491911989432144
+4-methyl-1-pentanol,N-nonanol,0.693614895353333
+4-methyl-1-pentanol,Cumin aldehyde,0.472706222088264
+4-methyl-1-pentanol,E-α-ionone,0.412793275231057
+4-methyl-1-pentanol,Neryl propanoate,0.451219566055306
+4-methyl-1-pentanol,9-epi-E-caryophyllene,0.52155738947749
+4-methyl-1-pentanol,Ethyl cinnamate,0.428746564320284
+4-methyl-1-pentanol,Linalool isovalerate,0.410888467452299
+4-methyl-1-pentanol,α-terpinyl isobutanoate,0.512304931010002
+4-methyl-1-pentanol,N-dodecanol,0.617616044311312
+4-methyl-1-pentanol,E-β-ionone,0.523735465340504
+4-methyl-1-pentanol,Caryophyllene alcohol,0.45238497531791
+4-methyl-1-pentanol,Ambroxide,0.485118178361648
+4-methyl-1-pentanol,Manool,0.565568873083156
+Neo-allo-ocimene,13-epi manool oxide,0.5346246941803
+X-methyl-1-octanol,Trans-dihydro-β-terpineol,0.491455426086912
+X-methyl-1-octanol,N-nonanol,0.507905097479916
+X-methyl-1-octanol,E-α-ionone,0.442816211174634
+X-methyl-1-octanol,9-epi-E-caryophyllene,0.509386568729439
+X-methyl-1-octanol,α-terpinyl isobutanoate,0.471361702561332
+X-methyl-1-octanol,N-dodecanol,0.476040486015647
+X-methyl-1-octanol,E-β-ionone,0.416412301594606
+X-methyl-1-octanol,Manool,0.448963135456869
+Trans-dihydro-β-terpineol,Y-methyl-1-octanol,0.466824149444392
+Trans-dihydro-β-terpineol,Nerol oxide,0.461673282262578
+Trans-dihydro-β-terpineol,N-nonanol,0.451976785384917
+Trans-dihydro-β-terpineol,Vanillin,0.438869609213222
+Trans-dihydro-β-terpineol,Perillyl acetate,0.409415221131841
+Trans-dihydro-β-terpineol,Neryl propanoate,0.492131048718937
+Trans-dihydro-β-terpineol,α-terpinyl isobutanoate,0.450769844844018
+Trans-dihydro-β-terpineol,α-calacorene,0.462911766613347
+Trans-dihydro-β-terpineol,Caryophyllene alcohol,0.412167883013794
+Trans-dihydro-β-terpineol,Epicubenol,0.453083356328275
+Y-methyl-1-octanol,Isobutyl hexanoate,0.546848539203545
+Y-methyl-1-octanol,Nerol oxide,0.589826087053808
+Y-methyl-1-octanol,E-2-nonenal,0.497517620514155
+Y-methyl-1-octanol,Cis-dihydro-β-terpineol,0.618395100891824
+Y-methyl-1-octanol,Trans-dihydro-α-terpinyl acetate,0.401663325904702
+Y-methyl-1-octanol,Terpinen-4-ol acetate,0.450274303718182
+Y-methyl-1-octanol,2-undecanol,0.490804969829441
+Y-methyl-1-octanol,Methyl geranate,0.531541055460824
+Y-methyl-1-octanol,2-butyl octanoate,0.413194065785516
+Y-methyl-1-octanol,Pentyl octanoate,0.402401571802285
+Y-methyl-1-octanol,2-methylbutyl octanoate,0.407139196442477
+Y-methyl-1-octanol,α-calacorene,0.418167483507162
+Y-methyl-1-octanol,Caryophyllene oxide,0.479219187058824
+Y-methyl-1-octanol,Humulene epoxide II,0.513951747644667
+Y-methyl-1-octanol,Epicubenol,0.424211347522214
+Y-methyl-1-octanol,"Caryophylla-4,8-dien-5-ol",0.408537260878953
+Y-methyl-1-octanol,α-muurolol,0.530120033063642
+Y-methyl-1-octanol,"1,2-dihydro-8-hydroxy-2E-linalool",0.447989244774735
+Y-methyl-1-octanol,Kongol,0.438711882824477
+Y-methyl-1-octanol,Tau-muurolol,0.479984303324257
+Camphor,Isoborneol,0.457844321119269
+Camphor,Terpinen-4-ol,0.599837046329344
+Camphor,Alpha-terpineol,0.488022461465021
+Camphor,Ethyl linalool,0.631451742884115
+Camphor,Ocimenone,0.423317525687178
+Camphor,Total hop aroma compounds,0.433932691545705
+Isobutyl hexanoate,Nerol oxide,0.71779178020688
+Isobutyl hexanoate,E-2-nonenal,0.517035788875497
+Isobutyl hexanoate,Cis-dihydro-β-terpineol,0.543544172385235
+Isobutyl hexanoate,Isoborneol,0.404819693512577
+Isobutyl hexanoate,Ethyl benzoate,0.429891623147385
+Isobutyl hexanoate,Ethyl phenylacetate,0.4314675949535
+Isobutyl hexanoate,Isopentyl hexanoate,0.661262909713303
+Isobutyl hexanoate,Trans-dihydro-α-terpinyl acetate,0.598383131278254
+Isobutyl hexanoate,Terpinen-4-ol acetate,0.40639160921683
+Isobutyl hexanoate,2-undecanol,0.468816682810641
+Isobutyl hexanoate,2-butyl octanoate,0.601659256945634
+Isobutyl hexanoate,4-methoxysalicylaldehyde,0.444071471162921
+Isobutyl hexanoate,Ethyl 9-decenoate,0.533447384364741
+Isobutyl hexanoate,2-phenyl ethyl butyrate,0.603385572526788
+Isobutyl hexanoate,Z-β-farnesene,0.554992145452483
+Isobutyl hexanoate,Pentyl octanoate,0.638971265410254
+Isobutyl hexanoate,2-methylbutyl octanoate,0.647303065226296
+Isobutyl hexanoate,Neryl propanoate,0.483466201244965
+Isobutyl hexanoate,Germacrene D,0.485789119258651
+Isobutyl hexanoate,α-calacorene,0.529421410114629
+Isobutyl hexanoate,Neryl isovalerate,0.457204071894042
+Isobutyl hexanoate,Humulene epoxide II,0.427266934534962
+Isobutyl hexanoate,"Caryophylla-4,8-dien-5-ol",0.524787621167838
+Isobutyl hexanoate,α-muurolol,0.465946359396863
+Isobutyl hexanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.602785243282952
+Isobutyl hexanoate,Ethyl tetradecanoate,0.577198377249387
+Isobutyl hexanoate,Ethyl pentadecanoate,0.544950745817332
+Isobutyl hexanoate,Ethyl hexadecanoate,0.462082950051276
+Nerol oxide,E-2-nonenal,0.573977439555295
+Nerol oxide,Cis-dihydro-β-terpineol,0.57390877823387
+Nerol oxide,Isoborneol,0.47202608322021
+Nerol oxide,Ethyl benzoate,0.412711524687403
+Nerol oxide,N-nonanol,0.405430979695156
+Nerol oxide,Ethyl phenylacetate,0.466924730112854
+Nerol oxide,Isopentyl hexanoate,0.611384301964548
+Nerol oxide,Neryl formate,0.410528976763469
+Nerol oxide,Trans-dihydro-α-terpinyl acetate,0.733845619823607
+Nerol oxide,Terpinen-4-ol acetate,0.530590227644319
+Nerol oxide,2-undecanol,0.678740977812974
+Nerol oxide,Methyl geranate,0.609900324810827
+Nerol oxide,2-butyl octanoate,0.471487028291955
+Nerol oxide,4-methoxysalicylaldehyde,0.427436868856583
+Nerol oxide,Ethyl 9-decenoate,0.538028537208292
+Nerol oxide,Geosmin,0.501063442228206
+Nerol oxide,2-phenyl ethyl butyrate,0.534591378793446
+Nerol oxide,Z-β-farnesene,0.580205289021918
+Nerol oxide,Pentyl octanoate,0.592258914679406
+Nerol oxide,2-methylbutyl octanoate,0.62536785419623
+Nerol oxide,Neryl propanoate,0.623005206811274
+Nerol oxide,Germacrene D,0.463745185025012
+Nerol oxide,E-ortho-methoxy cinnamaldehyde,0.411511225579538
+Nerol oxide,α-calacorene,0.662230952064449
+Nerol oxide,Neryl isovalerate,0.516992391254443
+Nerol oxide,Caryophyllene oxide,0.428883724566784
+Nerol oxide,Humulene epoxide II,0.60309453499551
+Nerol oxide,Allo-aromadendrene epoxide,0.596718193265791
+Nerol oxide,Epicubenol,0.584620790697049
+Nerol oxide,"Caryophylla-4,8-dien-5-ol",0.620915172200729
+Nerol oxide,α-muurolol,0.592761218207494
+Nerol oxide,"1,2-dihydro-8-hydroxy-2E-linalool",0.5760339321874
+Nerol oxide,Kongol,0.474975928080905
+Nerol oxide,Tau-muurolol,0.471625141294842
+Nerol oxide,Ethyl tetradecanoate,0.518314268877785
+Nerol oxide,Ethyl pentadecanoate,0.506241787531553
+Nerol oxide,Ethyl hexadecanoate,0.41199447390553
+E-2-nonenal,Cis-dihydro-β-terpineol,0.626570878125078
+E-2-nonenal,Alpha-terpineol,0.408990473952297
+E-2-nonenal,Citronellol,0.441576492354656
+E-2-nonenal,Isopentyl hexanoate,0.55070560211617
+E-2-nonenal,Trans-dihydro-α-terpinyl acetate,0.444467399491688
+E-2-nonenal,2-undecanol,0.404937725872316
+E-2-nonenal,"E,E-2,4-decadienal",0.594182721505133
+E-2-nonenal,Methyl geranate,0.513379570174591
+E-2-nonenal,2-butyl octanoate,0.62780271088019
+E-2-nonenal,2-phenyl ethyl butyrate,0.440010744636412
+E-2-nonenal,Z-β-farnesene,0.431565838517586
+E-2-nonenal,Pentyl octanoate,0.558715633606072
+E-2-nonenal,2-methylbutyl octanoate,0.51741698019991
+E-2-nonenal,Alpha-humulene,0.494227712318641
+E-2-nonenal,Caryophyllene oxide,0.407776965640712
+E-2-nonenal,Humulene epoxide II,0.411064098523606
+E-2-nonenal,"1,2-dihydro-8-hydroxy-2E-linalool",0.539086496896214
+E-2-nonenal,Ethyl tetradecanoate,0.463699913956524
+E-2-nonenal,Ethyl pentadecanoate,0.415217828319151
+E-2-nonenal,Total hop aroma compounds,0.469009999391565
+Cis-dihydro-β-terpineol,Isopentyl hexanoate,0.447572798087874
+Cis-dihydro-β-terpineol,Trans-dihydro-α-terpinyl acetate,0.457994529936957
+Cis-dihydro-β-terpineol,Terpinen-4-ol acetate,0.438283746178263
+Cis-dihydro-β-terpineol,2-undecanol,0.468836004026675
+Cis-dihydro-β-terpineol,Methyl geranate,0.532602084237247
+Cis-dihydro-β-terpineol,2-butyl octanoate,0.450951387751435
+Cis-dihydro-β-terpineol,2-phenyl ethyl butyrate,0.415320646155905
+Cis-dihydro-β-terpineol,Z-β-farnesene,0.431533241164986
+Cis-dihydro-β-terpineol,Pentyl octanoate,0.475866626027636
+Cis-dihydro-β-terpineol,2-methylbutyl octanoate,0.454328401346526
+Cis-dihydro-β-terpineol,α-calacorene,0.415053731701012
+Cis-dihydro-β-terpineol,Caryophyllene oxide,0.442819377258454
+Cis-dihydro-β-terpineol,Humulene epoxide II,0.49425909552323
+Cis-dihydro-β-terpineol,α-muurolol,0.454700539074787
+Cis-dihydro-β-terpineol,"1,2-dihydro-8-hydroxy-2E-linalool",0.472312612912117
+4-ethyl-phenol,Ethyl benzoate,0.415329243106738
+4-ethyl-phenol,Ethyl phenylacetate,0.565397838452674
+4-ethyl-phenol,Neryl formate,0.654718637846183
+4-ethyl-phenol,4-ethyl-guaiacol,0.808499330561867
+4-ethyl-phenol,E-α-ionone,0.440930290745174
+4-ethyl-phenol,Perillyl acetate,0.496952718955028
+4-ethyl-phenol,Ambroxide,0.402684832513474
+Isoborneol,N-nonanol,0.493084935036684
+Isoborneol,Terpinen-4-ol,0.744630047771829
+Isoborneol,Alpha-terpineol,0.499441174951514
+Isoborneol,Ethyl linalool,0.743513848221572
+Isoborneol,Citronellol,0.485251377190308
+Isoborneol,Nerol,0.46659364101806
+Isoborneol,5-hydroxymethylfurfural,0.438917102673643
+Isoborneol,Ocimenone,0.527536221866514
+Isoborneol,Cumin aldehyde,0.434955061511627
+Isoborneol,Geraniol,0.421324248185775
+Isoborneol,Neryl formate,0.45139423748792
+Isoborneol,Terpinen-4-ol acetate,0.556214567085204
+Isoborneol,2-undecanol,0.445723710656281
+Isoborneol,Methyl geranate,0.452494465504039
+Isoborneol,Vanillin,0.432823051887604
+Isoborneol,Neryl propanoate,0.494346719568631
+Isoborneol,Germacrene D,0.463790893422551
+Isoborneol,E-β-ionone,0.481480343685499
+Isoborneol,α-calacorene,0.562508436136608
+Isoborneol,Caryophyllene alcohol,0.402799794173054
+Isoborneol,Allo-aromadendrene epoxide,0.46966469494238
+Isoborneol,Epicubenol,0.487343199302716
+Isoborneol,"Caryophylla-4,8-dien-5-ol",0.46330746086871
+Isoborneol,Kongol,0.433602415208966
+Isoborneol,Total hop aroma compounds,0.488309033117645
+Ethyl benzoate,Ethyl linalool,0.40000192003072
+Ethyl benzoate,Ethyl phenylacetate,0.764248643978304
+Ethyl benzoate,Isopentyl hexanoate,0.430687318631763
+Ethyl benzoate,Neryl formate,0.458236913966724
+Ethyl benzoate,Trans-dihydro-α-terpinyl acetate,0.404421062737004
+Ethyl benzoate,4-methoxysalicylaldehyde,0.484867023088004
+Ethyl benzoate,Ethyl 9-decenoate,0.432382210466244
+Ethyl benzoate,Vanillin,0.415599510759746
+Ethyl benzoate,E-α-ionone,0.52978573274381
+Ethyl benzoate,Perillyl acetate,0.563073201171219
+Ethyl benzoate,2-methylbutyl octanoate,0.409405901756413
+Ethyl benzoate,Neryl propanoate,0.419771841225711
+Ethyl benzoate,Germacrene D,0.600530467532899
+Ethyl benzoate,E-β-ionone,0.497084049344789
+Ethyl benzoate,Z-dihydro-apofarnesal,0.406228779334371
+Ethyl benzoate,E-ortho-methoxy cinnamaldehyde,0.424252469210163
+Ethyl benzoate,α-calacorene,0.447039686466611
+Ethyl benzoate,N-tetradecanol,0.430614815598945
+Ethyl benzoate,Ambroxide,0.422581361126457
+Ethyl benzoate,Ethyl tetradecanoate,0.409064674033335
+Ethyl benzoate,Isopropyl tetradecanoate,0.416644559639339
+Ethyl benzoate,Ethyl pentadecanoate,0.401459254213152
+Ethyl benzoate,"Z,Z-geranyl linalool",0.443606753433514
+Ethyl benzoate,Ethyl hexadecanoate,0.419590036916645
+Ethyl benzoate,Ethyl octadecanoate,0.516032073774184
+N-nonanol,Ethyl linalool,0.515968107208629
+N-nonanol,Nerol,0.441479225196214
+N-nonanol,Ocimenone,0.426786411356864
+N-nonanol,Neryl formate,0.453320241680667
+N-nonanol,2-undecanol,0.501176015535331
+N-nonanol,Neryl propanoate,0.525151785884846
+N-nonanol,Ethyl cinnamate,0.41036957589378
+N-nonanol,Linalool isovalerate,0.406528361601742
+N-nonanol,α-terpinyl isobutanoate,0.415350674242914
+N-nonanol,N-dodecanol,0.477774206443838
+N-nonanol,E-β-ionone,0.545377917981587
+N-nonanol,α-calacorene,0.495499302760842
+N-nonanol,Caryophyllene alcohol,0.520866006290448
+N-nonanol,Allo-aromadendrene epoxide,0.537436742797988
+N-nonanol,Epicubenol,0.583303603571409
+N-nonanol,α-muurolol,0.460700817521878
+N-nonanol,Tau-muurolol,0.515854353996068
+Terpinen-4-ol,Alpha-terpineol,0.644885536167794
+Terpinen-4-ol,Ethyl linalool,0.758690459734437
+Terpinen-4-ol,Citronellol,0.480768259675437
+Terpinen-4-ol,Nerol,0.445329628927187
+Terpinen-4-ol,Ocimenone,0.461200993273079
+Terpinen-4-ol,Geraniol,0.418618163011702
+Terpinen-4-ol,Terpinen-4-ol acetate,0.485067025866932
+Terpinen-4-ol,Total hop aroma compounds,0.574723331641556
+Diethyl succinate,Ethyl nicotinate,0.610338331519888
+Diethyl succinate,Gamma-nonalactone,0.512683058234383
+Diethyl succinate,Gamma-eudesmol,0.464096563792488
+Diethyl succinate,Ethyl pentanoate,0.516294446096748
+Alpha-terpineol,Ethyl linalool,0.564683831360608
+Alpha-terpineol,Citronellol,0.57178863218495
+Alpha-terpineol,"E,E-2,4-decadienal",0.449103488795244
+Alpha-terpineol,Eugenol,0.444793250092314
+Alpha-terpineol,Total hop aroma compounds,0.714082886962981
+Ethyl linalool,Nerol,0.525528612021931
+Ethyl linalool,5-hydroxymethylfurfural,0.437224403590457
+Ethyl linalool,Ocimenone,0.620415037760303
+Ethyl linalool,Cumin aldehyde,0.518262442330677
+Ethyl linalool,Ethyl phenylacetate,0.412078145250324
+Ethyl linalool,Terpinen-4-ol acetate,0.463751942814367
+Ethyl linalool,E-β-ionone,0.454655978495656
+Ethyl linalool,E-ortho-methoxy cinnamaldehyde,0.418430089368835
+Ethyl linalool,α-calacorene,0.422157235569966
+Ethyl linalool,Allo-aromadendrene epoxide,0.415358809606802
+Ethyl linalool,Ambroxide,0.405324175766267
+Ethyl linalool,Total hop aroma compounds,0.455084114744374
+Ethyl nicotinate,Gamma-nonalactone,0.546968133911732
+Ethyl nicotinate,Ethyl pentanoate,0.481904392884302
+Citronellol,5-hydroxymethylfurfural,0.452038295404087
+Citronellol,Ocimenone,0.452238065468465
+Citronellol,Geraniol,0.495677578735429
+Citronellol,Neryl isobutanoate,0.448235909954263
+Citronellol,Total hop aroma compounds,0.731372789407546
+Nerol,5-hydroxymethylfurfural,0.439810568506047
+Nerol,Ocimenone,0.476269216290432
+Nerol,Cumin aldehyde,0.43616531255251
+Nerol,Geraniol,0.411491356448695
+Nerol,Terpinen-4-ol acetate,0.493248215955471
+Nerol,Terpiryl acetate,0.48527604652681
+Nerol,Neryl propanoate,0.444578144380571
+Nerol,Allo-aromadendrene epoxide,0.427164769204467
+Nerol,Epicubenol,0.405653999539728
+5-hydroxymethylfurfural,Ocimenone,0.535737826666899
+5-hydroxymethylfurfural,Car-3-en-2-one,0.404646197494956
+5-hydroxymethylfurfural,Vanillin,0.437835652823826
+Ocimenone,Cumin aldehyde,0.502500946102296
+Ocimenone,Ethyl phenylacetate,0.445857715328135
+Ocimenone,Ethyl 9-decenoate,0.407964780353195
+Ocimenone,Neryl propanoate,0.405700687422795
+Ocimenone,Germacrene D,0.420801067074415
+Ethyl phenylacetate,Neryl formate,0.625038331462142
+Ethyl phenylacetate,4-ethyl-guaiacol,0.554744533956509
+Ethyl phenylacetate,4-methoxysalicylaldehyde,0.412255306116826
+Ethyl phenylacetate,Vanillin,0.404633173758652
+Ethyl phenylacetate,E-α-ionone,0.589826264866056
+Ethyl phenylacetate,Perillyl acetate,0.655751548024768
+Ethyl phenylacetate,Neryl propanoate,0.481698240194894
+Ethyl phenylacetate,Germacrene D,0.66658333779397
+Ethyl phenylacetate,E-β-ionone,0.479475831613306
+Ethyl phenylacetate,Z-nerolidol,0.427757966256998
+Ethyl phenylacetate,E-ortho-methoxy cinnamaldehyde,0.578451225026601
+Ethyl phenylacetate,α-calacorene,0.480352993875686
+Ethyl phenylacetate,Ambroxide,0.477839380212765
+Ethyl phenylacetate,Total acids,0.526520828701411
+Isopentyl hexanoate,Trans-dihydro-α-terpinyl acetate,0.756229959844706
+Isopentyl hexanoate,2-butyl octanoate,0.799281461372655
+Isopentyl hexanoate,4-methoxysalicylaldehyde,0.433646085152244
+Isopentyl hexanoate,Methyl para-anisate,0.479326609895383
+Isopentyl hexanoate,Ethyl 9-decenoate,0.600085601403782
+Isopentyl hexanoate,2-phenyl ethyl butyrate,0.812502354820692
+Isopentyl hexanoate,Z-β-farnesene,0.820122100988928
+Isopentyl hexanoate,Pentyl octanoate,0.881558114797395
+Isopentyl hexanoate,2-methylbutyl octanoate,0.815673299436617
+Isopentyl hexanoate,Germacrene D,0.431999197829467
+Isopentyl hexanoate,α-calacorene,0.468910165873393
+Isopentyl hexanoate,Neryl isovalerate,0.426712118938528
+Isopentyl hexanoate,Caryophyllene oxide,0.462785361304771
+Isopentyl hexanoate,Humulene epoxide II,0.507612424739875
+Isopentyl hexanoate,"Caryophylla-4,8-dien-5-ol",0.519557221146152
+Isopentyl hexanoate,α-muurolol,0.508025816852534
+Isopentyl hexanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.819916001864002
+Isopentyl hexanoate,"2,3-dihydro-farnesol",0.46906355234906
+Isopentyl hexanoate,"2E,6E-methyl farnesoate",0.406250652783008
+Isopentyl hexanoate,Ethyl tetradecanoate,0.773045581511866
+Isopentyl hexanoate,Ethyl pentadecanoate,0.768867384210219
+Isopentyl hexanoate,"Z,Z-geranyl linalool",0.551728239231123
+Isopentyl hexanoate,Ethyl hexadecanoate,0.691227003929727
+Isopentyl hexanoate,Ethyl octadecanoate,0.499220417732601
+Geraniol,Total hop aroma compounds,0.543699822773993
+β-cyclohomocitral,N-decanol,0.407944018994837
+β-cyclohomocitral,E-β-farnesene,0.455214006333464
+β-cyclohomocitral,N-dodecanol,0.45486921136978
+β-cyclohomocitral,E-nerolidol,0.512910736412092
+β-cyclohomocitral,Tobacarol,0.464164264204782
+β-cyclohomocitral,"Z,E-farnesol",0.424940573318177
+β-cyclohomocitral,Isopropyl tetradecanoate,0.400730471094249
+Cinnamaldehyde,Total ester compounds,0.40920901873984
+N-decanol,N-dodecanol,0.535793550086064
+N-decanol,E-nerolidol,0.56492511423584
+N-decanol,Tobacarol,0.474187528080827
+N-decanol,N-tetradecanol,0.405209673327474
+N-decanol,Cadalene,0.400417612294506
+N-decanol,"2,3-dihydro-farnesol",0.534454231803886
+N-decanol,"Z,E-farnesol",0.50102498576655
+N-decanol,Isopropyl tetradecanoate,0.414331638084723
+N-decanol,Manool,0.406814138903113
+Neryl formate,4-ethyl-guaiacol,0.795887684625014
+Neryl formate,2-undecanol,0.473098290603004
+Neryl formate,Vanillin,0.452314360886671
+Neryl formate,E-α-ionone,0.424656611550827
+Neryl formate,Perillyl acetate,0.529451321628506
+Neryl formate,Neryl propanoate,0.426466355915563
+Neryl formate,Germacrene D,0.508839318069708
+Neryl formate,E-β-ionone,0.603568239085544
+Neryl formate,E-ortho-methoxy cinnamaldehyde,0.466610851340184
+Neryl formate,α-calacorene,0.556561563804784
+Neryl formate,Caryophyllene alcohol,0.409557253176929
+Neryl formate,Allo-aromadendrene epoxide,0.433082621906404
+Neryl formate,Epicubenol,0.410787245516814
+Neryl formate,Ambroxide,0.459363845193606
+Neryl formate,Total acids,0.412086939250633
+4-ethyl-guaiacol,E-α-ionone,0.409260300713193
+4-ethyl-guaiacol,Perillyl acetate,0.536167838462473
+4-ethyl-guaiacol,E-β-ionone,0.427967880165541
+4-ethyl-guaiacol,Ambroxide,0.439866536362603
+2-undecanone,Methyl geranate,0.418558674433495
+2-undecanone,Neryl isobutanoate,0.413681108416282
+2-undecanone,Tau-cadinol,0.427204147056987
+Trans-dihydro-α-terpinyl acetate,Terpinen-4-ol acetate,0.439523649377179
+Trans-dihydro-α-terpinyl acetate,2-undecanol,0.53328380521529
+Trans-dihydro-α-terpinyl acetate,Methyl geranate,0.403538698257892
+Trans-dihydro-α-terpinyl acetate,2-butyl octanoate,0.601672517732025
+Trans-dihydro-α-terpinyl acetate,4-methoxysalicylaldehyde,0.44629581666653
+Trans-dihydro-α-terpinyl acetate,Methyl para-anisate,0.450473753122832
+Trans-dihydro-α-terpinyl acetate,Ethyl 9-decenoate,0.693089590902594
+Trans-dihydro-α-terpinyl acetate,Geosmin,0.42231298543219
+Trans-dihydro-α-terpinyl acetate,2-phenyl ethyl butyrate,0.755396976423578
+Trans-dihydro-α-terpinyl acetate,Z-β-farnesene,0.776270704851594
+Trans-dihydro-α-terpinyl acetate,Pentyl octanoate,0.798140197329457
+Trans-dihydro-α-terpinyl acetate,2-methylbutyl octanoate,0.768078623537731
+Trans-dihydro-α-terpinyl acetate,Neryl propanoate,0.552972179540405
+Trans-dihydro-α-terpinyl acetate,α-calacorene,0.530275722224504
+Trans-dihydro-α-terpinyl acetate,Neryl isovalerate,0.446257029571694
+Trans-dihydro-α-terpinyl acetate,Humulene epoxide II,0.569475711286382
+Trans-dihydro-α-terpinyl acetate,Allo-aromadendrene epoxide,0.451266993405108
+Trans-dihydro-α-terpinyl acetate,"Caryophylla-4,8-dien-5-ol",0.621174913098605
+Trans-dihydro-α-terpinyl acetate,α-muurolol,0.508481142112434
+Trans-dihydro-α-terpinyl acetate,"1,2-dihydro-8-hydroxy-2E-linalool",0.752939826650142
+Trans-dihydro-α-terpinyl acetate,"2E,6E-methyl farnesoate",0.467659744065763
+Trans-dihydro-α-terpinyl acetate,Ethyl tetradecanoate,0.707262149109333
+Trans-dihydro-α-terpinyl acetate,Ethyl pentadecanoate,0.674286318575154
+Trans-dihydro-α-terpinyl acetate,Ethyl hexadecanoate,0.650419034797164
+Terpinen-4-ol acetate,Methyl geranate,0.405150338072234
+Terpinen-4-ol acetate,Neryl propanoate,0.456436038477321
+Terpinen-4-ol acetate,α-calacorene,0.47639522163
+Terpinen-4-ol acetate,Humulene epoxide II,0.459328077433263
+Terpinen-4-ol acetate,Allo-aromadendrene epoxide,0.501043988679446
+Terpinen-4-ol acetate,Epicubenol,0.478168039943752
+Terpinen-4-ol acetate,"Caryophylla-4,8-dien-5-ol",0.484636888341141
+Terpinen-4-ol acetate,α-muurolol,0.412306452562967
+Terpinen-4-ol acetate,Kongol,0.475938969892825
+Terpinen-4-ol acetate,Tau-muurolol,0.440081308810723
+2-undecanol,Methyl geranate,0.758953969289545
+2-undecanol,Ethyl 9-decenoate,0.43983146636053
+2-undecanol,Geosmin,0.424022259914007
+2-undecanol,Neryl propanoate,0.474078006235744
+2-undecanol,E-β-ionone,0.404781155890518
+2-undecanol,α-calacorene,0.55300615528555
+2-undecanol,Caryophyllene alcohol,0.522001674255163
+2-undecanol,Neryl isovalerate,0.428743655092646
+2-undecanol,Caryophyllene oxide,0.552222011383059
+2-undecanol,Humulene epoxide II,0.585200842363435
+2-undecanol,Allo-aromadendrene epoxide,0.629067412247281
+2-undecanol,Epicubenol,0.644904745406535
+2-undecanol,"Caryophylla-4,8-dien-5-ol",0.470977525951971
+2-undecanol,α-muurolol,0.676854132945697
+2-undecanol,"1,2-dihydro-8-hydroxy-2E-linalool",0.410587826777432
+2-undecanol,Kongol,0.440129892255225
+2-undecanol,α-eudesmol,0.477495557897631
+2-undecanol,Tau-muurolol,0.59835193086557
+2-undecanol,Ethyl tetradecanoate,0.43682837419048
+"E,E-2,4-decadienal",2-butyl octanoate,0.444250544934885
+"E,E-2,4-decadienal",Alpha-humulene,0.511804165932405
+"E,E-2,4-decadienal",Z-nerolidol,0.418998146208629
+Methyl geranate,α-calacorene,0.544157028510582
+Methyl geranate,Caryophyllene alcohol,0.521096672235918
+Methyl geranate,Caryophyllene oxide,0.67480020990938
+Methyl geranate,Humulene epoxide II,0.630510184655164
+Methyl geranate,Allo-aromadendrene epoxide,0.557352468759031
+Methyl geranate,Epicubenol,0.605775061508665
+Methyl geranate,"Caryophylla-4,8-dien-5-ol",0.469338335399909
+Methyl geranate,α-muurolol,0.715045114345337
+Methyl geranate,"1,2-dihydro-8-hydroxy-2E-linalool",0.433778283787916
+Methyl geranate,Tau-cadinol,0.476532642723051
+Methyl geranate,Kongol,0.492384312807544
+Methyl geranate,α-eudesmol,0.401391374556094
+Methyl geranate,Tau-muurolol,0.651158089846092
+Car-3-en-2-one,Dimethoxy-E-citral,0.78069326829314
+Car-3-en-2-one,α-terpinyl isobutanoate,0.466768534697673
+Dimethoxy-E-citral,α-terpinyl isobutanoate,0.506046261552741
+2-butyl octanoate,Ethyl 9-decenoate,0.484666168436346
+2-butyl octanoate,2-phenyl ethyl butyrate,0.795036897427137
+2-butyl octanoate,Z-β-farnesene,0.791732832994259
+2-butyl octanoate,Pentyl octanoate,0.868351070107631
+2-butyl octanoate,2-methylbutyl octanoate,0.827173029926061
+2-butyl octanoate,Alpha-humulene,0.456713324324863
+2-butyl octanoate,Germacrene D,0.428386083739264
+2-butyl octanoate,α-calacorene,0.439726634151876
+2-butyl octanoate,Caryophyllene oxide,0.444954809279814
+2-butyl octanoate,"Caryophylla-4,8-dien-5-ol",0.462755457905235
+2-butyl octanoate,α-muurolol,0.424304622297594
+2-butyl octanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.824173565530829
+2-butyl octanoate,Ethyl tetradecanoate,0.716152134122324
+2-butyl octanoate,Ethyl pentadecanoate,0.726462509047331
+2-butyl octanoate,"Z,Z-geranyl linalool",0.508827061944796
+2-butyl octanoate,Ethyl hexadecanoate,0.612263208280093
+2-butyl octanoate,Ethyl octadecanoate,0.53577762196864
+4-methoxysalicylaldehyde,Ethyl hydrocinnamate,0.563571303700168
+4-methoxysalicylaldehyde,Ethyl 9-decenoate,0.457478000571586
+4-methoxysalicylaldehyde,Vanillin,0.442170491739754
+4-methoxysalicylaldehyde,Perillyl acetate,0.432514790047245
+4-methoxysalicylaldehyde,Z-β-farnesene,0.415253057397117
+4-methoxysalicylaldehyde,Pentyl octanoate,0.404730871456976
+4-methoxysalicylaldehyde,E-β-farnesene,0.466070852909786
+4-methoxysalicylaldehyde,2-methylbutyl octanoate,0.422354359224683
+4-methoxysalicylaldehyde,α-terpinyl isobutanoate,0.420110346909513
+4-methoxysalicylaldehyde,N-dodecanol,0.4165677480486
+4-methoxysalicylaldehyde,Ethyl tetradecanoate,0.456897880366341
+4-methoxysalicylaldehyde,Ethyl pentadecanoate,0.464512057238138
+4-methoxysalicylaldehyde,Ethyl hexadecanoate,0.417201615455413
+4-methoxysalicylaldehyde,Ethyl octadecanoate,0.436788892160611
+Ethyl hydrocinnamate,Ethyl cinnamate,0.525551288157966
+Ethyl hydrocinnamate,α-terpinyl isobutanoate,0.442479323852036
+Eugenol,Caryophyllene,0.498298276772428
+Eugenol,Alpha-humulene,0.467207603321653
+Gamma-nonalactone,E-β-damascenone,0.665397077865724
+Gamma-nonalactone,E-β-farnesene,0.40745332913408
+Gamma-nonalactone,Ethyl pentanoate,0.408967084516713
+Methyl para-anisate,Ethyl 9-decenoate,0.481088229380585
+Methyl para-anisate,2-phenyl ethyl butyrate,0.43964428633295
+Methyl para-anisate,Z-β-farnesene,0.425017955666202
+Methyl para-anisate,Pentyl octanoate,0.435924822384382
+Methyl para-anisate,Ethyl tetradecanoate,0.473648181370852
+Methyl para-anisate,Ethyl pentadecanoate,0.434004368896278
+Methyl para-anisate,Ethyl hexadecanoate,0.470923416670308
+Methyl para-anisate,Ethyl octadecanoate,0.441680878158775
+Ethyl 9-decenoate,2-phenyl ethyl butyrate,0.590215687892424
+Ethyl 9-decenoate,Z-β-farnesene,0.644383640474049
+Ethyl 9-decenoate,Pentyl octanoate,0.632496432590147
+Ethyl 9-decenoate,2-methylbutyl octanoate,0.656208459835861
+Ethyl 9-decenoate,Neryl propanoate,0.519480933415746
+Ethyl 9-decenoate,Germacrene D,0.411239330075193
+Ethyl 9-decenoate,α-calacorene,0.510316654666622
+Ethyl 9-decenoate,Neryl isovalerate,0.474895606320458
+Ethyl 9-decenoate,Allo-aromadendrene epoxide,0.426840528429677
+Ethyl 9-decenoate,Epicubenol,0.411914339945939
+Ethyl 9-decenoate,"Caryophylla-4,8-dien-5-ol",0.605900131387685
+Ethyl 9-decenoate,α-muurolol,0.425052378214487
+Ethyl 9-decenoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.611632520641259
+Ethyl 9-decenoate,Ethyl tetradecanoate,0.577480142975228
+Ethyl 9-decenoate,Ethyl pentadecanoate,0.548136661495709
+Ethyl 9-decenoate,Ethyl hexadecanoate,0.503378598158632
+Ethyl 9-decenoate,Ethyl octadecanoate,0.443580969447545
+Vanillin,Perillyl acetate,0.483650110886477
+Vanillin,Germacrene D,0.452109633834907
+Vanillin,E-β-ionone,0.453558755660866
+Vanillin,E-ortho-methoxy cinnamaldehyde,0.40477947881788
+Vanillin,α-calacorene,0.425415631832675
+Vanillin,Neryl isovalerate,0.421999279816394
+Vanillin,Epicubenol,0.421266421306558
+Vanillin,N-tetradecanol,0.403711882539613
+Geosmin,Humulene epoxide II,0.438808578068644
+Dodecanal,N-dodecanol,0.418538086386667
+Dodecanal,Isopropyl tetradecanoate,0.430518264828615
+Caryophyllene,E-α-ionone,0.404740203706567
+E-α-ionone,Perillyl acetate,0.508645284432347
+E-α-ionone,9-epi-E-caryophyllene,0.418759036622043
+E-α-ionone,Germacrene D,0.445165597413637
+E-α-ionone,E-β-ionone,0.553044373180646
+E-α-ionone,E-ortho-methoxy cinnamaldehyde,0.456485098852046
+E-α-ionone,Ambroxide,0.464422422230697
+Perillyl acetate,9-epi-E-caryophyllene,0.413329275747291
+Perillyl acetate,α-terpinyl isobutanoate,0.445909750246451
+Perillyl acetate,Germacrene D,0.475316709443881
+Perillyl acetate,E-β-ionone,0.428856909710555
+Perillyl acetate,Z-dihydro-apofarnesal,0.42825256733476
+Perillyl acetate,E-ortho-methoxy cinnamaldehyde,0.478565702413394
+Perillyl acetate,N-tetradecanol,0.406326991802737
+Perillyl acetate,Total acids,0.424222281359339
+2-phenyl ethyl butyrate,Z-β-farnesene,0.893216232043497
+2-phenyl ethyl butyrate,Pentyl octanoate,0.904578913053143
+2-phenyl ethyl butyrate,2-methylbutyl octanoate,0.873312970052574
+2-phenyl ethyl butyrate,Neryl propanoate,0.483921093810786
+2-phenyl ethyl butyrate,α-calacorene,0.465573760445361
+2-phenyl ethyl butyrate,Caryophyllene oxide,0.421007492391341
+2-phenyl ethyl butyrate,Humulene epoxide II,0.450956898558145
+2-phenyl ethyl butyrate,"Caryophylla-4,8-dien-5-ol",0.592207441012245
+2-phenyl ethyl butyrate,α-muurolol,0.470339439904668
+2-phenyl ethyl butyrate,"1,2-dihydro-8-hydroxy-2E-linalool",0.855004373224859
+2-phenyl ethyl butyrate,Ethyl tetradecanoate,0.735093521919562
+2-phenyl ethyl butyrate,Ethyl pentadecanoate,0.752803725468319
+2-phenyl ethyl butyrate,"Z,Z-geranyl linalool",0.424098473597696
+2-phenyl ethyl butyrate,Ethyl hexadecanoate,0.665998716144714
+2-phenyl ethyl butyrate,Ethyl octadecanoate,0.450890395835883
+Z-β-farnesene,Pentyl octanoate,0.916109088892997
+Z-β-farnesene,2-methylbutyl octanoate,0.898895838553528
+Z-β-farnesene,Neryl propanoate,0.534523343837589
+Z-β-farnesene,Neryl isobutanoate,0.43960516953455
+Z-β-farnesene,α-calacorene,0.554395155309722
+Z-β-farnesene,Neryl isovalerate,0.411714861261214
+Z-β-farnesene,Caryophyllene oxide,0.470823822477836
+Z-β-farnesene,Humulene epoxide II,0.506956266490583
+Z-β-farnesene,"Caryophylla-4,8-dien-5-ol",0.643275061489963
+Z-β-farnesene,α-muurolol,0.530919327600116
+Z-β-farnesene,"1,2-dihydro-8-hydroxy-2E-linalool",0.864335197687539
+Z-β-farnesene,"2E,6E-methyl farnesoate",0.419455161483167
+Z-β-farnesene,Ethyl tetradecanoate,0.761894062245609
+Z-β-farnesene,Ethyl pentadecanoate,0.754885502063584
+Z-β-farnesene,"Z,Z-geranyl linalool",0.463478356208414
+Z-β-farnesene,Ethyl hexadecanoate,0.685195066797475
+Z-β-farnesene,Ethyl octadecanoate,0.471989612729781
+Pentyl octanoate,2-methylbutyl octanoate,0.936618592377881
+Pentyl octanoate,Neryl propanoate,0.48769152313215
+Pentyl octanoate,Germacrene D,0.407916127987862
+Pentyl octanoate,Neryl isobutanoate,0.428203889528994
+Pentyl octanoate,α-calacorene,0.489720747159197
+Pentyl octanoate,Neryl isovalerate,0.421332578295176
+Pentyl octanoate,Caryophyllene oxide,0.450472393907988
+Pentyl octanoate,Humulene epoxide II,0.522257969982303
+Pentyl octanoate,"Caryophylla-4,8-dien-5-ol",0.605644536781279
+Pentyl octanoate,α-muurolol,0.511551596862471
+Pentyl octanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.911888558050563
+Pentyl octanoate,"2,3-dihydro-farnesol",0.400686954075269
+Pentyl octanoate,"2E,6E-methyl farnesoate",0.429396224809259
+Pentyl octanoate,Ethyl tetradecanoate,0.807922691630162
+Pentyl octanoate,Ethyl pentadecanoate,0.809570369561552
+Pentyl octanoate,"Z,Z-geranyl linalool",0.509673366001683
+Pentyl octanoate,Ethyl hexadecanoate,0.715869766064009
+Pentyl octanoate,Ethyl octadecanoate,0.498914758191753
+E-β-farnesene,α-terpinyl isobutanoate,0.424943370062975
+E-β-farnesene,Humulene epoxide II,0.423513728194839
+E-β-farnesene,Allo-aromadendrene epoxide,0.413194684836152
+E-β-farnesene,Epicubenol,0.48185294329956
+E-β-farnesene,α-muurolol,0.430640317623183
+E-β-farnesene,"Z,E-farnesol",0.501310653965254
+2-methylbutyl octanoate,Neryl propanoate,0.603773985403643
+2-methylbutyl octanoate,Germacrene D,0.481332542404614
+2-methylbutyl octanoate,Neryl isobutanoate,0.412120705757504
+2-methylbutyl octanoate,α-calacorene,0.596249777122386
+2-methylbutyl octanoate,Neryl isovalerate,0.457398811426726
+2-methylbutyl octanoate,Humulene epoxide II,0.455107009826358
+2-methylbutyl octanoate,"Caryophylla-4,8-dien-5-ol",0.672120307794667
+2-methylbutyl octanoate,α-muurolol,0.457238594528231
+2-methylbutyl octanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.877071043933526
+2-methylbutyl octanoate,Kongol,0.406419862089455
+2-methylbutyl octanoate,Ethyl tetradecanoate,0.765441928549473
+2-methylbutyl octanoate,Ethyl pentadecanoate,0.770661415108523
+2-methylbutyl octanoate,"Z,Z-geranyl linalool",0.453479274927862
+2-methylbutyl octanoate,Ethyl hexadecanoate,0.670386137286996
+2-methylbutyl octanoate,Ethyl octadecanoate,0.483854872832033
+Alpha-humulene,Z-nerolidol,0.422961344590099
+Neryl propanoate,Germacrene D,0.470115448239592
+Neryl propanoate,E-β-ionone,0.537391409544959
+Neryl propanoate,E-dihydro-apofarnesal,0.428883315145063
+Neryl propanoate,E-ortho-methoxy cinnamaldehyde,0.526999940712644
+Neryl propanoate,α-calacorene,0.77535542896011
+Neryl propanoate,Neryl isovalerate,0.463842702885983
+Neryl propanoate,Humulene epoxide II,0.465899256348832
+Neryl propanoate,Allo-aromadendrene epoxide,0.675113881032318
+Neryl propanoate,Epicubenol,0.611292061917992
+Neryl propanoate,"Caryophylla-4,8-dien-5-ol",0.646545782209456
+Neryl propanoate,α-muurolol,0.433871389462682
+Neryl propanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.446054604648867
+Neryl propanoate,Kongol,0.470886445982469
+Neryl propanoate,Tau-muurolol,0.449201608714547
+Neryl propanoate,Ambroxide,0.562305202453947
+Neryl propanoate,Ethyl tetradecanoate,0.416551789821598
+Neryl propanoate,Ethyl pentadecanoate,0.425436633571635
+9-epi-E-caryophyllene,Ethyl cinnamate,0.475243133374502
+9-epi-E-caryophyllene,α-terpinyl isobutanoate,0.577066325517889
+9-epi-E-caryophyllene,N-dodecanol,0.510947615802986
+9-epi-E-caryophyllene,N-tetradecanol,0.409610474578574
+9-epi-E-caryophyllene,14-hydroxy-α-humulene,0.499865650333346
+9-epi-E-caryophyllene,Isopropyl tetradecanoate,0.488107446680897
+9-epi-E-caryophyllene,Manool,0.494740551097942
+Ethyl cinnamate,E-β-ionone,0.438692719108484
+α-terpinyl isobutanoate,N-dodecanol,0.574379573404408
+α-terpinyl isobutanoate,Spathulenol,0.418831274353949
+α-terpinyl isobutanoate,N-tetradecanol,0.505973462832385
+α-terpinyl isobutanoate,14-hydroxy-α-humulene,0.482833864118278
+α-terpinyl isobutanoate,Isopropyl tetradecanoate,0.462401905791057
+α-terpinyl isobutanoate,Manool,0.421829258742134
+N-dodecanol,E-β-ionone,0.493035013701186
+N-dodecanol,E-nerolidol,0.455311811777069
+N-dodecanol,Tobacarol,0.435896062316541
+N-dodecanol,N-tetradecanol,0.72380654784761
+N-dodecanol,Isopropyl tetradecanoate,0.570736392539281
+N-dodecanol,Methyl hexadecanoate,0.440417767438746
+N-dodecanol,Manool,0.713628371002376
+Germacrene D,E-β-ionone,0.556957682200823
+Germacrene D,E-ortho-methoxy cinnamaldehyde,0.416072650295335
+Germacrene D,α-calacorene,0.542240256083639
+Germacrene D,Neryl isovalerate,0.429923415073678
+Germacrene D,Ambroxide,0.418463424079509
+Germacrene D,Ethyl tetradecanoate,0.413352903667112
+E-β-ionone,E-ortho-methoxy cinnamaldehyde,0.488505896553915
+E-β-ionone,α-calacorene,0.681463962264489
+E-β-ionone,Caryophyllene alcohol,0.488767414712973
+E-β-ionone,Allo-aromadendrene epoxide,0.531660198082967
+E-β-ionone,Epicubenol,0.53463785778582
+E-β-ionone,"Caryophylla-4,8-dien-5-ol",0.408297642408094
+E-β-ionone,Ambroxide,0.511665522060456
+Valencene,14-hydroxy-9-epi-(E)-caryophyllene,0.467845473003589
+Neryl isobutanoate,α-calacorene,0.511123389222913
+Neryl isobutanoate,Caryophyllene oxide,0.452185204758663
+Neryl isobutanoate,Humulene epoxide II,0.494408035378796
+Neryl isobutanoate,Epicubenol,0.43132695393129
+Neryl isobutanoate,"Caryophylla-4,8-dien-5-ol",0.415700285409833
+Neryl isobutanoate,α-muurolol,0.509535628103263
+Neryl isobutanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.443751652449861
+Neryl isobutanoate,Ethyl tetradecanoate,0.434771322911951
+Methyl isoeugenol,Butylated hydroxytoluene,0.869216243551411
+Methyl isoeugenol,E-dihydro-apofarnesal,0.406854565167581
+Z-dihydro-apofarnesal,E-ortho-methoxy cinnamaldehyde,0.408472078393251
+E-dihydro-apofarnesal,E-ortho-methoxy cinnamaldehyde,0.402606371613584
+E-ortho-methoxy cinnamaldehyde,α-calacorene,0.495737199656176
+E-ortho-methoxy cinnamaldehyde,Spathulenol,0.531263247451897
+E-ortho-methoxy cinnamaldehyde,Allo-aromadendrene epoxide,0.589939512404839
+E-ortho-methoxy cinnamaldehyde,Epicubenol,0.433380421235038
+E-ortho-methoxy cinnamaldehyde,"Caryophylla-4,8-dien-5-ol",0.407746375028126
+E-ortho-methoxy cinnamaldehyde,14-hydroxy-α-humulene,0.416057428823128
+E-ortho-methoxy cinnamaldehyde,Ambroxide,0.530078873965768
+α-calacorene,Caryophyllene alcohol,0.443021336003099
+α-calacorene,Neryl isovalerate,0.556244513462852
+α-calacorene,Caryophyllene oxide,0.468482297429883
+α-calacorene,Humulene epoxide II,0.530999686549479
+α-calacorene,Allo-aromadendrene epoxide,0.709781894551638
+α-calacorene,Epicubenol,0.717847385893079
+α-calacorene,"Caryophylla-4,8-dien-5-ol",0.688346106054492
+α-calacorene,α-muurolol,0.5661375794775
+α-calacorene,"1,2-dihydro-8-hydroxy-2E-linalool",0.505242736322439
+α-calacorene,Kongol,0.59401172138938
+α-calacorene,Tau-muurolol,0.548394198920037
+α-calacorene,Ambroxide,0.506652340550397
+α-calacorene,Ethyl tetradecanoate,0.446245160451824
+α-calacorene,Ethyl pentadecanoate,0.409606507527836
+E-nerolidol,Tobacarol,0.885996531232457
+E-nerolidol,N-tetradecanol,0.467030236699957
+E-nerolidol,"2,3-dihydro-farnesol",0.685577524867585
+E-nerolidol,"E,Z-farnesal",0.447947065960595
+E-nerolidol,"Z,E-farnesal",0.475878247463917
+E-nerolidol,"Z,E-farnesol",0.696699243120412
+E-nerolidol,"Z,Z-geranyl linalool",0.479538175360238
+Tobacarol,N-tetradecanol,0.481053380284081
+Tobacarol,"2,3-dihydro-farnesol",0.644560684761975
+Tobacarol,"E,Z-farnesal",0.475128434952644
+Tobacarol,"Z,E-farnesal",0.481785516298644
+Tobacarol,"Z,E-farnesol",0.671435975648204
+Tobacarol,"Z,Z-geranyl linalool",0.437189901761688
+Caryophyllene alcohol,Allo-aromadendrene epoxide,0.594995546139716
+Caryophyllene alcohol,Epicubenol,0.654533201249457
+Caryophyllene alcohol,α-muurolol,0.586187146452381
+Caryophyllene alcohol,α-eudesmol,0.413628777183003
+Caryophyllene alcohol,Tau-muurolol,0.647935885238078
+Neryl isovalerate,Allo-aromadendrene epoxide,0.447954994609017
+Neryl isovalerate,Epicubenol,0.465592928556513
+Neryl isovalerate,"Caryophylla-4,8-dien-5-ol",0.493017556289559
+Neryl isovalerate,α-muurolol,0.422083958342639
+Neryl isovalerate,"1,2-dihydro-8-hydroxy-2E-linalool",0.444553345002078
+Neryl isovalerate,Ethyl tetradecanoate,0.466960791242248
+Spathulenol,14-hydroxy-α-humulene,0.482816872605689
+Caryophyllene oxide,Humulene epoxide II,0.818214977202108
+Caryophyllene oxide,Allo-aromadendrene epoxide,0.533085885125147
+Caryophyllene oxide,Epicubenol,0.591854023514317
+Caryophyllene oxide,"Caryophylla-4,8-dien-5-ol",0.543486801331133
+Caryophyllene oxide,α-muurolol,0.796535678451168
+Caryophyllene oxide,"1,2-dihydro-8-hydroxy-2E-linalool",0.502624383933298
+Caryophyllene oxide,Tau-cadinol,0.412317181845905
+Caryophyllene oxide,Kongol,0.464509323967843
+Caryophyllene oxide,Tau-muurolol,0.7253312009789
+Caryophyllene oxide,Ethyl tetradecanoate,0.42562173973776
+Caryophyllene oxide,Ethyl pentadecanoate,0.407151136249
+Humulene epoxide II,Allo-aromadendrene epoxide,0.625129266167683
+Humulene epoxide II,Epicubenol,0.636295605962129
+Humulene epoxide II,"Caryophylla-4,8-dien-5-ol",0.6237197720197
+Humulene epoxide II,α-muurolol,0.780177984146625
+Humulene epoxide II,"1,2-dihydro-8-hydroxy-2E-linalool",0.520909523537702
+Humulene epoxide II,Kongol,0.494700558778853
+Humulene epoxide II,Tau-muurolol,0.670521417611139
+Humulene epoxide II,Ethyl tetradecanoate,0.422632978949545
+Humulene epoxide II,Ethyl pentadecanoate,0.434392286512941
+Allo-aromadendrene epoxide,Epicubenol,0.867056876558141
+Allo-aromadendrene epoxide,"Caryophylla-4,8-dien-5-ol",0.76393313401928
+Allo-aromadendrene epoxide,α-muurolol,0.648765384255719
+Allo-aromadendrene epoxide,Kongol,0.613563619739134
+Allo-aromadendrene epoxide,α-eudesmol,0.491656732950232
+Allo-aromadendrene epoxide,Tau-muurolol,0.696261506728779
+Allo-aromadendrene epoxide,Ambroxide,0.455187175597076
+Epicubenol,"Caryophylla-4,8-dien-5-ol",0.702950042181148
+Epicubenol,α-muurolol,0.759218646417071
+Epicubenol,Kongol,0.604298373182982
+Epicubenol,α-eudesmol,0.442322532267329
+Epicubenol,Tau-muurolol,0.815442766786857
+Isopropyl laurate,Methyl hexadecanoate,0.471177923407332
+"Caryophylla-4,8-dien-5-ol",α-muurolol,0.612968539218979
+"Caryophylla-4,8-dien-5-ol","1,2-dihydro-8-hydroxy-2E-linalool",0.651817997373881
+"Caryophylla-4,8-dien-5-ol",Kongol,0.502678300996225
+"Caryophylla-4,8-dien-5-ol",Tau-muurolol,0.561759654700188
+"Caryophylla-4,8-dien-5-ol",Ethyl tetradecanoate,0.498215624596743
+"Caryophylla-4,8-dien-5-ol",Ethyl pentadecanoate,0.468609614622204
+Gamma-eudesmol,α-eudesmol,0.419588396344515
+Gamma-eudesmol,Ethyl pentanoate,0.557116547213093
+α-muurolol,"1,2-dihydro-8-hydroxy-2E-linalool",0.568004775565931
+α-muurolol,Kongol,0.534855017566048
+α-muurolol,α-eudesmol,0.480110543389286
+α-muurolol,Tau-muurolol,0.864114139930504
+α-muurolol,Ethyl tetradecanoate,0.466189699438711
+α-muurolol,Ethyl pentadecanoate,0.460426530039847
+"1,2-dihydro-8-hydroxy-2E-linalool",Ethyl tetradecanoate,0.750183936866183
+"1,2-dihydro-8-hydroxy-2E-linalool",Ethyl pentadecanoate,0.716210263932698
+"1,2-dihydro-8-hydroxy-2E-linalool","Z,Z-geranyl linalool",0.413605273967804
+"1,2-dihydro-8-hydroxy-2E-linalool",Ethyl hexadecanoate,0.66657320981432
+"1,2-dihydro-8-hydroxy-2E-linalool",Ethyl octadecanoate,0.452260208567535
+Tau-cadinol,Tau-muurolol,0.451779536005076
+Kongol,α-eudesmol,0.479939203796256
+Kongol,Tau-muurolol,0.568664929537692
+α-eudesmol,Tau-muurolol,0.472618543502079
+α-eudesmol,Caryophyllene acetate,0.46676376694847
+N-tetradecanol,"2,3-dihydro-farnesol",0.474077252490924
+N-tetradecanol,"Z,E-farnesal",0.429649324161906
+N-tetradecanol,"Z,E-farnesol",0.511186350083957
+N-tetradecanol,Isopropyl tetradecanoate,0.610287767025775
+N-tetradecanol,Manool,0.549995551595778
+N-tetradecanol,Ethyl octadecanoate,0.520983036529109
+Cadalene,14-hydroxy-α-humulene,0.435516304409579
+Cadalene,Benzyl benzoate,0.475633671301185
+Cadalene,Isopropyl tetradecanoate,0.436480455493425
+Cadalene,Manool,0.466121415541218
+"2,3-dihydro-farnesol","E,Z-farnesal",0.642824935317188
+"2,3-dihydro-farnesol","Z,E-farnesal",0.460654495382536
+"2,3-dihydro-farnesol","Z,E-farnesol",0.699020500023922
+"2,3-dihydro-farnesol",Ethyl tetradecanoate,0.443875801445368
+"2,3-dihydro-farnesol",Ethyl pentadecanoate,0.46268637933615
+"2,3-dihydro-farnesol",Ethyl hexadecanoate,0.411528792376303
+"E,Z-farnesal","Z,E-farnesal",0.552413739040889
+"E,Z-farnesal","Z,E-farnesol",0.534811861636215
+"E,Z-farnesal","2E,6E-methyl farnesoate",0.444271658169829
+Caryophyllene acetate,14-hydroxy-α-humulene,0.450382111629945
+Caryophyllene acetate,"Z,Z-farnesol",0.425876888083521
+14-hydroxy-α-humulene,"Z,Z-farnesol",0.437482227043514
+14-hydroxy-α-humulene,Ambroxide,0.419377499344642
+14-hydroxy-α-humulene,Benzyl benzoate,0.449781718747854
+"Z,E-farnesal","Z,E-farnesol",0.520747171229984
+"Z,E-farnesal",Isopropyl tetradecanoate,0.44015442815996
+"Z,Z-farnesol",Benzyl benzoate,0.409826464936039
+"Z,E-farnesol",Ethyl pentadecanoate,0.41465029456702
+Ambroxide,Benzyl benzoate,0.547079909443028
+Benzyl benzoate,Isopropyl tetradecanoate,0.437066873169641
+Ethyl tetradecanoate,Ethyl pentadecanoate,0.821944387657734
+Ethyl tetradecanoate,"Z,Z-geranyl linalool",0.678969173800855
+Ethyl tetradecanoate,Ethyl hexadecanoate,0.902564900076863
+Ethyl tetradecanoate,Ethyl octadecanoate,0.678532665524034
+Isopropyl tetradecanoate,Methyl hexadecanoate,0.450701470186776
+Isopropyl tetradecanoate,Manool,0.544082853740622
+Isopropyl tetradecanoate,Ethyl octadecanoate,0.414068933076346
+Ethyl pentadecanoate,"Z,Z-geranyl linalool",0.654674062340912
+Ethyl pentadecanoate,Ethyl hexadecanoate,0.803504607400514
+Ethyl pentadecanoate,Ethyl octadecanoate,0.605642148298567
+Methyl hexadecanoate,Manool oxide,0.467976759241436
+Methyl hexadecanoate,13-epi manool oxide,0.455611359931674
+Methyl hexadecanoate,Isopropyl hexadecanoate,0.500444558321508
+Methyl hexadecanoate,Manool,0.575801326474808
+"Z,Z-geranyl linalool",Ethyl hexadecanoate,0.749589419860947
+"Z,Z-geranyl linalool",Ethyl octadecanoate,0.707174705720264
+Ethyl hexadecanoate,Ethyl octadecanoate,0.780626953904135
+Manool oxide,13-epi manool oxide,0.40996354062035
+Manool oxide,Isopropyl hexadecanoate,0.735496780152608
+Manool oxide,Manool,0.464758895031027
+13-epi manool oxide,Manool,0.464436418478481
+Isopropyl hexadecanoate,Manool,0.547896376286115
+Total ester compounds,Total sulfur compounds,0.43595411126578

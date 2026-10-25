@@ -1,0 +1,683 @@
+{
+ "role": "P18 代码AI检测（七类信号）",
+ "generated": "2026-10-24",
+ "scope": {
+  "files": 33,
+  "lines_total": 10909,
+  "src": 14,
+  "tests": 13,
+  "run_sh": 1,
+  "requirements": 1,
+  "scripts_s1_s5": 5,
+  "note": "以 code/ 与 data_derived/scripts/ 实际在位文件为准（与 P01 code_index 28 件+s 脚本 5 件对齐）"
+ },
+ "background_disclosed": "沙箱开工说明 §6.0-P18：本沙箱代码全为代理从零重跑所写；本次检测目的=量化痕迹供复盘、明确不作规避。背景仅作解释变量，不改变证据评分。",
+ "method": [
+  "静态扫描：tokenize 注释提取 + AST 两遍作用域未定义名检查 + 词表命中（词表=P18 任务书原文及其同族扩展，逐命中附行号）",
+  "文件元数据：mtime/ctime/换行符/BOM/编码；git log 历史核查",
+  "未执行任何被检代码；未读取任何评分文件；P15 复现结论未引用（本报告注明该局限）"
+ ],
+ "signals": {
+  "S1_注释与文档特征": {
+   "score": 45.1,
+   "confidence": "高",
+   "evidence": [
+    "docstring 覆盖率：src 14 文件 0.65–1.00（6 文件≥0.90）；tests 0.14–0.60",
+    "中文注释占比：26/31 文件 ≥0.72（最高 q1_card_delivery 0.97）",
+    "治理引用密度（MOD/裁定/R表/契约/§/停机/偏离登记）：common.py 22.9 次/百行、q1_delivery 22.6、q1_pipeline 20.3、s5 17.8、q1_card_delivery 14.4、q1_deepen 13.8；全库合计 700+ 处",
+    "模板自指句 7 处：本模块×4（q1_card_delivery L8/L10、q1_pipeline L5、q2_pipeline L7）、本函数×3（q2_pipeline L94/L408、q3_pipeline L578）",
+    "教科书式 Args/Returns/Raises docstring：0 处（非 ChatGPT 学术风格，而是规格契约风格）",
+    "注释复述代码：仅 3 处弱命中（figures_common L17、q1_pipeline L843、test_p_first_round L283）"
+   ]
+  },
+  "S2_对话残留与生成痕迹": {
+   "score": 1.9,
+   "confidence": "高",
+   "evidence": [
+    "对话残留词表（好的，/以下是/希望对你有帮助/如果需要…我可以/作为一个AI/当然！）：0 命中",
+    "TODO/FIXME/XXX/占位符/your_*：0 命中（grep 全库仅 test_figures.py L220 测试用例内写 placeholder 字节、test_p_first_round.py L543 docstring'临时目录名键'，均为正当用途）",
+    "Markdown 渲染残留：1 处——p_first_round.py L133 注释内 **不作 FAIL** 加粗",
+    "emoji：0"
+   ]
+  },
+  "S3_风格结构一致性": {
+   "score": 85.2,
+   "confidence": "高",
+   "evidence": [
+    "31/31 .py 文件同构文件头：# -*- coding: utf-8 -*- + '文件名 —— 角色（MOD-XX …）' 模块 docstring",
+    "导入分组（stdlib→三方→本地）31/31 规范（组内字母序 12/31；tests 的 sys.path.insert 插入属惯用法）",
+    "camelCase 命名 0（除 unittest API setUp/tearDown/setUpClass）",
+    "横幅分区注释（# ====）17 文件；q1_pipeline 25 处",
+    "跨文件复制块 2 组：SUMMARY_COLS 50 维清单（q1_card_delivery L50-58 ≈ test_q1_delivery L21-29）；try/except ImportError seed_of 契约字面 fallback（q2_pipeline L20-24 ≈ q3_pipeline L19-23，注释亦逐字同）",
+    "函数长度 CV 0.39–1.62（非病态均匀；s2/s4/s5 为单 main() 过程式）",
+    "CRLF 12 文件 / LF 21 文件两簇：figures_*/m7/p_first_round/q2/q3/fixtures/test_figures/test_p_first/test_q3=CRLF，q1 系与 s 脚本=LF，指示≥2 个生成会话"
+   ]
+  },
+  "S4_幻觉与错误特征": {
+   "score": 4.0,
+   "confidence": "中",
+   "evidence": [
+    "AST 两遍作用域静态核查：未定义名 0（33 文件）",
+    "requirements.txt 10 项与沙箱实测安装版本逐项一致（pandas 3.1.0/numpy 2.5.4/scipy 1.18.1/sklearn 1.9.1/igraph 1.0.0/leidenalg 0.12.0 等），且 logs/D0_precheck_unittest_full.log 在位（代码在沙箱真实跑通）",
+    "过度防御形态为规格'停机条款'：src 内 raise RuntimeError('[停机·…]') 约 90 处；except-pass 2 处（common.py L147-148 硬编码兜底、figures_common 1 处）；broad except 2 处",
+    "q2/q3 重复 ImportError fallback 属'并行开发脚手架残留'（注释自称 B1 落位前 fallback，实际 common 已在位）",
+    "局限：未做第三方库 API 签名逐调用比对（离线且不执行代码），以版本一致+D0 运行日志替代佐证"
+   ]
+  },
+  "S5_硬编码与结果一致性": {
+   "score": 5.0,
+   "confidence": "中高",
+   "evidence": [
+    "图表四模块（figures_export/render/deepen/m7_summary）全部 read_csv 读取 figures_data/results 契约件；绘图代码内嵌结果数组 0 处",
+    "figures_flow.py 为申报'纯示意、无数据依赖'机制图（docstring L4），数字密度 115.7/百行为布局坐标",
+    "tests/fixtures_results.py 为申报合成夹具（docstring L4'只写合成数据'）；测试内期望值为正常测试实践",
+    "字符串中 3 位小数共 19 处均为考据常数或披露文（1.824=log10(0.015) 检出限、0.035 t2n 敏感性、q3 L867-868 的 0.9781/0.8157 为'D5 实测不可复现'披露串——属防硬编码实践）",
+    "p_first_round.py 校验门比对的是 schema/行数/域等结构期望（250 行、161 列、0-6 整数），非论文结果数字",
+    "局限：结果文件与论文数字的逐值核对属 P15 复现职责，本报告未执行代码，仅静态核对输出链路"
+   ]
+  },
+  "S6_Notebook与文件元数据": {
+   "score": 85,
+   "confidence": "中（背景已声明，见局限）",
+   "evidence": [
+    "ipynb 文件 0 件（该子项不可检——工具局限，如实记录）",
+    "33 文件 mtime/ctime 全部落于 2026-10-24 21:14 – 10-25 04:04（约 7 小时窗口）：一次性批量生成形态",
+    "换行符双簇：CRLF×12 / LF×21（无混用单文件），对应至少两个代理会话/工具链",
+    "git 仅 3 提交（Initial / 整包同步 / merge），代码无增量开发史",
+    "文件命名风格统一（qN_*、test_*、sN_*），无 part1_final_v2 类版本堆积",
+    "编码统一 UTF-8 无 BOM，全部合法"
+   ]
+  },
+  "S7_代码论文对应性": {
+   "score": 10,
+   "confidence": "高",
+   "evidence": [
+    "模块↔章节逐项对齐：论文§4（数据考据）↔s1–s5（§4.6 明列考据六件）；§5 问题一三层两锚↔q1_pipeline（docstring 逐字对应'层0→层1→层1'→层2→V1–V6'）；§5 交付↔q1_delivery/q1_card_delivery（251 sheet/52 维）；§6↔q2_pipeline（τ=0.4、Leiden 47 社区、Borda Top-3、bootstrap 500 均两处在场）；§7↔q3_pipeline（NN 比/KS 占比/MMD/聚合 KS、缺陷约束 44/44）；§8↔p_first_round+m7_summary（预注册锚点 8 项、校验门 P04/P06/P06b/P11）",
+    "术语与超参逐字一致：OAV_ref=10、ζ 预检 ln10/6、检出限 1.824=log10(0.015)、风格组内中位数插补、五类量纲计数 173/48/6/4/3",
+    "附录 A7 全量收录 28 件源码且行数与 code_index 一致（328/903/168/458/275/770/975/249/289/191/153/86/183/516/tests 4481/run.sh 81）",
+    "未发现'论文写 A 代码做 B'——无需上报 P00"
+   ]
+  }
+ },
+ "fusion": {
+  "weights": {
+   "S1": 0.22,
+   "S2": 0.08,
+   "S3": 0.22,
+   "S4": 0.1,
+   "S5": 0.12,
+   "S6": 0.14,
+   "S7": 0.12
+  },
+  "weight_rationale": "S1/S3 为本库最强经验区子（.22 各），S6 项目级元数据 .14；S2/S4/S5/S7 命中极少或为反向证据，权重调低（.08/.10/.12/.12）防虚增。S3 内部计分校准：文件头模板 30（最强）、导入分组 15（可被 isort 部分解释）、命名纯净 5（PEP8 常态故弱证据）、函数长度均匀性 5–15、横幅 10、复制块 10",
+  "file_score": "sum(W_k * signal_k)/100 → 0–1；整体=按代码行数加权"
+ },
+ "per_file": [
+  {
+   "file": "code/src/common.py",
+   "lang": "python",
+   "lines": 328,
+   "signals": {
+    "S1": 66,
+    "S2": 0,
+    "S3": 85,
+    "S4": 50,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.513,
+   "key_evidence": "docstring 覆盖 0.65+引用 22.9/百行+except-pass 硬编码兜底 1 处（L147-148）"
+  },
+  {
+   "file": "code/src/figures_common.py",
+   "lang": "python",
+   "lines": 86,
+   "signals": {
+    "S1": 72,
+    "S2": 0,
+    "S3": 95,
+    "S4": 20,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.518,
+   "key_evidence": "except-pass 1 处+导入序规范"
+  },
+  {
+   "file": "code/src/figures_deepen.py",
+   "lang": "python",
+   "lines": 153,
+   "signals": {
+    "S1": 57,
+    "S2": 0,
+    "S3": 80,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.432,
+   "key_evidence": "docstring 覆盖 0.86，横幅 0"
+  },
+  {
+   "file": "code/src/figures_export.py",
+   "lang": "python",
+   "lines": 249,
+   "signals": {
+    "S1": 67,
+    "S2": 0,
+    "S3": 85,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.465,
+   "key_evidence": "契约件导出：14 处 read_csv 读落盘数据，无内嵌结果数组"
+  },
+  {
+   "file": "code/src/figures_flow.py",
+   "lang": "python",
+   "lines": 191,
+   "signals": {
+    "S1": 44,
+    "S2": 0,
+    "S3": 80,
+    "S4": 0,
+    "S5": 15,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.422,
+   "key_evidence": "纯示意图坐标数字 115.7/百行（已在 docstring 申报无数据依赖）"
+  },
+  {
+   "file": "code/src/figures_render.py",
+   "lang": "python",
+   "lines": 289,
+   "signals": {
+    "S1": 52,
+    "S2": 0,
+    "S3": 85,
+    "S4": 0,
+    "S5": 15,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.45,
+   "key_evidence": "数字 75.8/百行（渲染参数）+全部数据经 read_csv 读 figures_data"
+  },
+  {
+   "file": "code/src/m7_summary.py",
+   "lang": "python",
+   "lines": 183,
+   "signals": {
+    "S1": 54,
+    "S2": 0,
+    "S3": 85,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.437,
+   "key_evidence": "V 族引用 11+全部 read_csv 读 results 落盘"
+  },
+  {
+   "file": "code/src/p_first_round.py",
+   "lang": "python",
+   "lines": 516,
+   "signals": {
+    "S1": 41,
+    "S2": 40,
+    "S3": 85,
+    "S4": 10,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.45,
+   "key_evidence": "全库唯一 Markdown 残留：L133 注释内 **不作 FAIL** 加粗"
+  },
+  {
+   "file": "code/src/q1_card_delivery.py",
+   "lang": "python",
+   "lines": 458,
+   "signals": {
+    "S1": 87,
+    "S2": 0,
+    "S3": 100,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.542,
+   "key_evidence": "docstring 覆盖 1.00+§引用 30+SUMMARY_COLS 与测试复制块（L50-58）+2 处'本模块'"
+  },
+  {
+   "file": "code/src/q1_deepen.py",
+   "lang": "python",
+   "lines": 275,
+   "signals": {
+    "S1": 72,
+    "S2": 0,
+    "S3": 90,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.487,
+   "key_evidence": "V 族引用 15+docstring 覆盖 0.94"
+  },
+  {
+   "file": "code/src/q1_delivery.py",
+   "lang": "python",
+   "lines": 168,
+   "signals": {
+    "S1": 85,
+    "S2": 0,
+    "S3": 85,
+    "S4": 20,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.525,
+   "key_evidence": "引用 22.6/百行（R 条款 10）+防御密度 10.0/百行（12 处 raise 停机）"
+  },
+  {
+   "file": "code/src/q1_pipeline.py",
+   "lang": "python",
+   "lines": 903,
+   "signals": {
+    "S1": 86,
+    "S2": 0,
+    "S3": 85,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.507,
+   "key_evidence": "25 处横幅分区+引用 20.3/百行（R 条款 51）+'本模块'自指（L5）+V 族引用 54"
+  },
+  {
+   "file": "code/src/q2_pipeline.py",
+   "lang": "python",
+   "lines": 770,
+   "signals": {
+    "S1": 66,
+    "S2": 0,
+    "S3": 95,
+    "S4": 10,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.495,
+   "key_evidence": "seed_of ImportError fallback 脚手架复制块（L20-24）+'本函数'2 处"
+  },
+  {
+   "file": "code/src/q3_pipeline.py",
+   "lang": "python",
+   "lines": 975,
+   "signals": {
+    "S1": 57,
+    "S2": 0,
+    "S3": 95,
+    "S4": 10,
+    "S5": 10,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.487,
+   "key_evidence": "同款 fallback 复制块（L19-23）+defs 46+0.9781/0.8157 披露串（L867-868，防硬编码披露而非注入）"
+  },
+  {
+   "file": "code/tests/fixtures_results.py",
+   "lang": "python",
+   "lines": 539,
+   "signals": {
+    "S1": 53,
+    "S2": 0,
+    "S3": 85,
+    "S4": 0,
+    "S5": 15,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.453,
+   "key_evidence": "申报合成夹具（docstring L4），88.3 数字/百行为构造数据"
+  },
+  {
+   "file": "code/tests/test_common.py",
+   "lang": "python",
+   "lines": 235,
+   "signals": {
+    "S1": 18,
+    "S2": 0,
+    "S3": 80,
+    "S4": 0,
+    "S5": 15,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.365,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_figures.py",
+   "lang": "python",
+   "lines": 379,
+   "signals": {
+    "S1": 17,
+    "S2": 0,
+    "S3": 85,
+    "S4": 0,
+    "S5": 15,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.373,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_m7_summary.py",
+   "lang": "python",
+   "lines": 167,
+   "signals": {
+    "S1": 38,
+    "S2": 0,
+    "S3": 80,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.391,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_p_first_round.py",
+   "lang": "python",
+   "lines": 549,
+   "signals": {
+    "S1": 21,
+    "S2": 0,
+    "S3": 70,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.331,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_q1_card_delivery.py",
+   "lang": "python",
+   "lines": 565,
+   "signals": {
+    "S1": 27,
+    "S2": 0,
+    "S3": 80,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.366,
+   "key_evidence": "docstring 覆盖 0.40+SUMMARY_COLS 复制块（L21-29）"
+  },
+  {
+   "file": "code/tests/test_q1_deepen.py",
+   "lang": "python",
+   "lines": 185,
+   "signals": {
+    "S1": 22,
+    "S2": 0,
+    "S3": 85,
+    "S4": 0,
+    "S5": 15,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.384,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_q1_delivery.py",
+   "lang": "python",
+   "lines": 203,
+   "signals": {
+    "S1": 19,
+    "S2": 0,
+    "S3": 95,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.382,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_q1_pipeline.py",
+   "lang": "python",
+   "lines": 466,
+   "signals": {
+    "S1": 18,
+    "S2": 0,
+    "S3": 75,
+    "S4": 0,
+    "S5": 15,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.354,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_q2_pipeline.py",
+   "lang": "python",
+   "lines": 530,
+   "signals": {
+    "S1": 18,
+    "S2": 0,
+    "S3": 80,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.347,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_q3_pipeline.py",
+   "lang": "python",
+   "lines": 551,
+   "signals": {
+    "S1": 12,
+    "S2": 0,
+    "S3": 80,
+    "S4": 0,
+    "S5": 15,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.351,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "code/tests/test_run_sh.py",
+   "lang": "python",
+   "lines": 112,
+   "signals": {
+    "S1": 21,
+    "S2": 0,
+    "S3": 85,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.364,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "data_derived/scripts/s1_量纲字典.py",
+   "lang": "python",
+   "lines": 232,
+   "signals": {
+    "S1": 42,
+    "S2": 0,
+    "S3": 88,
+    "S4": 0,
+    "S5": 10,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.429,
+   "key_evidence": "r-docstring 方法论长文档（L2-33）+规格引用 13+assert 5"
+  },
+  {
+   "file": "data_derived/scripts/s2_命名映射终版.py",
+   "lang": "python",
+   "lines": 140,
+   "signals": {
+    "S1": 9,
+    "S2": 0,
+    "S3": 88,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.344,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "data_derived/scripts/s3_感官桥接.py",
+   "lang": "python",
+   "lines": 178,
+   "signals": {
+    "S1": 2,
+    "S2": 0,
+    "S3": 88,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.329,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "data_derived/scripts/s4_nan报告.py",
+   "lang": "python",
+   "lines": 125,
+   "signals": {
+    "S1": 10,
+    "S2": 0,
+    "S3": 78,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.325,
+   "key_evidence": "同构文件头+统一命名/导入序（详见汇总）"
+  },
+  {
+   "file": "data_derived/scripts/s5_常量表.py",
+   "lang": "python",
+   "lines": 118,
+   "signals": {
+    "S1": 27,
+    "S2": 0,
+    "S3": 88,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.384,
+   "key_evidence": "规格 §1.5 内联常量逐字重建+引用 17.8/百行"
+  },
+  {
+   "file": "code/run.sh",
+   "lang": "bash",
+   "lines": 81,
+   "signals": {
+    "S1": 30,
+    "S2": 0,
+    "S3": 55,
+    "S4": 0,
+    "S5": 0,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": 0.318,
+   "key_evidence": "结构化注释头+治理引用 7.4/百行+四阶段编排"
+  },
+  {
+   "file": "code/requirements.txt",
+   "lang": "pip-req",
+   "lines": 10,
+   "signals": {
+    "S1": null,
+    "S2": null,
+    "S3": null,
+    "S4": null,
+    "S5": null,
+    "S6": 85,
+    "S7": 10
+   },
+   "suspicion": null,
+   "key_evidence": "纯依赖清单：10 项逐项锁定版本，与沙箱实测安装一致；除元数据外无代码信号可检（n/a）"
+  }
+ ],
+ "overall": {
+  "suspicion": 0.429,
+  "scale": "0-1",
+  "band": "中",
+  "band_rule": "<0.30 低 / 0.30-0.69 中 / ≥0.70 高 / ≥0.85 极高（对齐 P16 分级）",
+  "codeaidetect_flag": null,
+  "flag_note": "整体与全部单文件均 <0.70，不触发'高疑似AI代码'上报；本结论为概率判断"
+ },
+ "form_judgment": "全部代码疑似同一多代理生成体系产物（31/31 文件同构模板+元数据集中+无孤立'人写文件簇'；LF/CRLF 双簇仅区分生成会话，不构成人写集合）",
+ "false_positive_protection": [
+  "竞赛数据处理代码天然模板化（读档-清洗-建模-落盘流水线写法趋同），文件头/导入序统一可由 lint 与团队规范达成",
+  "教学式/治理式注释可能是队伍自留纪律，规格引用密度高是本沙箱'规格驱动开发'方法的直接产物，人写团队同样可产出",
+  "自动格式化工具（black/isort）会抹平风格差异，使 S3 类信号失真",
+  "本沙箱背景已声明代码为代理所写：报告数值量化的是'痕迹强度'，不可反推任何未声明场景下的定论"
+ ],
+ "limitations": [
+  "AI 检测为概率判断，本报告不构成确定性证据，不下'确系 AI 生成'结论",
+  "未执行被检代码：API 签名级幻觉核查以版本一致+D0 运行日志间接佐证；结果-论文逐值一致性属 P15 职责",
+  "02_blind_scores/P10_appendix.json 的 reproducibility_risks 线索在本地不存在（该目录仅 P03_analysis.json），未使用",
+  "ipynb 元数据子项因无 notebook 不可检",
+  "词表命中限 P18 任务书原文+同族扩展，逐条附行号可复核；无行号的推断一律未采信"
+ ],
+ "retrospective": {
+  "inherent_to_pipeline": [
+   "规格引用密度（MOD/§/R/停机编号）——治理与可追溯需要，属方法固有",
+   "统一文件头模板与横幅分区——MOD 规格强制约定",
+   "停机条款式防御密度——规格 §七 红线产物",
+   "fixtures 合成数据与示意图坐标数字——测试/绘图固有",
+   "7 小时时间窗与整包 git 提交——沙箱一次性重跑必然形态"
+  ],
+  "reducible_in_future": [
+   "注释内 Markdown 加粗残留（p_first_round.py:133）——产出后加一道残留扫描即可归零",
+   "跨文件复制块：SUMMARY_COLS 可集中 common.py 常量；q2/q3 的 seed_of ImportError fallback 在 common 落位后属陈旧脚手架，应删除",
+   "'本模块/本函数'自指句式 7 处——可改为直陈式",
+   "CRLF/LF 双簇——统一 .gitattributes/editorconfig 可消除",
+   "对人类读者过密的治理注释（>20 次/百行）——可将条款号引用收敛到规格文档、代码内留一句指针"
+  ]
+ }
+}

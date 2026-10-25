@@ -1,0 +1,25 @@
+% 编译烟测试包装（L10 制表自检用；不属于论文交付件）
+% 用法：xelatex _compile_test.tex （在 tables_gen 目录下；appendix.tex 经 ../sections 引入）
+% 仅验证附录片段 LaTeX 语法/表格环境可编译；正文 \ref 以 ?~ 呈现为预期。
+\documentclass[12pt,a4paper]{ctexart}
+\usepackage[left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm,footskip=1.9cm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\lstset{basicstyle=\ttfamily\footnotesize, breaklines=true, frame=single,
+  showstringspaces=false, columns=flexible}
+\begin{document}
+% 预置正文标签（附录行文 \ref 到正文各节/图，此处补桩避免未定义引用）：
+\section{桩}\label{sec:preprocess}\label{sec:q1-result}\label{sec:q3-result}\label{sec:sens}\label{sec:conclusion}
+\begin{figure}\caption{桩}\label{fig:v3-struct}\label{fig:grade-dist}\label{fig:sens-forest}\label{fig:fidelity}\label{fig:quality-gate}\label{fig:transfer-oav}\end{figure}
+\input{../sections/appendix.tex}
+\end{document}

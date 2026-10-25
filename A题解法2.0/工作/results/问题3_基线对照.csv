@@ -1,0 +1,9 @@
+﻿,indep_nn,indep_ks,meannoise_nn,meannoise_ks
+Blond,1.16,1.0,1.37,0.62
+Tripel,1.13,1.0,1.27,0.74
+Strong ale,0.88,1.0,1.09,0.91
+Hoppy,0.74,1.0,0.93,0.9
+Stout/Porter,1.04,1.0,1.31,0.91
+Amber,0.81,1.0,1.0,0.95
+Brown,0.81,1.0,0.92,0.94
+Wheat,0.95,1.0,1.06,0.94

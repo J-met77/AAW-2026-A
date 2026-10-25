@@ -1,0 +1,560 @@
+﻿{
+  "Amber": {
+    "n": 12,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 0.912379379666944,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.912379379666944,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999999334779,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Blond": {
+    "n": 31,
+    "lambda_used": 0.5,
+    "tuned": false,
+    "nn_ratio": 1.2053422224891706,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.5604395604395604,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.5,
+        "nn_ratio": 1.2053422224891706,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999999999931,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Brett/cofermented": {
+    "n": 6,
+    "lambda_used": 0.85,
+    "tuned": false,
+    "nn_ratio": 1.838007050649964,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.29270729270729273,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 1.838007050649964,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999866460484,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Brown": {
+    "n": 12,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 0.9061578172671775,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.9061578172671775,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999999508132,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Brut": {
+    "n": 4,
+    "lambda_used": 0.85,
+    "tuned": false,
+    "nn_ratio": 1.0657470041065178,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 1.0657470041065178,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999998441004602,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Christmas": {
+    "n": 9,
+    "lambda_used": 0.85,
+    "tuned": false,
+    "nn_ratio": 0.8736091948957285,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 0.8736091948957285,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.99999999925909,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Dubbel": {
+    "n": 10,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 0.8929824482342225,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.997002997002997,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.8929824482342225,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999992927098,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Faro": {
+    "n": 3,
+    "lambda_used": 0.85,
+    "tuned": false,
+    "nn_ratio": 0.7534379924781934,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 0.7534379924781934,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999920617170656,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Flanders old brown": {
+    "n": 5,
+    "lambda_used": 0.85,
+    "tuned": false,
+    "nn_ratio": 0.7766311365507744,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.8511488511488512,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 0.7766311365507744,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999102292125,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Fruitbeer": {
+    "n": 8,
+    "lambda_used": 0.85,
+    "tuned": false,
+    "nn_ratio": 0.8185962952346951,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.9370629370629371,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 0.8185962952346951,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999990042046,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Hoppy": {
+    "n": 17,
+    "lambda_used": 0.5,
+    "tuned": false,
+    "nn_ratio": 0.8284986584202706,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.999000999000999,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.5,
+        "nn_ratio": 0.8284986584202706,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.999999999999915,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Kriek": {
+    "n": 10,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 0.8425688433569359,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.994005994005994,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.8425688433569359,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999999789382,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Lambic": {
+    "n": 11,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 0.74838766863132,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.74838766863132,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999997220561,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Low/No alcohol": {
+    "n": 8,
+    "lambda_used": 0.85,
+    "tuned": false,
+    "nn_ratio": 0.9933100191637904,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.9300699300699301,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 0.9933100191637904,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999995713429,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Pils/Lager": {
+    "n": 11,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 0.9026350788485427,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.9026350788485427,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999999826923,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Saison": {
+    "n": 10,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 0.7526137067041578,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.8941058941058941,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.7526137067041578,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999971843608,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Scotch": {
+    "n": 5,
+    "lambda_used": 0.95,
+    "tuned": true,
+    "nn_ratio": 0.44824577231068796,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": false,
+    "mmd_p": 0.9760239760239761,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 0.4318866962524555,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999102292125,
+        "passed": false,
+        "tries": 1,
+        "exhausted": false
+      },
+      {
+        "lam": 0.5,
+        "nn_ratio": 0.3846491454597049,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.999998845540285,
+        "passed": false,
+        "tries": 1,
+        "exhausted": false
+      },
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.40432123419892785,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999809610862,
+        "passed": false,
+        "tries": 1,
+        "exhausted": false
+      },
+      {
+        "lam": 0.95,
+        "nn_ratio": 0.44824577231068796,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999809610862,
+        "passed": false,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Stout/Porter": {
+    "n": 13,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 1.1644844572687778,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.984015984015984,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 1.1644844572687778,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999998859234,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Strong ale": {
+    "n": 18,
+    "lambda_used": 0.5,
+    "tuned": false,
+    "nn_ratio": 0.8363200365221374,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.5,
+        "nn_ratio": 0.8363200365221374,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999999999987,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Tripel": {
+    "n": 28,
+    "lambda_used": 0.5,
+    "tuned": false,
+    "nn_ratio": 1.0288548783289455,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.5,
+        "nn_ratio": 1.0288548783289455,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999999999819,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "West Flanders ale": {
+    "n": 7,
+    "lambda_used": 0.85,
+    "tuned": false,
+    "nn_ratio": 0.6705658452150299,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 0.7572427572427572,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.85,
+        "nn_ratio": 0.6705658452150299,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999621487107,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  },
+  "Wheat": {
+    "n": 12,
+    "lambda_used": 0.7,
+    "tuned": false,
+    "nn_ratio": 0.9615808271322686,
+    "chem_valid": 1.0,
+    "ks_share": 1.0,
+    "passed": true,
+    "mmd_p": 1.0,
+    "rejection_tries": 1,
+    "rejection_exhausted": false,
+    "ladder_tried": [
+      {
+        "lam": 0.7,
+        "nn_ratio": 0.9615808271322686,
+        "chem_valid": 1.0,
+        "ks_share": 1.0,
+        "ks_p_median": 0.9999999999967402,
+        "passed": true,
+        "tries": 1,
+        "exhausted": false
+      }
+    ]
+  }
+}

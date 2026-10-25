@@ -1,0 +1,531 @@
+{
+ "files": {
+  "abstract": {
+   "n_sent": 26,
+   "sent_len_mean": 33.73,
+   "sent_len_sd": 19.45,
+   "sent_len_cv": 0.577,
+   "min": 1,
+   "max": 68,
+   "han_chars": 775,
+   "western_tokens": 107,
+   "n_para": 1,
+   "para_len_mean": 882,
+   "para_len_cv": null
+  },
+  "sec1": {
+   "n_sent": 15,
+   "sent_len_mean": 41,
+   "sent_len_sd": 17.65,
+   "sent_len_cv": 0.431,
+   "min": 14,
+   "max": 89,
+   "han_chars": 580,
+   "western_tokens": 35,
+   "n_para": 1,
+   "para_len_mean": 615,
+   "para_len_cv": null
+  },
+  "sec2": {
+   "n_sent": 35,
+   "sent_len_mean": 33.43,
+   "sent_len_sd": 20.07,
+   "sent_len_cv": 0.6,
+   "min": 4,
+   "max": 99,
+   "han_chars": 1081,
+   "western_tokens": 97,
+   "n_para": 1,
+   "para_len_mean": 1178,
+   "para_len_cv": null
+  },
+  "sec3": {
+   "n_sent": 20,
+   "sent_len_mean": 21.3,
+   "sent_len_sd": 10.56,
+   "sent_len_cv": 0.496,
+   "min": 10,
+   "max": 55,
+   "han_chars": 361,
+   "western_tokens": 67,
+   "n_para": 1,
+   "para_len_mean": 428,
+   "para_len_cv": null
+  },
+  "sec4": {
+   "n_sent": 28,
+   "sent_len_mean": 42.79,
+   "sent_len_sd": 23.24,
+   "sent_len_cv": 0.543,
+   "min": 6,
+   "max": 121,
+   "han_chars": 1078,
+   "western_tokens": 138,
+   "n_para": 1,
+   "para_len_mean": 1216,
+   "para_len_cv": null
+  },
+  "sec5": {
+   "n_sent": 76,
+   "sent_len_mean": 41.67,
+   "sent_len_sd": 24.0,
+   "sent_len_cv": 0.576,
+   "min": 6,
+   "max": 122,
+   "han_chars": 2743,
+   "western_tokens": 473,
+   "n_para": 1,
+   "para_len_mean": 3216,
+   "para_len_cv": null
+  },
+  "sec6": {
+   "n_sent": 40,
+   "sent_len_mean": 39.48,
+   "sent_len_sd": 21.65,
+   "sent_len_cv": 0.548,
+   "min": 13,
+   "max": 93,
+   "han_chars": 1367,
+   "western_tokens": 232,
+   "n_para": 1,
+   "para_len_mean": 1599,
+   "para_len_cv": null
+  },
+  "sec7": {
+   "n_sent": 44,
+   "sent_len_mean": 45.89,
+   "sent_len_sd": 27.76,
+   "sent_len_cv": 0.605,
+   "min": 7,
+   "max": 125,
+   "han_chars": 1767,
+   "western_tokens": 283,
+   "n_para": 1,
+   "para_len_mean": 2050,
+   "para_len_cv": null
+  },
+  "sec8": {
+   "n_sent": 24,
+   "sent_len_mean": 47.79,
+   "sent_len_sd": 25.37,
+   "sent_len_cv": 0.531,
+   "min": 14,
+   "max": 93,
+   "han_chars": 960,
+   "western_tokens": 196,
+   "n_para": 1,
+   "para_len_mean": 1156,
+   "para_len_cv": null
+  },
+  "sec9": {
+   "n_sent": 29,
+   "sent_len_mean": 31.52,
+   "sent_len_sd": 14.09,
+   "sent_len_cv": 0.447,
+   "min": 7,
+   "max": 63,
+   "han_chars": 786,
+   "western_tokens": 137,
+   "n_para": 1,
+   "para_len_mean": 923,
+   "para_len_cv": null
+  },
+  "appendix": {
+   "n_sent": 32,
+   "sent_len_mean": 32.94,
+   "sent_len_sd": 27.66,
+   "sent_len_cv": 0.84,
+   "min": 4,
+   "max": 107,
+   "han_chars": 861,
+   "western_tokens": 229,
+   "n_para": 1,
+   "para_len_mean": 1090,
+   "para_len_cv": null
+  },
+  "references": {
+   "n_sent": 1,
+   "sent_len_mean": 52,
+   "sent_len_sd": 0,
+   "sent_len_cv": 0.0,
+   "min": 52,
+   "max": 52,
+   "han_chars": 12,
+   "western_tokens": 54,
+   "n_para": 1,
+   "para_len_mean": 66,
+   "para_len_cv": null
+  }
+ },
+ "tpl_hits": {
+  "abstract": {
+   "total": 1,
+   "per_1000": 1.13,
+   "patterns": [
+    "本文将"
+   ],
+   "detail_head": [
+    {
+     "pat": "本文将",
+     "ctx": "，只有中心化 MATH 值。 本文将其定位为构造性估计（序可比可识"
+    }
+   ]
+  },
+  "sec1": {
+   "total": 1,
+   "per_1000": 1.63,
+   "patterns": [
+    "进一步"
+   ],
+   "detail_head": [
+    {
+     "pat": "进一步",
+     "ctx": "键化合物并量化稳定性；问题三再进一步要求生成新的化合物谱、绘制感官"
+    }
+   ]
+  },
+  "sec2": {
+   "total": 1,
+   "per_1000": 0.85,
+   "patterns": [
+    "最后"
+   ],
+   "detail_head": [
+    {
+     "pat": "最后",
+     "ctx": "展开，图表数据件与关键数字登记最后经程序化校验（27 项全部通过"
+    }
+   ]
+  },
+  "sec3": {
+   "total": 0,
+   "per_1000": 0.0,
+   "patterns": [],
+   "detail_head": []
+  },
+  "sec4": {
+   "total": 0,
+   "per_1000": 0.0,
+   "patterns": [],
+   "detail_head": []
+  },
+  "sec5": {
+   "total": 2,
+   "per_1000": 0.62,
+   "patterns": [
+    "本文将",
+    "因此"
+   ],
+   "detail_head": [
+    {
+     "pat": "本文将",
+     "ctx": "中心化的 MATH 值。据此，本文将问题一定位为在``量表协议＋连"
+    },
+    {
+     "pat": "因此",
+     "ctx": "下，每一维的评分来源与置信水平因此始终可审计。 化学重建层（双轨"
+    }
+   ]
+  },
+  "sec6": {
+   "total": 0,
+   "per_1000": 0.0,
+   "patterns": [],
+   "detail_head": []
+  },
+  "sec7": {
+   "total": 2,
+   "per_1000": 0.98,
+   "patterns": [
+    "因此",
+    "因此"
+   ],
+   "detail_head": [
+    {
+     "pat": "因此",
+     "ctx": "造亦可使 NN 比落入带内。 因此正面区分力以基线反差呈现：Tr"
+    },
+    {
+     "pat": "因此",
+     "ctx": "复现了问题一披露的退化结构。 因此画像定位为相对画像：其数值继承"
+    }
+   ]
+  },
+  "sec8": {
+   "total": 0,
+   "per_1000": 0.0,
+   "patterns": [],
+   "detail_head": []
+  },
+  "sec9": {
+   "total": 0,
+   "per_1000": 0.0,
+   "patterns": [],
+   "detail_head": []
+  }
+ },
+ "conn_stats": {
+  "abstract": {
+   "count": 5,
+   "per_1000_han": 6.45
+  },
+  "sec1": {
+   "count": 8,
+   "per_1000_han": 13.79
+  },
+  "sec2": {
+   "count": 9,
+   "per_1000_han": 8.33
+  },
+  "sec3": {
+   "count": 0,
+   "per_1000_han": 0.0
+  },
+  "sec4": {
+   "count": 11,
+   "per_1000_han": 10.2
+  },
+  "sec5": {
+   "count": 32,
+   "per_1000_han": 11.67
+  },
+  "sec6": {
+   "count": 15,
+   "per_1000_han": 10.97
+  },
+  "sec7": {
+   "count": 12,
+   "per_1000_han": 6.79
+  },
+  "sec8": {
+   "count": 7,
+   "per_1000_han": 7.29
+  },
+  "sec9": {
+   "count": 4,
+   "per_1000_han": 5.09
+  }
+ },
+ "dialogue_residue": [
+  {
+   "file": "sec5",
+   "pat": "好的",
+   "ctx": "table}  化学锚 7 维中须如实指出：行为良好的仅 \\texttt{bitternes}、\\tex"
+  },
+  {
+   "file": "references",
+   "pat": "待补充",
+   "ctx": "立目原则，P11 一票项；L01 修复轮：全部 [待补充] 占位已改无题名式著录）。 % 排序依据：the"
+  }
+ ],
+ "meta_traces": {
+  "abstract": {
+   "src_comments": 19,
+   "L_stage_marks": 4,
+   "contract_refs": 0,
+   "log_paths": 1,
+   "review_refs": 3,
+   "数字底表": 1
+  },
+  "sec1": {
+   "src_comments": 6,
+   "L_stage_marks": 2,
+   "contract_refs": 4,
+   "log_paths": 0,
+   "review_refs": 0,
+   "数字底表": 1
+  },
+  "sec2": {
+   "src_comments": 11,
+   "L_stage_marks": 4,
+   "contract_refs": 2,
+   "log_paths": 0,
+   "review_refs": 7,
+   "数字底表": 1
+  },
+  "sec3": {
+   "src_comments": 6,
+   "L_stage_marks": 4,
+   "contract_refs": 4,
+   "log_paths": 0,
+   "review_refs": 0,
+   "数字底表": 0
+  },
+  "sec4": {
+   "src_comments": 23,
+   "L_stage_marks": 3,
+   "contract_refs": 3,
+   "log_paths": 0,
+   "review_refs": 1,
+   "数字底表": 1
+  },
+  "sec5": {
+   "src_comments": 29,
+   "L_stage_marks": 7,
+   "contract_refs": 5,
+   "log_paths": 1,
+   "review_refs": 21,
+   "数字底表": 1
+  },
+  "sec6": {
+   "src_comments": 21,
+   "L_stage_marks": 3,
+   "contract_refs": 2,
+   "log_paths": 1,
+   "review_refs": 8,
+   "数字底表": 1
+  },
+  "sec7": {
+   "src_comments": 26,
+   "L_stage_marks": 5,
+   "contract_refs": 3,
+   "log_paths": 0,
+   "review_refs": 14,
+   "数字底表": 1
+  },
+  "sec8": {
+   "src_comments": 21,
+   "L_stage_marks": 7,
+   "contract_refs": 4,
+   "log_paths": 0,
+   "review_refs": 32,
+   "数字底表": 3
+  },
+  "sec9": {
+   "src_comments": 2,
+   "L_stage_marks": 7,
+   "contract_refs": 2,
+   "log_paths": 2,
+   "review_refs": 10,
+   "数字底表": 1
+  },
+  "appendix": {
+   "src_comments": 1,
+   "L_stage_marks": 23,
+   "contract_refs": 4,
+   "log_paths": 6,
+   "review_refs": 6,
+   "数字底表": 2
+  },
+  "references": {
+   "src_comments": 0,
+   "L_stage_marks": 7,
+   "contract_refs": 2,
+   "log_paths": 0,
+   "review_refs": 0,
+   "数字底表": 0
+  }
+ },
+ "markdown_residue": {
+  "abstract": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec1": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec2": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec3": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec4": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec5": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec6": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec7": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec8": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  },
+  "sec9": {
+   "bold_md": 0,
+   "heading_md": 0,
+   "emoji": 0,
+   "dollar_latex": 0
+  }
+ },
+ "chapter_distances": [
+  {
+   "pair": "sec1->sec2",
+   "char_jaccard": 0.332,
+   "sent_mean_gap": 7.57,
+   "cv_gap": 0.169
+  },
+  {
+   "pair": "sec2->sec3",
+   "char_jaccard": 0.21,
+   "sent_mean_gap": 12.13,
+   "cv_gap": 0.104
+  },
+  {
+   "pair": "sec3->sec4",
+   "char_jaccard": 0.201,
+   "sent_mean_gap": 21.49,
+   "cv_gap": 0.047
+  },
+  {
+   "pair": "sec4->sec5",
+   "char_jaccard": 0.27,
+   "sent_mean_gap": 1.12,
+   "cv_gap": 0.033
+  },
+  {
+   "pair": "sec5->sec6",
+   "char_jaccard": 0.334,
+   "sent_mean_gap": 2.19,
+   "cv_gap": 0.028
+  },
+  {
+   "pair": "sec6->sec7",
+   "char_jaccard": 0.327,
+   "sent_mean_gap": 6.41,
+   "cv_gap": 0.057
+  },
+  {
+   "pair": "sec7->sec8",
+   "char_jaccard": 0.314,
+   "sent_mean_gap": 1.9,
+   "cv_gap": 0.074
+  },
+  {
+   "pair": "sec8->sec9",
+   "char_jaccard": 0.377,
+   "sent_mean_gap": 16.27,
+   "cv_gap": 0.084
+  }
+ ]
+}

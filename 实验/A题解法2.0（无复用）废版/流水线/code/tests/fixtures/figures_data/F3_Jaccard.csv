@@ -1,0 +1,4 @@
+﻿method_pair,pre,post
+ENet~GBM,0.15,0.24
+ENet~Permutation,0.12,0.2
+GBM~Permutation,0.1,0.17

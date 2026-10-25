@@ -1,0 +1,23 @@
+﻿风格,n,lambda_used,nn_ratio,ks_share,chem_valid,passed,tuned
+Amber,12,0.7,0.912379379666944,1.0,1.0,True,False
+Blond,31,0.5,1.2053422224891706,1.0,1.0,True,False
+Brett/cofermented,6,0.85,1.838007050649964,1.0,1.0,True,False
+Brown,12,0.7,0.9061578172671775,1.0,1.0,True,False
+Brut,4,0.85,1.0657470041065178,1.0,1.0,True,False
+Christmas,9,0.85,0.8736091948957285,1.0,1.0,True,False
+Dubbel,10,0.7,0.8929824482342225,1.0,1.0,True,False
+Faro,3,0.85,0.7534379924781934,1.0,1.0,True,False
+Flanders old brown,5,0.85,0.7766311365507744,1.0,1.0,True,False
+Fruitbeer,8,0.85,0.8185962952346951,1.0,1.0,True,False
+Hoppy,17,0.5,0.8284986584202706,1.0,1.0,True,False
+Kriek,10,0.7,0.8425688433569359,1.0,1.0,True,False
+Lambic,11,0.7,0.74838766863132,1.0,1.0,True,False
+Low/No alcohol,8,0.85,0.9933100191637904,1.0,1.0,True,False
+Pils/Lager,11,0.7,0.9026350788485427,1.0,1.0,True,False
+Saison,10,0.7,0.7526137067041578,1.0,1.0,True,False
+Scotch,5,0.95,0.44824577231068796,1.0,1.0,False,True
+Stout/Porter,13,0.7,1.1644844572687778,1.0,1.0,True,False
+Strong ale,18,0.5,0.8363200365221374,1.0,1.0,True,False
+Tripel,28,0.5,1.0288548783289455,1.0,1.0,True,False
+West Flanders ale,7,0.85,0.6705658452150299,1.0,1.0,True,False
+Wheat,12,0.7,0.9615808271322686,1.0,1.0,True,False

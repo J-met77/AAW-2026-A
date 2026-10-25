@@ -1,0 +1,1070 @@
+{
+ "per_file": {
+  "abstract": {
+   "n_sent": 26,
+   "sent_len_mean": 33.73,
+   "sent_len_sd": 19.45,
+   "sent_len_cv": 0.577,
+   "han_chars": 775,
+   "western_tokens": 107,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec1": {
+   "n_sent": 15,
+   "sent_len_mean": 41,
+   "sent_len_sd": 17.65,
+   "sent_len_cv": 0.431,
+   "han_chars": 580,
+   "western_tokens": 35,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec2": {
+   "n_sent": 36,
+   "sent_len_mean": 32.5,
+   "sent_len_sd": 20.26,
+   "sent_len_cv": 0.624,
+   "han_chars": 1081,
+   "western_tokens": 97,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec3": {
+   "n_sent": 20,
+   "sent_len_mean": 21.3,
+   "sent_len_sd": 10.56,
+   "sent_len_cv": 0.496,
+   "han_chars": 361,
+   "western_tokens": 67,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec4": {
+   "n_sent": 28,
+   "sent_len_mean": 42.82,
+   "sent_len_sd": 23.24,
+   "sent_len_cv": 0.543,
+   "han_chars": 1079,
+   "western_tokens": 138,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec5": {
+   "n_sent": 79,
+   "sent_len_mean": 41.62,
+   "sent_len_sd": 23.32,
+   "sent_len_cv": 0.56,
+   "han_chars": 2860,
+   "western_tokens": 477,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec6": {
+   "n_sent": 43,
+   "sent_len_mean": 39,
+   "sent_len_sd": 19.25,
+   "sent_len_cv": 0.494,
+   "han_chars": 1465,
+   "western_tokens": 232,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec7": {
+   "n_sent": 47,
+   "sent_len_mean": 44.64,
+   "sent_len_sd": 27.62,
+   "sent_len_cv": 0.619,
+   "han_chars": 1846,
+   "western_tokens": 283,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec8": {
+   "n_sent": 25,
+   "sent_len_mean": 47.28,
+   "sent_len_sd": 25.31,
+   "sent_len_cv": 0.535,
+   "han_chars": 988,
+   "western_tokens": 203,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "sec9": {
+   "n_sent": 31,
+   "sent_len_mean": 31.39,
+   "sent_len_sd": 15.4,
+   "sent_len_cv": 0.491,
+   "han_chars": 845,
+   "western_tokens": 137,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "appendix": {
+   "n_sent": 32,
+   "sent_len_mean": 32.94,
+   "sent_len_sd": 27.66,
+   "sent_len_cv": 0.84,
+   "han_chars": 861,
+   "western_tokens": 229,
+   "n_para": 1,
+   "low_cv_paras": []
+  },
+  "references": {
+   "n_sent": 1,
+   "sent_len_mean": 52,
+   "sent_len_sd": 0,
+   "sent_len_cv": 0.0,
+   "han_chars": 12,
+   "western_tokens": 54,
+   "n_para": 1,
+   "low_cv_paras": []
+  }
+ },
+ "tpl": {
+  "abstract": {
+   "total": 1,
+   "per_1000": 1.13,
+   "detail": [
+    {
+     "pat": "本文将",
+     "ctx": "，只有中心化 MATH 值。 本文将其定位为构造性估计（序可比可识"
+    }
+   ]
+  },
+  "sec1": {
+   "total": 0,
+   "per_1000": 0.0,
+   "detail": []
+  },
+  "sec2": {
+   "total": 0,
+   "per_1000": 0.0,
+   "detail": []
+  },
+  "sec3": {
+   "total": 0,
+   "per_1000": 0.0,
+   "detail": []
+  },
+  "sec4": {
+   "total": 0,
+   "per_1000": 0.0,
+   "detail": []
+  },
+  "sec5": {
+   "total": 2,
+   "per_1000": 0.6,
+   "detail": [
+    {
+     "pat": "本文将",
+     "ctx": "中心化的 MATH 值。据此，本文将问题一定位为在``量表协议＋连"
+    },
+    {
+     "pat": "因此",
+     "ctx": "下，每一维的评分来源与置信水平因此始终可审计。 化学重建层（双轨"
+    }
+   ]
+  },
+  "sec6": {
+   "total": 0,
+   "per_1000": 0.0,
+   "detail": []
+  },
+  "sec7": {
+   "total": 2,
+   "per_1000": 0.94,
+   "detail": [
+    {
+     "pat": "因此",
+     "ctx": "造亦可使 NN 比落入带内。 因此正面区分力以基线反差呈现：Tr"
+    },
+    {
+     "pat": "因此",
+     "ctx": "现了问题一已披露的退化结构。 因此画像定位为相对画像：其数值继承"
+    }
+   ]
+  },
+  "sec8": {
+   "total": 0,
+   "per_1000": 0.0,
+   "detail": []
+  },
+  "sec9": {
+   "total": 0,
+   "per_1000": 0.0,
+   "detail": []
+  }
+ },
+ "fingerprint_words": {
+  "per_file": {
+   "abstract": {
+    "锚": 6,
+    "口径": 1,
+    "披露": 0,
+    "如实": 0,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 1,
+    "兜底": 1,
+    "门带": 1,
+    "指纹": 0,
+    "复算": 0,
+    "对账": 1
+   },
+   "sec1": {
+    "锚": 0,
+    "口径": 6,
+    "披露": 2,
+    "如实": 0,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 2,
+    "兜底": 0,
+    "门带": 0,
+    "指纹": 0,
+    "复算": 0,
+    "对账": 0
+   },
+   "sec2": {
+    "锚": 7,
+    "口径": 6,
+    "披露": 1,
+    "如实": 0,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 1,
+    "点名": 0,
+    "兜底": 1,
+    "门带": 0,
+    "指纹": 0,
+    "复算": 0,
+    "对账": 1
+   },
+   "sec3": {
+    "锚": 11,
+    "口径": 4,
+    "披露": 2,
+    "如实": 0,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 0,
+    "兜底": 0,
+    "门带": 1,
+    "指纹": 1,
+    "复算": 0,
+    "对账": 0
+   },
+   "sec4": {
+    "锚": 2,
+    "口径": 15,
+    "披露": 3,
+    "如实": 0,
+    "实锤": 0,
+    "坐实": 1,
+    "钉": 0,
+    "点名": 0,
+    "兜底": 0,
+    "门带": 0,
+    "指纹": 3,
+    "复算": 1,
+    "对账": 6
+   },
+   "sec5": {
+    "锚": 74,
+    "口径": 1,
+    "披露": 5,
+    "如实": 1,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 1,
+    "兜底": 4,
+    "门带": 0,
+    "指纹": 0,
+    "复算": 1,
+    "对账": 1
+   },
+   "sec6": {
+    "锚": 3,
+    "口径": 5,
+    "披露": 1,
+    "如实": 2,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 1,
+    "兜底": 0,
+    "门带": 0,
+    "指纹": 0,
+    "复算": 0,
+    "对账": 0
+   },
+   "sec7": {
+    "锚": 1,
+    "口径": 11,
+    "披露": 3,
+    "如实": 1,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 3,
+    "点名": 3,
+    "兜底": 0,
+    "门带": 3,
+    "指纹": 1,
+    "复算": 0,
+    "对账": 0
+   },
+   "sec8": {
+    "锚": 27,
+    "口径": 1,
+    "披露": 0,
+    "如实": 1,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 2,
+    "兜底": 0,
+    "门带": 2,
+    "指纹": 0,
+    "复算": 3,
+    "对账": 2
+   },
+   "sec9": {
+    "锚": 7,
+    "口径": 2,
+    "披露": 2,
+    "如实": 1,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 0,
+    "兜底": 1,
+    "门带": 0,
+    "指纹": 1,
+    "复算": 0,
+    "对账": 0
+   },
+   "appendix": {
+    "锚": 14,
+    "口径": 6,
+    "披露": 1,
+    "如实": 0,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 0,
+    "兜底": 0,
+    "门带": 0,
+    "指纹": 0,
+    "复算": 0,
+    "对账": 2
+   },
+   "references": {
+    "锚": 0,
+    "口径": 0,
+    "披露": 0,
+    "如实": 0,
+    "实锤": 0,
+    "坐实": 0,
+    "钉": 0,
+    "点名": 0,
+    "兜底": 0,
+    "门带": 0,
+    "指纹": 0,
+    "复算": 0,
+    "对账": 0
+   }
+  },
+  "total": {
+   "锚": 152,
+   "口径": 58,
+   "披露": 20,
+   "如实": 6,
+   "实锤": 0,
+   "坐实": 1,
+   "钉": 4,
+   "点名": 10,
+   "兜底": 7,
+   "门带": 7,
+   "指纹": 6,
+   "复算": 5,
+   "对账": 13
+  },
+  "density_per_1000": 19.51
+ },
+ "traces": {
+  "abstract": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": []
+  },
+  "sec1": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 1
+   },
+   "comment_samples": []
+  },
+  "sec2": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": []
+  },
+  "sec3": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": []
+  },
+  "sec4": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": []
+  },
+  "sec5": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": [
+    "L1:% sec5.tex — 模型一：数据缺失下的感官评分三锚定标定（Q1）"
+   ]
+  },
+  "sec6": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": [
+    "L1:% sec6.tex — 模型二：共表达网络与三法 Top-3 关键因素（Q2）"
+   ]
+  },
+  "sec7": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": [
+    "L1:% sec7.tex — 模型三：风格条件生成、感官画像与跨风格迁移（Q3）"
+   ]
+  },
+  "sec8": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": []
+  },
+  "sec9": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": []
+  },
+  "appendix": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 2
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 2
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 2
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 2
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": [
+    "L128:%",
+    "L129:%",
+    "L130:%",
+    "L131:%"
+   ]
+  },
+  "references": {
+   "SRC注释": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "L阶段标记": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "契约引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "logs路径": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "评审引用": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "数字底表": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "阶段writer": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "禁词/措辞纪律": {
+    "comment_layer": 0,
+    "whole_file": 0
+   },
+   "comment_samples": []
+  }
+ },
+ "comment_line_counts": [
+  {
+   "file": "abstract",
+   "n_comment_lines": 0
+  },
+  {
+   "file": "sec1",
+   "n_comment_lines": 0
+  },
+  {
+   "file": "sec2",
+   "n_comment_lines": 0
+  },
+  {
+   "file": "sec3",
+   "n_comment_lines": 0
+  },
+  {
+   "file": "sec4",
+   "n_comment_lines": 0
+  },
+  {
+   "file": "sec5",
+   "n_comment_lines": 1
+  },
+  {
+   "file": "sec6",
+   "n_comment_lines": 1
+  },
+  {
+   "file": "sec7",
+   "n_comment_lines": 1
+  },
+  {
+   "file": "sec8",
+   "n_comment_lines": 0
+  },
+  {
+   "file": "sec9",
+   "n_comment_lines": 0
+  },
+  {
+   "file": "appendix",
+   "n_comment_lines": 4
+  },
+  {
+   "file": "references",
+   "n_comment_lines": 0
+  }
+ ],
+ "dialogue": [],
+ "markdown": {
+  "abstract": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec1": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec2": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec3": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec4": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec5": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec6": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec7": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec8": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  },
+  "sec9": {
+   "bold_md": 0,
+   "emoji": 0,
+   "dollar_visible": 0
+  }
+ },
+ "captions": {
+  "n_total": 33,
+  "datasync_tail": 0,
+  "mech_verbatim": 1,
+  "mech_any": 3,
+  "tail_top": [
+   [
+    "三问递进总览",
+    1
+   ],
+   [
+    "示意，不含数据；框内数字为对应结果文件的实测规模。",
+    1
+   ],
+   [
+    "模型假设清单（8条$+$备选1条）",
+    1
+   ],
+   [
+    "符号说明（37条）",
+    1
+   ],
+   [
+    "八处口径澄清总览",
+    1
+   ],
+   [
+    "\\_量纲全景.csv与F1b\\_校准对账.csv。",
+    1
+   ],
+   [
+    "，落点恒为统计锚兜底。机制流转示意，不含任何数据。",
+    1
+   ],
+   [
+    "锚维与3个断链维的逐维Spearman$\\rho$",
+    1
+   ]
+  ],
+  "mech_samples": [
+   "依次连线，对应问题一的标定函数被问题三画像链复用的递进关系。本图属机制示意，不含数据；框内数字为对应结果文件的实测规模。",
+   "000$，行重采样）产出三层交付。任一校验环节失效即按预注册回退链降级，落点恒为统计锚兜底。机制流转示意，不含任何数据。",
+   "主口径筛选 $\\to$ 可行集非空取距源最近、为空则追加采样与投影精修，敏感口径并列呈现）。此图为流程示意，不涉及数据。"
+  ]
+ },
+ "chapter_distances": [
+  {
+   "pair": "sec1->sec2",
+   "char_jaccard": 0.333,
+   "sent_mean_gap": 8.5,
+   "cv_gap": 0.193
+  },
+  {
+   "pair": "sec2->sec3",
+   "char_jaccard": 0.21,
+   "sent_mean_gap": 11.2,
+   "cv_gap": 0.128
+  },
+  {
+   "pair": "sec3->sec4",
+   "char_jaccard": 0.201,
+   "sent_mean_gap": 21.52,
+   "cv_gap": 0.047
+  },
+  {
+   "pair": "sec4->sec5",
+   "char_jaccard": 0.264,
+   "sent_mean_gap": 1.2,
+   "cv_gap": 0.017
+  },
+  {
+   "pair": "sec5->sec6",
+   "char_jaccard": 0.338,
+   "sent_mean_gap": 2.62,
+   "cv_gap": 0.066
+  },
+  {
+   "pair": "sec6->sec7",
+   "char_jaccard": 0.331,
+   "sent_mean_gap": 5.64,
+   "cv_gap": 0.125
+  },
+  {
+   "pair": "sec7->sec8",
+   "char_jaccard": 0.314,
+   "sent_mean_gap": 2.64,
+   "cv_gap": 0.084
+  },
+  {
+   "pair": "sec8->sec9",
+   "char_jaccard": 0.377,
+   "sent_mean_gap": 15.89,
+   "cv_gap": 0.044
+  }
+ ],
+ "metadata": {
+  "tex_mtime": {
+   "abstract": "2026-10-25 09:35:21",
+   "sec1": "2026-10-25 09:30:41",
+   "sec2": "2026-10-25 09:33:35",
+   "sec3": "2026-10-25 09:30:41",
+   "sec4": "2026-10-25 09:35:21",
+   "sec5": "2026-10-25 09:36:03",
+   "sec6": "2026-10-25 09:38:10",
+   "sec7": "2026-10-25 09:40:55",
+   "sec8": "2026-10-25 09:35:32",
+   "sec9": "2026-10-25 09:34:26",
+   "appendix": "2026-10-25 09:30:41",
+   "references": "2026-10-25 09:30:57"
+  },
+  "pdf": {
+   "mtime": "2026-10-25 09:41:48",
+   "size_kb": 2129.3,
+   "info_pairs_inflat": [],
+   "info_pairs": [
+    [
+     "Creator",
+     "LaTeX with hyperref"
+    ],
+    [
+     "Producer",
+     "xdvipdfmx \\(20260113\\"
+    ],
+    [
+     "CreationDate",
+     "D:20261025094147+08'00'"
+    ]
+   ]
+  }
+ },
+ "appendix_guards": {
+  "pendingtable_macro": 7,
+  "IfFileExists_guard": 8,
+  "L15_or_L10_in_appendix": 2
+ }
+}

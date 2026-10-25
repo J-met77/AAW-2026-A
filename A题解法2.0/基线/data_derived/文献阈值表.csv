@@ -1,0 +1,12 @@
+compound,sensory_dimension,threshold_value,unit,source_citation,DOI_or_link,类别,备注
+X.E..2.nonenal (t2n),stale_hops/陈酒花味,0.05,μg/L,"Santos JR, Carneiro JR, Guido LF, Almeida PJ, Rodrigues JA, Barros AA (2003) Determination of E-2-nonenal by HPLC with UV detection: assay for the evaluation of beer ageing. J Chromatogr A 985(1-2):395-402",10.1016/s0021-9673(02)01396-1,文献阈值(档2-a),主值（铁律#5 定案）；与 Liégeois 2002 一致引用区间下限附近
+X.E..2.nonenal (t2n),stale_hops/陈酒花味,0.035,μg/L,"Liégeois C, Meurens N, Badot C, Collin S (2002) Release of Deuterated (E)-2-Nonenal during Beer Aging from Labeled Precursors Synthesized before Boiling. J Agric Food Chem 50(26):7634-7638",10.1021/jf020617v [DOI末位待核],文献阈值(档2-a),敏感性下界（铁律#5 定案）
+X.E..2.nonenal (t2n),stale_hops/陈酒花味,0.1,μg/L,"多篇综述与酿造文献引用的区间上限（0.035–0.1 μg/L 通用区间）",见备注,文献阈值(档2-a),敏感性上界（铁律#5 定案）；0.1 系区间惯用上限 非单篇首创 精确首证未定位 如实披露
+eugenol,clove/丁香味（香辛料维度）,40,μg/L,"MDPI Foods 2025 综述《Beer Aroma Compounds: Key Odorants, Off-Flavour》引述的经典感官文献值（啤酒基质）；水相 6–30 μg/L",https://www.mdpi.com/2304-8158/14/24/4287,文献阈值(档2-b),啤酒基质值 40 μg/L 主用；原始一手出处为综述转引 标注二手性质
+limonene (R-(+)),orange/橙皮-柑橘味,200,μg/L,"Chigo-Hernandez MM, et al. (2023) Aroma Perception of Limonene, Linalool and α-Terpineol. Foods (PMC10297329)",https://pmc.ncbi.nlm.nih.gov/articles/PMC10297329,文献阈值(档2-b),R 型=新鲜柑橘香（橙皮维度主驱动对应）
+limonene (S-(-)),orange/橙皮-柑橘味,500,μg/L,"Chigo-Hernandez MM, et al. (2023) Aroma Perception of Limonene, Linalool and α-Terpineol. Foods (PMC10297329)",https://pmc.ncbi.nlm.nih.gov/articles/PMC10297329,文献阈值(档2-b),S 型=松节油样柠檬香；1.csv 未拆分对映体 → 取 R 型 200 为主值并披露
+isovaleric acid,stale_hops（化合物级备查）,未定位,μg/L或mg/L,,—,文献阈值(档2-b),未定位可信一手值 不采用；D3 已裁定 stale_hops 走感官级约束（Q1 预测等级≤源） 本行仅备查
+IBU（理化参考）,bitterness/苦味,4–7（取5为感知下界参考）,IBU,"酿造学教科书与文献通识（如 Briggs《Brewing: Science and Practice》；homebrew 文献综述引 4–7 IBU）",—,理化感知参考(M4-S8),二手通识口径；理化维锚定仍以统计锚为主 IBU 参考仅佐证 0/1 级切点量级
+pH（理化参考）,acidity/酸感,未定位单点阈值,—,,—,理化感知参考(M4-S8),无通用单点感知阈值 按 M4-S8 回退统计锚并披露
+CO2.PSI.（理化参考）,carbonation/杀口感,未定位单点阈值,PSI,"Clark et al. (2011) 模型啤酒研究示 CO2 显著调制全部感官属性（交互效应 非单点阈值）",ResearchGate 225699904,理化感知参考(M4-S8),交互性效应文献存在 但单点阈值不存在 按 S8 回退统计锚
+ethanol..v.v.（理化参考）,alcohol/酒感,未定位单点阈值,% vol,"Liu et al. (2024 BrewingScience) ~5% vol 显著增强 warming/body——浓度响应型 非阈值型",—,理化感知参考(M4-S8),浓度响应型文献存在 单点阈值不存在 按 S8 回退统计锚

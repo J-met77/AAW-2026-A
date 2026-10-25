@@ -1,0 +1,30 @@
+============================== Q3 pipeline ==============================
+[生成] 22 风格 copula（λ 分档）...
+  Blond              n=31 λ=0.5 NN=0.78 KS%=1.00 过门
+  Tripel             n=28 λ=0.5 NN=0.01 KS%=1.00 未过
+  Strong ale         n=18 λ=0.5 NN=0.01 KS%=1.00 未过
+  Hoppy              n=17 λ=0.5 NN=0.26 KS%=1.00 未过
+  Stout/Porter       n=13 λ=0.7 NN=0.31 KS%=1.00 未过
+  Amber              n=12 λ=0.7 NN=0.00 KS%=1.00 未过
+  Brown              n=12 λ=0.7 NN=0.00 KS%=1.00 未过
+  Wheat              n=12 λ=0.7 NN=0.61 KS%=1.00 过门
+  Lambic             n=11 λ=0.7 NN=0.01 KS%=1.00 未过
+  Pils/Lager         n=11 λ=0.7 NN=0.14 KS%=1.00 未过
+  Dubbel             n=10 λ=0.7 NN=0.03 KS%=1.00 未过
+  Kriek              n=10 λ=0.7 NN=0.86 KS%=1.00 过门
+  Saison             n=10 λ=0.7 NN=0.14 KS%=1.00 未过
+  Christmas          n= 9 λ=0.95 NN=0.04 KS%=0.95 未过
+  Fruitbeer          n= 8 λ=0.95 NN=0.05 KS%=0.81 未过
+  Low/No alcohol     n= 8 λ=0.95 NN=0.00 KS%=1.00 未过
+  West Flanders ale  n= 7 λ=0.95 NN=0.00 KS%=1.00 未过
+  Brett/cofermented  n= 6 λ=0.95 NN=0.13 KS%=1.00 未过
+  Flanders old brown n= 5 λ=0.85 NN=0.81 KS%=1.00 过门
+  Scotch             n= 5 λ=0.85 NN=0.85 KS%=1.00 过门
+  Brut               n= 4 λ=0.95 NN=0.00 KS%=1.00 未过
+  Faro               n= 3 λ=0.85 NN=0.52 KS%=1.00 过门
+[!!DG-B2] 点名风格未过质量门: ['Tripel', 'Lambic', 'Pils/Lager']（上报用户，不自动处理）
+[评估] 四件套 ...
+[迁移] Pils/Lager 11 款 → Tripel ...
+[画像] 复用 Q1 层0（重新拟合 ENet 主模型于全样本）...
+[画像] 区间中位宽度=0.0
+[Q3 DONE] must_fail = ['Tripel', 'Lambic', 'Pils/Lager']

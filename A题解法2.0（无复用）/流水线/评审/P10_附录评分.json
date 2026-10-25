@@ -1,0 +1,57 @@
+{
+  "agent": "P10 appendix-judge",
+  "dimension": "附录看复现",
+  "max_score": 5,
+  "score": 4,
+  "confidence": 0.85,
+  "evidence": [
+    {"location": "appendix.tex L233-260 / 论文.pdf 代码1-28（页脚41-214）", "quote": "\\lstinputlisting[...]{src_listing/run.sh} …共 28 件全量引入；PDF 实见 代码1-代码28", "reason": "全部源程序（10116 行）以 listings 全量收录，满足官方规范一-6；经 sha256 抽验（run.sh=9a46c61b5fa6、common.py=0449eaf3ecff、q3_pipeline.py=521295bd9efa、test_run_sh.py=c54c16936c40）code\\ 与 src_listing\\ 副本字节等价，附录代码=真实代码，加分"},
+    {"location": "code_index.json（28 件）vs 附录表 A10 vs wc -l 实测", "quote": "run.sh 81 / common.py 328 / q1_pipeline.py 903 / q2_pipeline.py 770 / q3_pipeline.py 975 / tests 4481 / 合计 10106", "reason": "代码索引三源一致（索引/表A10/实测），清单完整可循，加分"},
+    {"location": "附录 A8 复现说明（论文.pdf 页脚214-215）/ code/requirements.txt", "quote": "依赖锁定于 code/requirements.txt：pandas 3.1.0、NumPy 2.5.4、SciPy 1.18.1、scikit-learn 1.9.1、openpyxl 3.1.5、NetworkX 3.7、igraph 1.0.0、leidenalg 0.12.0、joblib 1.6.0、matplotlib 3.10；./run.sh 全序/--stage n/--skip-stage1；断点续跑", "reason": "十件依赖逐版本锁定+入口命令+分阶段/续跑/断流语义齐备，与 run.sh（--stage/--skip-stage1、set -euo pipefail、检查点 pkl）逐条对应，加分；但 matplotlib 实为 >=3.10,<3.11 区间、Python 未锁小版本、无 OS/硬件说明，小扣"},
+    {"location": "附录表 A2 vs logs/run_full.log", "quote": "q1_pipeline 1289s / q2 3766s / q3 846s / 卡片版 19s / 校验门 16s；01:47:11--03:32:58 约1小时46分", "reason": "耗时表逐项与运行日志吻合（实测全序≈1h46m），耗时披露可审计，加分"},
+    {"location": "附录表 A3 vs code/src（common.py:28,50-52; q1_pipeline.py:437,580,692; q2_pipeline.py:271,363,367; q3_pipeline.py:102,169,509）", "quote": "MASTER_SEED=42，seed_of(e,s)=42+1000e+s；Leiden 100 次重跑种子 1001-1100（字面特例）", "reason": "随机种子指派表与源码逐条静态核对一致（含并行确定性注释），可复现性设计扎实，加分"},
+    {"location": "code/src/common.py L20", "quote": "_SB = r\"C:\\Users\\21732\\Desktop\\mathorcup正赛\\A题解法2.0（无复用）\"", "reason": "全部路径常量（附件/流水线/results/zenodo）派生自硬编码沙箱绝对路径，异机执行 ./run.sh 将在首次载数即失败；A8 未说明输入数据摆放或需改此行——最大复现风险，扣分"},
+    {"location": "run.sh L41-45 vs 附录 28 件清单 / data_derived/scripts/", "quote": "python \"../data_derived/scripts/s1_量纲字典.py\" … s5_常量表.py（实测 5 件共 793 行）", "reason": "阶段1 考据脚本 s1-s5 被 run.sh 调用却不在附录源程序清单与 code_index（28 件）内，'全部源程序'口径在纸面上不完整（zip 含 data_derived 可部分弥补），扣分"},
+    {"location": "data_derived/scripts/s2_命名映射终版.py L46 / q1_pipeline.py:401 / common.py:44 / q2_pipeline.py:161", "quote": "mp = pd.read_csv(ROOT / \"命名映射-2csv到1csv-初版.csv\")；S3_PATH=中间档\\S3基线_GradientBoost.csv；_CARD52_PATH=中间档\\3xlsx_52维映射.csv；origin映射_S1到1csv.csv", "reason": "存在三类外部/预置资产：映射初版（沙箱根、论文未释来源）、zenodo supplemental（ZEN 常量定义但代码未消费，实际用其派生的 S3 基线中间档）、三个无生成脚本的中间档硬依赖——论文仅以图1泳道标签与文献[1]披露，来源说明不充分，扣分"},
+    {"location": "附录表 A1（论文.pdf 页脚28）", "quote": "C_D7 报告§三（E-003，工程记录）；M8 模型评审§一（E-002，工程记录）；C_D7 报告§七（E-004，工程记录）", "reason": "五项审计事实中三项引工程内部记录（评委/复现者不可达），虽如实标注'工程记录'但独立可验证性受限，小扣"},
+    {"location": "附录 A6 图 A1（figA1_card_beer1.pdf 矢量文本抽取）", "quote": "强度行 x 勾位+数值列（Malt x 1、Coriander x 6）、0 分留空（Hops 0、Orange 0）、子项行（Cereals/Bread crust…Not present-Predominant 标尺）、'附录维：纯化学锚定降置信'批注、Overall 行均在图内", "reason": "样卡五要素（勾位/0留空/子项标记/批注/summary）经矢量 PDF 文本核验全部在场，图注如实披露'Excel COM 直接导出、非程序重绘'，加分"},
+    {"location": "论文/材料包/数字底表.csv（A8 所称对账接口）", "quote": "241 行（含表头）=240 条，列为 编号/分组/数字/含义/出处文件/字段路径/使用章节", "reason": "A8 声称的 240 条数字对账接口实存且 schema 相符，正文数字可逐条回溯，加分"},
+    {"location": "code/tests/fixtures_results.py L1-6 / logs/D0_集成预检.md", "quote": "只写合成数据（fixture 态并行开发，不读真实附件/results 真件）；Ran 209 tests OK + B2 3 tests = 212/212 绿", "reason": "测试不依赖真件、212 项测试口径与附录 A1 声明一致（附独立开关补跑销项记录），加分"}
+  ],
+  "strengths": [
+    "全部源程序 28 件 10116 行全量收录且与 code\\ 字节等价（sha256 抽验 4/4 一致），代码索引（code_index.json/表A10/实测）三源一致",
+    "复现审计三表（事实/耗时/种子）均可外部核验：表A2 耗时与 run_full.log 逐项吻合、表A3 种子与源码逐条对应（含 Leiden 1001-1100 特例与并行确定性设计）",
+    "A8 环境说明完整度高：十件依赖版本锁定、入口/分阶段/断点续跑/断流语义、产物清单与 240 条数字底表对账接口（实存验证 241 行含表头）",
+    "附录表件由脚本自 results 落盘件生成（_l15_gen_appendix.py + \\IfFileExists 守卫），数据-表格链可追溯",
+    "样卡图 A1 五要素齐全且如实披露生成方法（Excel COM 导出非重绘）"
+  ],
+  "weaknesses": [
+    "common.py:20 硬编码沙箱绝对路径，A8 未说明异机复现需复刻目录树或修改该行——按 A8 字面执行 ./run.sh 在新机必失败",
+    "阶段1 考据脚本 s1-s5（793 行）被 run.sh 调用但不在附录 28 件清单，'全部源程序'纸面口径不完整",
+    "外部资产来源说明不充分：映射初版 CSV 的来源论文未交代；zenodo supplemental.xlsx 定义未用，实际消费的 S3 基线等三个中间档为无生成脚本的预置硬依赖",
+    "表A1 三项审计事实引评委不可达的内部工程记录（已如实标注）",
+    "环境说明欠 OS/硬件/Python 小版本；matplotlib 为区间锁定；bash 编排在 Windows 的前提（Git Bash/WSL）未披露"
+  ],
+  "questions": [
+    "提交包 zip 当前为空目录（规格§九 code+results+data_derived+README 待 Z0 装配）——附录材料本身完备，但若最终未装配提交包则复现无从谈起，请 P00 确认装配状态（按导读口径不计入本维评分）",
+    "s1-s5 考据脚本是否随 data_derived/scripts 一并入 zip？若否，run.sh 阶段1 无法执行（转 P15 抽检关注）",
+    "映射初版（命名映射-2csv到1csv-初版.csv）是赛方提供资产还是选手前置产物？论文正文宜补一句来源说明（转 P04/P00）"
+  ],
+  "gate_triggered": false,
+  "gate_reason": null,
+  "fatal_flag": null,
+  "downstream_flags": {
+    "for_P15_sandbox": "P15 沙箱抽检若复刻运行：须先改 common.py:20 _SB 指向实际沙箱根（或复刻原目录树），并确认 命名映射-2csv到1csv-初版.csv、附件九件、data_derived\\中间档 预置件齐备；样卡截图再生需 Windows+Excel COM，建议仅验 xlsx 产物本身",
+    "for_P00": "提交包为空目录待装配；映射初版来源未在论文披露"
+  },
+  "reproducibility_risks": [
+    {"risk": "硬编码绝对路径", "detail": "code/src/common.py:20 _SB=r\"C:\\Users\\21732\\...\\A题解法2.0（无复用）\"，ATT/PIPE/DERIVED/RESULTS/ZEN 全部派生于此；异机首跑即 FileNotFoundError", "severity": "高", "mitigation": "复现者须修改该行或复刻目录树；A8 未提示此前提"},
+    {"risk": "阶段1脚本未入附录索引", "detail": "run.sh 调用 data_derived/scripts/s1-s5（793 行），不在 28 件清单与 code_index；zip 缺 data_derived/scripts 则阶段1 断流", "severity": "中", "mitigation": "zip 按规格含 data_derived 即可缓解"},
+    {"risk": "预置中间档无生成脚本", "detail": "中间档\\S3基线_GradientBoost.csv（q1_pipeline:401）、3xlsx_52维映射.csv（common.py:44、q1_card_delivery:71）、origin映射_S1到1csv.csv（q2_pipeline:161）为阶段2硬依赖且无脚本可再生", "severity": "中", "mitigation": "随 data_derived 入 zip；S3 来源仅文献[1]引用"},
+    {"risk": "外部输入来源未披露", "detail": "s2:46 直读沙箱根 命名映射-2csv到1csv-初版.csv，论文正文未说明其来源；zenodo\\supplemental.xlsx 定义于 common.py:26 但无代码消费（衍生为 S3 基线）", "severity": "中", "mitigation": "缺该 CSV 阶段1 断流；须随包提供并补来源说明"},
+    {"risk": "审计事实不可独立复核", "detail": "表A1 五项中三项（E-002/E-003/E-004）引 C_D7/M8 内部工程日志，提交包外不可达", "severity": "低", "mitigation": "已标注'工程记录'；E-001/E-007 对应 results\\P_first_round_校验报告.json 可复核"},
+    {"risk": "环境锁定不彻底", "detail": "Python 仅写'Python 3'未锁小版本（实测 3.12）；matplotlib>=3.10,<3.11 为区间；无 OS/硬件说明；Windows 跑 bash 需 Git Bash/WSL 未披露", "severity": "低", "mitigation": "requirements 九件精确锁定；核心数值链对版本敏感度低"},
+    {"risk": "平台专有出图依赖", "detail": "附录图A1 样卡截图由 Excel COM（PowerShell）导出，再生需 Windows+Office；图注已如实披露", "severity": "低", "mitigation": "卡片 xlsx 本体由 openpyxl 生成（跨平台），截图仅为展示件"},
+    {"risk": "运行时长与断点", "detail": "全序约 1 小时 46 分（Q2 占 3766s）；中断依赖 results\\问题2_bootstrap检查点.pkl 续跑，全量重来须删该 pkl（A8 已说明）", "severity": "低", "mitigation": "run.sh 与 A8 双处披露；检查点机制代码在位（q2_pipeline:151-155）"}
+  ]
+}

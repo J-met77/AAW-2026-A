@@ -1,0 +1,248 @@
+﻿列名1csv,归属组,判定依据,证据备注
+X2.butyloctanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+X2.ethylhexylsalicylate,esters_sum;aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester；S1 Origin 含 Hops（原始='Hops'）；【交叉成员】同时属两个汇总组（酯类×酒花来源），清单如实双记
+X2.methylbutyl.octanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+X2.phenyl.ethyl.butyrate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+amyl.acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+benzyl.benzoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+butyl.acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+diethyl.succinate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl..9..decenoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl..E..cinnamate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.5.methylhexanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.benzoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.butyrate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.furoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.hex..2E..enoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.hex..3E..enoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.hexadecanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.hydrocinnamate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.isobutyrate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.lactate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.nicotinate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.octadecanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.pentadecanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.pentanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.phenylacetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.tetradecanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl.tiglate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl_2.methyl_butyrate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl_acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl_decanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl_hexanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl_isovalerate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl_octanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+ethyl_propionate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+heptyl.acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+hexyl.acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isoamyl.lactate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isobutyl.hexanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isobutyl_acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isopentyl.butanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isopentyl.formate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isopentyl.hexanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isopentyl_acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isopropyl.hexadecanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isopropyl.laurate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+isopropyl.tetradecanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+methyl.hexadecanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+octyl_acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+pentyl.octanoate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+perillyl.acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+phenethyl_acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+prenyl.isobutyrate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+propyl.acetate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+vinyl.caprylate,esters_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Compound class=Ester
+E.caryophyllene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+E.nerolidol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+E.ocimenone,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X.E..alpha.ionone,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X.E..beta.damascenone,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,"S1 Origin 含 Hops（原始='Hops, Aging'）"
+X.E..beta.farnesene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X.E..beta.ionone,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X.E..beta.ocimene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X.E..dihydro.apofarnesal,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X.Z..beta.farnesene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X.Z..dihydro.apofarnesal,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X1.10.di.epi.cubenol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X1.2.dihydro.8.hydroxy..2E..linalool,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X1.alpha.terpineol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,"S1 Origin 含 Hops（原始='Hops, Yeast'）"
+X14.hydroxy.alpha.humulene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X2.3.dihydro.farnesol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X2.undecanol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X2.undecanone,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,"S1 Origin 含 Hops（原始='Hops, Yeast'）"
+X2E.6E.methyl.farnesoate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X2E.6Z.farnesal,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X2Z.6E.farnesal,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X2Z.6E.farnesol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X2Z.6Z.farnesol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X3Z.hexenol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X4.8.alpha.epoxy.caryophyllane,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+X9.epi..E..caryophyllene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+Z.Z.geranyl.linalool,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+Z.nerolidol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+alloaromadendrene.epoxide,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+alpha.calacorene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+alpha.humulene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+alpha.muurolol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+alpha.phellandrene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,"S1 Origin 含 Hops（原始='Hops, Spices'）"
+alpha.terpinyl.isobutanoate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+benzyl.alcohol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+beta.cyclohomocitral,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+beta.humulene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+beta.phellandrene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+bitterness,aroma_hops_sum;acids_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Acid；S1 Origin 含 Hops（原始='Hops'）；【交叉成员】同时属两个汇总组（酯类×酒花来源），清单如实双记
+cadalene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+car.3.en.2.one,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+caryophylla.4.12..8.13..dien.5.alpha.ol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+caryophyllene.acetate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+caryophyllene.alcohol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+caryophyllene.oxide,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+cis.beta.terpineol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+cis.dihydro.beta.terpineol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+cis.linalool.oxide,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+citronellol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,"S1 Origin 含 Hops（原始='Hops, Spices'）"
+dehydroxy.cis.linalool.oxide,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+delta.terpinyl.acetate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+dihydroisocaryophyllene.epoxide,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+dimethoxy..E..citral,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+ethyl..E..linalool,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+eucalyptol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+geraniol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+germacrene.D,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+humulene.epoxide.II,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+limonene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,"S1 Origin 含 Hops（原始='Spices, Hops'）"
+linalool,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,"S1 Origin 含 Hops（原始='Yeast, Hops, Spices'）"
+linalool.isovalerate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+meta.cymenene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+methyl.geranate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+neo.allo.ocimene,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+nerol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+nerol.oxide,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+neryl.formate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+neryl.isobutanoate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+neryl.isovalerate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+neryl.propanoate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+nonan.2.ol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+selin.11.en.4.alpha.ol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+tau.cadinol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+tau.muurolol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+terpinen.4.ol.acetate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+trans.dihydro.alpha.terpinyl.acetate,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,S1 Origin 含 Hops（原始='Hops'）
+trans.dihydro.beta.terpineol,aroma_hops_sum,S1 一方分类（zenodo supplemental Table S1）,"S1 Origin 含 Hops（原始='Spices, Hops'）"
+CO2.PSI.,acids_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Acid
+acetic_acid.g.L.,acids_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Acid
+lactic_acid.mg.L.,acids_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Acid
+CS2,sulfur_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Sulfur compound
+DES,sulfur_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Sulfur compound
+DMS,sulfur_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Sulfur compound
+H2S,sulfur_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Sulfur compound
+MeSH,sulfur_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Sulfur compound
+SO2.mg.L.,sulfur_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Sulfur compound
+X3.methylthio.propanol,sulfur_sum,S1 一方分类（zenodo supplemental Table S1）,S1 class=Sulfur compound
+acids_sum,（派生列自身）,—,R24 重建对象，非自身成员
+aroma_hops_sum,（派生列自身）,—,R24 重建对象，非自身成员
+esters_sum,（派生列自身）,—,R24 重建对象，非自身成员
+sulfur_sum,（派生列自身）,—,R24 重建对象，非自身成员
+E.cinnamaldehyde,非成员,S1 一方分类排除,不属于任一语义组
+E.methyl.isoeugenol,非成员,S1 一方分类排除,不属于任一语义组
+GFS,非成员,S1 一方分类排除,不属于任一语义组
+X.E..2.nonenal,非成员,S1 一方分类排除,不属于任一语义组
+X.E..ortho.methoxy.cinnamaldehyde,非成员,S1 一方分类排除,不属于任一语义组
+X.E.E..2.4.decadienal,非成员,S1 一方分类排除,不属于任一语义组
+X1.octen.3.ol,非成员,S1 一方分类排除,不属于任一语义组
+X1.propanol,非成员,S1 一方分类排除,不属于任一语义组
+X13.epi.manool.oxide,非成员,S1 一方分类排除,不属于任一语义组
+X14.hydroxy.9.epi..E..caryophyllene,非成员,S1 一方分类排除,不属于任一语义组
+X2.3.butanedione,非成员,S1 一方分类排除,不属于任一语义组
+X2.6.dimethyl.pyrazine,非成员,S1 一方分类排除,不属于任一语义组
+X2.acetylfuran,非成员,S1 一方分类排除,不属于任一语义组
+X2.acetylpyrrole,非成员,S1 一方分类排除,不属于任一语义组
+X2.ethyl.1.hexanol,非成员,S1 一方分类排除,不属于任一语义组
+X2.ethyl.3.methylpyrazine,非成员,S1 一方分类排除,不属于任一语义组
+X2.furanmethanol,非成员,S1 一方分类排除,不属于任一语义组
+X2.methyl.1.butanol,非成员,S1 一方分类排除,不属于任一语义组
+X2.methyl.benzofuran,非成员,S1 一方分类排除,不属于任一语义组
+X2.methyltetrahydrofuran.3.one,非成员,S1 一方分类排除,不属于任一语义组
+X2.pentyl.furan,非成员,S1 一方分类排除,不属于任一语义组
+X3.furanmethanol,非成员,S1 一方分类排除,不属于任一语义组
+X3.methyl.2.butenal,非成员,S1 一方分类排除,不属于任一语义组
+X3.methyl.2.hexanol,非成员,S1 一方分类排除,不属于任一语义组
+X3.methylbutanal,非成员,S1 一方分类排除,不属于任一语义组
+X4.ethyl.guaiacol,非成员,S1 一方分类排除,不属于任一语义组
+X4.ethyl.phenol,非成员,S1 一方分类排除,不属于任一语义组
+X4.methoxysalicylaldehyde,非成员,S1 一方分类排除,不属于任一语义组
+X4.methyl.1.pentanol,非成员,S1 一方分类排除,不属于任一语义组
+X4VG,非成员,S1 一方分类排除,不属于任一语义组
+X5.methylfurfural,非成员,S1 一方分类排除,不属于任一语义组
+X6.methyl.5.hepten.2.one,非成员,S1 一方分类排除,不属于任一语义组
+acetaldehyde,非成员,S1 一方分类排除,不属于任一语义组
+alpha.eudesmol,非成员,S1 一方分类排除,不属于任一语义组
+ambroxide,非成员,S1 一方分类排除,不属于任一语义组
+ammonia.mg.L.,非成员,S1 一方分类排除,不属于任一语义组
+benzaldehyde,非成员,S1 一方分类排除,不属于任一语义组
+betaglucan.mg.L.,非成员,S1 一方分类排除,不属于任一语义组
+butylated.hydroxytoluene,非成员,S1 一方分类排除,不属于任一语义组
+camphor,非成员,S1 一方分类排除,不属于任一语义组
+color.EBC.,非成员,S1 一方分类排除,不属于任一语义组
+cumin.aldehyde,非成员,S1 一方分类排除,不属于任一语义组
+dodecanal,非成员,S1 一方分类排除,不属于任一语义组
+ethanol..v.v.,非成员,S1 一方分类排除,不属于任一语义组
+eugenol,非成员,S1 一方分类排除,不属于任一语义组
+foeniculin,非成员,S1 一方分类排除,不属于任一语义组
+furfural,非成员,S1 一方分类排除,不属于任一语义组
+gamma.eudesmol,非成员,S1 一方分类排除,不属于任一语义组
+gamma.nonalactone,非成员,S1 一方分类排除,不属于任一语义组
+geosmin,非成员,S1 一方分类排除,不属于任一语义组
+glycerol,非成员,S1 一方分类排除,不属于任一语义组
+hydroxy.methyl.furfural,非成员,S1 一方分类排除,不属于任一语义组
+iron,非成员,S1 一方分类排除,不属于任一语义组
+isoamyl_alcohol,非成员,S1 一方分类排除,不属于任一语义组
+isoborneol,非成员,S1 一方分类排除,不属于任一语义组
+isobutanol,非成员,S1 一方分类排除,不属于任一语义组
+isomaltol,非成员,S1 一方分类排除,不属于任一语义组
+kcalperc,非成员,S1 一方分类排除,不属于任一语义组
+manool,非成员,S1 一方分类排除,不属于任一语义组
+manool.oxide,非成员,S1 一方分类排除,不属于任一语义组
+methyl.para.anisate,非成员,S1 一方分类排除,不属于任一语义组
+methylpyrazine,非成员,S1 一方分类排除,不属于任一语义组
+n.decanol,非成员,S1 一方分类排除,不属于任一语义组
+n.dodecanol,非成员,S1 一方分类排除,不属于任一语义组
+n.heptanol,非成员,S1 一方分类排除,不属于任一语义组
+n.hexanol,非成员,S1 一方分类排除,不属于任一语义组
+n.nonanal,非成员,S1 一方分类排除,不属于任一语义组
+n.nonanol,非成员,S1 一方分类排除,不属于任一语义组
+n.octanol,非成员,S1 一方分类排除,不属于任一语义组
+n.pentanol,非成员,S1 一方分类排除,不属于任一语义组
+n.tetradecanol,非成员,S1 一方分类排除,不属于任一语义组
+ortho.cresol,非成员,S1 一方分类排除,不属于任一语义组
+pH,非成员,S1 一方分类排除,不属于任一语义组
+phenethyl_alcohol,非成员,S1 一方分类排除,不属于任一语义组
+phenylacetaldehyde,非成员,S1 一方分类排除,不属于任一语义组
+propylene.glycol,非成员,S1 一方分类排除,不属于任一语义组
+protein.g.L.,非成员,S1 一方分类排除,不属于任一语义组
+spathulenol,非成员,S1 一方分类排除,不属于任一语义组
+styrene,非成员,S1 一方分类排除,不属于任一语义组
+terpinen.4.ol,非成员,S1 一方分类排除,不属于任一语义组
+terpinolene,非成员,S1 一方分类排除,不属于任一语义组
+unfermentables,非成员,S1 一方分类排除,不属于任一语义组
+valencene,非成员,S1 一方分类排除,不属于任一语义组
+vanillin,非成员,S1 一方分类排除,不属于任一语义组
+x.methyl.1.octanol,非成员,S1 一方分类排除,不属于任一语义组
+y.methyl.1.octanol,非成员,S1 一方分类排除,不属于任一语义组
+
+# 计数汇总（231 特征列逐列归类）
+# esters_sum 成员数,54
+# aroma_hops_sum 成员数,78
+# acids_sum 成员数,4
+# sulfur_sum 成员数,7
+# 交叉成员（双记）,"2 列: X2.ethylhexylsalicylate,bitterness"
+# 非成员列数,86
+# 派生列自身,4
+# R24 验收证据: esters_sum ~ 成员 无截距OLS(全数据完整个案),R2=0.9781 (n=221)
+# R24 验收证据: aroma_hops_sum ~ 成员 无截距OLS(全数据完整个案),R2=0.8773 (n=237)
+# R24 验收证据: acids_sum ~ 成员 无截距OLS(全数据完整个案),R2=0.9824 (n=250)
+# R24 验收证据: sulfur_sum ~ 成员 无截距OLS(全数据完整个案),R2=0.8157 (n=250)
+# 成员判定法：zenodo Table S1 Compound class（Ester 54/Acid 4/Sulfur compound 7）+ Origin 含 Hops（78）为数据作者一方分类；R24 语义前缀（esters_/hops_/acids_/sulfur_）在 1.csv 无字面前缀，以 S1 分类为前缀语义的一手落档
+# 备选集对照：Hops∩Terpenoid(66列) R2=0.8532（更低）；class Terpenoid 全类(84列) R2=0.8960 略高于 Origin 含 Hops(78列) 的 0.8773，但全类含香料/酵母来源萜类、与 2.csv 节点名 'Total hop aroma compounds' 语义不符，故取 Origin 含 Hops 口径（与节点名同源）；drop-one/add-one 扰动收益均<0.02，成员集稳固
+# R² 低于 0.98 的两项（sulfur 0.8157/hops 0.8773，esters 0.9781 亦在线下）归因：1.csv 存储值含 LOD 删失占位（−1.8178）与 raw 列圆整占位，数据作者内部求和口径不可由 1.csv 精确复现；R24 规定 D7 重建以无截距 OLS 拟合、R²≥0.98 为验收线，不达标按停机上报流程处理（本清单仅固化成员，不代跑验收）

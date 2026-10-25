@@ -1,0 +1,289 @@
+{
+ "_desc": "代码索引 28 件=run.sh+requirements.txt+src 14+tests 12；行数/字节/sha256 均为本次实测；论文附录 A7 逐件全量收录",
+ "count": 28,
+ "total_lines": 10116,
+ "src_lines": 5544,
+ "tests_lines": 4481,
+ "files": [
+  {
+   "idx": 1,
+   "file": "run.sh",
+   "path": "code/run.sh",
+   "lines": 81,
+   "bytes": 3559,
+   "sha256_12": "9a46c61b5fa6",
+   "role": "四阶段全序编排（--stage/--skip-stage1；Q2 检查点续跑）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 2,
+   "file": "requirements.txt",
+   "path": "code/requirements.txt",
+   "lines": 10,
+   "bytes": 160,
+   "sha256_12": "22ebc41dbeeb",
+   "role": "Python 依赖锁定",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 3,
+   "file": "common.py",
+   "path": "code/src/common.py",
+   "lines": 328,
+   "bytes": 15364,
+   "sha256_12": "0449eaf3ecff",
+   "role": "唯一公共依赖：seed_of、load_raw、feature_space、oav_series、style_groups 与路径常量",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 4,
+   "file": "q1_pipeline.py",
+   "path": "code/src/q1_pipeline.py",
+   "lines": 903,
+   "bytes": 44487,
+   "sha256_12": "c000a0c9e610",
+   "role": "问题一主管线：三锚定标定、融合、验证族 V1–V6（Q3 画像链函数级复用）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 5,
+   "file": "q1_delivery.py",
+   "path": "code/src/q1_delivery.py",
+   "lines": 168,
+   "bytes": 8103,
+   "sha256_12": "e2f3110bfe39",
+   "role": "机读层与区间层交付（250×51 整数、161 列区间）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 6,
+   "file": "q1_card_delivery.py",
+   "path": "code/src/q1_card_delivery.py",
+   "lines": 458,
+   "bytes": 22210,
+   "sha256_12": "d63266c75796",
+   "role": "卡片版 xlsx 交付（251 sheet，52 维卡片口径）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 7,
+   "file": "q1_deepen.py",
+   "path": "code/src/q1_deepen.py",
+   "lines": 275,
+   "bytes": 13076,
+   "sha256_12": "f0410fd36596",
+   "role": "D1–D6 深化：OAV_ref 敏感性、双轨对照、断链证据、等级分布",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 8,
+   "file": "q2_pipeline.py",
+   "path": "code/src/q2_pipeline.py",
+   "lines": 770,
+   "bytes": 38662,
+   "sha256_12": "bef70767c929",
+   "role": "问题二：建图、Leiden 共识、三法重要性、bootstrap 稳定性（检查点续跑）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 9,
+   "file": "q3_pipeline.py",
+   "path": "code/src/q3_pipeline.py",
+   "lines": 975,
+   "bytes": 48056,
+   "sha256_12": "521295bd9efa",
+   "role": "问题三：copula 生成、质量门、画像、迁移与缺陷约束双口径",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 10,
+   "file": "figures_export.py",
+   "path": "code/src/figures_export.py",
+   "lines": 249,
+   "bytes": 14065,
+   "sha256_12": "d52ae86480b1",
+   "role": "figures_data 契约件导出与对表",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 11,
+   "file": "figures_render.py",
+   "path": "code/src/figures_render.py",
+   "lines": 289,
+   "bytes": 15255,
+   "sha256_12": "3a4e7b298f5d",
+   "role": "数据图渲染（15 图主体）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 12,
+   "file": "figures_flow.py",
+   "path": "code/src/figures_flow.py",
+   "lines": 191,
+   "bytes": 9671,
+   "sha256_12": "6b3adda1c953",
+   "role": "机制示意图（技术路线、三锚链、copula 链）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 13,
+   "file": "figures_deepen.py",
+   "path": "code/src/figures_deepen.py",
+   "lines": 153,
+   "bytes": 7638,
+   "sha256_12": "1423ead8f481",
+   "role": "深化图与 15 图收口",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 14,
+   "file": "figures_common.py",
+   "path": "code/src/figures_common.py",
+   "lines": 86,
+   "bytes": 3298,
+   "sha256_12": "7b895cd32028",
+   "role": "图样式与色板公共件",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 15,
+   "file": "m7_summary.py",
+   "path": "code/src/m7_summary.py",
+   "lines": 183,
+   "bytes": 9692,
+   "sha256_12": "466f409be45d",
+   "role": "m7 关键数字底表生成",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 16,
+   "file": "p_first_round.py",
+   "path": "code/src/p_first_round.py",
+   "lines": 516,
+   "bytes": 28526,
+   "sha256_12": "883b2c147635",
+   "role": "校验门 P04/P06/P06b/P11（27 项）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 17,
+   "file": "fixtures_results.py",
+   "path": "code/tests/fixtures_results.py",
+   "lines": 539,
+   "bytes": 26184,
+   "sha256_12": "0a978578b6d2",
+   "role": "results fixtures（测试）",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 18,
+   "file": "test_common.py",
+   "path": "code/tests/test_common.py",
+   "lines": 235,
+   "bytes": 10960,
+   "sha256_12": "876126736b46",
+   "role": "common 单元测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 19,
+   "file": "test_q1_pipeline.py",
+   "path": "code/tests/test_q1_pipeline.py",
+   "lines": 466,
+   "bytes": 22400,
+   "sha256_12": "4f20a778c68e",
+   "role": "Q1 主管线测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 20,
+   "file": "test_q1_delivery.py",
+   "path": "code/tests/test_q1_delivery.py",
+   "lines": 203,
+   "bytes": 9767,
+   "sha256_12": "0af5f8298d22",
+   "role": "交付层测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 21,
+   "file": "test_q1_card_delivery.py",
+   "path": "code/tests/test_q1_card_delivery.py",
+   "lines": 565,
+   "bytes": 27869,
+   "sha256_12": "2aa4b732a4ad",
+   "role": "卡片版交付测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 22,
+   "file": "test_q1_deepen.py",
+   "path": "code/tests/test_q1_deepen.py",
+   "lines": 185,
+   "bytes": 7895,
+   "sha256_12": "6983857628ae",
+   "role": "深化件测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 23,
+   "file": "test_q2_pipeline.py",
+   "path": "code/tests/test_q2_pipeline.py",
+   "lines": 530,
+   "bytes": 26905,
+   "sha256_12": "5ce68bdccb4d",
+   "role": "Q2 主管线测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 24,
+   "file": "test_q3_pipeline.py",
+   "path": "code/tests/test_q3_pipeline.py",
+   "lines": 551,
+   "bytes": 28978,
+   "sha256_12": "97abacca2359",
+   "role": "Q3 主管线测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 25,
+   "file": "test_figures.py",
+   "path": "code/tests/test_figures.py",
+   "lines": 379,
+   "bytes": 17055,
+   "sha256_12": "7a8a55b8898a",
+   "role": "图表模块测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 26,
+   "file": "test_m7_summary.py",
+   "path": "code/tests/test_m7_summary.py",
+   "lines": 167,
+   "bytes": 8237,
+   "sha256_12": "148b07354aff",
+   "role": "m7_summary 测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 27,
+   "file": "test_p_first_round.py",
+   "path": "code/tests/test_p_first_round.py",
+   "lines": 549,
+   "bytes": 26317,
+   "sha256_12": "6bbefa1b1e19",
+   "role": "校验门测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  },
+  {
+   "idx": 28,
+   "file": "test_run_sh.py",
+   "path": "code/tests/test_run_sh.py",
+   "lines": 112,
+   "bytes": 4396,
+   "sha256_12": "c54c16936c40",
+   "role": "run.sh 编排测试",
+   "in_appendix": "附录 A7 源程序清单（全量 \\lstinputlisting）"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+  "Q1": {
+    "n_chem_anchor": 25,
+    "n_stat_anchor": 25,
+    "V1_化学vs统计_加权κ_均值": 0.1277121894710963,
+    "V1_可计算维数": 16,
+    "V2_等级翻转率": 0.31629056,
+    "V3_结构相关vs5csv": 0.804715388408634,
+    "V4_状态": "逐单元格复算见 问题2_6csv复算对照.csv（第二复现证明）",
+    "V5_表面效度": {
+      "Tripel": {
+        "A_esters_fruity": 2.0,
+        "F_esters_fruity": 2.0,
+        "acetic": 1.0,
+        "lactic": 0.0,
+        "diacetyl": 0.0,
+        "dms": 2.0,
+        "t2n": 4.0
+      },
+      "Lambic": {
+        "A_esters_fruity": 4.0,
+        "F_esters_fruity": 4.0,
+        "acetic": 3.0,
+        "lactic": 1.0,
+        "diacetyl": 0.0,
+        "dms": 2.0,
+        "t2n": 5.0
+      },
+      "Kriek": {
+        "A_esters_fruity": 6.0,
+        "F_esters_fruity": 6.0,
+        "acetic": 3.0,
+        "lactic": 1.0,
+        "diacetyl": 0.0,
+        "dms": 0.0,
+        "t2n": 4.0
+      },
+      "Pils/Lager": {
+        "A_esters_fruity": 1.0,
+        "F_esters_fruity": 2.0,
+        "acetic": 1.0,
+        "lactic": 0.0,
+        "diacetyl": 0.0,
+        "dms": 3.0,
+        "t2n": 6.0
+      },
+      "Blond": {
+        "A_esters_fruity": 2.0,
+        "F_esters_fruity": 2.0,
+        "acetic": 1.0,
+        "lactic": 0.0,
+        "diacetyl": 0.0,
+        "dms": 3.0,
+        "t2n": 5.0
+      }
+    },
+    "V6_区间中位宽度": 2.0,
+    "V6_宽度≤2占比": 0.57984
+  },
+  "Q1_区间验收": "通过(中位宽度≤2)",
+  "Q2": {
+    "tau_stats": {
+      "0.3": {
+        "edges": 3476,
+        "n_comm": 35
+      },
+      "0.4": {
+        "edges": 1571,
+        "n_comm": 46
+      },
+      "0.5": {
+        "edges": 628,
+        "n_comm": 34
+      }
+    },
+    "n_communities": 46,
+    "n_reps": 119,
+    "jaccard_pre": {
+      "EN~MDI": 0.172,
+      "EN~PERM": 0.15,
+      "MDI~PERM": 0.688
+    },
+    "jaccard_post": {
+      "EN~MDI": 0.23799999999999996,
+      "EN~PERM": 0.23800000000000002,
+      "MDI~PERM": 0.6819999999999999
+    },
+    "spearman_repro_max": 0.06741493339629745,
+    "spearman_repro_mean": 0.0006793247985613607,
+    "sixcsv_cells": 2200,
+    "sixcsv_dev_max": 0.02152479666919002,
+    "mdi_overlap_top20": 1,
+    "mdi_rankcorr": 0.43427419354838714,
+    "note": "SHAP 依 M4 砍序砍除（B1）；permutation 为全数据版（B1 技术适配披露）",
+    "mdi_note": "官方 MDI name 列为 R 风格名，直接对照（无需映射）",
+    "spearman_repro_max_raw口径": 6.66e-16
+  },
+  "Q2_复现证明": "复现偏差异常",
+  "Q3": {
+    "passed_styles": [
+      "Blond",
+      "Tripel",
+      "Strong ale",
+      "Hoppy",
+      "Stout/Porter",
+      "Amber",
+      "Brown",
+      "Wheat",
+      "Lambic",
+      "Pils/Lager",
+      "Dubbel",
+      "Kriek",
+      "Saison",
+      "Christmas",
+      "Fruitbeer",
+      "Low/No alcohol",
+      "West Flanders ale",
+      "Brett/cofermented",
+      "Flanders old brown",
+      "Scotch",
+      "Brut",
+      "Faro"
+    ],
+    "failed_styles": [],
+    "must_pass_missing": [],
+    "coverage": "22/22"
+  },
+  "Q3_画像区间中位宽度": 0.0
+}

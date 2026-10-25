@@ -1,0 +1,97 @@
+﻿序号,桥接方向,原始名称,归一化名称,桥接目标代码,协议卡短名,匹配方式,在4csv列序位置
+1,5.csv索引/6.csv列 → 4.csv,Malt aroma - overall,Malt aroma - overall,A_malt_all,Malt - overall,CleanName_PanelFeedback 精确匹配,4
+2,5.csv索引/6.csv列 → 4.csv,Malt aroma - grain,Malt aroma - grain,A_malt_grain,Malt - grain,CleanName_PanelFeedback 精确匹配,5
+3,5.csv索引/6.csv列 → 4.csv,Malt aroma - bread,Malt aroma - bread,A_malt_bread,Malt - bread,CleanName_PanelFeedback 精确匹配,6
+4,5.csv索引/6.csv列 → 4.csv,Malt aroma - caramel,Malt aroma - caramel,A_malt_cara,Malt - caramel,CleanName_PanelFeedback 精确匹配,7
+5,5.csv索引/6.csv列 → 4.csv,Malt aroma - smoked,Malt aroma - smoked,A_malt_burn,Malt - smoked,CleanName_PanelFeedback 精确匹配,8
+6,5.csv索引/6.csv列 → 4.csv,Hops aroma - overall,Hops aroma - overall,A_hops_all,Hops - overall,CleanName_PanelFeedback 精确匹配,9
+7,5.csv索引/6.csv列 → 4.csv,Hops aroma - citrus,Hops aroma - citrus,A_hops_citrus,Hops - citrus,CleanName_PanelFeedback 精确匹配,10
+8,5.csv索引/6.csv列 → 4.csv,Hops aroma - tropical fruit,Hops aroma - tropical fruit,A_hops_tropical,Hops - tropical fruit,CleanName_PanelFeedback 精确匹配,11
+9,5.csv索引/6.csv列 → 4.csv,Hops aroma - grassy,Hops aroma - grassy,A_hops_noble,Hops - grassy,CleanName_PanelFeedback 精确匹配,12
+10,5.csv索引/6.csv列 → 4.csv,Hops aroma - woody,Hops aroma - woody,A_hops_woody,Hops - woody,CleanName_PanelFeedback 精确匹配,13
+11,5.csv索引/6.csv列 → 4.csv,Esters aroma - overall,Esters aroma - overall,A_esters_all,Esters - overall,CleanName_PanelFeedback 精确匹配,14
+12,5.csv索引/6.csv列 → 4.csv,Esters aroma - nail polish,Esters aroma - nail polish,A_esters_ethac,Esters - nail polish,CleanName_PanelFeedback 精确匹配,15
+13,5.csv索引/6.csv列 → 4.csv,Esters aroma - banana,Esters aroma - banana,A_esters_isoaa,Esters - banana,CleanName_PanelFeedback 精确匹配,16
+14,5.csv索引/6.csv列 → 4.csv,Esters aroma - floral,Esters aroma - floral,A_esters_flower,Esters - floral,CleanName_PanelFeedback 精确匹配,17
+15,5.csv索引/6.csv列 → 4.csv,Esters aroma - fruity,Esters aroma - fruity,A_esters_fruity,Esters - fruity,CleanName_PanelFeedback 精确匹配,18
+16,5.csv索引/6.csv列 → 4.csv,Malt taste - overall,Malt taste - overall,F_malt_all,Malt - overall,CleanName_PanelFeedback 精确匹配,19
+17,5.csv索引/6.csv列 → 4.csv,Malt taste - grain,Malt taste - grain,F_malt_grain,Malt - grain,CleanName_PanelFeedback 精确匹配,20
+18,5.csv索引/6.csv列 → 4.csv,Malt taste - bread,Malt taste - bread,F_malt_bread,Malt - bread,CleanName_PanelFeedback 精确匹配,21
+19,5.csv索引/6.csv列 → 4.csv,Malt taste - caramel,Malt taste - caramel,F_malt_cara,Malt - caramel,CleanName_PanelFeedback 精确匹配,22
+20,5.csv索引/6.csv列 → 4.csv,Malt taste - smoked,Malt taste - smoked,F_malt_burn,Malt - smoked,CleanName_PanelFeedback 精确匹配,23
+21,5.csv索引/6.csv列 → 4.csv,Hops taste - overall,Hops taste - overall,F_hops_all,Hops - overall,CleanName_PanelFeedback 精确匹配,24
+22,5.csv索引/6.csv列 → 4.csv,Hops taste - citrus,Hops taste - citrus,F_hops_citrus,Hops - citrus,CleanName_PanelFeedback 精确匹配,25
+23,5.csv索引/6.csv列 → 4.csv,Hops taste - tropical fruit,Hops taste - tropical fruit,F_hops_tropical,Hops - tropical fruit,CleanName_PanelFeedback 精确匹配,26
+24,5.csv索引/6.csv列 → 4.csv,Hops taste - grassy,Hops taste - grassy,F_hops_noble,Hops - grassy,CleanName_PanelFeedback 精确匹配,27
+25,5.csv索引/6.csv列 → 4.csv,Hops taste - woody,Hops taste - woody,F_hops_woody,Hops - woody,CleanName_PanelFeedback 精确匹配,28
+26,5.csv索引/6.csv列 → 4.csv,Esters taste - overall,Esters taste - overall,F_esters_all,Esters - overall,CleanName_PanelFeedback 精确匹配,29
+27,5.csv索引/6.csv列 → 4.csv,Esters taste - nail polish,Esters taste - nail polish,F_esters_ethac,Esters - nail polish,CleanName_PanelFeedback 精确匹配,30
+28,5.csv索引/6.csv列 → 4.csv,Esters taste - banana,Esters taste - banana,F_esters_isoaa,Esters - banana,CleanName_PanelFeedback 精确匹配,31
+29,5.csv索引/6.csv列 → 4.csv,Esters taste - floral,Esters taste - floral,F_esters_flower,Esters - floral,CleanName_PanelFeedback 精确匹配,32
+30,5.csv索引/6.csv列 → 4.csv,Esters taste - fruity,Esters taste - fruity,F_esters_fruity,Esters - fruity,CleanName_PanelFeedback 精确匹配,33
+31,5.csv索引/6.csv列 → 4.csv,Acidity,Acidity,acidity,Acidity,CleanName_PanelFeedback 精确匹配,34
+32,5.csv索引/6.csv列 → 4.csv,Bitterness,Bitterness,bitternes,Bitterness,CleanName_PanelFeedback 精确匹配,35
+33,5.csv索引/6.csv列 → 4.csv,Sweetness,Sweetness,sweetness,Sweetness,CleanName_PanelFeedback 精确匹配,36
+34,5.csv索引/6.csv列 → 4.csv,4-vinyl guaiacol,4-vinyl guaiacol,X4vg,4-vinyl guaiacol,CleanName_PanelFeedback 精确匹配,37
+35,5.csv索引/6.csv列 → 4.csv,Diacetyl,Diacetyl,diacetyl,Diacetyl,CleanName_PanelFeedback 精确匹配,38
+36,5.csv索引/6.csv列 → 4.csv,Dimethyl sulfide,Dimethyl sulfide,dms,Dimethyl sulfide,CleanName_PanelFeedback 精确匹配,39
+37,5.csv索引/6.csv列 → 4.csv,Metallic,Metallic,metallic,Metallic,CleanName_PanelFeedback 精确匹配,40
+38,5.csv索引/6.csv列 → 4.csv,Stale hops,Stale hops,stale_hops,Stale hops,CleanName_PanelFeedback 精确匹配,41
+39,5.csv索引/6.csv列 → 4.csv,Trans-2-nonenal,Trans-2-nonenal,t2n,Trans-2-nonenal,CleanName_PanelFeedback 精确匹配,42
+40,5.csv索引/6.csv列 → 4.csv,Orange,Orange,orange,Orange,CleanName_PanelFeedback 精确匹配,43
+41,5.csv索引/6.csv列 → 4.csv,Coriander,Coriander,coriander,Coriander,CleanName_PanelFeedback 精确匹配,44
+42,5.csv索引/6.csv列 → 4.csv,Clove,Clove,clove,Clove,CleanName_PanelFeedback 精确匹配,45
+43,5.csv索引/6.csv列 → 4.csv,Lactic acid,Lactic acid,lactic,Lactic acid,CleanName_PanelFeedback 精确匹配,46
+44,5.csv索引/6.csv列 → 4.csv,Acetic acid,Acetic acid,acetic,Acetic acid,CleanName_PanelFeedback 精确匹配,47
+45,5.csv索引/6.csv列 → 4.csv,Barnyard,Barnyard,barnyard,Barnyard,CleanName_PanelFeedback 精确匹配,48
+46,5.csv索引/6.csv列 → 4.csv,Alcohol,Alcohol,alcohol,Alcohol,CleanName_PanelFeedback 精确匹配,49
+47,5.csv索引/6.csv列 → 4.csv,Carbonation,Carbonation,co2,Carbonation,CleanName_PanelFeedback 精确匹配,52
+48,5.csv索引/6.csv列 → 4.csv,Aftertaste,Aftertaste,aftertaste,Aftertaste,CleanName_PanelFeedback 精确匹配,50
+49,5.csv索引/6.csv列 → 4.csv,Body,Body,body,Body,CleanName_PanelFeedback 精确匹配,51
+50,5.csv索引/6.csv列 → 4.csv,"Overall appreciation
+(Trained panel)","Overall appreciation
+(Trained panel)",overall,Overall appreciation,CleanName_PanelFeedback 精确匹配,53
+Ethyl acetate,6.csv行(化合物) → 1.csv,Ethyl acetate,Ethyl acetate,ethyl_acetate,,命名映射-终版(任务#3已复核),
+Ethyl decanoate,6.csv行(化合物) → 1.csv,Ethyl decanoate,Ethyl decanoate,ethyl_decanoate,,命名映射-终版(任务#3已复核),
+Ethyl hexanoate,6.csv行(化合物) → 1.csv,Ethyl hexanoate,Ethyl hexanoate,ethyl_hexanoate,,命名映射-终版(任务#3已复核),
+Ethyl octanoate,6.csv行(化合物) → 1.csv,Ethyl octanoate,Ethyl octanoate,ethyl_octanoate,,命名映射-终版(任务#3已复核),
+Ethyl propionate,6.csv行(化合物) → 1.csv,Ethyl propionate,Ethyl propionate,ethyl_propionate,,命名映射-终版(任务#3已复核),
+Isobutyl acetate,6.csv行(化合物) → 1.csv,Isobutyl acetate,Isobutyl acetate,isobutyl_acetate,,命名映射-终版(任务#3已复核),
+Isoamyl acetate,6.csv行(化合物) → 1.csv,Isoamyl acetate,Isoamyl acetate,isopentyl_acetate,,命名映射-终版(任务#3已复核),
+Octyl acetate,6.csv行(化合物) → 1.csv,Octyl acetate,Octyl acetate,octyl_acetate,,命名映射-终版(任务#3已复核),
+Phenethyl acetate,6.csv行(化合物) → 1.csv,Phenethyl acetate,Phenethyl acetate,phenethyl_acetate,,命名映射-终版(任务#3已复核),
+Ethyl 2-methylbutyrate,6.csv行(化合物) → 1.csv,Ethyl 2-methylbutyrate,Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,,命名映射-终版(任务#3已复核),
+Ethyl 3-methylbutyrate,6.csv行(化合物) → 1.csv,Ethyl 3-methylbutyrate,Ethyl 3-methylbutyrate,ethyl_isovalerate,,命名映射-终版(任务#3已复核),
+Ethanol,6.csv行(化合物) → 1.csv,Ethanol,Ethanol,ethanol..v.v.,,命名映射-终版(任务#3已复核),
+Isoamyl alcohol,6.csv行(化合物) → 1.csv,Isoamyl alcohol,Isoamyl alcohol,isoamyl_alcohol,,命名映射-终版(任务#3已复核),
+Isobutanol,6.csv行(化合物) → 1.csv,Isobutanol,Isobutanol,isobutanol,,命名映射-终版(任务#3已复核),
+Phenethyl alcohol,6.csv行(化合物) → 1.csv,Phenethyl alcohol,Phenethyl alcohol,phenethyl_alcohol,,命名映射-终版(任务#3已复核),
+Glycerol,6.csv行(化合物) → 1.csv,Glycerol,Glycerol,glycerol,,命名映射-终版(任务#3已复核),
+Iso-alpha acids,6.csv行(化合物) → 1.csv,Iso-alpha acids,Iso-alpha acids,bitterness,,命名映射-终版(任务#3已复核),
+Alpha-humulene,6.csv行(化合物) → 1.csv,Alpha-humulene,Alpha-humulene,alpha.humulene,,命名映射-终版(任务#3已复核),
+Caryophyllene,6.csv行(化合物) → 1.csv,Caryophyllene,Caryophyllene,E.caryophyllene,,命名映射-终版(任务#3已复核),
+Alpha-terpineol,6.csv行(化合物) → 1.csv,Alpha-terpineol,Alpha-terpineol,X1.alpha.terpineol,,命名映射-终版(任务#3已复核),
+Citronellol,6.csv行(化合物) → 1.csv,Citronellol,Citronellol,citronellol,,命名映射-终版(任务#3已复核),
+Geraniol,6.csv行(化合物) → 1.csv,Geraniol,Geraniol,geraniol,,命名映射-终版(任务#3已复核),
+Linalool,6.csv行(化合物) → 1.csv,Linalool,Linalool,linalool,,命名映射-终版(任务#3已复核),
+Z-nerolidol,6.csv行(化合物) → 1.csv,Z-nerolidol,Z-nerolidol,Z.nerolidol,,命名映射-终版(任务#3已复核),
+Acetic acid,6.csv行(化合物) → 1.csv,Acetic acid,Acetic acid,acetic_acid.g.L.,,命名映射-终版(任务#3已复核),
+Lactic acid,6.csv行(化合物) → 1.csv,Lactic acid,Lactic acid,lactic_acid.mg.L.,,命名映射-终版(任务#3已复核),
+Diacetyl,6.csv行(化合物) → 1.csv,Diacetyl,Diacetyl,X2.3.butanedione,,命名映射-终版(任务#3已复核),
+4-vinylguaiacol,6.csv行(化合物) → 1.csv,4-vinylguaiacol,4-vinylguaiacol,X4VG,,命名映射-终版(任务#3已复核),
+Acetaldehyde,6.csv行(化合物) → 1.csv,Acetaldehyde,Acetaldehyde,acetaldehyde,,命名映射-终版(任务#3已复核),
+Carbon disulfide,6.csv行(化合物) → 1.csv,Carbon disulfide,Carbon disulfide,CS2,,命名映射-终版(任务#3已复核),
+Dimethyl sulfide,6.csv行(化合物) → 1.csv,Dimethyl sulfide,Dimethyl sulfide,DMS,,命名映射-终版(任务#3已复核),
+Diethyl sulfide,6.csv行(化合物) → 1.csv,Diethyl sulfide,Diethyl sulfide,DES,,命名映射-终版(任务#3已复核),
+Hydrogen sulfide,6.csv行(化合物) → 1.csv,Hydrogen sulfide,Hydrogen sulfide,H2S,,命名映射-终版(任务#3已复核),
+Methanethiol,6.csv行(化合物) → 1.csv,Methanethiol,Methanethiol,MeSH,,命名映射-终版(任务#3已复核),
+Sulfur dioxide,6.csv行(化合物) → 1.csv,Sulfur dioxide,Sulfur dioxide,SO2.mg.L.,,命名映射-终版(任务#3已复核),
+Carbon dioxide,6.csv行(化合物) → 1.csv,Carbon dioxide,Carbon dioxide,CO2.PSI.,,命名映射-终版(任务#3已复核),
+pH,6.csv行(化合物) → 1.csv,pH,pH,pH,,命名映射-终版(任务#3已复核),
+Ammonia,6.csv行(化合物) → 1.csv,Ammonia,Ammonia,ammonia.mg.L.,,命名映射-终版(任务#3已复核),
+Betaglucan,6.csv行(化合物) → 1.csv,Betaglucan,Betaglucan,betaglucan.mg.L.,,命名映射-终版(任务#3已复核),
+Color,6.csv行(化合物) → 1.csv,Color,Color,color.EBC.,,命名映射-终版(任务#3已复核),
+Iron,6.csv行(化合物) → 1.csv,Iron,Iron,iron,,命名映射-终版(任务#3已复核),
+Protein,6.csv行(化合物) → 1.csv,Protein,Protein,protein.g.L.,,命名映射-终版(任务#3已复核),
+Sugars,6.csv行(化合物) → 1.csv,Sugars,Sugars,GFS,,命名映射-终版(任务#3已复核),
+Caloric value,6.csv行(化合物) → 1.csv,Caloric value,Caloric value,kcalperc,,命名映射-终版(任务#3已复核),

@@ -1,0 +1,1097 @@
+[
+ {
+  "phys": 1,
+  "printed": null,
+  "first_line": "队伍编号"
+ },
+ {
+  "phys": 2,
+  "printed": null,
+  "first_line": "目录"
+ },
+ {
+  "phys": 3,
+  "printed": null,
+  "first_line": "6"
+ },
+ {
+  "phys": 4,
+  "printed": null,
+  "first_line": "A8 复现说明"
+ },
+ {
+  "phys": 5,
+  "printed": 1,
+  "first_line": "1"
+ },
+ {
+  "phys": 6,
+  "printed": 2,
+  "first_line": "个评分项、数据作者汇总口径50 维；数据集不含可直接监督的0–6 序数真值，任务定"
+ },
+ {
+  "phys": 7,
+  "printed": 3,
+  "first_line": "验、附录维降置信）输出三层交付；问题二以Leiden 共识社区压缩共线结构，三法重要"
+ },
+ {
+  "phys": 8,
+  "printed": 4,
+  "first_line": "区分披露，缺陷不恶化的证明逐格可查。全文组织如下：第4 章数据核查与口径校准，"
+ },
+ {
+  "phys": 9,
+  "printed": 5,
+  "first_line": "表3"
+ },
+ {
+  "phys": 10,
+  "printed": 6,
+  "first_line": "符号消歧（六组）：σ 仅为统计锚尺度参数，不作标准差符号；ε（对数偏移）与ε0"
+ },
+ {
+  "phys": 11,
+  "printed": 7,
+  "first_line": "表4"
+ },
+ {
+  "phys": 12,
+  "printed": 8,
+  "first_line": "log10"
+ },
+ {
+  "phys": 13,
+  "printed": 9,
+  "first_line": "部可校验，且失效时必须有预注册的回退路径。前者引出化学锚的“三重校验门”，后者"
+ },
+ {
+  "phys": 14,
+  "printed": 10,
+  "first_line": "逐维R2 均值择优（ENet 胜出，见§5.5），全数据重训得重建值ˆz；直通轨则直接以观测"
+ },
+ {
+  "phys": 15,
+  "printed": 11,
+  "first_line": "候选维须依次通过三重校验门：（i）逐维Spearman ρ 门——ρ ≥0.30 记一级锚、0.10 ≤"
+ },
+ {
+  "phys": 16,
+  "printed": 12,
+  "first_line": "体强稳，而coriander 区间下限仅0.045；其余4 维呈退化形态（表6）。等级5 的全部"
+ },
+ {
+  "phys": 17,
+  "printed": 13,
+  "first_line": "-0.2"
+ },
+ {
+  "phys": 18,
+  "printed": 14,
+  "first_line": "5.6"
+ },
+ {
+  "phys": 19,
+  "printed": 15,
+  "first_line": "OAV>1"
+ },
+ {
+  "phys": 20,
+  "printed": 16,
+  "first_line": "披露一致。区间信息量方面，bootstrap 区间的全局中位宽1.0 级，优于预注册线2.0（邻"
+ },
+ {
+  "phys": 21,
+  "printed": 17,
+  "first_line": "=0.4"
+ },
+ {
+  "phys": 22,
+  "printed": 18,
+  "first_line": "6.3"
+ },
+ {
+  "phys": 23,
+  "printed": 19,
+  "first_line": "按去共线前后两版报告：三法平均自0.335 升至0.416，其中ENet–GBM 0.158 →0.308、"
+ },
+ {
+  "phys": 24,
+  "printed": 20,
+  "first_line": "Gaussian copula"
+ },
+ {
+  "phys": 25,
+  "printed": 21,
+  "first_line": "Amber"
+ },
+ {
+  "phys": 26,
+  "printed": 22,
+  "first_line": "7.4"
+ },
+ {
+  "phys": 27,
+  "printed": 23,
+  "first_line": "100"
+ },
+ {
+  "phys": 28,
+  "printed": 24,
+  "first_line": "Tripel 质心的距离相对源谱的缩短比）中位0.343、范围[0.232, 0.509]，11/11 款有效基"
+ },
+ {
+  "phys": 29,
+  "printed": 25,
+  "first_line": "表9"
+ },
+ {
+  "phys": 30,
+  "printed": 26,
+  "first_line": "表10"
+ },
+ {
+  "phys": 31,
+  "printed": 27,
+  "first_line": "9"
+ },
+ {
+  "phys": 32,
+  "printed": 28,
+  "first_line": "整链条（图1）。"
+ },
+ {
+  "phys": 33,
+  "printed": 29,
+  "first_line": "表A2"
+ },
+ {
+  "phys": 34,
+  "printed": 30,
+  "first_line": "表A4"
+ },
+ {
+  "phys": 35,
+  "printed": 31,
+  "first_line": "表A5"
+ },
+ {
+  "phys": 36,
+  "printed": 32,
+  "first_line": "表A5（续）"
+ },
+ {
+  "phys": 37,
+  "printed": 33,
+  "first_line": "表A5（续）"
+ },
+ {
+  "phys": 38,
+  "printed": 34,
+  "first_line": "表A6（续）"
+ },
+ {
+  "phys": 39,
+  "printed": 35,
+  "first_line": "表A6（续）"
+ },
+ {
+  "phys": 40,
+  "printed": 36,
+  "first_line": "表A6（续）"
+ },
+ {
+  "phys": 41,
+  "printed": 37,
+  "first_line": "表A7（续）"
+ },
+ {
+  "phys": 42,
+  "printed": 38,
+  "first_line": "值lactic 0.9541；orange/clove 常数维不可算）。"
+ },
+ {
+  "phys": 43,
+  "printed": 39,
+  "first_line": "表A9（续）"
+ },
+ {
+  "phys": 44,
+  "printed": 40,
+  "first_line": "注：∗为退化维（orange/clove/dms 常数维、coriander/A_hops_citrus 饱和维，形态与"
+ },
+ {
+  "phys": 45,
+  "printed": 41,
+  "first_line": "表A10"
+ },
+ {
+  "phys": 46,
+  "printed": 42,
+  "first_line": "STAGE=\"\""
+ },
+ {
+  "phys": 47,
+  "printed": 43,
+  "first_line": "echo \">>> run.sh 全序完成（$(date +%H:%M:%S)）\""
+ },
+ {
+  "phys": 48,
+  "printed": 44,
+  "first_line": "_OAVREF_PATH = os.path.join(DERIVED, \"OAV_ref锚点表.csv\")"
+ },
+ {
+  "phys": 49,
+  "printed": 45,
+  "first_line": "@functools.lru_cache(maxsize=2)"
+ },
+ {
+  "phys": 50,
+  "printed": 46,
+  "first_line": "s = df[col]"
+ },
+ {
+  "phys": 51,
+  "printed": 47,
+  "first_line": "# ----------------------------------------------------------"
+ },
+ {
+  "phys": 52,
+  "printed": 48,
+  "first_line": "if len(sg) != 22:"
+ },
+ {
+  "phys": 53,
+  "printed": 49,
+  "first_line": "\"\"\""
+ },
+ {
+  "phys": 54,
+  "printed": 50,
+  "first_line": "def stat_anchor_mle(z: np.ndarray, starts: tuple = (0.5, 1.0"
+ },
+ {
+  "phys": 55,
+  "printed": 51,
+  "first_line": "zeta_sorted = np.sort(zeta)"
+ },
+ {
+  "phys": 56,
+  "printed": 52,
+  "first_line": "def _class_oav_members(origin_path: str | None = None) -> di"
+ },
+ {
+  "phys": 57,
+  "printed": 53,
+  "first_line": "def anchoring_tiers(Xc: pd.DataFrame | None = None, z: pd.Da"
+ },
+ {
+  "phys": 58,
+  "printed": 54,
+  "first_line": "\"最终路径\": \"化学锚\"}"
+ },
+ {
+  "phys": 59,
+  "printed": 55,
+  "first_line": "oav_ref: float = OAV_REF_DEFAULT) -> np.ndarray:"
+ },
+ {
+  "phys": 60,
+  "printed": 56,
+  "first_line": "\"\"\"逐折：R²=50 维算术均值（R02）；另回逐维R² 与逐维Spearman 均值（仅报告）。\"\"\""
+ },
+ {
+  "phys": 61,
+  "printed": 57,
+  "first_line": "pred = model.predict(X.to_numpy(dtype=float))"
+ },
+ {
+  "phys": 62,
+  "printed": 58,
+  "first_line": "ns = _normal_scores(d7[usable].to_numpy(dtype=float))"
+ },
+ {
+  "phys": 63,
+  "printed": 59,
+  "first_line": "if dim in DIRECT_ANCHOR or dim in BLEND_MAP:"
+ },
+ {
+  "phys": 64,
+  "printed": 60,
+  "first_line": "iu = np.triu_indices(len(dims), k=1)"
+ },
+ {
+  "phys": 65,
+  "printed": 61,
+  "first_line": "v5 = {}"
+ },
+ {
+  "phys": 66,
+  "printed": 62,
+  "first_line": "f\"{d}_s_hat\": s_hat[d].to_numpy(dtype=float),"
+ },
+ {
+  "phys": 67,
+  "printed": 63,
+  "first_line": "else:"
+ },
+ {
+  "phys": 68,
+  "printed": 64,
+  "first_line": "\"boot\": boot, \"vf\": vf, \"appendix\": appendix,"
+ },
+ {
+  "phys": 69,
+  "printed": 65,
+  "first_line": "结构=beer + 50×{dim}_等级/_s_hat/_ci_lo/_ci_hi + 2×{A,F}_acetald"
+ },
+ {
+  "phys": 70,
+  "printed": 66,
+  "first_line": "def deliver_interval(internal: pd.DataFrame, appendix: pd.Da"
+ },
+ {
+  "phys": 71,
+  "printed": 67,
+  "first_line": "interval.to_csv(os.path.join(dst, INTERVAL_NAME), index=Fals"
+ },
+ {
+  "phys": 72,
+  "printed": 68,
+  "first_line": "SUMMARY_COLS = ["
+ },
+ {
+  "phys": 73,
+  "printed": 69,
+  "first_line": "- S3=beer_idx（Beer#）；Date/Name 不触碰；AG62/AG94 杂散格不触碰。"
+ },
+ {
+  "phys": 74,
+  "printed": 70,
+  "first_line": "ref = f\"{col}{r}\""
+ },
+ {
+  "phys": 75,
+  "printed": 71,
+  "first_line": "sheet_map = _sheet_xml_map(zf)"
+ },
+ {
+  "phys": 76,
+  "printed": 72,
+  "first_line": "finally:"
+ },
+ {
+  "phys": 77,
+  "printed": 73,
+  "first_line": "=beer_n!$S$93（AG94 杂散公式不引用）。多余残行（mini 裁剪模板13 行）删除。"
+ },
+ {
+  "phys": 78,
+  "printed": 74,
+  "first_line": "缺省真实路径：内部件/模板/出件走results 与附件（250 卡）；参数化供fixture"
+ },
+ {
+  "phys": 79,
+  "printed": 75,
+  "first_line": "\"\"\"q1_deepen.py —— Q1 深化实验D1–D6（MOD-04）。"
+ },
+ {
+  "phys": 80,
+  "printed": 76,
+  "first_line": "return float(stats.spearmanr(np.asarray(s_direct, dtype=floa"
+ },
+ {
+  "phys": 81,
+  "printed": 77,
+  "first_line": "def _fig_out(name: str) -> str:"
+ },
+ {
+  "phys": 82,
+  "printed": 78,
+  "first_line": "f\"规格参考903 对系桥接表50/50 全桥接所致，V3 同源={v3o['V3']:.4f}）\")"
+ },
+ {
+  "phys": 83,
+  "printed": 79,
+  "first_line": "style = d1[\"tasting_category_fine\"].to_numpy()"
+ },
+ {
+  "phys": 84,
+  "printed": 80,
+  "first_line": "# --- common 依赖（契约§2；B1 落位前seed_of 以契约字面fallback，D7 报告登记）---"
+ },
+ {
+  "phys": 85,
+  "printed": 81,
+  "first_line": "def replication_proof_json_payload(vs2: dict, vs6: dict) -> "
+ },
+ {
+  "phys": 86,
+  "printed": 82,
+  "first_line": "reps = cluster_representatives(g, part)"
+ },
+ {
+  "phys": 87,
+  "printed": 83,
+  "first_line": "\"proof\": payload, \"rho\": rho2, \"tau\": 0.4, \"node_types\": nod"
+ },
+ {
+  "phys": 88,
+  "printed": 84,
+  "first_line": "- 100 次重跑种子1001–1100 字面直传（R16 预注册特例：不套seed_of，特此注释声明）；"
+ },
+ {
+  "phys": 89,
+  "printed": 85,
+  "first_line": "names = g.vs[\"name\"] if \"name\" in g.vs.attributes() else [st"
+ },
+ {
+  "phys": 90,
+  "printed": 86,
+  "first_line": "return {dim: {\"enet\": pd.Series(np.abs(coefs[k]), index=feat"
+ },
+ {
+  "phys": 91,
+  "printed": 87,
+  "first_line": "return pd.DataFrame(rows, columns=[\"维度\", \"rank\", \"代表\"])"
+ },
+ {
+  "phys": 92,
+  "printed": 88,
+  "first_line": "rng = np.random.default_rng(seed_of(22, 0))"
+ },
+ {
+  "phys": 93,
+  "printed": 89,
+  "first_line": "def _write_csv(df: pd.DataFrame, path: Path) -> None:"
+ },
+ {
+  "phys": 94,
+  "printed": 90,
+  "first_line": "pairs = [(\"ENet_GBM\", \"enet\", \"gbm\"), (\"ENet_perm\", \"enet\", "
+ },
+ {
+  "phys": 95,
+  "printed": 91,
+  "first_line": "out_dir = Path(out_dir)"
+ },
+ {
+  "phys": 96,
+  "printed": 92,
+  "first_line": "for i, name in enumerate(names):"
+ },
+ {
+  "phys": 97,
+  "printed": 93,
+  "first_line": "from pathlib import Path"
+ },
+ {
+  "phys": 98,
+  "printed": 94,
+  "first_line": "import os"
+ },
+ {
+  "phys": 99,
+  "printed": 95,
+  "first_line": "predict = make_q1_adapter()"
+ },
+ {
+  "phys": 100,
+  "printed": 96,
+  "first_line": "oav_src = src_conc[c] / thr_of[c]"
+ },
+ {
+  "phys": 101,
+  "printed": 97,
+  "first_line": "summary[\"重采耗尽率\"] = {st: exhausted_total[st] / n_gen"
+ },
+ {
+  "phys": 102,
+  "printed": 98,
+  "first_line": "sigma = np.corrcoef(arr, rowvar=False)"
+ },
+ {
+  "phys": 103,
+  "printed": 99,
+  "first_line": "median_gen(d(x̂,最近真实)) / median_real(LOO 最近邻距离)，IQR 等权欧氏。"
+ },
+ {
+  "phys": 104,
+  "printed": 100,
+  "first_line": ")"
+ },
+ {
+  "phys": 105,
+  "printed": 101,
+  "first_line": "share = ks_share(gen, real)"
+ },
+ {
+  "phys": 106,
+  "printed": 102,
+  "first_line": "for _ in range(n_splits):"
+ },
+ {
+  "phys": 107,
+  "printed": 103,
+  "first_line": "# ===================== T21 · 派生列重建与迁移双口径（R24/R26/R27）======"
+ },
+ {
+  "phys": 108,
+  "printed": 104,
+  "first_line": "feasible_idx = _feasible_indices(pool)"
+ },
+ {
+  "phys": 109,
+  "printed": 105,
+  "first_line": "Z = normal_scores(real)"
+ },
+ {
+  "phys": 110,
+  "printed": 106,
+  "first_line": "for thr, res in results.items():"
+ },
+ {
+  "phys": 111,
+  "printed": 107,
+  "first_line": "# 汇总"
+ },
+ {
+  "phys": 112,
+  "printed": 108,
+  "first_line": "stat_anchor_mle/fuse_chemical/stat_anchor_apply/to_grade），口径"
+ },
+ {
+  "phys": 113,
+  "printed": 109,
+  "first_line": "return members"
+ },
+ {
+  "phys": 114,
+  "printed": 110,
+  "first_line": "\"D3_双轨对照.csv\": ([\"维度\", \"锚型\", \"spearman_直通vs重建\"], (\"exact\", 5"
+ },
+ {
+  "phys": 115,
+  "printed": 111,
+  "first_line": "return"
+ },
+ {
+  "phys": 116,
+  "printed": 112,
+  "first_line": "fc.write_contract(four, f5_out)"
+ },
+ {
+  "phys": 117,
+  "printed": 113,
+  "first_line": "if not p.exists():"
+ },
+ {
+  "phys": 118,
+  "printed": 114,
+  "first_line": "s2 = fc.read_contract(_figdata_path(figdata, \"S2_区间信息量.csv\")"
+ },
+ {
+  "phys": 119,
+  "printed": 115,
+  "first_line": "def render_fig4(figdata=None, out_dir=None):"
+ },
+ {
+  "phys": 120,
+  "printed": 116,
+  "first_line": "def render_fig7(figdata=None, out_dir=None):"
+ },
+ {
+  "phys": 121,
+  "printed": 117,
+  "first_line": "# 面板C：四件套（MMD p / 聚合KS p，辅证）"
+ },
+ {
+  "phys": 122,
+  "printed": 118,
+  "first_line": "label=\"OAV 迁移=源（不恶化边界）\")"
+ },
+ {
+  "phys": 123,
+  "printed": 119,
+  "first_line": "arrowstyle=style, mutation_scale=11,"
+ },
+ {
+  "phys": 124,
+  "printed": 120,
+  "first_line": "ha=\"center\", fontsize=13)"
+ },
+ {
+  "phys": 125,
+  "printed": 121,
+  "first_line": "chain = ["
+ },
+ {
+  "phys": 126,
+  "printed": 122,
+  "first_line": "run()"
+ },
+ {
+  "phys": 127,
+  "printed": 123,
+  "first_line": "label=f\"背景中位{bg_med:.2f}（{len(bg)} 个阈值化合物）\")"
+ },
+ {
+  "phys": 128,
+  "printed": 124,
+  "first_line": "ax.set_yticklabels(mat.index, fontsize=9)"
+ },
+ {
+  "phys": 129,
+  "printed": 125,
+  "first_line": "_SRC = Path(__file__).resolve().parent"
+ },
+ {
+  "phys": 130,
+  "printed": 126,
+  "first_line": "def read_contract(path) -> pd.DataFrame:"
+ },
+ {
+  "phys": 131,
+  "printed": 127,
+  "first_line": "\"\"\"Top-1 频率防御式读取（C 写出=小写enet/gbm/perm，兼容大写变体）。"
+ },
+ {
+  "phys": 132,
+  "printed": 128,
+  "first_line": "q1[\"S3_GB_R2_均值\"] = _entry(float(s1[\"S3_GB_R2\"].mean()),"
+ },
+ {
+  "phys": 133,
+  "printed": 129,
+  "first_line": "lines.append(f\"| {name} | {e['数值']} | {e['出处文件']} | {e['出处字段"
+ },
+ {
+  "phys": 134,
+  "printed": 130,
+  "first_line": "def _ok(check, detail=\"\"):"
+ },
+ {
+  "phys": 135,
+  "printed": 131,
+  "first_line": "checks.append(_fail(\"P06-区间层行数\", f\"期望{expected_rows}，实测{len("
+ },
+ {
+  "phys": 136,
+  "printed": 132,
+  "first_line": "f\"样本行删除由产物行数断言硬门拦截）: \" + \"; \".join(hits[:8])})"
+ },
+ {
+  "phys": 137,
+  "printed": 133,
+  "first_line": "def _father_dim(dim: str) -> str:"
+ },
+ {
+  "phys": 138,
+  "printed": 134,
+  "first_line": "if rtype == \"强度\":"
+ },
+ {
+  "phys": 139,
+  "printed": 135,
+  "first_line": "got = sm.cell(row=i + 1, column=c).value"
+ },
+ {
+  "phys": 140,
+  "printed": 136,
+  "first_line": "\"\"\"数字一致性（m7 底表逐条与出处置读对账）+论文对账接口+措辞红线扫描（§1.6 禁词表）。\"\"\""
+ },
+ {
+  "phys": 141,
+  "printed": 137,
+  "first_line": "# ----------------------------------------------------------"
+ },
+ {
+  "phys": 142,
+  "printed": 138,
+  "first_line": "mark = \"PASS\" if c[\"status\"] == \"PASS\" else \"FAIL\""
+ },
+ {
+  "phys": 143,
+  "printed": 139,
+  "first_line": "return json.loads(Path(path).read_text(encoding=\"utf-8\"))"
+ },
+ {
+  "phys": 144,
+  "printed": 140,
+  "first_line": "def write_f1b(figdata, n=70):"
+ },
+ {
+  "phys": 145,
+  "printed": 141,
+  "first_line": "return jac, freq"
+ },
+ {
+  "phys": 146,
+  "printed": 142,
+  "first_line": "def write_d1(figdata, chem_dims=None):"
+ },
+ {
+  "phys": 147,
+  "printed": 143,
+  "first_line": "return write_csv(pd.DataFrame(rows), Path(figdata) / \"D4_断链O"
+ },
+ {
+  "phys": 148,
+  "printed": 144,
+  "first_line": "write_csv(pd.DataFrame(rows), mid / \"量纲全景_逐列minmax负值占比.csv\")"
+ },
+ {
+  "phys": 149,
+  "printed": 145,
+  "first_line": "internal[f\"{d}_ci_lo\"] = rng.integers(0, 4, n_beers)"
+ },
+ {
+  "phys": 150,
+  "printed": 146,
+  "first_line": "for m in (\"ENet\", \"GBM\", \"perm\"):"
+ },
+ {
+  "phys": 151,
+  "printed": 147,
+  "first_line": "\"直接命中/投影精修\": [\"直接命中\" if i < 4 else \"投影精修\" for i in range(11)"
+ },
+ {
+  "phys": 152,
+  "printed": 148,
+  "first_line": "self.assertTrue(os.path.isdir(p), p)"
+ },
+ {
+  "phys": 153,
+  "printed": 149,
+  "first_line": "def test_csv_read_explicit_utf8(self):"
+ },
+ {
+  "phys": 154,
+  "printed": 150,
+  "first_line": "self.assertEqual(Xn.columns.tolist(), feats)"
+ },
+ {
+  "phys": 155,
+  "printed": 151,
+  "first_line": "sg = common.style_groups()"
+ },
+ {
+  "phys": 156,
+  "printed": 152,
+  "first_line": "\"\"\"S-1 z_atom_estimate：R05 分箱/平局/峰中心口径（手算字面量）。\"\"\""
+ },
+ {
+  "phys": 157,
+  "printed": 153,
+  "first_line": "self.assertTrue(1e-3 <= p[\"eps0\"] <= 0.6 + 1e-9, p)"
+ },
+ {
+  "phys": 158,
+  "printed": 154,
+  "first_line": "def test_knots_linear_inside(self):"
+ },
+ {
+  "phys": 159,
+  "printed": 155,
+  "first_line": "# 映射固定无argmax：12 直锚维的锚定对象=固定化合物列名"
+ },
+ {
+  "phys": 160,
+  "printed": 156,
+  "first_line": "self.assertTrue((out[c] == \"附录维：纯化学锚定降置信\").all())"
+ },
+ {
+  "phys": 161,
+  "printed": 157,
+  "first_line": "for pre in (\"A\", \"F\"):"
+ },
+ {
+  "phys": 162,
+  "printed": 158,
+  "first_line": "\"\"\"layer0_cv/layer0_predict：R02 三候选共享折分、CV 聚合口径、可重放。\"\"\""
+ },
+ {
+  "phys": 163,
+  "printed": 159,
+  "first_line": "self.assertEqual(back.columns.tolist(), tab.columns.tolist()"
+ },
+ {
+  "phys": 164,
+  "printed": 160,
+  "first_line": "def make_internal(n_rows: int = 5) -> pd.DataFrame:"
+ },
+ {
+  "phys": 165,
+  "printed": 161,
+  "first_line": "from q1_delivery import deliver_machine"
+ },
+ {
+  "phys": 166,
+  "printed": 162,
+  "first_line": "from q1_delivery import deliver_interval"
+ },
+ {
+  "phys": 167,
+  "printed": 163,
+  "first_line": "- S-3 两条核心判据（T10 spike，先行立红）："
+ },
+ {
+  "phys": 168,
+  "printed": 164,
+  "first_line": "wb = load_workbook(self.path, data_only=False)"
+ },
+ {
+  "phys": 169,
+  "printed": 165,
+  "first_line": "class TestCardMap(unittest.TestCase):"
+ },
+ {
+  "phys": 170,
+  "printed": 166,
+  "first_line": "def _write(self, n=7):"
+ },
+ {
+  "phys": 171,
+  "printed": 167,
+  "first_line": "def test_strength_rows_full_sweep(self):"
+ },
+ {
+  "phys": 172,
+  "printed": 168,
+  "first_line": "self_check_pre(self.state)"
+ },
+ {
+  "phys": 173,
+  "printed": 169,
+  "first_line": "self.assertEqual(sm[\"AZ1\"].value, \"comments\")"
+ },
+ {
+  "phys": 174,
+  "printed": 170,
+  "first_line": "wb.save(path)"
+ },
+ {
+  "phys": 175,
+  "printed": 171,
+  "first_line": "src, _ = self._fixture_internal_csv(td)"
+ },
+ {
+  "phys": 176,
+  "printed": 172,
+  "first_line": "from openpyxl import load_workbook"
+ },
+ {
+  "phys": 177,
+  "printed": 173,
+  "first_line": "def test_diff_rate_and_invariance(self):"
+ },
+ {
+  "phys": 178,
+  "printed": 174,
+  "first_line": "return float(np.mean(np.asarray(vals) > 1.0))"
+ },
+ {
+  "phys": 179,
+  "printed": 175,
+  "first_line": "def test_d2_schema(self):"
+ },
+ {
+  "phys": 180,
+  "printed": 176,
+  "first_line": "from scipy.stats import spearmanr"
+ },
+ {
+  "phys": 181,
+  "printed": 177,
+  "first_line": "self.assertGreater(proof[\"vs2csv\"][\"max_dev\"], 0.1)"
+ },
+ {
+  "phys": 182,
+  "printed": 178,
+  "first_line": "r1 = q2.leiden_consensus(g, n_runs=5, min_communities=1, max"
+ },
+ {
+  "phys": 183,
+  "printed": 179,
+  "first_line": "self.assertEqual(row[\"rank2\"], \"f2\")"
+ },
+ {
+  "phys": 184,
+  "printed": 180,
+  "first_line": "@staticmethod"
+ },
+ {
+  "phys": 185,
+  "printed": 181,
+  "first_line": "with tempfile.TemporaryDirectory() as td:"
+ },
+ {
+  "phys": 186,
+  "printed": 182,
+  "first_line": "self.assertEqual(list(tab.columns),"
+ },
+ {
+  "phys": 187,
+  "printed": 183,
+  "first_line": "self.assertEqual(list(arg.columns),"
+ },
+ {
+  "phys": 188,
+  "printed": 184,
+  "first_line": "for m in (\"enet\", \"gbm\", \"perm\")}"
+ },
+ {
+  "phys": 189,
+  "printed": 185,
+  "first_line": "import numpy as np"
+ },
+ {
+  "phys": 190,
+  "printed": 186,
+  "first_line": "gen = q3.copula_draw(real, n_gen=50, rng=rng)"
+ },
+ {
+  "phys": 191,
+  "printed": 187,
+  "first_line": "gen = pd.concat([gen, bad], ignore_index=True)"
+ },
+ {
+  "phys": 192,
+  "printed": 188,
+  "first_line": "v = np.full(len(bad), lo)"
+ },
+ {
+  "phys": 193,
+  "printed": 189,
+  "first_line": "gen = pd.DataFrame({\"m1\": [1.0, 0.5], \"m2\": [2.0, -1.0],"
+ },
+ {
+  "phys": 194,
+  "printed": 190,
+  "first_line": "extend_sampler=sampler, max_extend=3)"
+ },
+ {
+  "phys": 195,
+  "printed": 191,
+  "first_line": "+ [4.6] * 200 + [5.4] * 200)"
+ },
+ {
+  "phys": 196,
+  "printed": 192,
+  "first_line": "gates = _json.loads((rd / \"问题3_质量门覆盖.json\")"
+ },
+ {
+  "phys": 197,
+  "printed": 193,
+  "first_line": "[\"b1\", \"diacetyl\", 1.0, 0.8, True, False],"
+ },
+ {
+  "phys": 198,
+  "printed": 194,
+  "first_line": "import json as _json"
+ },
+ {
+  "phys": 199,
+  "printed": 195,
+  "first_line": "self.assertEqual("
+ },
+ {
+  "phys": 200,
+  "printed": 196,
+  "first_line": "import figures_render as fr"
+ },
+ {
+  "phys": 201,
+  "printed": 197,
+  "first_line": "EXPECT = {13: \"fig13_V3结构对比散点\", 14: \"fig14_断链OAV证据\","
+ },
+ {
+  "phys": 202,
+  "printed": 198,
+  "first_line": "self.assertEqual(sorted(report[\"present\"]), expected_files)"
+ },
+ {
+  "phys": 203,
+  "printed": 199,
+  "first_line": "fx.write_q1_results(cls.results, n_beers=6, dims=fx.KEY8)"
+ },
+ {
+  "phys": 204,
+  "printed": 200,
+  "first_line": "def test_export_q3_gate(self):"
+ },
+ {
+  "phys": 205,
+  "printed": 201,
+  "first_line": "class T29M7Summary(unittest.TestCase):"
+ },
+ {
+  "phys": 206,
+  "printed": 202,
+  "first_line": "d = m7.collect(results=self.results)"
+ },
+ {
+  "phys": 207,
+  "printed": 203,
+  "first_line": "tmp2 = self.tmp / \"results_no_cov\""
+ },
+ {
+  "phys": 208,
+  "printed": 204,
+  "first_line": "import pandas as pd"
+ },
+ {
+  "phys": 209,
+  "printed": 205,
+  "first_line": "results = self.tmp / \"good\""
+ },
+ {
+  "phys": 210,
+  "printed": 206,
+  "first_line": "if nan_internal:"
+ },
+ {
+  "phys": 211,
+  "printed": 207,
+  "first_line": "(\"Aroma\", 45, \"A_acetaldehyde\", \"强度\", \"Q\"),"
+ },
+ {
+  "phys": 212,
+  "printed": 208,
+  "first_line": "tick_col = scale[(grade + 1) % 7]"
+ },
+ {
+  "phys": 213,
+  "printed": 209,
+  "first_line": "import zipfile"
+ },
+ {
+  "phys": 214,
+  "printed": 210,
+  "first_line": "interval[f\"{d}_ci_hi\"] = np.clip(machine[d] + 1, 0, 6)"
+ },
+ {
+  "phys": 215,
+  "printed": 211,
+  "first_line": "checks = self._check({\"missing_sheet\": True})"
+ },
+ {
+  "phys": 216,
+  "printed": 212,
+  "first_line": "rep = fx.read_json(results / \"P_first_round_校验报告.json\")"
+ },
+ {
+  "phys": 217,
+  "printed": 213,
+  "first_line": "\"\"\""
+ },
+ {
+  "phys": 218,
+  "printed": 214,
+  "first_line": "# 全角括号路径整体双引号（开工§五）：python 调用行必须带双引号"
+ },
+ {
+  "phys": 219,
+  "printed": 215,
+  "first_line": "joblib 1.6.0、matplotlib 3.10；编排用bash；论文排版用xelatex（TeX Live 2"
+ }
+]

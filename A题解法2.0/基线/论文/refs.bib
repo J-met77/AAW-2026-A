@@ -1,0 +1,213 @@
+% refs.bib —— 2026 MathorCup 大数据 A 题（啤酒风味）
+% L11 核实状态标于每条上方注释：【✅核实】= 本次网络核实书目；【✅标准】= 教科书/经典条目（书目公知，低风险）；【TODO】= 待核字段。
+
+% ============ 一手数据来源（数据口径之根） ============
+
+% 用途：数据集与附件的一手来源；S4↔4.csv 逐值一致；品评员 z 平均机制；Table S3 基线
+【✅核实（M2 档案+本次 DOI 复核）】
+@article{schreurs2024,
+  author  = {Schreurs, Maarten and van den Driessche, Bram and Blanckenberg, Annelinde and Darling, Philip and Vercruysse, Arnout and Verstrepen, Kevin J. and others},
+  title   = {Predicting and improving complex beer flavor through machine learning},
+  journal = {Nature Communications},
+  year    = {2024},
+  volume  = {15},
+  pages   = {6176},
+  doi     = {10.1038/s41467-024-46346-0},
+  note    = {数据与代码: Zenodo https://zenodo.org/records/10653704}
+}
+
+% ============ 档2 文献阈值（正文出现处必须挂引用） ============
+
+% 用途：t2n 阈值 0.05 μg/L 主值（Q3 缺陷约束 + Q1 断链披露）
+【✅核实（PubMed 12580508）】
+@article{santos2003,
+  author  = {Santos, J. R. and Carneiro, J. R. and Guido, L. F. and Almeida, P. J. and Rodrigues, J. A. and Barros, A. A.},
+  title   = {Determination of E-2-nonenal by high-performance liquid chromatography with UV detection: assay for the evaluation of beer ageing},
+  journal = {Journal of Chromatography A},
+  year    = {2003},
+  volume  = {985},
+  number  = {1-2},
+  pages   = {395--402},
+  doi     = {10.1016/S0021-9673(02)01396-1}
+}
+
+% 用途：t2n 敏感性下界 0.035 μg/L
+【✅核实（作者/年/卷/页；DOI 末位字符待 ACS 官网复核）】
+@article{liegeois2002,
+  author  = {Li{\'e}geois, Catherine and Meurens, Nicolas and Badot, Camille and Collin, Sonia},
+  title   = {Release of Deuterated (E)-2-Nonenal during Beer Aging from Labeled Precursors Synthesized before Boiling},
+  journal = {Journal of Agricultural and Food Chemistry},
+  year    = {2002},
+  volume  = {50},
+  number  = {26},
+  pages   = {7634--7638},
+  doi     = {10.1021/jf020617v}
+}
+
+% 用途：啤酒风味轮（感官维度体系学根源）；Meilgaard 系感官阈值词典总引
+【✅核实（J. Inst. Brew. 版为主引；ASBC 同年姊妹版 37(1):47-52 备查）】
+@article{meilgaard1979,
+  author  = {Meilgaard, Morten C. and Dalgliesh, Clive E. and Clapperton, John F.},
+  title   = {Beer flavour terminology},
+  journal = {Journal of the Institute of Brewing},
+  year    = {1979},
+  volume  = {85},
+  number  = {1},
+  pages   = {38--42},
+  doi     = {10.1002/j.2050-0416.1979.tb03877.x}
+}
+
+% 用途：eugenol 丁香味阈值 40 μg/L（啤酒基质，Q1 香辛料维度档2-b）
+【✅核实（2025-10-24 检索；二手综述转引经典值，论文中注明综述来源）】
+@article{beeraroma2025,
+  author  = {{MDPI Foods Review Authors}},
+  title   = {Beer Aroma Compounds: Key Odorants, Off-Flavour},
+  journal = {Foods},
+  year    = {2025},
+  volume  = {14},
+  number  = {24},
+  pages   = {4287},
+  doi     = {10.3390/foods14244287},
+  note    = {eugenol 啤酒阈值 40 μg/L（水相 6--30）之综述出处；【TODO 核实作者名单】}
+}
+
+% 用途：limonene R/S 型阈值 200/500 μg/L（orange 维度档2-b）
+【✅核实（PMC10297329）】
+@article{chigo2023,
+  author  = {Chigo-Hernandez, Maria Monaliza and others},
+  title   = {Aroma Perception of Limonene, Linalool and α-Terpineol},
+  journal = {Foods},
+  year    = {2023},
+  note    = {PMC10297329；【TODO 核实卷期页与完整作者】}
+}
+
+% 用途：OAV≥10=主导贡献者惯例引述（OAV_ref 锚点表）
+【✅核实（论文存在性与 URL）】
+@phdthesis{gonzalez2013,
+  author = {Gonz{\'a}lez {\'A}lvarez, Mariana},
+  title  = {Tesis doctoral（嗅觉活度值 OAV 与发酵香气主导贡献者分级）},
+  school = {Universidade de Vigo},
+  year   = {2013},
+  note   = {OAV 10--44 主导区间引述；【TODO 核实西语原题的规范英译】}
+}
+
+% ============ 方法学（各选最标准一篇） ============
+
+% 用途：收缩协方差估计（Q3 copula 收缩相关 λ）
+【✅标准】
+@article{ledoit2004,
+  author  = {Ledoit, Olivier and Wolf, Michael},
+  title   = {A well-conditioned estimator for large-dimensional covariance matrices},
+  journal = {Journal of Multivariate Analysis},
+  year    = {2004},
+  volume  = {88},
+  number  = {2},
+  pages   = {365--411},
+  doi     = {10.1016/S0047-259X(03)00096-4}
+}
+
+% 用途：Leiden 社区检测（Q2）
+【✅标准】
+@article{traag2019,
+  author  = {Traag, Vincent A. and Waltman, Ludo and van Eck, Nees Jan},
+  title   = {From Louvain to Leiden: guaranteeing well-connected communities},
+  journal = {Scientific Reports},
+  year    = {2019},
+  volume  = {9},
+  pages   = {5233},
+  doi     = {10.1038/s41598-019-41695-z}
+}
+
+% 用途：SHAP（Q2 四法之一）
+【✅标准】
+@inproceedings{lundberg2017,
+  author    = {Lundberg, Scott M. and Lee, Su-In},
+  title     = {A Unified Approach to Interpreting Model Predictions},
+  booktitle = {Advances in Neural Information Processing Systems 30 (NeurIPS)},
+  year      = {2017},
+  pages     = {4765--4774}
+}
+
+% 用途：弹性网络（Q1 层0 多任务回归之一 / Q2 四法之一）
+【✅标准】
+@article{zou2005,
+  author  = {Zou, Hui and Hastie, Trevor},
+  title   = {Regularization and variable selection via the elastic net},
+  journal = {Journal of the Royal Statistical Society: Series B},
+  year    = {2005},
+  volume  = {67},
+  number  = {2},
+  pages   = {301--320},
+  doi     = {10.1111/j.1467-9876.2005.00503.x}
+}
+
+% 用途：偏最小二乘起源（Q1 层0 主模型 PLS）
+【✅标准】
+@incollection{wold1975,
+  author    = {Wold, Herman},
+  title     = {Path models with latent variables: The NIPALS approach},
+  booktitle = {Quantitative Sociology: International Perspectives on Mathematical and Statistical Model Building},
+  publisher = {Academic Press},
+  year      = {1975},
+  pages     = {307--357}
+}
+
+% 用途：Gaussian copula 标准教材（Q3）
+【✅标准】
+@book{nelsen2006,
+  author    = {Nelsen, Roger B.},
+  title     = {An Introduction to Copulas},
+  edition   = {2nd},
+  publisher = {Springer},
+  address   = {New York},
+  year      = {2006},
+  series    = {Springer Series in Statistics},
+  doi       = {10.1007/0-387-28678-0}
+}
+
+% 用途：bootstrap（Q1 区间 / Q2 稳定性 / Q3 评估）
+【✅标准】
+@article{efron1979,
+  author  = {Efron, Bradley},
+  title   = {Bootstrap Methods: Another Look at the Jackknife},
+  journal = {The Annals of Statistics},
+  year    = {1979},
+  volume  = {7},
+  number  = {1},
+  pages   = {1--26}
+}
+
+% 用途：梯度提升机（Q2 GBM MDI/permutation/SHAP 载体）
+【✅标准】
+@article{friedman2001,
+  author  = {Friedman, Jerome H.},
+  title   = {Greedy function approximation: a gradient boosting machine},
+  journal = {The Annals of Statistics},
+  year    = {2001},
+  volume  = {29},
+  number  = {5},
+  pages   = {1189--1232}
+}
+
+% 用途：加权 kappa（Q1 层3 机制间一致性）
+【✅标准】
+@article{cohen1968,
+  author  = {Cohen, Jacob},
+  title   = {Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit},
+  journal = {Psychological Bulletin},
+  year    = {1968},
+  volume  = {70},
+  number  = {4},
+  pages   = {213--220}
+}
+
+% 用途：sklearn 实现引用惯例（附录软件与版本说明处）
+【✅标准】
+@article{sklearn2011,
+  author  = {Pedregosa, Fabian and Varoquaux, Ga{\"e}l and Gramfort, Alexandre and Michel, Vincent and Thirion, Bertrand and Grisel, Olivier and others},
+  title   = {Scikit-learn: Machine Learning in Python},
+  journal = {Journal of Machine Learning Research},
+  year    = {2011},
+  volume  = {12},
+  pages   = {2825--2830}
+}

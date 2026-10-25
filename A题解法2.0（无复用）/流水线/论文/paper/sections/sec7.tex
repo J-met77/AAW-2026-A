@@ -1,0 +1,127 @@
+% sec7.tex — 模型三：风格条件生成、感官画像与跨风格迁移（Q3）
+\section{模型三：风格条件生成、感官画像与跨风格迁移}\label{sec:q3}
+
+\subsection{copula 生成机制与选型}\label{subsec:q3-copula}
+
+22 个风格的样本量 $n=3$--$31$，而特征维 231，深度生成模型（GAN/Diffusion）在此量级下不可辨识亦不可训练，且为题面明令禁用；本文显式选用风格条件 Gaussian copula：结构相关性参数化、边际分布免假设，是小样本条件下可估计、可校验的生成机制。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig8_gen_transfer}
+\caption{问题三生成与迁移机制：左侧为风格条件 Gaussian copula 生成链（组内秩 $\to$ 正态得分 $\to$ $\Sigma_\lambda$ 收缩（$\lambda$ 按样本量分档 0.5/0.7/0.85）$\to$ Cholesky 采样 $\to$ $\Phi$ 回均匀刻度 $\to$ 经验分位反变换 $\to$ 值域裁剪与支撑保障），右侧为迁移约束阶梯（目标风格采样 1000 $\to$ 主口径筛选 $\to$ 可行集非空取距源最近、为空则追加采样与投影精修，敏感口径并列呈现）。此图为流程示意，不涉及数据。}
+\label{fig:fig8}
+\end{figure}
+生成链条分五步（图~\ref{fig:fig8}）。第一步，组内逐列取秩并转正态得分：
+\begin{equation}\label{eq:7_1}
+u_{ij}=\frac{r_{ij}-0.5}{n},\qquad z_{ij}=\Phi^{-1}(u_{ij}),
+\end{equation}
+其中 $\Phi$ 为标准正态分布函数，$r_{ij}$ 为第 $i$ 样本在第 $j$ 列的组内秩。第二步，估计正态得分相关阵 $\hat{\Sigma}$ 并作收缩正则化：
+\begin{equation}\label{eq:7_2}
+\Sigma_{\lambda}=(1-\lambda)\,\hat{\Sigma}+\lambda\,\mathrm{diag}(\hat{\Sigma})+\varepsilon I,
+\end{equation}
+收缩量 $\lambda$ 按风格样本量分档（表~\ref{tab:q3-lambda}）：$n\ge15$ 取 0.5、$10\le n\le14$ 取 0.7、$n<10$ 取 0.85，样本越少收缩越强。
+第三步，Cholesky 分解 $\Sigma_\lambda=LL^{\top}$，采样 $y=L\xi$（$\xi\sim\mathcal{N}(0,I)$）并经 $\Phi$ 回到均匀刻度、截断于 $[0.5/n,\ 1-0.5/n]$。第四步，经验分位反变换
+\begin{equation}\label{eq:7_3}
+x_j=\hat{F}_j^{-1}(u_j)
+\end{equation}
+以组内经验边际精确反形，生成列的边际分布与观测逐列保形；再逐列裁剪至该风格观测值域（化学有效性谓词）。第五步，支撑保障与派生列重写：最近邻判别比（NN 比）超过真实留一最近邻中位 3 倍的样本触发拒绝重采样（上限 10 次，耗尽行为预定义并写明），4 个派生汇总列以全数据线性映射统一重写以保持求和恒等式（评估见 \S\ref{subsec:q3-derived}）。
+实现含组内常数列防护：唯一值列的相关系数置 0、对角置 1、生成值直接取观测常值，避免零方差列令相关估计失效。这道防护源于原型阶段的教训：样本量最小的几个风格组里普遍存在整列恒取常数的特征列，直接估计相关阵会产出未定义值并令分解失败，故将其固定为生成链的前置步骤。
+
+\begin{table}[htbp]
+\centering
+\setlength{\tabcolsep}{4pt}
+\caption{收缩参数 $\lambda$ 的预注册分档与五档扫描（NN 比中位）}
+\label{tab:q3-lambda}
+\begin{tabular}{lccccc}
+\toprule
+扫描档 $\lambda$ & 0.3 & 0.5 & 0.7 & 0.85 & 0.95 \\
+\midrule
+NN 比中位 & 0.904 & 0.946 & 0.980 & 0.997 & 1.009 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\small
+注：分档规则为 $n\ge15\to0.5$、$10$--$14\to0.7$、$<10\to0.85$；五档扫描的 NN 比中位单调上升且全部落在门带 $[0.45,2.0]$ 内。数据源 \texttt{results\textbackslash 问题3\_汇总.json}。
+\end{flushleft}
+\end{table}
+
+\subsection{质量门与四件套}\label{subsec:q3-gate}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig10_gate_quartet}
+\caption{22 个风格的质量门实跑中，NN 判别比中位仅 \texttt{Brett/cofermented} 一款达 2.111、越过门带上限 2.0 约 5.5\%（$n=6$、$\lambda=0.85$，照实标出），其余 21 款全部落带内（四件套 NN 比中位 0.976）；KS（Kolmogorov--Smirnov）逐列占比面板全部高于 0.8 门线；第三面板 MMD 与聚合 KS $p$ 值仅作``不拒绝''辅证、不作生成质量支持。作图数据来自 S4\_质量门覆盖.csv 与 F5\_四件套.csv。}
+\label{fig:fig10}
+\end{figure}
+每个风格的生成器须经预注册质量门方可使用：
+\begin{equation}\label{eq:7_4}
+\mathrm{gate}=\mathbf{1}\bigl[\mathrm{med}(\mathrm{NN})\in[0.45,\,2.0]\bigr]\cdot\mathbf{1}\bigl[\eta_{\mathrm{chem}}=100\%\bigr]\cdot\mathbf{1}\bigl[q_{\mathrm{KS}}\ge80\%\bigr],
+\end{equation}
+其中 $\eta_{\mathrm{chem}}$ 为化学有效率、$q_{\mathrm{KS}}$ 为逐列 KS 检验（$p\ge0.05$）的通过列占比；NN 判别比刻画生成样本与真实样本在特征空间的贴近程度，比值接近 1 表示两分布贴合，过小提示记忆、过大提示失真，故取中位落在 $[0.45,2.0]$ 带内为过门。
+实跑覆盖为 \textbf{21/22}。唯一未过门的 \texttt{Brett/cofermented} 样本量 $n=6$、分档已取最高收缩 $\lambda=0.85$，NN 比仍达 2.111，超上界约 5.5\%；其列独立基线的 NN 比为 2.644，同样超出带外——$n=6$ 时门带本身区分力不足，归因于极小样本而非生成机制失效。
+被点名的 4 个风格全部过门：\texttt{Tripel}（$n=28$、$\lambda=0.5$、NN $=1.0933$）、\texttt{Kriek}（$n=10$、$\lambda=0.7$、NN $=0.9665$）、\texttt{Lambic}（$n=11$、$\lambda=0.7$、NN $=0.8301$）与 \texttt{Pils/Lager}（$n=11$、$\lambda=0.7$、NN $=1.0069$），停机条款未触发（图~\ref{fig:fig10}）。
+四件套评估结果：22 风格 NN 比中位 0.976、化学有效率全部 100\%、逐列 KS 通过占比 0.987--1.0；拒绝重采样在全部 22 风格上零耗尽。
+
+\subsection{区分力边界与相关结构保真}\label{subsec:q3-fidelity}
+
+辅助指标只按其证据级别使用：MMD 置换检验 $p$ 与配对半分裂基准的聚合 KS $p$ 中位均为 1.0（全部 22 风格），只能作``不拒绝''的一致性陈述，不得写成生成质量支持。
+质量门的区分力边界需要交代：经验边际精确反形使逐列边际保形按构造成立、KS 检验在该设计下几乎不具拒绝力，列独立构造亦可使 NN 比落入带内。
+因此正面区分力以基线反差呈现：\texttt{Tripel} 生成谱的 KS 通过占比 0.99，而其均值噪声基线仅 0.45。同一门带指标由此对``有结构的生成''与``无结构的噪声''给出明确分野。
+真正的判别证据是相关结构保真：生成谱与真实谱的 $231\times231$ 秩相关矩阵元素级 Spearman 对照覆盖 22/22 风格，相关系数落在 $[0.8466,\,0.9527]$、中位 0.9308，点名风格 \texttt{Tripel} 为 0.9415；作为对照，列独立与均值噪声两基线的中位分别为 $-0.0026$ 与 $0.0025$，绝对值均不足 0.005。
+
+\subsection{感官画像}\label{subsec:q3-profile}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig11_profile_compare}
+\caption{真实谱与生成谱的风格画像对比（22 风格 $\times$ 8 关键维中位等级，左真实、右生成）：两联热图格纹高度一致——\texttt{coriander} 行在两联均 22/22 全 6、\texttt{orange} 行均全 0，\texttt{stale\_hops} 维持 1 级 $\times$ 17 风格与 0 级 $\times$ 5 风格的二值形态，生成谱原样复现了问题一披露的退化结构。画像为相对画像，继承问题一标定的全部不确定性。热图依据 F11\_真实风格谱对比.csv 绘制。}
+\label{fig:fig11}
+\end{figure}
+生成谱经问题一管线（化学重建层＋三锚标定）转换为等级与区间，得 22 风格 $\times$ 50 维共 1100 行画像。
+画像中 \texttt{coriander} 在 22/22 个风格的中位等级均为 6、\texttt{orange} 均为 0、\texttt{stale\_hops} 呈 1 级 $\times$17 个风格与 0 级 $\times$5 个风格的二值形态——这三个维度原样复现了问题一已披露的退化结构。
+因此画像定位为\textbf{相对画像}：其数值继承问题一标定的全部不确定性，横向比较风格间差异有效，绝对等级不作过度解读；画像链以函数级复用问题一管线，12500 格预测与交付内部件零不一致（图~\ref{fig:fig11}）。
+
+\subsection{跨风格迁移与缺陷约束}\label{subsec:q3-transfer}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig12_oav_paired}
+\caption{迁移缺陷约束逐格证据（11 款 \texttt{Pils/Lager} $\to$ \texttt{Tripel}，4 个约束化合物，双对数轴）：44 个点全部位于``迁移 $=$ 源''对角线的不恶化边界上或其下方——24 点被投影精修钉定在对角线上（OAV（气味活度值）与源等值），20 点为可行集内直接命中、落在边界下方，44/44 达标；感官级 \texttt{stale\_hops} 约束另经问题一管线复核（达标 10/11）。全部点位取自 F12\_迁移缺陷OAV对照.csv。}
+\label{fig:fig12}
+\end{figure}
+缺陷约束采用双口径``$4+1$''结构：主口径为严格字面不等式 $\mathrm{OAV}^{\text{迁移}}\le\mathrm{OAV}^{\text{源}}$，覆盖 4 个化合物级约束（DMS、diacetyl、4VG 取官方阈值，t2n 取文献阈值）与 1 个感官级约束（\texttt{stale\_hops}——陈酒花无单一化合物列，经问题一管线预测等级 $\le$ 源等级，并说明其对问题一误差的继承）；敏感口径放宽为 $\le\max(\text{源},\ \text{目标风格 P95})$，与主口径并列呈现。
+迁移为采样式：从 \texttt{Tripel} 生成器采样 1000 个候选谱，按主口径约束筛选出可行集，在可行集内取 IQR 尺度等权欧氏距离
+\begin{equation}\label{eq:7_5}
+d\bigl(x,\,x^{\mathrm{src}}\bigr)=\Bigl(\textstyle\sum_{k}\bigl((x_k-x^{\mathrm{src}}_k)/\mathrm{IQR}_k\bigr)^{2}\Bigr)^{1/2}
+\end{equation}
+距源谱最近者；可行集为空时按预注册阶梯处理（算法~\ref{alg:transfer}）。
+
+\begin{algorithm}[htbp]
+\caption{跨风格迁移的约束筛选与投影精修（预注册阶梯）}
+\label{alg:transfer}
+\begin{algorithmic}[1]
+\REQUIRE 源谱 $x^{\mathrm{src}}$（\texttt{Pils/Lager} 某款）；目标风格生成器 $G$（\texttt{Tripel}）；主口径约束集 $\mathcal{C}$（4 化合物级＋1 感官级）
+\ENSURE 迁移谱 $x^{\mathrm{tr}}$ 与逐格性质标注
+\STATE 自 $G$ 采样 1000 个候选谱，按 $\mathcal{C}$ 筛选可行集 $\mathcal{F}$
+\IF{$\mathcal{F}\neq\emptyset$}
+  \STATE 直接命中：取 $\mathcal{F}$ 中按式 \eqref{eq:7_5} 距 $x^{\mathrm{src}}$ 最近者
+\ELSE
+  \STATE 追加采样至 $10\times1000$，重筛 $\mathcal{F}$
+  \IF{仍为空}
+    \STATE 投影精修：取距源最近候选，将 4 个约束化合物的浓度钉至源水平（OAV 等值，不恶化边界），性质标注``后处理满足''
+  \ENDIF
+\ENDIF
+\STATE 感官级约束经问题一管线复核预测等级，逐格记录``直接/投影''性质
+\RETURN $x^{\mathrm{tr}}$、逐格标注与质心缩短比
+\end{algorithmic}
+\end{algorithm}
+
+11 款 \texttt{Pils/Lager} 逐款迁移至 \texttt{Tripel} 的结果按性质逐款区分披露：直接命中 5 款、投影精修 6 款。
+化合物级约束 44/44 行逐行不等式复核成立。其构成为 24 行后处理满足（投影钉定）＋20 行直接可行；敏感口径并列结果同为 44/44。
+感官级达标 10/11，唯一超差的 \texttt{beer}~124 预测等级超源 1 级、落在继承误差内；迁移有效性基准（迁移谱对 \texttt{Tripel} 质心的距离相对源谱的缩短比）中位 0.343、范围 $[0.232,\,0.509]$，11/11 款有效基准全部成立（图~\ref{fig:fig12}）。
+
+\subsection{派生列评估与阈值敏感性}\label{subsec:q3-derived}
+
+4 个派生汇总列的线性重建精度按结果文件口径披露（$X$ 的 log10 空间、250 行全数据、语义成员清单无截距 OLS、居中 TSS 的 $R^2$）：\texttt{esters\_sum} 0.942、\texttt{aroma\_hops\_sum} 0.962、\texttt{acids\_sum} 0.639、\texttt{sulfur\_sum} 0.509，四值均未达 0.98 报告线。
+未达标归因于成员列的检出限删失占位——$-1.818$ 处是检出限指纹而非真值，截断信息使回归无法完备；其中 \texttt{sulfur\_sum} 0.51 单独点名。成员集维持语义归类不变，不为凑精度换集。
+与此相关的谓词豁免亦如实说明：该 4 列的化学有效性由``与全数据映射恒等''复核接管，OLS 统一重写可合理越出风格观测派生值域，不构成化学无效。
+阈值敏感性方面，t2n 感官阈值取 0.035/0.05/0.1~$\mu$g/L 三档 \cite{liegeois2002,santos2003} 时，化合物级达标数恒为 4/4，同种子隔离采样噪声后迁移谱变化为 0：主口径约束是相对判据，阈值同除不变，投影钉定在浓度空间取源等值亦不受阈值影响——``不敏感''是判据结构的必然结果而非阈值考据失效。

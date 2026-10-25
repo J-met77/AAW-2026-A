@@ -1,0 +1,78 @@
+﻿{
+  "tau_main": 0.4,
+  "tau_sensitivity": [
+    0.3,
+    0.4,
+    0.5
+  ],
+  "n_communities_by_tau": {
+    "0.3": 86,
+    "0.4": 117,
+    "0.5": 157
+  },
+  "n_nodes": 231,
+  "n_edges_main": 1569,
+  "negative_strong_pairs": 91,
+  "cpm_resolution_median_edge_weight": 0.474895606320458,
+  "n_runs": 100,
+  "consensus_threshold": 0.5,
+  "final_seed": 2026,
+  "n_communities": 117,
+  "n_representatives": 117,
+  "compression_pct": 49.4,
+  "jaccard_pre": {
+    "ENet~MDI": 0.21600000000000003,
+    "ENet~Perm": 0.20199999999999996,
+    "MDI~Perm": 0.698,
+    "mean": 0.37199999999999994
+  },
+  "jaccard_post": {
+    "ENet~MDI": 0.26,
+    "ENet~Perm": 0.23399999999999999,
+    "MDI~Perm": 0.7419999999999999,
+    "mean": 0.4119999999999999
+  },
+  "top1_freq_enet_mean": 0.7631999999999999,
+  "top1_freq_mdi_mean": 0.61636,
+  "bootstrap": {
+    "n": 500,
+    "methods": [
+      "ENet",
+      "GBM_MDI"
+    ],
+    "n_jobs": 6,
+    "checkpoint": "C:\\Users\\21732\\Desktop\\mathorcup正赛\\A题解法2.0（无复用）\\流水线\\results\\问题2_bootstrap检查点.pkl"
+  },
+  "reproduction": {
+    "口径": "1.csv 原始值 pairwise-complete Spearman（不做缺失插补；NaN 列逐对剔除）",
+    "n_cells_2csv": 26565,
+    "max_abs_dev_2csv": 6.661338147750939e-16,
+    "mean_abs_dev_2csv": 1.5901103931861018e-16,
+    "n_cells_6csv": 2200,
+    "max_abs_dev_6csv": 5.551115123125783e-16,
+    "mean_abs_dev_6csv": 1.4875484507474755e-16,
+    "threshold": 6.7e-16,
+    "pass": true
+  },
+  "mdi_global_vs_official": {
+    "ENet_top20_重叠": 7,
+    "MDI_top20_重叠": 11,
+    "ENet_秩相关": 0.2282447231201811,
+    "MDI_秩相关": 0.3620125002433848,
+    "声明": "官方 GBM=外部总体偏好评分模型，目标不在附件、与逐感官维目标不同质，仅作全局排名对照，严禁逐维度冒用"
+  },
+  "shap": "四法设计、三法实现：SHAP 依预注册砍序砍除（GBM SHAP 为第 4 法，本实现未纳入 Top-3 计分；8.xlsx GBM SHAP Values 表仅作外部存在性披露），方法间对照=ENet 系数/GBM MDI/permutation 三法。",
+  "方法参数": {
+    "ENet": {
+      "alpha": 0.5,
+      "l1_ratio": 0.5,
+      "max_iter": 5000
+    },
+    "GBM": {
+      "n_estimators": 100,
+      "max_depth": 3
+    },
+    "permutation": "n_repeats=10 全数据版（对拟合样本评估，无留出集，内禀限制）",
+    "种子": "重要性 seed_of(2,900)；bootstrap seed_of(2,i)；聚类 1001–1100/终划分 2026"
+  }
+}

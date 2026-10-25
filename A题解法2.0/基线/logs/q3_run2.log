@@ -1,0 +1,29 @@
+============================== Q3 pipeline ==============================
+[生成] 22 风格 copula（λ 分档）...
+  Blond              n=31 λ=0.5 NN=0.93 KS%=1.00 过门
+  Tripel             n=28 λ=0.7(调) NN=0.84 KS%=1.00 过门
+  Strong ale         n=18 λ=0.5 NN=1.93 KS%=1.00 过门
+  Hoppy              n=17 λ=0.5 NN=1.74 KS%=1.00 过门
+  Stout/Porter       n=13 λ=0.95(调) NN=0.35 KS%=1.00 未过
+  Amber              n=12 λ=0.95(调) NN=1.08 KS%=1.00 过门
+  Brown              n=12 λ=0.5(调) NN=0.73 KS%=1.00 过门
+  Wheat              n=12 λ=0.7 NN=0.66 KS%=1.00 过门
+  Lambic             n=11 λ=0.7 NN=1.98 KS%=1.00 过门
+  Pils/Lager         n=11 λ=0.5(调) NN=0.90 KS%=1.00 过门
+  Dubbel             n=10 λ=0.5(调) NN=0.62 KS%=1.00 过门
+  Kriek              n=10 λ=0.7 NN=0.65 KS%=1.00 过门
+  Saison             n=10 λ=0.7 NN=1.01 KS%=1.00 过门
+  Christmas          n= 9 λ=0.7(调) NN=0.58 KS%=1.00 过门
+  Fruitbeer          n= 8 λ=0.85 NN=1.47 KS%=1.00 过门
+  Low/No alcohol     n= 8 λ=0.85 NN=1.01 KS%=1.00 过门
+  West Flanders ale  n= 7 λ=0.85 NN=0.76 KS%=1.00 过门
+  Brett/cofermented  n= 6 λ=0.85 NN=0.48 KS%=1.00 过门
+  Flanders old brown n= 5 λ=0.85 NN=0.66 KS%=1.00 过门
+  Scotch             n= 5 λ=0.85 NN=0.74 KS%=1.00 过门
+  Brut               n= 4 λ=0.85 NN=0.54 KS%=1.00 过门
+  Faro               n= 3 λ=0.85 NN=0.45 KS%=1.00 过门
+[评估] 四件套 ...
+[迁移] Pils/Lager 11 款 → Tripel ...
+[画像] 复用 Q1 层0（重新拟合 ENet 主模型于全样本）...
+[画像] 区间中位宽度=0.0
+[Q3 DONE] must_fail = []

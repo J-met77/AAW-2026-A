@@ -1,0 +1,99 @@
+
+\section{假设与符号}\label{sec:assumption}
+
+\subsection{模型假设}
+
+下列 9 条假设（A1--A8 及备选 A9，见表~\ref{tab:assume}）只收题目与数据背景层面的理想化口径，每条一句假设并附依据条款；编码、统计口径与随机种子等技术约定不入假设，见 3.3 节与各方法章。
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{模型假设清单（8 条$+$备选 1 条）}\label{tab:assume}
+\begin{tabular}{p{0.9cm}p{10.5cm}p{2.6cm}}
+\toprule
+编号 & 假设内容 & 依据条款 \\
+\midrule
+A1 & 2/5/6.csv 三个相关矩阵均为同一样本（$N{=}250$）上的 Spearman 秩相关 & §1.3-1 \\
+A2 & 231 个特征列量纲四类：log10 浓度 173、原始浓度 48、理化 log10 6、派生汇总 4；理化列为 log10(真实量纲) & §1.3-2/3 \\
+A3 & $-1.824$（实测指纹 $-1.817819$）为检出限删失编码、校准集 0 值为低于检出限，均非异常值 & §1.3-4/1.4 \\
+A4 & diacetyl、t2n 数据列单位为 $\mu$g/L & §1.3-5 \\
+A5 & 1.csv 的 73 个缺失单元格适用风格组内中位数插补（改进``NaN$\to$0''口径）；7.csv 三个 palate 列结构性缺失，排除不插补 & §1.4 \\
+A6 & 官方阈值（threshold\_mean，43 行）与文献档阈值在啤酒基质中适用，OAV 可作风味强度代理；$\mathrm{OAV}_{\mathrm{ref}}{=}10$ 主锚（双重性质披露） & §1.5 \\
+A7 & limonene 未拆分对映体，取 R-(+) 阈值 200 $\mu$g/L 并披露（S 型 500 对照） & §1.5 \\
+A8 & z$\to$0--6 映射的可识别性基于序可比（逐维单调映射良定义），不要求逆变换；问题一交付为构造性估计 & §三/§八① \\
+A9（备选） & 官方梯度提升模型（GBM）与 SHAP（Shapley 加性解释）重要性为外部总体偏好模型、目标不同质，仅作全局对照 & §1.3-6/4.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A6、A7 涉及的文献阈值：trans-2-nonenal 取 $0.035$--$0.1\ \mu$g/L 文献区间\cite{santos2003,liegeois2002}；limonene 对映体阈值取自食品风味阈值研究\cite{chigo2023}；eugenol 阈值为转引自综述的二手值\cite{mdpi2025}。三者均收录于文献阈值表并标注档位。
+
+\subsection{符号说明}
+
+全文符号统一于表~\ref{tab:symbol}；化合物浓度类矩阵在 log10 空间表述，与量纲字典口径一致。
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{longtable}{p{2.6cm}p{10.3cm}p{2.4cm}}
+\caption{符号说明（37 条）}\label{tab:symbol}\\
+\toprule
+符号 & 含义 & 单位/值域 \\
+\midrule
+\endfirsthead
+\multicolumn{3}{l}{\footnotesize 表~\ref{tab:symbol}（续）}\\
+\toprule
+符号 & 含义 & 单位/值域 \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+$X$ & 规范特征矩阵（250$\times$231；原始浓度、派生列取 $\log_{10}(c{+}\varepsilon)$） & 无量纲（log10 空间） \\
+$X_c$ & 浓度原生单位矩阵（log 列按 $10^{x}$ 还原）；OAV 计算输入 & 原生单位 \\
+$z$ & 4.csv 感官 z 值（逐维中心化连续观测） & 列标准差 0.37--0.86 \\
+$\hat{z}$ & 层 0 化学重建模型的 z 预测值 & 无量纲 \\
+$z_{\mathrm{atom}}$ & 统计锚软原子位置（左半区直方图峰中心） & z 尺度 \\
+$\sigma$ & 统计锚混合正部尺度参数 & z 尺度 \\
+$\alpha,\ \beta$ & 统计锚 Beta 正部形状参数 & 无量纲 \\
+$\varepsilon_0$ & 统计锚 0 膨胀混合权重 & 概率 \\
+$\mu$ & 统计锚线性均值（$\mu{=}-\sigma z_{\mathrm{atom}}$） & z 尺度 \\
+$\hat{s}$ & 连续分（统计锚维、化学锚维与附录维各有其式） & 0--6 分 \\
+$r$ & 等级 $r=\mathrm{round}(\hat{s})$ & $\{0,\dots,6\}$ 整数 \\
+$\ell$ & 量表等级下标（1--6 档） & 档序 \\
+$o_\ell$ & OAV 切点 $o_\ell=\mathrm{OAV}_{\mathrm{ref}}^{(\ell-1)/5}$ & 无量纲比值 \\
+$\zeta_\ell$ & z 尺度切点（由 $\ln o_\ell$ 经回归反解） & z 尺度 \\
+$\beta_0,\ \beta_1$ & $z\to\ln\mathrm{OAV}$ 逐维回归截距/斜率（$\zeta_\ell$ 反解用） & --- \\
+$\mathrm{OAV}_{\mathrm{ref}}$ & OAV 分档锚点常数（主值 10、敏感性 $[10,100]$） & 无量纲 \\
+$g(\cdot)$ & 化学锚维分段线性融合函数 & z$\to$0--6 分 \\
+$\varepsilon$ & 特征工程对数偏移（列最小正值之半） & 原生单位 \\
+$\rho$ & Spearman 秩相关系数（分级/断链/保真/簇内多语境） & $[-1,1]$ \\
+$R^2$ & 决定系数（层 0 择优、桥接、派生列重建） & $(-\infty,1]$ \\
+$\kappa$ & 加权 $\kappa$（二次权重，V1 机制间一致性） & $[-1,1]$ \\
+$B$ & bootstrap 次数（Q1 区间 1000、Q2 重要性 500） & 次数 \\
+$\tau$ & 问题二建图正边阈值（主 0.4、敏感性 $\{0.3,0.5\}$） & $\rho$ 尺度 \\
+$J$ & 方法间 Jaccard 相似度（去共线前后两版） & $[0,1]$ \\
+Borda 分 & 三法 Borda 计分（每法 $p_c{+}1-\mathrm{rank}$ 取平均） & 正分值 \\
+$p_c$ & Borda 公式中的候选代表总数 & 计数 \\
+$\Sigma_\lambda$ & 收缩相关矩阵 $=(1-\lambda)\hat{\Sigma}+\lambda\,\mathrm{diag}(\hat{\Sigma})+\varepsilon I$ & 相关系数矩阵 \\
+$\lambda$ & copula 收缩参数（分档 0.5/0.7/0.85） & $[0,1]$ \\
+$\Phi$ & 标准正态分布累积分布函数 & $[0,1]$ \\
+$n,\ N$ & 风格内样本量 $n$（实测 3--31）、全局样本数 $N{=}250$ & 计数 \\
+NN 比 & 最近邻判别比（生成谱对真实谱） & 门带 $[0.45,2.0]$ \\
+KS & Kolmogorov--Smirnov 统计量（逐列边际保形） & $p\in[0,1]$ \\
+MMD & 最大均值差异（置换检验，辅证） & 距离 \\
+$p$ & 统计检验 p 值 & $[0,1]$ \\
+IQR 距离 & IQR 尺度等权欧氏距离（可行集选最近） & 以列 IQR 为单位 \\
+\texttt{seed\_of(·)} & 种子派生函数 $=42+1000\times\mathit{exp\_id}+\mathit{sub}$ & 正整数 \\
+$[\mathrm{ci\_lo},\ \mathrm{ci\_hi}]$ & bootstrap 95\% 区间（附录维为 OAV$_{\mathrm{ref}}$ 两档非抽样区间） & 0--6 整数 \\
+\end{longtable}
+\endgroup
+
+\textbf{符号消歧（六组）}：$\sigma$ 仅为统计锚尺度参数，不作标准差符号；$\varepsilon$（对数偏移）与 $\varepsilon_0$（零膨胀权重）分写；$p$ 留给检验 p 值，Borda 候选数记 $p_c$；$N{=}250$ 为全局样本数、$n_j$ 为第 $j$ 风格样本量；$\beta$ 为 Beta 形状参数，$\beta_0,\beta_1$ 为 $\zeta_\ell$ 反解回归系数；$\rho$ 四种语境均为 Spearman 秩相关，由上下文限定。
+
+\subsection{命名约定与预注册常量}
+
+命名三则：感官维度一律采用 4.csv 规范名（\texttt{bitternes} 无末位 s 系数据原貌，不改拼）；化合物名采用 R 风格转义原名（如 \texttt{X.E..2.nonenal}），跨表转换只经命名映射终版；风格名以 1.csv 风格标签列（tasting\_category\_fine）原值为唯一拼写（如 \texttt{Pils/Lager}）。
+预注册常量：全局种子 42，派生种子 \texttt{seed\_of} 见表~\ref{tab:symbol}；Leiden 共识重跑种子区间 1001--1100；$\mathrm{OAV}_{\mathrm{ref}}$ 主值 10、敏感性区间 $[10,100]$。

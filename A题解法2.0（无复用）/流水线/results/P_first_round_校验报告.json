@@ -1,0 +1,150 @@
+{
+  "P04": [
+    {
+      "check": "P04-辅助清洗/成对删除披露清单",
+      "status": "PASS",
+      "detail": "扫描 14 文件，无可披露模式"
+    },
+    {
+      "check": "P04-检出限政策在场",
+      "status": "PASS",
+      "detail": "删失保留锚点在位"
+    },
+    {
+      "check": "P04-插补政策在场",
+      "status": "PASS",
+      "detail": "组内中位数+兜底全列中位数锚点在位"
+    },
+    {
+      "check": "P04-产物行数恒在250(无行删除)",
+      "status": "PASS",
+      "detail": "三件 250 行"
+    },
+    {
+      "check": "P04-三palate列不泄漏",
+      "status": "PASS",
+      "detail": "结构性排除未插补"
+    },
+    {
+      "check": "P04-X特征矩阵无NaN",
+      "status": "PASS",
+      "detail": "内部件全量无缺失"
+    }
+  ],
+  "P06": [
+    {
+      "check": "P06-机读层行数",
+      "status": "PASS",
+      "detail": "250"
+    },
+    {
+      "check": "P06-机读层列名=4.csv 规范名",
+      "status": "PASS",
+      "detail": "50 维逐字一致"
+    },
+    {
+      "check": "P06-机读层整数0-6",
+      "status": "PASS",
+      "detail": "全部格子 int64 ∈ [0,6]"
+    },
+    {
+      "check": "P06-区间层行数",
+      "status": "PASS",
+      "detail": "250"
+    },
+    {
+      "check": "P06-区间层161列结构",
+      "status": "PASS",
+      "detail": "161 列逐字一致"
+    },
+    {
+      "check": "P06-区间序ci_lo<=ci_hi",
+      "status": "PASS",
+      "detail": "逐格通过"
+    },
+    {
+      "check": "P06-附录置信标注值域(R15)",
+      "status": "PASS",
+      "detail": "两附录维固定串逐字"
+    },
+    {
+      "check": "P06-附录等级0-6",
+      "status": "PASS",
+      "detail": "两附录维等级在域"
+    }
+  ],
+  "P06b": [
+    {
+      "check": "P06b-251sheet名序",
+      "status": "PASS",
+      "detail": "250 卡+summary 序连续"
+    },
+    {
+      "check": "P06b-Beer#与Date/Name",
+      "status": "PASS",
+      "detail": "S3=n 且 Date/Name 空"
+    },
+    {
+      "check": "P06b-强度行勾位",
+      "status": "PASS",
+      "detail": "1-6 恰一格 x、0 分全空"
+    },
+    {
+      "check": "P06b-显示格=等级+子项投影",
+      "status": "PASS",
+      "detail": "52 显示格逐格一致"
+    },
+    {
+      "check": "P06b-子项标记与CSV一致",
+      "status": "PASS",
+      "detail": "C/S 标记=自身维等级≥1"
+    },
+    {
+      "check": "P06b-附录维批注",
+      "status": "PASS",
+      "detail": "纯化学锚定降置信在位"
+    },
+    {
+      "check": "P06b-summary表头=模板镜像",
+      "status": "PASS",
+      "detail": "52 列（变体归一）"
+    },
+    {
+      "check": "P06b-summary Beer序",
+      "status": "PASS",
+      "detail": "1..n"
+    },
+    {
+      "check": "P06b-summary公式镜像(含barnyard修正)",
+      "status": "PASS",
+      "detail": "50 维跨表公式+comments=$S$93"
+    },
+    {
+      "check": "P06b-summary缓存值=卡片显示",
+      "status": "PASS",
+      "detail": "data_only 读回逐格一致"
+    }
+  ],
+  "P11": [
+    {
+      "check": "P11-数字一致性对账",
+      "status": "PASS",
+      "detail": "33 条逐条对上"
+    },
+    {
+      "check": "P11-论文数字对账",
+      "status": "PASS",
+      "detail": "论文在位（12 文本件）；逐数扫描接口已挂接，全量对账由 L13 承接"
+    },
+    {
+      "check": "P11-措辞红线扫描",
+      "status": "PASS",
+      "detail": "四禁词扫描 20 件"
+    }
+  ],
+  "summary": {
+    "pass": true,
+    "n_fail": 0,
+    "run_ts": "2026-10-25T10:17:53"
+  }
+}

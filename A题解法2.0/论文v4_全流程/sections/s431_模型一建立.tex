@@ -1,0 +1,56 @@
+\subsection{模型一：三锚定标定与双轨重建（问题一）}
+
+\subsubsection{模型建立}
+\label{sec:q1-model}
+
+\ref{sec:analysis-q1} 节已立起两点方法学立场：交付的等级是构造性估计而非“恢复原始真值”，可识别性基于序可比的单调映射而非逆变换。落实为标定体系时，核心问题是“切点从哪里来、凭什么可信”：本文不让单一机制独立定标，而以三类错误模式不同的证据源互证——化学锚以香味活性值（OAV）的阈值语义定绝对切点；统计锚以 0 膨胀混合模型从 z 分布形态反解尺度；语义锚以 3.xlsx 协议端点（0=Not present、6=Predominant，维度语义沿用啤酒风味描述术语体系\cite{meilgaard1979}）贯穿量表两端。单一机制出错时其余机制能暴露其矛盾；每维采用哪种锚、依据与回退路径，规则全部在跑数前冻结、逐维留痕。体系分四层：层0 重建 $\hat z$，层1/层1$'$ 双锚定标，层2 融合等级化；标定路线与层0 性能对照如图~\ref{fig:calib-route}所示。
+
+\textbf{层0 重建模型}（化学重建轨）：多任务回归族
+\begin{equation}
+\hat Z=f(X),\quad f\in\{\text{PLS},\ \text{Ridge},\ \text{ElasticNet}\},
+\label{eq:q1-1}
+\end{equation}
+外层重复 10 折 $\times$ 5 次交叉验证按均值 $R^2$ 择优（其中 PLS 采用 NIPALS 型实现\cite{wold1975}）；7.csv 三段桥（1.csv $\to$ 186 描述符 $\to$ z）作路径消融。
+
+\textbf{层1 统计锚}：各维 z 分布呈“左侧密集簇（0 分区）+右长尾”，以 0 膨胀混合模型反解尺度：
+\begin{equation}
+z_i\sim\varepsilon_0\,\delta_{z_{\mathrm{atom}}}+(1-\varepsilon_0)\,\sigma_d\!\cdot\!\mathrm{Beta}(\alpha,\beta)-\sigma_d z_{\mathrm{atom}},
+\qquad \mu_d=-\sigma_d\, z_{\mathrm{atom}},
+\label{eq:q1-2}
+\end{equation}
+其中 $z_{\mathrm{atom}}$ 取左半区直方图峰（0 分簇中心），约束极大似然求解 $(\sigma_d,\alpha,\beta,\varepsilon_0)$——式~\eqref{eq:q1-2} 的原子项 $\delta_{z_{\mathrm{atom}}}$ 在实现中以宽 0.35 的软高斯核代替（超参见附件源码 \texttt{q1\_pipeline.py}）；连续分 $\hat s=\mathrm{clip}(\mu_d+\sigma_d z,\,0,\,6)$ 为工程约定式——$(\mu_d,\sigma_d)$ 是维度尺度参数，层2 融合时该线性映射作用于层0 重建值 $\hat z$（即 $\hat s=\mathrm{clip}(\mu_d+\sigma_d\hat z,0,6)$）；拟合退化（中位等级 $>4.5$）时回退边界反解法 $\sigma_d=6/(z_{\max}-z_{\min})$。统计锚的动机：分布形态本身携带尺度信息——0 分簇中心与右尾跨度分别定零点与满刻度，足以反解 $(\mu_d,\sigma_d)$；它同时是无化学锚维度的兜底机制。
+
+\textbf{层1$'$ 化学锚}：以香味活性值 $\mathrm{OAV}_j=c_j/T_j$ 定绝对语义切点（阈值取官方表优先、文献补充的三档口径）：
+\begin{equation}
+o_\ell=\mathrm{OAV}_{\mathrm{ref}}^{(\ell-1)/5}\quad(\ell=1,\dots,6),\qquad
+\zeta_\ell=\frac{\ln o_\ell-\hat\beta_0}{\hat\beta_1},
+\label{eq:q1-3}
+\end{equation}
+即 $\mathrm{OAV}=1$（可感知边界）锚 1 级、$\mathrm{OAV}_{\mathrm{ref}}$（文献惯例“$\mathrm{OAV}\ge10$ 为主导”并作为本文工作约定，敏感性取 $[10,100]$）锚 6 级，其间按 Fechner 对数律等比；$(\hat\beta_0,\hat\beta_1)$ 为 $z\to\ln\mathrm{OAV}$ 的逐维线性回归。
+
+化学锚并非对全部 50 维可用：若实测关联不成立，再“语义正确”的切点也只是给噪声定刻度。为此设\textbf{锚定分级}判据并预注册：以全样本 Spearman 秩相关 $\rho$ 为据，$\rho\ge0.30$ 为一级锚、$0.10\le\rho<0.30$ 为二级锚、$\rho<0.10$ 或负相关判为断链、回退统计锚并披露——阈值系方法约定，冻结后与逐维分级一一对应。按此分型，50 维分为化学锚 25 维与统计锚 25 维（逐维分级与断链维披露见 \ref{sec:q1-result} 节）。
+
+blend 类维度（麦芽、酒花、酯类）的感知对象是一类化合物，单一化合物的切点无法代表类感知强度，锚需单独构造：以 origin 分类的类内成员 OAV 取最大构造\textbf{类 OAV 锚}——取最大而非求和，因类感知由活性最高的主导化合物决定，且各化合物阈值量纲不一、求和会引入失真。
+
+\textbf{层2 融合}：化学锚维度以切点 $\{\zeta_\ell\}$ 构造分段线性映射 $g$（结点 $(\zeta_\ell,\ell-0.5)$），等级 $=\mathrm{round}(g(\hat z))$——分段线性形式在切点之间保持单调，不引入额外形状假设；统计锚维度则以 $(\mu_d,\sigma_d)$ 线性映射作用于层0 重建值 $\hat z$ 等级化（即前述 $\hat s$ 后取整），同样不引入额外形状假设。
+
+\subsubsection{模型求解}
+\label{sec:q1-alg}
+
+求解流程见算法~\ref{alg:layer0}。区间估计采用 bootstrap $B=1000$ 次行重采样，层0 与标定层逐次重拟合——只扰动终端而不重拟合上游会系统性低估不确定性，全链路使区间同时覆盖切点与 $\hat z$ 的抽样波动。算法输出的逐维锚型、切点与区间，在 \ref{sec:q1-result} 节按预注册验证族逐项检验。
+
+\begin{algorithm}[H]
+\caption{三锚定标定与区间估计}
+\label{alg:layer0}
+\begin{algorithmic}[1]
+\State 由量纲字典构造 $X$ 与 OAV 浓度源；逐维分型（语义直锚/类 OAV/统计锚）
+\State 层0：交叉验证择优拟合 $f$，得全样本 $\hat z$
+\For{每个维度 $d$}
+    \If{存在语义/类 OAV 锚且 $\rho\ge0.10$} 由式~\eqref{eq:q1-3} 解切点 $\{\zeta_\ell\}$ \Else 由式~\eqref{eq:q1-2} 解 $(\mu_d,\sigma_d)$ \EndIf
+\EndFor
+\For{$b=1$ to $B=1000$}
+    \State 行重采样 $\to$ 重拟合层0 与标定层 $\to$ 记录等级
+\EndFor
+\State \Return 250 行 $\times$ 50 维（等级，$\hat s$，区间）三列组
+\end{algorithmic}
+\end{algorithm}

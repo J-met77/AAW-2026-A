@@ -1,0 +1,9 @@
+﻿compound,sensory_dimension,threshold_value,unit,source_citation,DOI_or_link,类别,备注
+X.E..2.nonenal (t2n),stale_hops,0.05,μg/L,"Santos 2003, J Chromatogr A 985:395-402",10.1016/s0021-9673(02)01396-1,档2-a,主值
+X.E..2.nonenal (t2n),stale_hops,0.035,μg/L,"Liégeois 2002, J Agric Food Chem 50:7634-7638",J Agric Food Chem 50:7634-7638,档2-a,敏感性下界（规格未给 DOI，转写文献定位符）
+X.E..2.nonenal (t2n),stale_hops,0.1,μg/L,区间惯用上限,区间惯用上限,档2-a,敏感性上界
+eugenol,clove,40.0,μg/L,"MDPI Foods 2025, 14(24):4287 综述转引","MDPI Foods 2025, 14(24):4287",档2-b,综述转引；二手性质披露
+limonene (R-(+)),orange,200.0,μg/L,"Chigo-Hernandez 2023, Foods PMC10297329",PMC10297329,档2-b,主值
+limonene (S-(-)),orange,500.0,μg/L,"Chigo-Hernandez 2023, Foods PMC10297329",PMC10297329,档2-b,1.csv 未拆分对映体取 R 型并披露
+IBU（理化参考）,bitterness,5.0,IBU,酿造学通识（二手）,,M4-S8,感知下界 4–7（取 5 佐证）
+pH / CO2 / ethanol,acidity/carbonation/alcohol,,—,浓度响应/交互型文献存在,,M4-S8,无单点阈值；按 M4-S8 回退统计锚

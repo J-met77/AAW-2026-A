@@ -1,0 +1,193 @@
+{
+ "stage": "P01 preprocess-anonymizer（评审流水线 S0）",
+ "generated_at": "2026-10-25T07:35:59",
+ "inputs": {
+  "paper": "论文\\论文.pdf（219 物理页；LaTeX 源=论文\\paper\\）",
+  "results": "results\\（根 29 件+figures_data 19 件）",
+  "code": "code\\（run.sh+requirements.txt+src 14+tests 12=28 件）",
+  "data_derived": "data_derived\\（考据六件+scripts+中间档）",
+  "submission_plan": "沙箱根《解法2.0-全量规格-从零重跑.md》§九（提交包规划：A******.pdf+承诺书 pdf+附件 zip+检查单；承诺书=用户手动项）——流水线\\提交包\\ 现为空目录，待 Z0 装配"
+ },
+ "page_mapping": {
+  "rule": "物理页 = 页脚页码 + 4",
+  "phys_1": "封面（无页码：队号占位 MCB260XXXX+赛道 A+题目+摘要+关键词）",
+  "phys_2_4": "目录（3 页，无页码）",
+  "phys_5_32": "正文 §1–§9+参考文献（页脚 1–28，≤30 达标）",
+  "phys_32_219": "附录 A1–A8（页脚 28–215；源码清单约页脚 41–214）"
+ },
+ "counts": {
+  "formulas_numbered": 16,
+  "figures_body": 15,
+  "figures_appendix_sample_card": 1,
+  "tables_body": 10,
+  "tables_appendix": 10,
+  "code_files": 28,
+  "code_lines_total": 10116,
+  "code_lines_src": 5544,
+  "code_lines_tests": 4481,
+  "code_lines_runsh": 81,
+  "code_lines_requirements": 10,
+  "results_root": 29,
+  "results_by_group": {
+   "Q1": 5,
+   "Q2": 10,
+   "Q3": 11,
+   "公共": 3
+  },
+  "figures_data": 19,
+  "data_derived_root": 6
+ },
+ "anonymization": {
+  "verdict": "合规：未发现真实身份信息；唯一身份槽位=封面占位队号 MCB260XXXX（提交时用户替换）",
+  "pdf_metadata": "author/title/subject/keywords 空；creator=LaTeX with hyperref；producer=xdvipdfmx",
+  "map_for_chairman_only": "..\\00_admin\\anonymization_map\\P01_匿名映射表.json"
+ },
+ "injection_scan": {
+  "files_scanned": 66,
+  "patterns": 7,
+  "hits": 0,
+  "note": "论文文本面已在 paper.md 头部标注不可信数据声明；二进制件（xlsx/pkl）不适用文本扫描并已登记"
+ },
+ "dossier": {
+  "judges": [
+   "P02 摘要 15",
+   "P03 分析 10",
+   "P04 数据 15",
+   "P05 模型 25",
+   "P06 求解 15",
+   "P07 评估 12",
+   "P08 创新 8",
+   "P09 写作 5",
+   "P10 附录 5"
+  ],
+  "framework_source": "logs\\L14_评委模拟.md 六维基准 + P00 下发九看拆分"
+ },
+ "red_flags_for_P00": [
+  "流水线\\提交包\\ 为空目录：支撑材料 zip 未装配（规格 §九，Z0 阶段项，提交阻断）",
+  "references.tex 残留 1 处[待补充]（L14 时为 5 处，L15 已补 4）",
+  "封面队号仍为占位 MCB260XXXX：提交前必须替换+重编译+改名 A{队号}.pdf（规格 §九红线）"
+ ],
+ "outputs": [
+  {
+   "file": "paper.md",
+   "bytes": 563856,
+   "sha256_12": "78bf08b27cde",
+   "desc": "论文抽取全文（219 物理页，带 [P.物理页|页脚] 双标记，头注不可信数据声明）"
+  },
+  {
+   "file": "formulas_index.json",
+   "bytes": 4378,
+   "sha256_12": "2e48940bbd3a",
+   "desc": "16 个编号公式索引（编号/页码/LaTeX 原文/源 tex）"
+  },
+  {
+   "file": "figures_index.json",
+   "bytes": 12383,
+   "sha256_12": "01a6c0bfba34",
+   "desc": "图表索引：正文 15 图+附录样卡 A1；正文表 1–10+附录表 A1–A10"
+  },
+  {
+   "file": "code_index.json",
+   "bytes": 8736,
+   "sha256_12": "30ce53478501",
+   "desc": "代码索引 28 件（run.sh+requirements+src14+tests12；行数/字节/sha256_12/职责）"
+  },
+  {
+   "file": "results_files_index.json",
+   "bytes": 13000,
+   "sha256_12": "69e76fd4559a",
+   "desc": "结果文件索引：results 根 29（Q1 5/Q2 10/Q3 11/公共 3）+figures_data 19+data_derived 6"
+  },
+  {
+   "file": "匿名化处理说明.md",
+   "bytes": 2717,
+   "sha256_12": "905df50dbf09",
+   "desc": "匿名结论/扫描证据/占位队号保留依据"
+  },
+  {
+   "file": "injection_log.md",
+   "bytes": 2140,
+   "sha256_12": "ddcd295ca40a",
+   "desc": "提示注入排查登记（66 件 0 命中）"
+  },
+  {
+   "file": "_page_map.json",
+   "bytes": 23396,
+   "sha256_12": "cfe5e1b47250",
+   "desc": "逐物理页→页脚页码→首行 映射（附检索用）"
+  },
+  {
+   "file": "_anon_scan.json",
+   "bytes": 23380,
+   "sha256_12": "0d7fd83de6bd",
+   "desc": "匿名化扫描原始登记（含误报上下文）"
+  },
+  {
+   "file": "_injection_scan.json",
+   "bytes": 40,
+   "sha256_12": "de4f427373f6",
+   "desc": "注入扫描原始登记"
+  },
+  {
+   "file": "dossier/_九看权重与索引总览.md",
+   "bytes": 2308,
+   "sha256_12": "4fa274ea4f46",
+   "desc": "九看权重总览+全员定位规则+纪律"
+  },
+  {
+   "file": "dossier/P02_摘要评委导读.md",
+   "bytes": 1781,
+   "sha256_12": "46f373df2d71",
+   "desc": "P02 摘要 15"
+  },
+  {
+   "file": "dossier/P03_分析评委导读.md",
+   "bytes": 1548,
+   "sha256_12": "31c7b023fd6a",
+   "desc": "P03 分析 10"
+  },
+  {
+   "file": "dossier/P04_数据评委导读.md",
+   "bytes": 1984,
+   "sha256_12": "db26f90a1dee",
+   "desc": "P04 数据 15"
+  },
+  {
+   "file": "dossier/P05_模型评委导读.md",
+   "bytes": 2360,
+   "sha256_12": "0a1cc02d44b7",
+   "desc": "P05 模型 25"
+  },
+  {
+   "file": "dossier/P06_求解评委导读.md",
+   "bytes": 2159,
+   "sha256_12": "6ee90b1f4168",
+   "desc": "P06 求解 15"
+  },
+  {
+   "file": "dossier/P07_评估评委导读.md",
+   "bytes": 2022,
+   "sha256_12": "4f8312574d1e",
+   "desc": "P07 评估 12"
+  },
+  {
+   "file": "dossier/P08_创新评委导读.md",
+   "bytes": 2116,
+   "sha256_12": "7976543674be",
+   "desc": "P08 创新 8"
+  },
+  {
+   "file": "dossier/P09_写作评委导读.md",
+   "bytes": 2443,
+   "sha256_12": "c695581b6818",
+   "desc": "P09 写作 5"
+  },
+  {
+   "file": "dossier/P10_附录评委导读.md",
+   "bytes": 2464,
+   "sha256_12": "e299af844692",
+   "desc": "P10 附录 5"
+  }
+ ],
+ "_admin_note": "本包不含任何真实身份信息；匿名映射表存放于 00_admin（仅主席终审后核查用，评委不可见）。"
+}

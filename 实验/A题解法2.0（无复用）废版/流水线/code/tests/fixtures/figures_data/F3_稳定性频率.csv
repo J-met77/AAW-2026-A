@@ -1,0 +1,4 @@
+﻿method,mean_top1_freq
+ENet,0.45
+GBM,0.39
+Permutation,0.33

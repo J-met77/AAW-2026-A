@@ -1,0 +1,177 @@
+﻿风格,维度,真实中位等级,生成等级中位
+Amber,bitternes,3,3
+Amber,X4vg,1,1
+Amber,stale_hops,1,1
+Amber,orange,0,0
+Amber,coriander,6,6
+Amber,lactic,0,0
+Amber,acetic,0,0
+Amber,alcohol,4,3
+Blond,bitternes,3,3
+Blond,X4vg,1,1
+Blond,stale_hops,1,1
+Blond,orange,0,0
+Blond,coriander,6,6
+Blond,lactic,0,0
+Blond,acetic,0,0
+Blond,alcohol,3,3
+Brett/cofermented,bitternes,3,3
+Brett/cofermented,X4vg,1,1
+Brett/cofermented,stale_hops,1,1
+Brett/cofermented,orange,0,0
+Brett/cofermented,coriander,6,6
+Brett/cofermented,lactic,0,0
+Brett/cofermented,acetic,0,0
+Brett/cofermented,alcohol,4,3
+Brown,bitternes,3,3
+Brown,X4vg,1,1
+Brown,stale_hops,0,1
+Brown,orange,0,0
+Brown,coriander,6,6
+Brown,lactic,0,0
+Brown,acetic,0,0
+Brown,alcohol,4,4
+Brut,bitternes,2,3
+Brut,X4vg,1,1
+Brut,stale_hops,0,0
+Brut,orange,0,0
+Brut,coriander,6,6
+Brut,lactic,0,0
+Brut,acetic,1,1
+Brut,alcohol,3,4
+Christmas,bitternes,3,3
+Christmas,X4vg,1,1
+Christmas,stale_hops,1,1
+Christmas,orange,0,0
+Christmas,coriander,6,6
+Christmas,lactic,0,0
+Christmas,acetic,0,0
+Christmas,alcohol,4,4
+Dubbel,bitternes,3,3
+Dubbel,X4vg,1,1
+Dubbel,stale_hops,1,1
+Dubbel,orange,0,0
+Dubbel,coriander,6,6
+Dubbel,lactic,0,0
+Dubbel,acetic,0,0
+Dubbel,alcohol,4,4
+Faro,bitternes,2,1
+Faro,X4vg,0,0
+Faro,stale_hops,1,1
+Faro,orange,0,0
+Faro,coriander,6,6
+Faro,lactic,1,1
+Faro,acetic,1,1
+Faro,alcohol,3,3
+Flanders old brown,bitternes,2,1
+Flanders old brown,X4vg,0,0
+Flanders old brown,stale_hops,1,1
+Flanders old brown,orange,0,0
+Flanders old brown,coriander,6,6
+Flanders old brown,lactic,1,1
+Flanders old brown,acetic,1,1
+Flanders old brown,alcohol,3,3
+Fruitbeer,bitternes,1,1
+Fruitbeer,X4vg,0,0
+Fruitbeer,stale_hops,0,0
+Fruitbeer,orange,0,0
+Fruitbeer,coriander,6,6
+Fruitbeer,lactic,0,1
+Fruitbeer,acetic,1,1
+Fruitbeer,alcohol,2,2
+Hoppy,bitternes,4,4
+Hoppy,X4vg,1,1
+Hoppy,stale_hops,1,1
+Hoppy,orange,0,0
+Hoppy,coriander,6,6
+Hoppy,lactic,0,0
+Hoppy,acetic,0,0
+Hoppy,alcohol,4,4
+Kriek,bitternes,1,2
+Kriek,X4vg,0,0
+Kriek,stale_hops,1,1
+Kriek,orange,0,0
+Kriek,coriander,6,6
+Kriek,lactic,1,1
+Kriek,acetic,2,2
+Kriek,alcohol,3,3
+Lambic,bitternes,2,2
+Lambic,X4vg,0,0
+Lambic,stale_hops,1,1
+Lambic,orange,0,0
+Lambic,coriander,6,6
+Lambic,lactic,1,1
+Lambic,acetic,2,2
+Lambic,alcohol,3,3
+Low/No alcohol,bitternes,2,1
+Low/No alcohol,X4vg,0,0
+Low/No alcohol,stale_hops,0,0
+Low/No alcohol,orange,0,0
+Low/No alcohol,coriander,6,6
+Low/No alcohol,lactic,0,0
+Low/No alcohol,acetic,0,0
+Low/No alcohol,alcohol,2,2
+Pils/Lager,bitternes,2,2
+Pils/Lager,X4vg,1,1
+Pils/Lager,stale_hops,1,1
+Pils/Lager,orange,0,0
+Pils/Lager,coriander,6,6
+Pils/Lager,lactic,0,0
+Pils/Lager,acetic,0,0
+Pils/Lager,alcohol,3,3
+Saison,bitternes,3,3
+Saison,X4vg,1,1
+Saison,stale_hops,1,1
+Saison,orange,0,0
+Saison,coriander,6,6
+Saison,lactic,0,0
+Saison,acetic,0,0
+Saison,alcohol,3,3
+Scotch,bitternes,3,3
+Scotch,X4vg,1,1
+Scotch,stale_hops,0,0
+Scotch,orange,0,0
+Scotch,coriander,6,6
+Scotch,lactic,0,0
+Scotch,acetic,0,0
+Scotch,alcohol,4,4
+Stout/Porter,bitternes,3,3
+Stout/Porter,X4vg,1,1
+Stout/Porter,stale_hops,1,1
+Stout/Porter,orange,0,0
+Stout/Porter,coriander,6,6
+Stout/Porter,lactic,0,0
+Stout/Porter,acetic,0,0
+Stout/Porter,alcohol,4,4
+Strong ale,bitternes,3,3
+Strong ale,X4vg,1,1
+Strong ale,stale_hops,0,0
+Strong ale,orange,0,0
+Strong ale,coriander,6,6
+Strong ale,lactic,0,0
+Strong ale,acetic,0,0
+Strong ale,alcohol,4,4
+Tripel,bitternes,3,3
+Tripel,X4vg,1,1
+Tripel,stale_hops,1,1
+Tripel,orange,0,0
+Tripel,coriander,6,6
+Tripel,lactic,0,0
+Tripel,acetic,0,0
+Tripel,alcohol,4,4
+West Flanders ale,bitternes,2,2
+West Flanders ale,X4vg,0,0
+West Flanders ale,stale_hops,1,1
+West Flanders ale,orange,0,0
+West Flanders ale,coriander,6,6
+West Flanders ale,lactic,1,1
+West Flanders ale,acetic,1,1
+West Flanders ale,alcohol,3,3
+Wheat,bitternes,3,3
+Wheat,X4vg,1,1
+Wheat,stale_hops,1,1
+Wheat,orange,0,0
+Wheat,coriander,6,6
+Wheat,lactic,0,0
+Wheat,acetic,0,0
+Wheat,alcohol,3,3

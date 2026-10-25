@@ -1,0 +1,276 @@
+% ------------------------------------------------------------
+% appendix.tex —— 附录 A1–A8（L07 骨架 · L15 注入收口 · 2026-10-25）
+% 契约：论文\大纲契约.md §三（附录行）+ L07 任务卡分工 + L12 三处悬空修复。
+% 分工标记：
+%   % DATA:  ……——表格数据已由 L15 一次性脚本 _l15_gen_appendix.py 从 results 落盘件生成注入
+%            （tabs/tabA*.tex，"数据由脚本自 results 生成"注释见各表件头）；
+%   % FIGURE: ……——图件由 L10 生成；
+%   % LSTINPUT: ……——源程序清单已由 L15 从 code\src、code\tests、run.sh、requirements.txt
+%            复制至 src_listing\（ASCII 路径副本）并逐件 \lstinputlisting 全量引入。
+% 依赖宏包（main.tex 由 L15 保证）：booktabs、longtable、graphicx、listings。
+% L12 悬空修复登记：新增 A5 锚定分级全表（sec5 5.3 指向 A4→A5、样卡 A5→A6）；
+%   sec8 8.4 "附录 A7"→A1（复现审计）。
+% ============================================================
+\appendix
+\renewcommand{\thesection}{A\arabic{section}}
+\ctexset{section/number=A\arabic{section}}   % ctexart 下 \renewcommand 单独无效（节名排版走 ctex 键），必须双写（L01 修复轮·附录编号对齐）
+\setcounter{section}{0}
+\setcounter{table}{0}
+\renewcommand{\thetable}{A\arabic{table}}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{A\arabic{figure}}
+
+% 缺件占位命令（L15 生成表件后自动替换为 \input 实表）
+\newcommand{\pendingtable}[1]{\par\vspace{4pt}\noindent\textit{【#1——表件由 L15 从 results 落盘件生成后注入】}\par\vspace{6pt}}
+
+% ------------------------------------------------------------
+\section{复现审计}
+\label{app:audit}
+
+本附录以结果事实呈现全链可复现性：口径复现、函数级复用、程序化校验、测试与重跑确定性五项审计事实见表\ref{tab:A1}，全序执行与实测耗时见表\ref{tab:A2}，随机种子指派见表\ref{tab:A3}。
+% SRC-03 五键：C-001|6.661338147750939e-16|results\问题2_复现证明_原始值口径.json|vs2csv.max_dev|1.csv 重算 vs 2.csv 上三角最大偏差；
+%   C-002|26565|同上|vs2csv.n_cells|复算格数；C-003/C-004|6.661e-16、2200|同上|vs6csv.max_dev/n_cells|6.csv 对照；
+%   E-003|12500|logs\C_D7报告.md|§三|make_q1_adapter 预测 vs 内部三列组 0 不一致（工程记录）；
+%   E-001|27/27|results\P_first_round_校验报告.json|summary.pass/n_fail/run_ts|P04/P06/P06b/P11 全 PASS；
+%   E-004|11/13|logs\C_D7报告.md|§七|Q3 重跑 md5 逐字节一致 11 件+2 件获准差异（工程记录）；
+%   E-002|212|logs\M8_模型评审.md|§一|全库测试项数全部通过（工程记录）。
+
+\begin{table}[H]
+\centering
+\caption{复现审计事实表}
+\label{tab:A1}
+\begin{tabular}{@{}p{0.30\textwidth}p{0.34\textwidth}p{0.30\textwidth}@{}}
+\toprule
+审计项 & 结果 & 出处 \\
+\midrule
+Spearman 口径复现证明 & 26565/2200 格最大偏差 $6.661\times10^{-16}$ & 问题2\_复现证明\_原始值口径.json（C-001--C-004） \\
+Q1 适配器函数级复用 & 250 款 $\times$ 50 维共 12500 格 0 不一致 & C\_D7 报告 §三（E-003，工程记录） \\
+首轮程序化校验门（P04/P06/P06b/P11） & 27 项全 PASS（$n_{\mathrm{fail}}=0$，2026-10-25T04:25:03） & P\_first\_round\_校验报告.json（E-001/E-007） \\
+全库单元与集成测试 & 212 项全部通过 & M8 模型评审 §一（E-002，工程记录） \\
+Q3 全量重跑确定性 & md5 逐字节一致 11/13 件，余 2 件为新增键的获准差异 & C\_D7 报告 §七（E-004，工程记录） \\
+\bottomrule
+\end{tabular}\\[2pt]
+\begin{footnotesize}
+注：出处中标``工程记录''的三项（E-002/E-003/E-004）系内部工程档案，不随提交件交付；其余两行出处均为提交附件 \texttt{results} 目录内落盘件。
+% 修复轮2（P14 修复单 S3/D4）：三项无 results 等价落盘件（P_first_round 27 项不含 212 测试/md5 重跑/适配器逐格对账），按"内部工程档案"脚注披露。
+\end{footnotesize}
+\end{table}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{run.sh 全序执行与实测耗时（2026-10-25）}
+\label{tab:A2}
+% 工程记录：logs\run_full.log（阶段 1/2 取首轮全量 01:47:11--03:26:11；阶段 3/4 取终次重跑 04:24:34--04:25:04）；
+% 首轮全序含校验共 01:47:11--03:32:58，约 1 小时 46 分。
+\begin{tabular}{@{}lp{6.6cm}rp{3.4cm}@{}}
+\toprule
+阶段 & 步骤（脚本） & 耗时（秒） & 产物 \\
+\midrule
+1 & 数据考据 s1--s5（量纲字典/命名映射/感官桥接/NaN 报告/常量表） & 合计 4 & data\_derived 六件 \\
+2 & 问题 1 主管线 q1\_pipeline.py & 1289 & 机读/区间/内部件、验证族 \\
+2 & 问题 1 交付 q1\_delivery.py & 1 & 机读层+区间层 \\
+2 & 问题 1 卡片版 q1\_card\_delivery.py & 19 & 251 sheet xlsx \\
+2 & 问题 1 深化 q1\_deepen.py & 15 & D1--D6 深化件 \\
+2 & 问题 2 网络与重要性 q2\_pipeline.py & 3766 & Q2 九件+检查点 \\
+2 & 问题 3 生成与迁移 q3\_pipeline.py & 846 & Q3 九件硬口径+两补充件 \\
+3 & 图表 export/render/flow/deepen、m7\_summary（五步） & 合计 14 & figures\_data 19 件、15 图 \\
+4 & 校验门 p\_first\_round.py & 16 & 校验报告（全 PASS） \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{随机种子指派表（全局 MASTER\_SEED$=$42，seed\_of$(e,s)=42+1000e+s$）}
+\label{tab:A3}
+% 工程记录：specs\规格执行裁定书.md §六（R29）/ specs\MOD-00-INDEX.md §三 逐字；随机一律 np.random.default_rng(seed_of(...))，禁 hash() 派生。
+\begin{tabular}{@{}rll@{}}
+\toprule
+实验号 $e$ & 用途 & sub \\
+\midrule
+1 & 层 0 RepeatedKFold（$10\times5$） & 0 \\
+11 & Q1 区间 bootstrap（$B=1000$，单 rng 贯穿） & 0 \\
+12 & V1b 锚定 $\rho$ bootstrap（200 次） & 0 \\
+21 & Q2 GBM（sub0=内置重要性（MDI）/ sub1=重排重要性） & 0,1 \\
+22 & Q2 bootstrap 500（ENet/GBM 共用单 rng，含检查点） & 0 \\
+23 & Q2 对半分裂零分布 & 0 \\
+31 & Q3 copula 生成（sub=风格排序序号） & 风格序 \\
+32 & Q3 迁移采样（sub=逐款序号） & 款序 \\
+33 & Q3 MMD 置换（1000 次） & 0 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\noindent 注：Leiden 共识 100 次重跑种子取 1001--1100（规格 §4.2 字面特例，不套 seed\_of）。
+\end{table}
+
+% ------------------------------------------------------------
+\section{问题二 Top-3 全表}
+\label{app:q2top3}
+% DATA: 附表 A4/A5/A6 数据由 L15 从 results 落盘件生成：
+%   A4 ← results\问题2_Top3清单.csv（50 行：维度、rank1--3、三档频率；SRC-03 C-030）
+%   A5 ← results\问题2_Top3回簇展开.csv（150 行：维度、rank、代表、簇内机制成员、abs_rho；C-031）
+%   A6 ← results\问题2_论证层_维度Top3与origin.csv（150 行：维度、rank、因素、origin_main、阈值档、6csv参照；C-034）
+% 排版建议：A4 单页三线表；A5/A6 用 longtable 连续排版；列宽按首列维度名最长（如 A\_hops\_citrus）设定。
+50 个感官维度的 Top-3 关键化合物清单（含三法 bootstrap 入选频率）见附表\ref{tab:A4}；回簇展开后的机制成员明细见附表\ref{tab:A5}；论证层（OAV 阈值档、origin 归类与 6.csv 参照）见附表\ref{tab:A6}。
+
+\begin{table}[H]
+\centering
+\caption{问题二 50 维 Top-3 清单（含频率）}
+\label{tab:A4}
+\IfFileExists{tabs/tabA4_q2_top3.tex}{\input{tabs/tabA4_q2_top3.tex}}{\pendingtable{附表 A4：50 维 Top-3 清单}}
+\end{table}
+
+% DATA: 附表 A5（回簇展开 150 行）由脚本生成——源 results\问题2_Top3回簇展开.csv（C-031）；
+%   行数超单页，以 longtable 自含成表（caption/label 在表件内），此处守卫注入。
+\IfFileExists{tabs/tabA5_q2_expand.tex}{\input{tabs/tabA5_q2_expand.tex}}{\pendingtable{附表 A5：回簇展开 150 行}}
+
+% DATA: 附表 A6（论证层 150 行）由脚本生成——源 results\问题2_论证层_维度Top3与origin.csv（C-034）。
+\IfFileExists{tabs/tabA6_q2_argument.tex}{\input{tabs/tabA6_q2_argument.tex}}{\pendingtable{附表 A6：论证层 150 行}}
+
+% ------------------------------------------------------------
+\section{双轨对照 50 维全表}
+\label{app:dual}
+% DATA: 附表 A7 数据由 L15 从 results\figures_data\D3_双轨对照.csv 生成（50 行：维度、锚型、spearman_直通vs重建）；
+% 正文 §5.9/§8 引用中位 0.5185 与分锚型中位（SRC-03 B-068/B-069）。
+直通 $z$ 轨与化学重建轨的逐维 Spearman 对照全表见附表\ref{tab:A7}，按锚型分列；正文所引全 50 维中位 0.5185、语义直锚一级 0.8435 最高、语义直锚二级 $-0.0154$ 最低均可在此复核。
+
+% DATA: 附表 A7（双轨对照 50 行）由脚本生成——源 results\figures_data\D3_双轨对照.csv；
+%   CJK 行高超单页浮载，自含 longtable 成表（caption/label 在表件内）。
+\IfFileExists{tabs/tabA7_dual_track.tex}{\input{tabs/tabA7_dual_track.tex}}{\pendingtable{附表 A7：双轨对照 50 维}}
+
+% ------------------------------------------------------------
+\section{OAV\_ref 敏感性明细}
+\label{app:oavref}
+% DATA: 附表 A8 数据由 L15 从 results\figures_data\D1_OAVref敏感性.csv 生成
+%   （7 化学锚维逐行 + __均值__ + __维度间结构相关__ 两汇总行；SRC-03 B-064--B-067）。
+$\mathrm{OAV}_{\mathrm{ref}}$ 取 10 与 100 两档的逐维敏感性明细见附表\ref{tab:A8}：7 个化学锚维给出逐格等级差异率与 $\hat{s}$ 排序 Spearman，均值行与维度间结构相关行对应正文第 8.1 节灵敏度总表（平均逐格差异率 0.564、结构相关 0.988；coriander 0.3395 为排序最低维，非常数维最小值 lactic 0.9541；orange/clove 常数维不可算）。
+
+\begin{table}[H]
+\centering
+\caption{$\mathrm{OAV}_{\mathrm{ref}}$ 敏感性明细（7 化学锚维+汇总行）}
+\label{tab:A8}
+\IfFileExists{tabs/tabA8_oavref.tex}{\input{tabs/tabA8_oavref.tex}}{\pendingtable{附表 A8：$\mathrm{OAV}_{\mathrm{ref}}$ 敏感性明细}}
+\end{table}
+
+% ------------------------------------------------------------
+\section{锚定分级 50 维全表}
+\label{app:tier}
+% DATA: 附表（锚定分级 50 维全表）由脚本生成——源 results\figures_data\F4_锚定分级表.csv
+%   （50 行：维度、锚型、锚定对象、ρ、置信标注、ζ校验、最终路径；正文表~\ref{tab:q1-tier} 节选自本表）。
+%   L12 悬空修复：sec5 5.3 三处指向由 A4 改指本节（A5）；S-2 五个退化维行以 $^{\ast}$ 加注（正文表~\ref{tab:q1-degen} 对应）。
+%   CJK 行高超单页浮载，自含 longtable 成表（caption/label 在表件内）。
+问题一 50 个感官维度的锚定分级全表见附表\ref{tab:Atier}：正文表~\ref{tab:q1-tier} 所节选的 7 个化学锚维与 3 个断链维、表~\ref{tab:q1-degen} 所披露的 5 个退化维（本表以 $^{\ast}$ 标注）均含于其中，逐维给出锚型、锚定对象、锚定 $\rho$、置信标注、$\zeta$ 校验结论与最终路径，交付 schema 与正文一致。
+
+\IfFileExists{tabs/tabAtier_anchor_full.tex}{\input{tabs/tabAtier_anchor_full.tex}}{\pendingtable{附表：锚定分级 50 维全表}}
+
+% ------------------------------------------------------------
+\section{感官评分卡样张}
+\label{app:card}
+% FIGURE: 样卡截图——L10 已生成注入（2026-10-25）：Excel COM（PowerShell 驱动）ExportAsFixedFormat 导出
+%   results\问题1_感官评分表_卡片版.xlsx 的 beer_1 工作表（打印区 A1:AG101、横向、含网格线与就地批注）
+%   → 论文\figures\figA1_card_beer1.pdf（矢量），pymupdf 300dpi 渲染 → 论文\figures\样卡截图_beer1.png。
+%   方法披露与方法学记录见 logs\L10_报告.md；G-01 销项。
+% 表述规则⑥硬要求：勾位、0 分留空、子项 C/S 标记、批注与 summary 数值须在截图中可见。
+附图\ref{fig:A1} 为问题一卡片式交付的样张（beer\_1）：强度行勾位与 0 分留空、子项行``出现/不出现''标记、附录维降置信批注及 summary 数值均按品评协议呈现，与机读层 250$\times$51 整数表逐格对应。
+
+\begin{figure}[htbp]
+\centering
+% 首选矢量 PDF；缺件时降级 300dpi PNG；均缺时占位框（L15 编译 CWD 假定=论文\paper\，图形文件在 ../figures/）
+\IfFileExists{../figures/figA1_card_beer1.pdf}{%
+  \includegraphics[width=0.92\textwidth]{../figures/figA1_card_beer1.pdf}%
+}{\IfFileExists{../figures/card_beer1.png}{%
+  \includegraphics[width=0.92\textwidth]{../figures/card_beer1.png}%
+}{\fbox{\parbox[c][6cm][c]{0.9\textwidth}{\centering 【样卡截图待 L10 生成注入——源：问题1\_感官评分表\_卡片版.xlsx（251 sheet），建议 beer\_1】}}}}
+\caption{问题一卡片式交付样张（卡片版 xlsx 的 beer\_1 工作表，251 sheet 之一）：强度行以``x''勾位定级（如 Aroma--Malt 勾于 1 档、右侧数值列记 1），未勾档即 0 分留空（如 Flavour--Malt 为 0）；子项行以``x''标记``出现''（如 Cereals）；Acetaldehyde 行带``附录维：纯化学锚定降置信''批注，Overall 行由卡片内公式自汇总——右侧数值列与机读层 250$\times$51 整数表逐格对应。截图由 Excel COM 直接导出该工作表（PDF 转 300dpi PNG），非程序重绘。}
+\label{fig:A1}
+\end{figure}
+
+% ------------------------------------------------------------
+\section{核心代码索引}
+\label{app:code}
+% LSTINPUT: 源程序清单由 L15 从 code\src（14 模块）与 code\tests 逐件 \lstinputlisting 注入；
+%   官方规范一-6：附录须含实际使用软件名称、命令与全部源程序（软件与命令见 A7）。
+全部源程序按表\ref{tab:A9} 索引逐件列出于本附录之后；模块名为规格 §6.1 固定名，common 为唯一公共依赖，q1\_pipeline 的标定/融合函数被 Q3 画像链以函数级复用方式调用。
+
+\begin{table}[H]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{核心代码索引（行数为 2026-10-25 实测）}
+\label{tab:A9}
+% 工程记录：行数 wc -l 实测 code\src\*.py=5544、code\tests=4481、code\run.sh=81，合计 10106。
+\begin{tabular}{@{}lrp{0.56\textwidth}@{}}
+\toprule
+模块 & 行数 & 职责 \\
+\midrule
+run.sh & 81 & 四阶段全序编排（--stage/--skip-stage1；Q2 检查点续跑） \\
+src/common.py & 328 & 唯一公共依赖：seed\_of、load\_raw、feature\_space、oav\_series、style\_groups 与路径常量 \\
+src/q1\_pipeline.py & 903 & 问题一主管线：三锚定标定、融合、验证族 V1--V6（Q3 画像链函数级复用） \\
+src/q1\_delivery.py & 168 & 机读层与区间层交付（250$\times$51 整数、161 列区间） \\
+src/q1\_card\_delivery.py & 458 & 卡片版 xlsx 交付（251 sheet，52 维卡片口径） \\
+src/q1\_deepen.py & 275 & D1--D6 深化：OAV\_ref 敏感性、双轨对照、断链证据、等级分布 \\
+src/q2\_pipeline.py & 770 & 问题二：建图、Leiden 共识、三法重要性、bootstrap 稳定性（检查点续跑） \\
+src/q3\_pipeline.py & 975 & 问题三：copula 生成、质量门、画像、迁移与缺陷约束双口径 \\
+src/figures\_export.py & 249 & figures\_data 契约件导出与对表 \\
+src/figures\_render.py & 289 & 数据图渲染（15 图主体） \\
+src/figures\_flow.py & 191 & 机制示意图（技术路线、三锚链、copula 链） \\
+src/figures\_deepen.py & 153 & 深化图与 15 图收口 \\
+src/figures\_common.py & 86 & 图样式与色板公共件 \\
+src/m7\_summary.py & 183 & m7 关键数字底表生成 \\
+src/p\_first\_round.py & 516 & 校验门 P04/P06/P06b/P11（27 项） \\
+tests/（12 件） & 4481 & 单元与集成测试（含 results fixtures） \\
+\midrule
+合计 & 10106 & src 5544 + tests 4481 + run.sh 81 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% LSTINPUT: 源程序清单全量注入（官方规范一-6"全部源程序"）——
+%   L15 自 code\ 复制 ASCII 路径副本至 src_listing\（字节等价，勿改内容）后 \lstinputlisting 引入；
+%   顺序=表 A9 索引：run.sh → requirements.txt → src 14 件 → tests 12 件。
+\medskip
+\noindent\textbf{源程序清单}（28 件全量，与表\ref{tab:A9} 索引一一对应；排版仅为 \texttt{\textbackslash lstinputlisting} 逐件引入，未改任何源码字节）：
+
+\lstinputlisting[language=bash,caption={run.sh（四阶段全序编排）}]{src_listing/run.sh}
+\lstinputlisting[caption={requirements.txt（Python 依赖锁定）}]{src_listing/requirements.txt}
+\lstinputlisting[language=Python,caption={src/common.py}]{src_listing/common.py}
+\lstinputlisting[language=Python,caption={src/q1\_pipeline.py}]{src_listing/q1_pipeline.py}
+\lstinputlisting[language=Python,caption={src/q1\_delivery.py}]{src_listing/q1_delivery.py}
+\lstinputlisting[language=Python,caption={src/q1\_card\_delivery.py}]{src_listing/q1_card_delivery.py}
+\lstinputlisting[language=Python,caption={src/q1\_deepen.py}]{src_listing/q1_deepen.py}
+\lstinputlisting[language=Python,caption={src/q2\_pipeline.py}]{src_listing/q2_pipeline.py}
+\lstinputlisting[language=Python,caption={src/q3\_pipeline.py}]{src_listing/q3_pipeline.py}
+\lstinputlisting[language=Python,caption={src/figures\_export.py}]{src_listing/figures_export.py}
+\lstinputlisting[language=Python,caption={src/figures\_render.py}]{src_listing/figures_render.py}
+\lstinputlisting[language=Python,caption={src/figures\_flow.py}]{src_listing/figures_flow.py}
+\lstinputlisting[language=Python,caption={src/figures\_deepen.py}]{src_listing/figures_deepen.py}
+\lstinputlisting[language=Python,caption={src/figures\_common.py}]{src_listing/figures_common.py}
+\lstinputlisting[language=Python,caption={src/m7\_summary.py}]{src_listing/m7_summary.py}
+\lstinputlisting[language=Python,caption={src/p\_first\_round.py}]{src_listing/p_first_round.py}
+\lstinputlisting[language=Python,caption={tests/fixtures\_results.py}]{src_listing/tests/fixtures_results.py}
+\lstinputlisting[language=Python,caption={tests/test\_common.py}]{src_listing/tests/test_common.py}
+\lstinputlisting[language=Python,caption={tests/test\_q1\_pipeline.py}]{src_listing/tests/test_q1_pipeline.py}
+\lstinputlisting[language=Python,caption={tests/test\_q1\_delivery.py}]{src_listing/tests/test_q1_delivery.py}
+\lstinputlisting[language=Python,caption={tests/test\_q1\_card\_delivery.py}]{src_listing/tests/test_q1_card_delivery.py}
+\lstinputlisting[language=Python,caption={tests/test\_q1\_deepen.py}]{src_listing/tests/test_q1_deepen.py}
+\lstinputlisting[language=Python,caption={tests/test\_q2\_pipeline.py}]{src_listing/tests/test_q2_pipeline.py}
+\lstinputlisting[language=Python,caption={tests/test\_q3\_pipeline.py}]{src_listing/tests/test_q3_pipeline.py}
+\lstinputlisting[language=Python,caption={tests/test\_figures.py}]{src_listing/tests/test_figures.py}
+\lstinputlisting[language=Python,caption={tests/test\_m7\_summary.py}]{src_listing/tests/test_m7_summary.py}
+\lstinputlisting[language=Python,caption={tests/test\_p\_first\_round.py}]{src_listing/tests/test_p_first_round.py}
+\lstinputlisting[language=Python,caption={tests/test\_run\_sh.py}]{src_listing/tests/test_run_sh.py}
+
+% ------------------------------------------------------------
+\section{复现说明}
+\label{app:repro}
+% 工程记录：code\requirements.txt、code\run.sh（用法与失败分支提示）；TeX Live 2026 见 logs\G0_阶段报告.md。
+\noindent\textbf{软件环境。}Python 3，依赖锁定于 \texttt{code/requirements.txt}：pandas 3.1.0、NumPy 2.5.4、SciPy 1.18.1、scikit-learn 1.9.1、openpyxl 3.1.5、NetworkX 3.7、igraph 1.0.0、leidenalg 0.12.0、joblib 1.6.0、matplotlib 3.10；编排用 bash；论文排版用 xelatex（TeX Live 2026）。
+
+\medskip
+\noindent\textbf{执行命令。}进入 \texttt{code/} 目录后：\texttt{./run.sh} 全序执行（阶段 1 考据 → 阶段 2 三问 → 阶段 3 图表 → 阶段 4 校验门）；\texttt{./run.sh --stage $n$} 单跑某阶段；\texttt{--skip-stage1} 跳过已完成的考据。问题 2 中断后重跑自动从 \texttt{results/问题2\_bootstrap检查点.pkl} 断点续跑（删去该件即全量重来）；任一步退出码非零即断流，不进入下一阶段。
+
+\medskip
+\noindent\textbf{产物与对账。}全序产出于 \texttt{data\_derived/}（考据六件）、\texttt{results/}（三问件族与 \texttt{figures\_data/} 19 契约件）及 \texttt{论文/figures/}（15 图，PDF+PNG）。论文正文一切数字以《数字底表》（240 条，每条含出处文件与字段路径）为唯一对账接口；首轮全序实测约 1 小时 46 分（表\ref{tab:A2}）。

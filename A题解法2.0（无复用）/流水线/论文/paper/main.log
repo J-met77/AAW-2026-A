@@ -1,0 +1,2028 @@
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.9.11)  25 OCT 2026 10:30
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**main.tex
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/ctexart.cls
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexbackend.cfg
+File: ctexbackend.cfg 2022/07/14 v2.5.10 Backend configuration file (CTEX)
+)
+(e:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-01-19 L3 programming layer (loader) 
+
+(e:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
+File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
+\g__graphics_track_int=\count271
+\g__pdfannot_backend_int=\count272
+\g__pdfannot_backend_link_int=\count273
+))
+Document Class: ctexart 2022/07/14 v2.5.10 Chinese adapter for class article (C
+TEX)
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/ctexhook.sty
+Package: ctexhook 2022/07/14 v2.5.10 Document and package hooks (CTEX)
+)
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/ctexpatch.sty
+Package: ctexpatch 2022/07/14 v2.5.10 Patching commands (CTEX)
+)
+(e:/texlive/2026/texmf-dist/tex/latex/base/fix-cm.sty
+Package: fix-cm 2020/11/24 v1.1t fixes to LaTeX
+
+(e:/texlive/2026/texmf-dist/tex/latex/base/ts1enc.def
+File: ts1enc.def 2001/06/05 v3.0e (jk/car/fm) Standard LaTeX file
+LaTeX Font Info:    Redeclaring font encoding TS1 on input line 47.
+LaTeX Encoding Info:    Redeclaring text command \capitalcedilla (encoding TS1)
+ on input line 49.
+LaTeX Encoding Info:    Redeclaring text command \capitalogonek (encoding TS1) 
+on input line 52.
+LaTeX Encoding Info:    Redeclaring text command \capitalgrave (encoding TS1) o
+n input line 55.
+LaTeX Encoding Info:    Redeclaring text command \capitalacute (encoding TS1) o
+n input line 56.
+LaTeX Encoding Info:    Redeclaring text command \capitalcircumflex (encoding T
+S1) on input line 57.
+LaTeX Encoding Info:    Redeclaring text command \capitaltilde (encoding TS1) o
+n input line 58.
+LaTeX Encoding Info:    Redeclaring text command \capitaldieresis (encoding TS1
+) on input line 59.
+LaTeX Encoding Info:    Redeclaring text command \capitalhungarumlaut (encoding
+ TS1) on input line 60.
+LaTeX Encoding Info:    Redeclaring text command \capitalring (encoding TS1) on
+ input line 61.
+LaTeX Encoding Info:    Redeclaring text command \capitalcaron (encoding TS1) o
+n input line 62.
+LaTeX Encoding Info:    Redeclaring text command \capitalbreve (encoding TS1) o
+n input line 63.
+LaTeX Encoding Info:    Redeclaring text command \capitalmacron (encoding TS1) 
+on input line 64.
+LaTeX Encoding Info:    Redeclaring text command \capitaldotaccent (encoding TS
+1) on input line 65.
+LaTeX Encoding Info:    Redeclaring text command \t (encoding TS1) on input lin
+e 66.
+LaTeX Encoding Info:    Redeclaring text command \capitaltie (encoding TS1) on 
+input line 67.
+LaTeX Encoding Info:    Redeclaring text command \newtie (encoding TS1) on inpu
+t line 68.
+LaTeX Encoding Info:    Redeclaring text command \capitalnewtie (encoding TS1) 
+on input line 69.
+LaTeX Encoding Info:    Redeclaring text symbol \textcapitalcompwordmark (encod
+ing TS1) on input line 70.
+LaTeX Encoding Info:    Redeclaring text symbol \textascendercompwordmark (enco
+ding TS1) on input line 71.
+LaTeX Encoding Info:    Redeclaring text symbol \textquotestraightbase (encodin
+g TS1) on input line 72.
+LaTeX Encoding Info:    Redeclaring text symbol \textquotestraightdblbase (enco
+ding TS1) on input line 73.
+LaTeX Encoding Info:    Redeclaring text symbol \texttwelveudash (encoding TS1)
+ on input line 74.
+LaTeX Encoding Info:    Redeclaring text symbol \textthreequartersemdash (encod
+ing TS1) on input line 75.
+LaTeX Encoding Info:    Redeclaring text symbol \textleftarrow (encoding TS1) o
+n input line 76.
+LaTeX Encoding Info:    Redeclaring text symbol \textrightarrow (encoding TS1) 
+on input line 77.
+LaTeX Encoding Info:    Redeclaring text symbol \textblank (encoding TS1) on in
+put line 78.
+LaTeX Encoding Info:    Redeclaring text symbol \textdollar (encoding TS1) on i
+nput line 79.
+LaTeX Encoding Info:    Redeclaring text symbol \textquotesingle (encoding TS1)
+ on input line 80.
+LaTeX Encoding Info:    Redeclaring text command \textasteriskcentered (encodin
+g TS1) on input line 81.
+LaTeX Encoding Info:    Redeclaring text symbol \textdblhyphen (encoding TS1) o
+n input line 92.
+LaTeX Encoding Info:    Redeclaring text symbol \textfractionsolidus (encoding 
+TS1) on input line 93.
+LaTeX Encoding Info:    Redeclaring text symbol \textzerooldstyle (encoding TS1
+) on input line 94.
+LaTeX Encoding Info:    Redeclaring text symbol \textoneoldstyle (encoding TS1)
+ on input line 95.
+LaTeX Encoding Info:    Redeclaring text symbol \texttwooldstyle (encoding TS1)
+ on input line 96.
+LaTeX Encoding Info:    Redeclaring text symbol \textthreeoldstyle (encoding TS
+1) on input line 97.
+LaTeX Encoding Info:    Redeclaring text symbol \textfouroldstyle (encoding TS1
+) on input line 98.
+LaTeX Encoding Info:    Redeclaring text symbol \textfiveoldstyle (encoding TS1
+) on input line 99.
+LaTeX Encoding Info:    Redeclaring text symbol \textsixoldstyle (encoding TS1)
+ on input line 100.
+LaTeX Encoding Info:    Redeclaring text symbol \textsevenoldstyle (encoding TS
+1) on input line 101.
+LaTeX Encoding Info:    Redeclaring text symbol \texteightoldstyle (encoding TS
+1) on input line 102.
+LaTeX Encoding Info:    Redeclaring text symbol \textnineoldstyle (encoding TS1
+) on input line 103.
+LaTeX Encoding Info:    Redeclaring text symbol \textlangle (encoding TS1) on i
+nput line 104.
+LaTeX Encoding Info:    Redeclaring text symbol \textminus (encoding TS1) on in
+put line 105.
+LaTeX Encoding Info:    Redeclaring text symbol \textrangle (encoding TS1) on i
+nput line 106.
+LaTeX Encoding Info:    Redeclaring text symbol \textmho (encoding TS1) on inpu
+t line 107.
+LaTeX Encoding Info:    Redeclaring text symbol \textbigcircle (encoding TS1) o
+n input line 108.
+LaTeX Encoding Info:    Redeclaring text command \textcircled (encoding TS1) on
+ input line 109.
+LaTeX Encoding Info:    Redeclaring text symbol \textohm (encoding TS1) on inpu
+t line 115.
+LaTeX Encoding Info:    Redeclaring text symbol \textlbrackdbl (encoding TS1) o
+n input line 116.
+LaTeX Encoding Info:    Redeclaring text symbol \textrbrackdbl (encoding TS1) o
+n input line 117.
+LaTeX Encoding Info:    Redeclaring text symbol \textuparrow (encoding TS1) on 
+input line 118.
+LaTeX Encoding Info:    Redeclaring text symbol \textdownarrow (encoding TS1) o
+n input line 119.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciigrave (encoding TS1) 
+on input line 120.
+LaTeX Encoding Info:    Redeclaring text symbol \textborn (encoding TS1) on inp
+ut line 121.
+LaTeX Encoding Info:    Redeclaring text symbol \textdivorced (encoding TS1) on
+ input line 122.
+LaTeX Encoding Info:    Redeclaring text symbol \textdied (encoding TS1) on inp
+ut line 123.
+LaTeX Encoding Info:    Redeclaring text symbol \textleaf (encoding TS1) on inp
+ut line 124.
+LaTeX Encoding Info:    Redeclaring text symbol \textmarried (encoding TS1) on 
+input line 125.
+LaTeX Encoding Info:    Redeclaring text symbol \textmusicalnote (encoding TS1)
+ on input line 126.
+LaTeX Encoding Info:    Redeclaring text symbol \texttildelow (encoding TS1) on
+ input line 127.
+LaTeX Encoding Info:    Redeclaring text symbol \textdblhyphenchar (encoding TS
+1) on input line 128.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciibreve (encoding TS1) 
+on input line 129.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciicaron (encoding TS1) 
+on input line 130.
+LaTeX Encoding Info:    Redeclaring text symbol \textacutedbl (encoding TS1) on
+ input line 131.
+LaTeX Encoding Info:    Redeclaring text symbol \textgravedbl (encoding TS1) on
+ input line 132.
+LaTeX Encoding Info:    Redeclaring text symbol \textdagger (encoding TS1) on i
+nput line 133.
+LaTeX Encoding Info:    Redeclaring text symbol \textdaggerdbl (encoding TS1) o
+n input line 134.
+LaTeX Encoding Info:    Redeclaring text symbol \textbardbl (encoding TS1) on i
+nput line 135.
+LaTeX Encoding Info:    Redeclaring text symbol \textperthousand (encoding TS1)
+ on input line 136.
+LaTeX Encoding Info:    Redeclaring text symbol \textbullet (encoding TS1) on i
+nput line 137.
+LaTeX Encoding Info:    Redeclaring text symbol \textcelsius (encoding TS1) on 
+input line 138.
+LaTeX Encoding Info:    Redeclaring text symbol \textdollaroldstyle (encoding T
+S1) on input line 139.
+LaTeX Encoding Info:    Redeclaring text symbol \textcentoldstyle (encoding TS1
+) on input line 140.
+LaTeX Encoding Info:    Redeclaring text symbol \textflorin (encoding TS1) on i
+nput line 141.
+LaTeX Encoding Info:    Redeclaring text symbol \textcolonmonetary (encoding TS
+1) on input line 142.
+LaTeX Encoding Info:    Redeclaring text symbol \textwon (encoding TS1) on inpu
+t line 143.
+LaTeX Encoding Info:    Redeclaring text symbol \textnaira (encoding TS1) on in
+put line 144.
+LaTeX Encoding Info:    Redeclaring text symbol \textguarani (encoding TS1) on 
+input line 145.
+LaTeX Encoding Info:    Redeclaring text symbol \textpeso (encoding TS1) on inp
+ut line 146.
+LaTeX Encoding Info:    Redeclaring text symbol \textlira (encoding TS1) on inp
+ut line 147.
+LaTeX Encoding Info:    Redeclaring text symbol \textrecipe (encoding TS1) on i
+nput line 148.
+LaTeX Encoding Info:    Redeclaring text symbol \textinterrobang (encoding TS1)
+ on input line 149.
+LaTeX Encoding Info:    Redeclaring text symbol \textinterrobangdown (encoding 
+TS1) on input line 150.
+LaTeX Encoding Info:    Redeclaring text symbol \textdong (encoding TS1) on inp
+ut line 151.
+LaTeX Encoding Info:    Redeclaring text symbol \texttrademark (encoding TS1) o
+n input line 152.
+LaTeX Encoding Info:    Redeclaring text symbol \textpertenthousand (encoding T
+S1) on input line 153.
+LaTeX Encoding Info:    Redeclaring text symbol \textpilcrow (encoding TS1) on 
+input line 154.
+LaTeX Encoding Info:    Redeclaring text symbol \textbaht (encoding TS1) on inp
+ut line 155.
+LaTeX Encoding Info:    Redeclaring text symbol \textnumero (encoding TS1) on i
+nput line 156.
+LaTeX Encoding Info:    Redeclaring text symbol \textdiscount (encoding TS1) on
+ input line 157.
+LaTeX Encoding Info:    Redeclaring text symbol \textestimated (encoding TS1) o
+n input line 158.
+LaTeX Encoding Info:    Redeclaring text symbol \textopenbullet (encoding TS1) 
+on input line 159.
+LaTeX Encoding Info:    Redeclaring text symbol \textservicemark (encoding TS1)
+ on input line 160.
+LaTeX Encoding Info:    Redeclaring text symbol \textlquill (encoding TS1) on i
+nput line 161.
+LaTeX Encoding Info:    Redeclaring text symbol \textrquill (encoding TS1) on i
+nput line 162.
+LaTeX Encoding Info:    Redeclaring text symbol \textcent (encoding TS1) on inp
+ut line 163.
+LaTeX Encoding Info:    Redeclaring text symbol \textsterling (encoding TS1) on
+ input line 164.
+LaTeX Encoding Info:    Redeclaring text symbol \textcurrency (encoding TS1) on
+ input line 165.
+LaTeX Encoding Info:    Redeclaring text symbol \textyen (encoding TS1) on inpu
+t line 166.
+LaTeX Encoding Info:    Redeclaring text symbol \textbrokenbar (encoding TS1) o
+n input line 167.
+LaTeX Encoding Info:    Redeclaring text symbol \textsection (encoding TS1) on 
+input line 168.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciidieresis (encoding TS
+1) on input line 169.
+LaTeX Encoding Info:    Redeclaring text symbol \textcopyright (encoding TS1) o
+n input line 170.
+LaTeX Encoding Info:    Redeclaring text symbol \textordfeminine (encoding TS1)
+ on input line 171.
+LaTeX Encoding Info:    Redeclaring text symbol \textcopyleft (encoding TS1) on
+ input line 172.
+LaTeX Encoding Info:    Redeclaring text symbol \textlnot (encoding TS1) on inp
+ut line 173.
+LaTeX Encoding Info:    Redeclaring text symbol \textcircledP (encoding TS1) on
+ input line 174.
+LaTeX Encoding Info:    Redeclaring text symbol \textregistered (encoding TS1) 
+on input line 175.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciimacron (encoding TS1)
+ on input line 176.
+LaTeX Encoding Info:    Redeclaring text symbol \textdegree (encoding TS1) on i
+nput line 177.
+LaTeX Encoding Info:    Redeclaring text symbol \textpm (encoding TS1) on input
+ line 178.
+LaTeX Encoding Info:    Redeclaring text symbol \texttwosuperior (encoding TS1)
+ on input line 179.
+LaTeX Encoding Info:    Redeclaring text symbol \textthreesuperior (encoding TS
+1) on input line 180.
+LaTeX Encoding Info:    Redeclaring text symbol \textasciiacute (encoding TS1) 
+on input line 181.
+LaTeX Encoding Info:    Redeclaring text symbol \textmu (encoding TS1) on input
+ line 182.
+LaTeX Encoding Info:    Redeclaring text symbol \textparagraph (encoding TS1) o
+n input line 183.
+LaTeX Encoding Info:    Redeclaring text symbol \textperiodcentered (encoding T
+S1) on input line 184.
+LaTeX Encoding Info:    Redeclaring text symbol \textreferencemark (encoding TS
+1) on input line 185.
+LaTeX Encoding Info:    Redeclaring text symbol \textonesuperior (encoding TS1)
+ on input line 186.
+LaTeX Encoding Info:    Redeclaring text symbol \textordmasculine (encoding TS1
+) on input line 187.
+LaTeX Encoding Info:    Redeclaring text symbol \textsurd (encoding TS1) on inp
+ut line 188.
+LaTeX Encoding Info:    Redeclaring text symbol \textonequarter (encoding TS1) 
+on input line 189.
+LaTeX Encoding Info:    Redeclaring text symbol \textonehalf (encoding TS1) on 
+input line 190.
+LaTeX Encoding Info:    Redeclaring text symbol \textthreequarters (encoding TS
+1) on input line 191.
+LaTeX Encoding Info:    Redeclaring text symbol \texteuro (encoding TS1) on inp
+ut line 192.
+LaTeX Encoding Info:    Redeclaring text symbol \texttimes (encoding TS1) on in
+put line 193.
+LaTeX Encoding Info:    Redeclaring text symbol \textdiv (encoding TS1) on inpu
+t line 194.
+))
+\l__ctex_tmp_int=\count274
+\l__ctex_tmp_box=\box53
+\l__ctex_tmp_dim=\dimen148
+\g__ctex_section_depth_int=\count275
+\g__ctex_font_size_int=\count276
+
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctexopts.cfg
+File: ctexopts.cfg 2022/07/14 v2.5.10 Option configuration file (CTEX)
+)
+(e:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(e:/texlive/2026/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count277
+\c@section=\count278
+\c@subsection=\count279
+\c@subsubsection=\count280
+\c@paragraph=\count281
+\c@subparagraph=\count282
+\c@figure=\count283
+\c@table=\count284
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen149
+)
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/engine/ctex-engine-xetex.def
+File: ctex-engine-xetex.def 2022/07/14 v2.5.10 XeLaTeX adapter (CTEX)
+
+(e:/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.sty
+Package: xeCJK 2022/08/05 v3.9.1 Typesetting CJK scripts with XeLaTeX
+
+(e:/texlive/2026/texmf-dist/tex/latex/l3packages/xtemplate/xtemplate.sty
+Package: xtemplate 2025-10-09 L3 Experimental prototype document functions
+)
+\l__xeCJK_tmp_int=\count285
+\l__xeCJK_tmp_box=\box54
+\l__xeCJK_tmp_dim=\dimen150
+\l__xeCJK_tmp_skip=\skip51
+\g__xeCJK_space_factor_int=\count286
+\l__xeCJK_begin_int=\count287
+\l__xeCJK_end_int=\count288
+\c__xeCJK_CJK_class_int=\XeTeXcharclass1
+\c__xeCJK_FullLeft_class_int=\XeTeXcharclass2
+\c__xeCJK_FullRight_class_int=\XeTeXcharclass3
+\c__xeCJK_HalfLeft_class_int=\XeTeXcharclass4
+\c__xeCJK_HalfRight_class_int=\XeTeXcharclass5
+\c__xeCJK_NormalSpace_class_int=\XeTeXcharclass6
+\c__xeCJK_CM_class_int=\XeTeXcharclass7
+\c__xeCJK_HangulJamo_class_int=\XeTeXcharclass8
+\l__xeCJK_last_skip=\skip52
+\c__xeCJK_none_node=\count289
+\g__xeCJK_node_int=\count290
+\c__xeCJK_CJK_node_dim=\dimen151
+\c__xeCJK_CJK-space_node_dim=\dimen152
+\c__xeCJK_default_node_dim=\dimen153
+\c__xeCJK_CJK-widow_node_dim=\dimen154
+\c__xeCJK_normalspace_node_dim=\dimen155
+\c__xeCJK_default-space_node_skip=\skip53
+\l__xeCJK_ccglue_skip=\skip54
+\l__xeCJK_ecglue_skip=\skip55
+\l__xeCJK_punct_kern_skip=\skip56
+\l__xeCJK_indent_box=\box55
+\l__xeCJK_last_penalty_int=\count291
+\l__xeCJK_last_bound_dim=\dimen156
+\l__xeCJK_last_kern_dim=\dimen157
+\l__xeCJK_widow_penalty_int=\count292
+
+LaTeX template Info: Declaring template type 'xeCJK/punctuation' taking 0
+(template)           argument(s) on line 2396.
+
+\l__xeCJK_fixed_punct_width_dim=\dimen158
+\l__xeCJK_mixed_punct_width_dim=\dimen159
+\l__xeCJK_middle_punct_width_dim=\dimen160
+\l__xeCJK_fixed_margin_width_dim=\dimen161
+\l__xeCJK_mixed_margin_width_dim=\dimen162
+\l__xeCJK_middle_margin_width_dim=\dimen163
+\l__xeCJK_bound_punct_width_dim=\dimen164
+\l__xeCJK_bound_margin_width_dim=\dimen165
+\l__xeCJK_margin_minimum_dim=\dimen166
+\l__xeCJK_kerning_total_width_dim=\dimen167
+\l__xeCJK_same_align_margin_dim=\dimen168
+\l__xeCJK_different_align_margin_dim=\dimen169
+\l__xeCJK_kerning_margin_width_dim=\dimen170
+\l__xeCJK_kerning_margin_minimum_dim=\dimen171
+\l__xeCJK_bound_dim=\dimen172
+\l__xeCJK_reverse_bound_dim=\dimen173
+\l__xeCJK_margin_dim=\dimen174
+\l__xeCJK_minimum_bound_dim=\dimen175
+\l__xeCJK_kerning_margin_dim=\dimen176
+\g__xeCJK_family_int=\count293
+\l__xeCJK_fam_int=\count294
+\g__xeCJK_fam_allocation_int=\count295
+\l__xeCJK_verb_case_int=\count296
+\l__xeCJK_verb_exspace_skip=\skip57
+
+(e:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
+(e:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+
+(e:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count297
+\l__fontspec_language_int=\count298
+\l__fontspec_strnum_int=\count299
+\l__fontspec_tmp_int=\count300
+\l__fontspec_tmpa_int=\count301
+\l__fontspec_tmpb_int=\count302
+\l__fontspec_tmpc_int=\count303
+\l__fontspec_em_int=\count304
+\l__fontspec_emdef_int=\count305
+\l__fontspec_strong_int=\count306
+\l__fontspec_strongdef_int=\count307
+\l__fontspec_tmpa_dim=\dimen177
+\l__fontspec_tmpb_dim=\dimen178
+\l__fontspec_tmpc_dim=\dimen179
+
+(e:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)
+(e:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(e:/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.cfg
+File: xeCJK.cfg 2022/08/05 v3.9.1 Configuration file for xeCJK package
+))
+\ccwd=\dimen180
+\l__ctex_ccglue_skip=\skip58
+)
+\l__ctex_ziju_dim=\dimen181
+
+(e:/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber.sty
+Package: zhnumber 2022/07/14 v3.0 Typesetting numbers with Chinese glyphs
+\l__zhnum_scale_int=\count308
+\l__zhnum_tmp_int=\count309
+
+(e:/texlive/2026/texmf-dist/tex/latex/zhnumber/zhnumber-utf8.cfg
+File: zhnumber-utf8.cfg 2022/07/14 v3.0 Chinese numerals with UTF8 encoding
+))
+\l__ctex_heading_skip=\skip59
+
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/scheme/ctex-scheme-chinese-article.d
+ef
+File: ctex-scheme-chinese-article.def 2022/07/14 v2.5.10 Chinese scheme for art
+icle (CTEX)
+ (e:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex-name-utf8.cfg
+File: ctex-name-utf8.cfg 2022/07/14 v2.5.10 Caption with encoding UTF-8 (CTEX)
+))
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-windows.def
+File: ctex-fontset-windows.def 2022/07/14 v2.5.10 Windows fonts definition (CTE
+X)
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "KaiTi/B" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "SimHei/I" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "SimSun/BI" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'SimSun(0)' created for font 'SimSun' with
+(fontspec)             options
+(fontspec)             [Script={CJK},BoldFont={SimHei},ItalicFont={KaiTi}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"SimSun/OT:script=hani;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"SimHei/OT:script=hani;language=dflt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"KaiTi/OT:script=hani;language=dflt;"
+
+))
+(e:/texlive/2026/texmf-dist/tex/latex/ctex/config/ctex.cfg
+File: ctex.cfg 2022/07/14 v2.5.10 Configuration file (CTEX)
+) (./preamble.tex
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip60
+
+For additional information on amsmath, use the `?' option.
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks17
+\ex@=\dimen182
+))
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen183
+)
+(e:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count310
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count311
+\leftroot@=\count312
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count313
+\DOTSCASE@=\count314
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box56
+\strutbox@=\box57
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen184
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count315
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count316
+\dotsspace@=\muskip17
+\c@parentequation=\count317
+\dspbrk@lvl=\count318
+\tag@help=\toks18
+\row@=\count319
+\column@=\count320
+\maxfields@=\count321
+\andhelp@=\toks19
+\eqnshift@=\dimen185
+\alignsep@=\dimen186
+\tagshift@=\dimen187
+\tagwidth@=\dimen188
+\totwidth@=\dimen189
+\lineht@=\dimen190
+\@envbody=\toks20
+\multlinegap=\skip61
+\multlinetaggap=\skip62
+\mathdisplay@stack=\toks21
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(e:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen191
+\lightrulewidth=\dimen192
+\cmidrulewidth=\dimen193
+\belowrulesep=\dimen194
+\belowbottomsep=\dimen195
+\aboverulesep=\dimen196
+\abovetopsep=\dimen197
+\cmidrulesep=\dimen198
+\cmidrulekern=\dimen199
+\defaultaddspace=\dimen256
+\@cmidla=\count322
+\@cmidlb=\count323
+\@aboverulesep=\dimen257
+\@belowrulesep=\dimen258
+\@thisruleclass=\count324
+\@lastruleclass=\count325
+\@thisrulewidth=\dimen259
+)
+(e:/texlive/2026/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip63
+\LTright=\skip64
+\LTpre=\skip65
+\LTpost=\skip66
+\LTchunksize=\count326
+\LTcapwidth=\dimen260
+\LT@head=\box58
+\LT@firsthead=\box59
+\LT@foot=\box60
+\LT@lastfoot=\box61
+\LT@gbox=\box62
+\LT@cols=\count327
+\LT@rows=\count328
+\c@LT@tables=\count329
+\c@LT@chunks=\count330
+\LT@p@ftn=\toks22
+)
+(e:/texlive/2026/texmf-dist/tex/latex/threeparttable/threeparttable.sty
+Package: threeparttable 2003/06/13  v 3.0
+\@tempboxb=\box63
+)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks23
+)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(e:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(e:/texlive/2026/texmf-dist/tex/latex/graphics-def/xetex.def
+File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen261
+\Gin@req@width=\dimen262
+)
+(e:/texlive/2026/texmf-dist/tex/latex/algorithms/algorithm.sty
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
+nment
+
+(e:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count331
+\float@exts=\toks24
+\float@box=\box64
+\@float@everytoks=\toks25
+\@floatcapt=\box65
+)
+(e:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+\@float@every@algorithm=\toks26
+\c@algorithm=\count332
+)
+(e:/texlive/2026/texmf-dist/tex/latex/algorithms/algorithmic.sty
+Invalid UTF-8 byte or sequence at line 11 replaced by U+FFFD.
+Package: algorithmic 2009/08/24 v0.1 Document Style `algorithmic'
+\c@ALC@unique=\count333
+\c@ALC@line=\count334
+\c@ALC@rem=\count335
+\c@ALC@depth=\count336
+\ALC@tlm=\skip67
+\algorithmicindent=\skip68
+)
+(e:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(e:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count337
+\Gm@cntv=\count338
+\c@Gm@tempcnt=\count339
+\Gm@bindingoffset=\dimen263
+\Gm@wd@mp=\dimen264
+\Gm@odd@mp=\dimen265
+\Gm@even@mp=\dimen266
+\Gm@layoutwidth=\dimen267
+\Gm@layoutheight=\dimen268
+\Gm@layouthoffset=\dimen269
+\Gm@layoutvoffset=\dimen270
+\Gm@dimlist=\toks27
+))
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2026-01-29 v7.01p Hypertext links for LaTeX
+
+(e:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(e:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(e:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(e:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(e:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(e:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(e:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+
+(e:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(e:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(e:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count340
+)
+(e:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count341
+)
+(e:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen271
+\Hy@linkcounter=\count342
+\Hy@pagecounter=\count343
+
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2026-01-29 v7.01p Hyperref: PDFDocEncoding definition (HO)
+)
+(e:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count344
+
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Option `unicode' set `true' on input line 4072.
+Package hyperref Info: Hyper figures OFF on input line 4201.
+Package hyperref Info: Link nesting OFF on input line 4206.
+Package hyperref Info: Hyper index ON on input line 4209.
+Package hyperref Info: Plain pages OFF on input line 4216.
+Package hyperref Info: Backreferencing OFF on input line 4221.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4468.
+\c@Hy@tempcnt=\count345
+
+(e:/texlive/2026/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4807.
+\XeTeXLinkMargin=\dimen272
+
+(e:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(e:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count346
+\Field@Width=\dimen273
+\Fld@charsize=\dimen274
+Package hyperref Info: Hyper figures OFF on input line 6084.
+Package hyperref Info: Link nesting OFF on input line 6089.
+Package hyperref Info: Hyper index ON on input line 6092.
+Package hyperref Info: backreferencing OFF on input line 6099.
+Package hyperref Info: Link coloring OFF on input line 6104.
+Package hyperref Info: Link coloring with OCG OFF on input line 6109.
+Package hyperref Info: PDF/A mode OFF on input line 6114.
+\Hy@abspage=\count347
+\c@Item=\count348
+\c@Hfootnote=\count349
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(e:/texlive/2026/texmf-dist/tex/latex/hyperref/hxetex.def
+File: hxetex.def 2026-01-29 v7.01p Hyperref driver for XeTeX
+\pdfm@box=\box66
+\c@Hy@AnnotLevel=\count350
+\HyField@AnnotCount=\count351
+\Fld@listcount=\count352
+\c@bookmark@seq@number=\count353
+
+(e:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(e:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip69
+)
+
+Package fontspec Info: 
+(fontspec)             Font family 'TimesNewRoman(0)' created for font 'Times
+(fontspec)             New Roman' with options [Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Times New
+(fontspec)             Roman/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"Times New
+(fontspec)             Roman/OT:script=latn;language=dflt;+smcp;mapping=tex-tex
+t;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"Times New
+(fontspec)             Roman/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: <->"Times
+(fontspec)             New
+(fontspec)             Roman/B/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"Times New
+(fontspec)             Roman/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"Times New
+(fontspec)             Roman/I/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"Times New
+(fontspec)             Roman/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"Times New
+(fontspec)             Roman/BI/OT:script=latn;language=dflt;+smcp;mapping=tex-
+text;"
+
+
+(e:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen275
+\ar@mcellbox=\box67
+\extrarowheight=\dimen276
+\NC@list=\toks28
+\extratabsurround=\skip70
+\backup@length=\skip71
+\ar@cellbox=\box68
+)
+(e:/texlive/2026/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(e:/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen277
+\captionmargin=\dimen278
+\caption@leftmargin=\dimen279
+\caption@rightmargin=\dimen280
+\caption@width=\dimen281
+\caption@indent=\dimen282
+\caption@parindent=\dimen283
+\caption@hangindent=\dimen284
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count354
+\c@continuedfloat=\count355
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: longtable package is loaded.
+
+(e:/texlive/2026/texmf-dist/tex/latex/caption/ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)
+Package caption Info: threeparttable package is loaded.
+)
+(e:/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count356
+\lst@gtempboxa=\box69
+\lst@token=\toks29
+\lst@length=\count357
+\lst@currlwidth=\dimen285
+\lst@column=\count358
+\lst@pos=\count359
+\lst@lostspace=\dimen286
+\lst@width=\dimen287
+\lst@newlines=\count360
+\lst@lineno=\count361
+\lst@maxwidth=\dimen288
+
+(e:/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(e:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count362
+\lst@skipnumbers=\count363
+\lst@framebox=\box70
+)
+(e:/texlive/2026/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+(e:/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK-listings.sty
+Package: xeCJK-listings 2022/08/05 v3.9.1 xeCJK patch file for listings
+\l__xeCJK_listings_max_char_int=\count364
+\l__xeCJK_listings_flag_int=\count365
+)
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(./main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 34.
+LaTeX Font Info:    ... okay on input line 34.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 34.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 34.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 34.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 34.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 34.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 34.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 34.
+LaTeX Font Info:    Redeclaring math accent \check on input line 34.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 34.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 34.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 34.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 34.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 34.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 34.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 3
+4.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 34.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
+34.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
+input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
+ 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
+34.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
+input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
+e 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 34.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(56.9055pt, 731.23584pt, 56.9055pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=731.23584pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-52.36449pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=28.45274pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package hyperref Info: Link coloring OFF on input line 34.
+(./main.out) (./main.out)
+\@outlinefile=\write3
+\openout3 = `main.out'.
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+\c@lstlisting=\count366
+LaTeX Font Info:    Trying to load font information for U+msa on input line 42.
+
+
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 42.
+
+
+(e:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) (./abstract.tex)
+[1
+
+]
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "SimHei/BI" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "SimHei/B" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "SimHei/I" (it probably doesn't
+(fontspec)             exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'SimHei(0)' created for font 'SimHei' with
+(fontspec)             options [Script={CJK}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"SimHei/OT:script=hani;language=dflt;"
+
+ (./main.toc [2
+
+])
+\tf@toc=\write4
+\openout4 = `main.toc'.
+
+ [3] [4] (./sections/sec1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 22--22
+\TU/SimSun(0)/m/n/10 数 据 缺 失
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 22--22
+\TU/SimSun(0)/m/n/10 下 的 感 官
+ []
+
+
+Underfull \hbox (badness 1325) in paragraph at lines 25--25
+\TU/SimSun(0)/m/n/10 官 维 度 的 \TU/TimesNewRoman(0)/m/n/10 0–6 \TU/SimSun(0)/m/n/
+10 分 级 评 分
+ []
+
+
+Underfull \hbox (badness 1325) in paragraph at lines 26--27
+[]|\TU/SimSun(0)/m/n/10 以 \TU/TimesNewRoman(0)/m/n/10 1.csv \TU/SimSun(0)/m/n/1
+0 为 基
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\TU/SimSun(0)/m/n/10 化 合 物\TU/TimesNewRoman(0)/m/n/10 –\TU/SimSun(0)/m/n/10 风
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 28--28
+\TU/SimSun(0)/m/n/10 味 关 键 因
+ []
+
+
+Underfull \hbox (badness 1005) in paragraph at lines 29--29
+[]|\TU/SimSun(0)/m/n/10 识 别 关 键 化 合 物 并
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 30--30
+[]|\TU/TimesNewRoman(0)/m/n/10 2.csv \TU/SimSun(0)/m/n/10 化 合 物 相 关 矩 阵
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 34--34
+\TU/SimSun(0)/m/n/10 风 格 条 件
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 34--34
+\TU/SimSun(0)/m/n/10 生 成 与 迁
+ []
+
+
+Underfull \hbox (badness 6032) in paragraph at lines 38--39
+[]|\TU/SimSun(0)/m/n/10 点 名 \TU/TimesNewRoman(0)/m/n/10 4 \TU/SimSun(0)/m/n/10 
+风 格
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 38--39
+\TU/SimSun(0)/m/n/10 风 格 样 本 量
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 38--39
+\TU/TimesNewRoman(0)/m/n/10 GAN/Diffusion
+ []
+
+) (./sections/sec2.tex [1
+
+]
+File: ../figures/fig0_route.pdf Graphic file (type pdf)
+<use ../figures/fig0_route.pdf>
+ [2]) (./sections/sec3.tex [3]
+Missing character: There is no ① (U+2460) in font Times New Roman/OT:script=lat
+n;language=dflt;mapping=tex-text;!
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\TU/TimesNewRoman(0)/m/n/10 A9
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+|\TU/SimSun(0)/m/n/10 （备
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 54--55
+[]|\TU/SimSun(0)/m/n/10 无 量 纲  |（\TU/TimesNewRoman(0)/m/n/10 log10
+ []
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "FangSong/BI" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "FangSong/B" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Could not resolve font "FangSong/I" (it probably
+(fontspec)             doesn't exist).
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'FangSong(0)' created for font 'FangSong'
+(fontspec)             with options [Script={CJK}].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"FangSong/OT:script=hani;language=dflt;"
+
+[4] [5]) (./sections/sec4.tex [6]
+File: ../figures/fig1_lod_panorama.pdf Graphic file (type pdf)
+<use ../figures/fig1_lod_panorama.pdf>
+ [7]) (./sections/sec5.tex [8]
+File: ../figures/fig3_three_anchor.pdf Graphic file (type pdf)
+<use ../figures/fig3_three_anchor.pdf>
+ [9] [10]
+[11]
+Underfull \hbox (badness 5924) in paragraph at lines 113--114
+[]|\TU/SimSun(0)/m/n/10.95 同 上  |（\TU/TimesNewRoman(0)/m/n/10.95 limonene \TU/S
+imSun(0)/m/n/10.95 直 锚，|  备 选 \TU/TimesNewRoman(0)/m/n/10.95 eugenol
+ []
+
+File: ../figures/fig4_layer0_vs_s3.pdf Graphic file (type pdf)
+<use ../figures/fig4_layer0_vs_s3.pdf>
+File: ../figures/fig13_v3_scatter.pdf Graphic file (type pdf)
+<use ../figures/fig13_v3_scatter.pdf>
+[12] [13]
+File: ../figures/fig15_grade_oavref.pdf Graphic file (type pdf)
+<use ../figures/fig15_grade_oavref.pdf>
+File: ../figures/fig14_broken_oav.pdf Graphic file (type pdf)
+<use ../figures/fig14_broken_oav.pdf>
+File: ../figures/fig16_surface_heatmap.pdf Graphic file (type pdf)
+<use ../figures/fig16_surface_heatmap.pdf>
+ [14] [15]) (./sections/sec6.tex [16]
+File: ../figures/fig6_coexp_network.pdf Graphic file (type pdf)
+<use ../figures/fig6_coexp_network.pdf>
+ [17]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 40.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\tau' on input line 40.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 40.
+
+File: ../figures/fig7_top3_stability.pdf Graphic file (type pdf)
+<use ../figures/fig7_top3_stability.pdf>
+[18]) (./sections/sec7.tex
+File: ../figures/fig8_gen_transfer.pdf Graphic file (type pdf)
+<use ../figures/fig8_gen_transfer.pdf>
+ [19]
+File: ../figures/fig10_gate_quartet.pdf Graphic file (type pdf)
+<use ../figures/fig10_gate_quartet.pdf>
+ [20]
+File: ../figures/fig11_profile_compare.pdf Graphic file (type pdf)
+<use ../figures/fig11_profile_compare.pdf>
+ [21] [22]
+File: ../figures/fig12_oav_paired.pdf Graphic file (type pdf)
+<use ../figures/fig12_oav_paired.pdf>
+Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on in
+put line 99.
+) (./sections/sec8.tex [23]
+[24]
+Underfull \hbox (badness 1292) in paragraph at lines 22--22
+[]|$[][]$ \TU/SimSun(0)/b/n/10.95 参 考 锚
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 22--23
+[]|\TU/SimSun(0)/m/n/10.95 逐 格 等 级 敏
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+[]|\TU/SimSun(0)/m/n/10.95 等 级 \TU/TimesNewRoman(0)/m/n/10.95 bootstrap
+ []
+
+
+Underfull \hbox (badness 3623) in paragraph at lines 25--26
+[]|\TU/SimSun(0)/m/n/10.95 停 机 线 $\OMS/cmsy/m/n/10.95 ^^T$\TU/TimesNewRoman(0)/
+m/n/10.95 0.5\TU/SimSun(0)/m/n/10.95 ，|
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 29--29
+[]|\TU/TimesNewRoman(0)/m/n/10.95 NN \TU/SimSun(0)/m/n/10.95 比 中 位
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 60--60
+[]|\TU/SimSun(0)/m/n/10.95 迁 移 化 合 物 级 约
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 62--62
+[]|\TU/SimSun(0)/m/n/10.95 等 级 区 间 全 局 中
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 62--62
+[]|$\OMS/cmsy/m/n/10.95 ^^T$\TU/TimesNewRoman(0)/m/n/10.95 2.5 |\TU/SimSun(0)/m
+/n/10.95 （预 注
+ []
+
+[25]
+File: ../figures/fig17_interval_width.pdf Graphic file (type pdf)
+<use ../figures/fig17_interval_width.pdf>
+) (./sections/sec9.tex [26] [27]) (./references.tex
+Underfull \hbox (badness 1874) in paragraph at lines 17--18
+[]\TU/TimesNewRoman(0)/m/n/12.045 Chigo-Hernandez M M, Tomasino E. Aroma percep
+tion of limonene, linalool and
+ []
+
+
+Underfull \hbox (badness 3713) in paragraph at lines 17--18
+\OML/cmm/m/it/12.045 ^^K$\TU/TimesNewRoman(0)/m/n/12.045 -terpineol combination
+s in Pinot Gris wine. Foods\TU/SimSun(0)/m/n/12.045 ，| \TU/TimesNewRoman(0)/m/n
+/12.045 2023\TU/SimSun(0)/m/n/12.045 ，| \TU/TimesNewRoman(0)/m/n/12.045 12(12)\
+TU/SimSun(0)/m/n/12.045 ：| \TU/TimesNewRoman(0)/m/n/12.045 2389. |\TU/SimSun(0)
+/m/n/12.045 （\TU/TimesNewRoman(0)/m/n/12.045 DOI:
+ []
+
+) (./appendix.tex
+Underfull \hbox (badness 10000) in paragraph at lines 25--25
+[]|\TU/TimesNewRoman(0)/m/n/12 26565/2200 \TU/SimSun(0)/m/n/12 格 最 大 偏 差
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 27--27
+[]|\TU/SimSun(0)/m/n/12 首 轮 程 序 化 校 验 门
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 27--28
+[]|\TU/TimesNewRoman(0)/m/n/12 P_first_round_ \TU/SimSun(0)/m/n/12 校 验 报
+ []
+
+[28] [29] (./tabs/tabA4_q2_top3.tex) [30] (./tabs/tabA5_q2_expand.tex [31]
+ignored: Infin
+ite glue shrinkage found in box being split
+[32]
+ignored: Infinite glue shrinkage found in box being split [33]) (./tabs/tabA6_q2_arg
+ument.tex
+ignored: Infinite glue shrinkage found in box being split [34]
+ignored: Infinite glue shr
+inkage found in box being split [35]
+ignored: Infinite glue shrinkage found in box being 
+split [36])
+(./tabs/tabA7_dual_track.tex
+ignored: Infinite glue shrinkage found in box being split [3
+7]) (./tabs/tabA8_oavref.tex) [38]
+(./tabs/tabAtier_anchor_full.tex
+Underfull \hbox (badness 10000) in paragraph at lines 16--16
+[]|\TU/SimSun(0)/m/n/8 预 检
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 18--18
+[]|\TU/SimSun(0)/m/n/8 预 检
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 19--19
+[]|\TU/SimSun(0)/m/n/8 预 检
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--20
+[]|\TU/SimSun(0)/m/n/8 预 检
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--21
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 23--23
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--24
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 29--29
+[]|\TU/SimSun(0)/m/n/8 预 检
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 31--31
+[]|\TU/SimSun(0)/m/n/8 预 检
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 34--34
+[]|\TU/SimSun(0)/m/n/8 预 检
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--36
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--37
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 38--38
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 39--39
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 40--40
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 41--41
+[]|\TU/SimSun(0)/m/n/8 预 检
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 49--49
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 50--50
+[]|\TU/SimSun(0)/m/n/8 断 链\TU/TimesNewRoman(0)/m/n/8 -\TU/SimSun(0)/m/n/8 统
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 51--51
+[]|\TU/SimSun(0)/m/n/8 断 链\TU/TimesNewRoman(0)/m/n/8 -\TU/SimSun(0)/m/n/8 统
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 52--52
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 54--54
+[]|\TU/SimSun(0)/m/n/8 断 链\TU/TimesNewRoman(0)/m/n/8 -\TU/SimSun(0)/m/n/8 统
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 59--59
+[]|\TU/SimSun(0)/m/n/8 域 $\OMS/cmsy/m/n/8 ^^F$\TU/TimesNewRoman(0)/m/n/8 3 \TU/
+SimSun(0)/m/n/8 校 验 失 败
+ []
+
+
+ignored: Infinite glue shrinkage found in box being split [39]) [40]
+File: ../figures/figA1_card_beer1.pdf Graphic file (type pdf)
+<use ../figures/figA1_card_beer1.pdf>
+ [41] (e:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(e:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 176.
+
+(./src_listing/run.sh
+
+LaTeX Font Warning: Font shape `TU/FangSong(0)/m/it' undefined
+(Font)              using `TU/FangSong(0)/m/n' instead on input line 3.
+
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <8> not available
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 16.
+[42]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+) [43] (./src_listing/requirements.txt)
+(e:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(./src_listing/common.py [44]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[45] [46]
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+[47]
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+[48]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ∪ (U+222A) in font [lmmono10-italic]:!
+) (./src_listing/q1_pipeline.py
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+[49]
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ₀ (U+2080) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ₀ (U+2080) in font [lmmono10-italic]:!
+Missing character: There is no α (U+03B1) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ∉ (U+2209) in font [lmmono10-italic]:!
+Missing character: There is no α (U+03B1) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no α (U+03B1) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no ⇒ (U+21D2) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no ⇒ (U+21D2) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no ≈ (U+2248) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ₀ (U+2080) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+[50]
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no ⇒ (U+21D2) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono8-regular]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no α (U+03B1) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ₀ (U+2080) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ≈ (U+2248) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₀ (U+2080) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ≈ (U+2248) in font [lmmono10-italic]:!
+[51]
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[52]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+[53]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+[54]
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+[55]
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₀ (U+2080) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+[56]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ẑ (U+1E91) in font [lmmono10-italic]:!
+[57]
+Missing character: There is no ⁻ (U+207B) in font [lmmono10-italic]:!
+Missing character: There is no ẑ (U+1E91) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[58]
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+[59]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+[60]
+Missing character: There is no κ (U+03BA) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[61]
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+[62]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ẑ (U+1E91) in font [lmmono10-italic]:!
+[63]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[64]) (./src_listing/q1_delivery.py
+Missing character: There is no ① (U+2460) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+Missing character: There is no ① (U+2460) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+[65]
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+Missing character: There is no ① (U+2460) in font [lmmono10-italic]:!
+[66]
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[67]
+Missing character: There is no ① (U+2460) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+) (./src_listing/q1_card_delivery.py
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+[68] [69]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[70]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[71] [72]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[73]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[74]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ① (U+2460) in font [lmmono10-italic]:!
+) (./src_listing/q1_deepen.py [75]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[76]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ẑ (U+1E91) in font [lmmono10-italic]:!
+[77]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[78]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ↔ (U+2194) in font [lmmono10-italic]:!
+[79]) (./src_listing/q2_pipeline.py [80]
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[81]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[82]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[83]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[84]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+[85]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[86] [87]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[88] [89] [90]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+[91]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[92]) (./src_listing/q3_pipeline.py [93]
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[94]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[95] [96]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[97]
+Missing character: There is no ⁻ (U+207B) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+[98]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[99]
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+[100]
+Missing character: There is no ① (U+2460) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+Missing character: There is no ④ (U+2463) in font [lmmono10-italic]:!
+Missing character: There is no ④ (U+2463) in font [lmmono10-italic]:!
+Missing character: There is no ① (U+2460) in font [lmmono10-italic]:!
+Missing character: There is no ② (U+2461) in font [lmmono10-italic]:!
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ④ (U+2463) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+[101]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[102]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[103]
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+[104] [105]
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+[106]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[107]
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+Missing character: There is no ④ (U+2463) in font [lmmono10-italic]:!
+Missing character: There is no ③ (U+2462) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+[108] [109]
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+) (./src_listing/figures_export.py
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[110] [111]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[112] [113]) (./src_listing/figures_render.py [114]
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+[115]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[116]
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+[117] [118]) (./src_listing/figures_flow.py [119] [120]
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+[121]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+) [122] (./src_listing/figures_deepen.py
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[123] [124]) (./src_listing/figures_common.py [125] [126])
+(./src_listing/m7_summary.py
+Missing character: There is no ⑦ (U+2466) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+[127]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[128]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[129]) (./src_listing/p_first_round.py [130]
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+[131] [132]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[133] [134]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+[135]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[136]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[137] [138]) (./src_listing/tests/fixtures_results.py [139]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[140] [141]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[142] [143] [144]
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+[145]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[146]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[147]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+) (./src_listing/tests/test_common.py [148] [149]
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+[150]
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+[151]
+Missing character: There is no ∪ (U+222A) in font [lmmono10-italic]:!
+) (./src_listing/tests/test_q1_pipeline.py [152]
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+Missing character: There is no μ (U+03BC) in font [lmmono10-italic]:!
+Missing character: There is no σ (U+03C3) in font [lmmono10-italic]:!
+[153]
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no ≈ (U+2248) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₀ (U+2080) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+[154]
+Missing character: There is no β (U+03B2) in font [lmmono10-italic]:!
+Missing character: There is no ₁ (U+2081) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ζ (U+03B6) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ℓ (U+2113) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[155]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[156] [157]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[158]
+Missing character: There is no ≥ (U+2265) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[159]) (./src_listing/tests/test_q1_delivery.py
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+[160] [161] [162]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+) (./src_listing/tests/test_q1_card_delivery.py [163] [164]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[165] [166] [167] [168]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+[169] [170] [171] [172]) (./src_listing/tests/test_q1_deepen.py [173]
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ≠ (U+2260) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[174] [175]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+) (./src_listing/tests/test_q2_pipeline.py [176] [177]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no γ (U+03B3) in font [lmmono10-italic]:!
+Missing character: There is no γ (U+03B3) in font [lmmono10-italic]:!
+Missing character: There is no γ (U+03B3) in font [lmmono10-italic]:!
+Missing character: There is no ∪ (U+222A) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[178]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[179]
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+Missing character: There is no ρ (U+03C1) in font [lmmono10-italic]:!
+[180] [181] [182] [183]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[184]) (./src_listing/tests/test_q3_pipeline.py [185]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+[186]
+Missing character: There is no ≈ (U+2248) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ≈ (U+2248) in font [lmmono10-italic]:!
+Missing character: There is no ε (U+03B5) in font [lmmono10-italic]:!
+Missing character: There is no ∈ (U+2208) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[187]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[188]
+Missing character: There is no ① (U+2460) in font [lmmono10-italic]:!
+Missing character: There is no ≈ (U+2248) in font [lmmono10-italic]:!
+[189]
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+Missing character: There is no ≤ (U+2264) in font [lmmono10-italic]:!
+[190] [191] [192]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+[193] [194]) (./src_listing/tests/test_figures.py [195] [196] [197] [198]
+[199] [200]
+Missing character: There is no λ (U+03BB) in font [lmmono10-italic]:!
+) (./src_listing/tests/test_m7_summary.py [201]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[202]
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+Missing character: There is no τ (U+03C4) in font [lmmono10-italic]:!
+[203]) (./src_listing/tests/test_p_first_round.py [204] [205] [206] [207]
+[208] [209] [210] [211] [212]) (./src_listing/tests/test_run_sh.py
+Missing character: There is no ↔ (U+2194) in font [lmmono10-italic]:!
+[213] [214]) [215])
+Underfull \hbox (badness 1112) in paragraph at lines 213--90
+\TU/SimSun(0)/b/n/12 产 物 与 对 账。|  \TU/SimSun(0)/m/n/12 全 序 产 出 于 \TU/lmtt/m/n/1
+2 data_derived/ |\TU/SimSun(0)/m/n/12 （考 据 六 件） 、| \TU/lmtt/m/n/12 results/ |\T
+U/SimSun(0)/m/n/12 （三 问 件 族 与
+ []
+
+[216] (./main.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2022/08/05>
+ ***********
+
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: BDE184845EFDE0C5654BEC2CEE0A3952;7466.
+ ) 
+Here is how much of TeX's memory you used:
+ 23340 strings out of 470139
+ 516996 string characters out of 5477717
+ 1929440 words of memory out of 5000000
+ 51456 multiletter control sequences out of 15000+600000
+ 641361 words of font info for 169 fonts, out of 8000000 for 9000
+ 36 hyphenation exceptions out of 8191
+ 93i,14n,111p,647b,1994s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on main.pdf (220 pages).

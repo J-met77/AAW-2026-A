@@ -1,0 +1,134 @@
+{
+ "_desc": "16 个编号公式索引；printed_page=正文页脚页码，pdf_phys_page=物理页（=页脚+4）；latex 为原文（label 已剥）",
+ "count": 16,
+ "equations": [
+  {
+   "eq_no": "4.1",
+   "label": "eq:4_1",
+   "printed_page": 7,
+   "pdf_phys_page": 11,
+   "source_tex": "paper/sections/sec4.tex",
+   "latex": "% orig: equation*（无编号） -1.817819=\\log_{10}(0.01521),"
+  },
+  {
+   "eq_no": "5.1",
+   "label": "eq:5_1",
+   "printed_page": 10,
+   "pdf_phys_page": 14,
+   "source_tex": "paper/sections/sec5.tex",
+   "latex": "% orig: eq:mix f(s)=\\varepsilon_{0}\\,\\varphi_{0,\\,0.35}(s)+\\bigl(1-\\varepsilon_{0}\\bigr)\\cdot\\frac{1}{6}\\,\\mathrm{B}\\!\\left(\\frac{s}{6};\\,\\alpha,\\beta\\right),\\qquad s\\in[0,6],"
+  },
+  {
+   "eq_no": "5.2",
+   "label": "eq:5_2",
+   "printed_page": 10,
+   "pdf_phys_page": 14,
+   "source_tex": "paper/sections/sec5.tex",
+   "latex": "% orig: eq:calib \\tilde{s}_i=\\mu+\\sigma z_i,\\qquad \\mu=-\\sigma\\,z_{\\mathrm{atom}}"
+  },
+  {
+   "eq_no": "5.3",
+   "label": "eq:5_3",
+   "printed_page": 10,
+   "pdf_phys_page": 14,
+   "source_tex": "paper/sections/sec5.tex",
+   "latex": "% orig: eq:logL \\ell=\\sum_{i=1}^{N}\\ln f(\\tilde{s}_i)+N\\ln\\sigma ,"
+  },
+  {
+   "eq_no": "5.4",
+   "label": "eq:5_4",
+   "printed_page": 10,
+   "pdf_phys_page": 14,
+   "source_tex": "paper/sections/sec5.tex",
+   "latex": "% orig: eq:shat \\hat{s}=\\mathrm{clip}(\\mu+\\sigma z,\\,0,\\,6)."
+  },
+  {
+   "eq_no": "5.5",
+   "label": "eq:5_5",
+   "printed_page": 10,
+   "pdf_phys_page": 14,
+   "source_tex": "paper/sections/sec5.tex",
+   "latex": "% orig: eq:oav \\mathrm{OAV}_{jc}=(X_{c})_{jc}\\,/\\,T_c"
+  },
+  {
+   "eq_no": "5.6",
+   "label": "eq:5_6",
+   "printed_page": 10,
+   "pdf_phys_page": 14,
+   "source_tex": "paper/sections/sec5.tex",
+   "latex": "% orig: eq:cut o_\\ell=\\mathrm{OAV}_{\\mathrm{ref}}^{(\\ell-1)/5},\\qquad \\ell=1,\\dots,6,"
+  },
+  {
+   "eq_no": "5.7",
+   "label": "eq:5_7",
+   "printed_page": 10,
+   "pdf_phys_page": 14,
+   "source_tex": "paper/sections/sec5.tex",
+   "latex": "% orig: eq:zeta \\zeta_\\ell=(\\ln o_\\ell-\\beta_0)\\,/\\,\\beta_1 ,"
+  },
+  {
+   "eq_no": "5.8",
+   "label": "eq:5_8",
+   "printed_page": 11,
+   "pdf_phys_page": 15,
+   "source_tex": "paper/sections/sec5.tex",
+   "latex": "% orig: eq:grade r=\\mathrm{round}(\\hat{s})."
+  },
+  {
+   "eq_no": "6.1",
+   "label": "eq:6_1",
+   "printed_page": 18,
+   "pdf_phys_page": 22,
+   "source_tex": "paper/sections/sec6.tex",
+   "latex": "% orig: eq:borda \\mathrm{score}_c=\\frac{1}{3}\\sum_{m\\in\\{\\text{ENet,GBM,perm}\\}}\\bigl(p_c+1-\\mathrm{rank}_{m,c}\\bigr),\\qquad p_c=47,"
+  },
+  {
+   "eq_no": "6.2",
+   "label": "eq:6_2",
+   "printed_page": 18,
+   "pdf_phys_page": 22,
+   "source_tex": "paper/sections/sec6.tex",
+   "latex": "% orig: eq:jaccard J(A,B)=\\frac{|A\\cap B|}{|A\\cup B|}"
+  },
+  {
+   "eq_no": "7.1",
+   "label": "eq:7_1",
+   "printed_page": 19,
+   "pdf_phys_page": 23,
+   "source_tex": "paper/sections/sec7.tex",
+   "latex": "% orig: eq:norm-score u_{ij}=\\frac{r_{ij}-0.5}{n},\\qquad z_{ij}=\\Phi^{-1}(u_{ij}),"
+  },
+  {
+   "eq_no": "7.2",
+   "label": "eq:7_2",
+   "printed_page": 19,
+   "pdf_phys_page": 23,
+   "source_tex": "paper/sections/sec7.tex",
+   "latex": "% orig: eq:shrink \\Sigma_{\\lambda}=(1-\\lambda)\\,\\hat{\\Sigma}+\\lambda\\,\\mathrm{diag}(\\hat{\\Sigma})+\\varepsilon I,"
+  },
+  {
+   "eq_no": "7.3",
+   "label": "eq:7_3",
+   "printed_page": 20,
+   "pdf_phys_page": 24,
+   "source_tex": "paper/sections/sec7.tex",
+   "latex": "% orig: eq:empinv x_j=\\hat{F}_j^{-1}(u_j)"
+  },
+  {
+   "eq_no": "7.4",
+   "label": "eq:7_4",
+   "printed_page": 21,
+   "pdf_phys_page": 25,
+   "source_tex": "paper/sections/sec7.tex",
+   "latex": "% orig: eq:gate \\mathrm{gate}=\\mathbf{1}\\bigl[\\mathrm{med}(\\mathrm{NN})\\in[0.45,\\,2.0]\\bigr]\\cdot\\mathbf{1}\\bigl[\\eta_{\\mathrm{chem}}=100\\%\\bigr]\\cdot\\mathbf{1}\\bigl[q_{\\mathrm{KS}}\\ge80\\%\\bigr],"
+  },
+  {
+   "eq_no": "7.5",
+   "label": "eq:7_5",
+   "printed_page": 23,
+   "pdf_phys_page": 27,
+   "source_tex": "paper/sections/sec7.tex",
+   "latex": "% orig: eq:iqr d\\bigl(x,\\,x^{\\mathrm{src}}\\bigr)=\\Bigl(\\textstyle\\sum_{k}\\bigl((x_k-x^{\\mathrm{src}}_k)/\\mathrm{IQR}_k\\bigr)^{2}\\Bigr)^{1/2}"
+  }
+ ]
+}

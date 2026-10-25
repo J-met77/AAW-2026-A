@@ -1,0 +1,43 @@
+============================== Q2 pipeline v2 ==============================
+[复现] 重算 231×231 Spearman vs 2.csv ...
+  偏差 max=0.067415 mean=0.000679
+[建图] τ=0.4: 节点=231 边=1571 负强对=89
+[Leiden] 社区(≥2)=46 大小=[14, 11, 9, 6, 6, 6, 6, 6] | 代表数=119
+  τ=0.3: 边=3476 社区=35
+  τ=0.5: 边=628 社区=34
+[恢复] 阶段2检查点命中
+[恢复] reps bootstrap 检查点命中
+[恢复] 全特征 bootstrap 检查点命中
+[重要性] 全数据三法（含 permutation）...
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    5.1s
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed:   19.8s finished
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    8.6s
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed:   37.8s finished
+[Jaccard] 去共线前 {'EN~MDI': 0.172, 'EN~PERM': 0.15, 'MDI~PERM': 0.688} | 去共线后 {'EN~MDI': 0.23799999999999996, 'EN~PERM': 0.23800000000000002, 'MDI~PERM': 0.6819999999999999}
+Traceback (most recent call last):
+  File "C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\indexes\base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Origin'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q2_pipeline.py", line 352, in <module>
+    main()
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q2_pipeline.py", line 279, in main
+    s1["Origin_main"] = s1["Origin"].astype(str).str.split(",").str[0].str.strip()
+                        ~~^^^^^^^^^^
+  File "C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\21732\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\indexes\base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Origin'
+exit 1

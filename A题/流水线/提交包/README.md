@@ -13,7 +13,15 @@ code/            全部源码（Python 3.12）
   src/figures_*.py   图表渲染（数据图/流程图）
   src/m7_summary.py  验证族汇总    src/m9_materials.py 材料包索引
   src/p_first_round.py / p_final_review.py  评审程序化校验
-results/         三问交付物（问题1/2/3_*.csv/json）+ figures_data/（图表数据契约）
+results/         三问交付物 + figures_data/（图表数据契约）
+                 问题1 三层交付（增补裁定 A1）：
+                 问题1_感官评分表_卡片版.xlsx（主交付·形式层 = 251 sheet 复刻 3.xlsx 协议卡按协议填好：
+                   强度行勾选刻度 1-6 打 x、0 分整行留空；子项行出现标记 x；显示列静态整数（子项=协议投影，
+                   即出现时显示分类总体强度——独立等级以 CSV 机读层为准）；A/F_acetaldehyde 附录降置信批注；
+                   summary=模板同款跨表公式镜像+缓存值注入（机读可读；模板 barnyard 错线已修正））
+                 问题1_感官评分表.csv（机读层 = 250×51 整数宽表，与品评协议 summary 同构）
+                 + 问题1_连续分与区间.csv（区间层 = 50 维连续分 ŝ+bootstrap 区间+附录降置信维）
+                 注：卡片版 xlsx 约 3 MB，打包 zip 时确认计入
 data_derived/    数据考据产出：量纲字典-正式版（234 列）、命名映射-终版（231）、感官标签桥接表（94/94）、
                  文献阈值表、OAV_ref 锚点表、7csv_NaN 处理报告 + 复核脚本 scripts/
 ```

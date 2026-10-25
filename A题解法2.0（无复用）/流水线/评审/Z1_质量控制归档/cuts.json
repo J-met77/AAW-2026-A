@@ -1,0 +1,2602 @@
+[
+ {
+  "file": "abstract.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% abstract.tex —— 摘要与关键词（L08 abstract-writer · 2026-10-24，全文定稿后最后撰写）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 【L15 使用说明（main.tex/paper.tex 集成）】",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 9,
+  "kind": "整行",
+  "code": "",
+  "comment": "%    摘要＋关键词\"对应；若 L15 改用自绘封面（信息表手排），可弃用环境壳，",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 12,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 3) 行尾 % SRC 注释＝数字对账标记（《数字底表》编号），编译自动忽略，",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 13,
+  "kind": "整行",
+  "code": "",
+  "comment": "%    L13 对账与 P11 扫描按此核对；如需转 Word 模板，删除注释即可。",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 15,
+  "kind": "整行",
+  "code": "",
+  "comment": "%    logs\\L08_报告.md；字数口径（汉字＋标点＋西文词）见同报告。",
+  "cat": "logs路径"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 19,
+  "kind": "行尾",
+  "code": "本文基于 250 款啤酒的实测风味组学数据，完成感官评分重建、关键因素识别与风格生成迁移三项任务。",
+  "comment": "% SRC: A-017",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 20,
+  "kind": "行尾",
+  "code": "建模先做口径考古：234 列量纲逐列落档，命名映射 231 条、感官标签桥接 94 条打通机读口径，八处题面--实测差异逐条澄清为建模地基。",
+  "comment": "% SRC: A-001, A-007, A-008, A-024（八处=正文表3 口径）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 21,
+  "kind": "行尾",
+  "code": "题面所称皮尔逊相关经原始值重算 26565 格、最大偏差 $6.661\\times10^{-16}$，实锤为 Spearman 秩相关；log10 底数经 70 列对账与量纲字典 70/70 一致双重证明。",
+  "comment": "% SRC: C-001, C-002, A-013, A-030, A-032",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 23,
+  "kind": "行尾",
+  "code": "问题一要求给 250 款啤酒的 50 个感官维度打 0--6 整数等级，数据集却没有任何现成评分，只有中心化 $z$ 值。",
+  "comment": "% SRC: A-017, A-020, A-021",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 24,
+  "kind": "行尾",
+  "code": "本文将其定位为构造性估计（序可比可识别性），建立统计锚 43 维兜底、化学锚 7 维过三重校验门、失效即按预注册回退链降级的三锚定标定框架，评分来源全程可审计。",
+  "comment": "% SRC: B-007, B-008；SRC-06 表述规则①",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 25,
+  "kind": "行尾",
+  "code": "维度间结构一致性（$V3$）0.8251——度量维度间相关结构而非逐样本准确率；等级区间中位宽仅 1.0 级，250$\\times$50 共 12500 格全覆盖。",
+  "comment": "% SRC: B-049, B-058, B-036；SRC-06 表述规则②",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 26,
+  "kind": "行尾",
+  "code": "化学重建层弹性网络交叉验证 $R^2=0.1670$，50 维中 23 维逐维反超数据集原文基线（均值 0.1894）。",
+  "comment": "% SRC: B-001, B-005, B-006",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 27,
+  "kind": "行尾",
+  "code": "分档锚点 $\\mathrm{OAV}_{\\mathrm{ref}}$ 由 10 增至 100 的实跑敏感性：7 个化学锚维平均逐格差异率 0.564、维度间结构相关仍 0.988，切点敏感而保序结构稳定。",
+  "comment": "% SRC: B-064, B-065；SRC-06 表述规则③",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 29,
+  "kind": "行尾",
+  "code": "问题二要为 50 个感官维度各识别前 3 个关键化合物，且换方法后结论不能面目全非。",
+  "comment": "% SRC: C-030, C-032",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 30,
+  "kind": "行尾",
+  "code": "本文在 231 节点共表达网络（$\\tau=0.4$、正边 1569 条）上以 Leiden 共识聚类得 47 个社区，一簇一代表取 47 个代表（27 个单例社区不可压缩），三法重要性 Borda 融合定档。",
+  "comment": "% SRC: C-007, C-005, C-009, C-010, C-012",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 31,
+  "kind": "行尾",
+  "code": "方法间 Jaccard 三法平均由 0.335 升至 0.416。bootstrap 500 次下 Top-1 保持频率三法 0.553/0.528/0.535 全部过半。",
+  "comment": "% SRC: C-015, C-019, C-023--C-025",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 32,
+  "kind": "行尾",
+  "code": "Top-3 覆盖全部 50 维，化学合理性经气味活度值（OAV）三档、来源分类与交叉相关三层参照闭环。",
+  "comment": "% SRC: C-030, C-034, A-010",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 34,
+  "kind": "行尾",
+  "code": "问题三要在每风格仅 3--31 款的小样本下生成化合物谱、绘制 0--6 级感官画像，并把 11 款 Pils/Lager 迁移为 Tripel 且缺陷不得变重。",
+  "comment": "% SRC: A-018, D-061, D-023",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 35,
+  "kind": "行尾",
+  "code": "本文选用风格条件 Gaussian copula：相关阵按样本量分档收缩、经验边际精确反形，生成器须过最近邻判别比落带、化学有效率 100\\% 与逐列 KS 通过三重质量门。",
+  "comment": "% SRC: D-014, D-020, D-021",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 36,
+  "kind": "行尾",
+  "code": "质量门实跑 21/22：唯一未过的 Brett 联合发酵风格仅 6 款、门带区分力不足，点名 4 风格全过。",
+  "comment": "% SRC: D-001, D-002, D-004；D-007--D-010",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 37,
+  "kind": "行尾",
+  "code": "真判别证据是相关结构保真：22/22 风格生成谱对真实谱秩相关的元素级 Spearman 中位 0.9308，列独立与均值噪声两基线中位仅 $-0.0026$ 与 0.0025。",
+  "comment": "% SRC: D-043, D-046--D-048",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 38,
+  "kind": "行尾",
+  "code": "迁移按``直接命中 5 款＋投影精修 6 款''逐格披露：缺陷约束（迁移后 OAV 不高于源）44/44 不恶化，感官级 10/11，迁移谱对 Tripel 质心缩短比中位 0.343，11 款全部有解。",
+  "comment": "% SRC: D-023, D-024, D-027, D-029--D-031",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "abstract.tex",
+  "line": 40,
+  "kind": "行尾",
+  "code": "三问串成``评分--归因--生成迁移''完整链条，可推广至``协议量表＋连续观测''品控评分与酿造配方小样本组态。",
+  "comment": "% SRC: sec9 §9.3 推广句（A-017 数据口径）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% appendix.tex —— 附录 A1–A8（L07 骨架 · L15 注入收口 · 2026-10-25）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 契约：论文\\大纲契约.md §三（附录行）+ L07 任务卡分工 + L12 三处悬空修复。",
+  "cat": "L阶段标记+契约/评审引用+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 分工标记：",
+  "cat": "脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 5,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   % DATA:  ……——表格数据已由 L15 一次性脚本 _l15_gen_appendix.py 从 results 落盘件生成注入",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 7,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   % FIGURE: ……——图件由 L10 生成；",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 8,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   % LSTINPUT: ……——源程序清单已由 L15 从 code\\src、code\\tests、run.sh、requirements.txt",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 10,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 依赖宏包（main.tex 由 L15 保证）：booktabs、longtable、graphicx、listings。",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 11,
+  "kind": "整行",
+  "code": "",
+  "comment": "% L12 悬空修复登记：新增 A5 锚定分级全表（sec5 5.3 指向 A4→A5、样卡 A5→A6）；",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 16,
+  "kind": "行尾",
+  "code": "\\ctexset{section/number=A\\arabic{section}}   ",
+  "comment": "% ctexart 下 \\renewcommand 单独无效（节名排版走 ctex 键），必须双写（L01 修复轮·附录编号对齐）",
+  "cat": "L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 23,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 缺件占位命令（L15 生成表件后自动替换为 \\input 实表）",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 31,
+  "kind": "整行",
+  "code": "",
+  "comment": "% SRC-03 五键：C-001|6.661338147750939e-16|results\\问题2_复现证明_原始值口径.json|vs2csv.max_dev|1.csv 重算 vs 2.csv 上三角最大偏差；",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 33,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   E-003|12500|logs\\C_D7报告.md|§三|make_q1_adapter 预测 vs 内部三列组 0 不一致（工程记录）；",
+  "cat": "契约/评审引用+logs路径"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 35,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   E-004|11/13|logs\\C_D7报告.md|§七|Q3 重跑 md5 逐字节一致 11 件+2 件获准差异（工程记录）；",
+  "cat": "契约/评审引用+logs路径"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 36,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   E-002|212|logs\\M8_模型评审.md|§一|全库测试项数全部通过（工程记录）。",
+  "cat": "契约/评审引用+logs路径"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 55,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 修复轮2（P14 修复单 S3/D4）：三项无 results 等价落盘件（P_first_round 27 项不含 212 测试/md5 重跑/适配器逐格对账），按\"内部工程档案\"脚注披露。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 65,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 工程记录：logs\\run_full.log（阶段 1/2 取首轮全量 01:47:11--03:26:11；阶段 3/4 取终次重跑 04:24:34--04:25:04）；",
+  "cat": "契约/评审引用+logs路径"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 88,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 工程记录：specs\\规格执行裁定书.md §六（R29）/ specs\\MOD-00-INDEX.md §三 逐字；随机一律 np.random.default_rng(seed_of(...))，禁 hash() 派生。",
+  "cat": "契约/评审引用+logs路径"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 112,
+  "kind": "整行",
+  "code": "",
+  "comment": "% DATA: 附表 A4/A5/A6 数据由 L15 从 results 落盘件生成：",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 113,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   A4 ← results\\问题2_Top3清单.csv（50 行：维度、rank1--3、三档频率；SRC-03 C-030）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 116,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 排版建议：A4 单页三线表；A5/A6 用 longtable 连续排版；列宽按首列维度名最长（如 A\\_hops\\_citrus）设定。",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 126,
+  "kind": "整行",
+  "code": "",
+  "comment": "% DATA: 附表 A5（回簇展开 150 行）由脚本生成——源 results\\问题2_Top3回簇展开.csv（C-031）；",
+  "cat": "脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 130,
+  "kind": "整行",
+  "code": "",
+  "comment": "% DATA: 附表 A6（论证层 150 行）由脚本生成——源 results\\问题2_论证层_维度Top3与origin.csv（C-034）。",
+  "cat": "脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 136,
+  "kind": "整行",
+  "code": "",
+  "comment": "% DATA: 附表 A7 数据由 L15 从 results\\figures_data\\D3_双轨对照.csv 生成（50 行：维度、锚型、spearman_直通vs重建）；",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 137,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 正文 §5.9/§8 引用中位 0.5185 与分锚型中位（SRC-03 B-068/B-069）。",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 140,
+  "kind": "整行",
+  "code": "",
+  "comment": "% DATA: 附表 A7（双轨对照 50 行）由脚本生成——源 results\\figures_data\\D3_双轨对照.csv；",
+  "cat": "脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 147,
+  "kind": "整行",
+  "code": "",
+  "comment": "% DATA: 附表 A8 数据由 L15 从 results\\figures_data\\D1_OAVref敏感性.csv 生成",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 148,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   （7 化学锚维逐行 + __均值__ + __维度间结构相关__ 两汇总行；SRC-03 B-064--B-067）。",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 161,
+  "kind": "整行",
+  "code": "",
+  "comment": "% DATA: 附表（锚定分级 50 维全表）由脚本生成——源 results\\figures_data\\F4_锚定分级表.csv",
+  "cat": "脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 163,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   L12 悬空修复：sec5 5.3 三处指向由 A4 改指本节（A5）；S-2 五个退化维行以 $^{\\ast}$ 加注（正文表~\\ref{tab:q1-degen} 对应）。",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 172,
+  "kind": "整行",
+  "code": "",
+  "comment": "% FIGURE: 样卡截图——L10 已生成注入（2026-10-25）：Excel COM（PowerShell 驱动）ExportAsFixedFormat 导出",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 175,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   方法披露与方法学记录见 logs\\L10_报告.md；G-01 销项。",
+  "cat": "logs路径"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 176,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 表述规则⑥硬要求：勾位、0 分留空、子项 C/S 标记、批注与 summary 数值须在截图中可见。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 181,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 首选矢量 PDF；缺件时降级 300dpi PNG；均缺时占位框（L15 编译 CWD 假定=论文\\paper\\，图形文件在 ../figures/）",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 194,
+  "kind": "整行",
+  "code": "",
+  "comment": "% LSTINPUT: 源程序清单由 L15 从 code\\src（14 模块）与 code\\tests 逐件 \\lstinputlisting 注入；",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 204,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 工程记录：行数 wc -l 实测 code\\src\\*.py=5544、code\\tests=4481、code\\run.sh=81，合计 10106。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 231,
+  "kind": "整行",
+  "code": "",
+  "comment": "% LSTINPUT: 源程序清单全量注入（官方规范一-6\"全部源程序\"）——",
+  "cat": "脚手架标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 232,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   L15 自 code\\ 复制 ASCII 路径副本至 src_listing\\（字节等价，勿改内容）后 \\lstinputlisting 引入；",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "appendix.tex",
+  "line": 269,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 工程记录：code\\requirements.txt、code\\run.sh（用法与失败分支提示）；TeX Live 2026 见 logs\\G0_阶段报告.md。",
+  "cat": "契约/评审引用+logs路径"
+ },
+ {
+  "file": "main.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% main.tex —— 论文主文件（L15 compiler · 2026-10-25）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "main.tex",
+  "line": 5,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 版式依据：官方模板 docx 提取事实（大纲契约 §十）：A4，边距上下 2.0cm、左右 2.5cm，",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "main.tex",
+  "line": 6,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   无页眉，页码脚中纯阿拉伯数字；正文小四 12pt；匿名（队号 MCB260XXXX 占位，",
+  "cat": "脚手架标记"
+ },
+ {
+  "file": "main.tex",
+  "line": 7,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   提交前替换队号后重编译——规格 §九 红线）。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "main.tex",
+  "line": 9,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图件：\\graphicspath 已于 preamble 指向 ../figures/（ASCII 工程名副本，L10）。",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "main.tex",
+  "line": 15,
+  "kind": "整行",
+  "code": "",
+  "comment": "% ---- L15 版式补件（preamble 之后加载） ----",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% preamble.tex —— L09 公式 LaTeX 支撑（2026-10-24）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 用法：L15 主文件 main.tex/paper.tex 中 \\input{preamble}（须在 \\documentclass",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 5,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 依据：论文\\大纲契约.md §五-2/3/7（ctexart、xelatex、公式按章节编号(5.3)、",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 6,
+  "kind": "整行",
+  "code": "",
+  "comment": "%       图表全文连续编号）；specs\\GLOSSARY.md §二（符号记法）。",
+  "cat": "契约/评审引用+logs路径"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 11,
+  "kind": "行尾",
+  "code": "\\usepackage{booktabs}         ",
+  "comment": "% 三线表 \\toprule\\midrule\\bottomrule（契约 §五-8）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 13,
+  "kind": "行尾",
+  "code": "\\usepackage{threeparttable}   ",
+  "comment": "% 表注脚标（备用，L15 可用）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 15,
+  "kind": "行尾",
+  "code": "\\graphicspath{{../figures/}{figures/}}  ",
+  "comment": "% 契约 §五-6：论文\\figures\\（PDF 矢量件）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 19,
+  "kind": "整行",
+  "code": "",
+  "comment": "% ---- 版式（契约 §五-3：上下 2.0cm、左右 2.5cm、无页眉、页码脚中）----",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 21,
+  "kind": "行尾",
+  "code": "            footskip=1.0cm]{geometry}  ",
+  "comment": "% 页脚距 1.75cm 由 L15 按模板微调",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 24,
+  "kind": "行尾",
+  "code": "\\setcounter{tocdepth}{2}      ",
+  "comment": "% 目录只到 subsection（契约 §五-5）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 26,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 公式编号：按章节前缀 (5.3)（契约 §五-7；ctexart 无 \\thechapter，用 \\thesection）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 28,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图表编号：全文连续 图1–图15 / 表1–表9（契约 §五-6/8）——不按章分组；",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 30,
+  "kind": "整行",
+  "code": "",
+  "comment": "% ---- 符号缩写（与 GLOSSARY §二逐字一致；正文中已按此记法书写，宏供后续章节复用）----",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 31,
+  "kind": "行尾",
+  "code": "\\newcommand{\\zhat}{\\hat{z}}                            ",
+  "comment": "% ẑ：层0化学重建 z 预测值（#4）",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 32,
+  "kind": "行尾",
+  "code": "\\newcommand{\\shat}{\\hat{s}}                            ",
+  "comment": "% ŝ：连续分（#10）",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 33,
+  "kind": "行尾",
+  "code": "\\newcommand{\\OAVref}{\\mathrm{OAV}_{\\mathrm{ref}}}      ",
+  "comment": "% OAV_ref 分档锚点常数（#16）",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "preamble.tex",
+  "line": 34,
+  "kind": "行尾",
+  "code": "\\newcommand{\\Slambda}{\\Sigma_{\\lambda}}                ",
+  "comment": "% Σ_λ 收缩相关矩阵（#27）",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "references.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% references.tex —— 参考文献（L11 引用支撑 · 2026-10-24；L01 修复轮去占位 2026-10-24）",
+  "cat": "L阶段标记+契约/评审引用+脚手架标记"
+ },
+ {
+  "file": "references.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 契约：大纲契约 §三\"参考文献\"行 + §十-C2 裁定（官方件三式手排优先，按序方括号）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 6,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 立目纪律：仅以规格 §1.5 出处列 + §1.1-2 内联字段立目；作者只录可断定的第一作者 + et al.；",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 8,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   （M2 §7 立目原则，P11 一票项；L01 修复轮：全部 [待补充] 占位已改无题名式著录）。",
+  "cat": "L阶段标记+契约/评审引用+脚手架标记"
+ },
+ {
+  "file": "references.tex",
+  "line": 12,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   若 L15 后续在更早位置新增 \\cite，须重排本表并复核编号。",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "references.tex",
+  "line": 15,
+  "kind": "行尾",
+  "code": "{\\zihao{-4}",
+  "comment": "% 与正文同级；仅美观用途，官方未规定字号（一-7），L15 可调",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "references.tex",
+  "line": 20,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 缺字段说明：篇名与合著者名单未内联于规格 §1.1-2 登记，按无题名式著录（作者—期刊—卷:文章号—年份），不臆补。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 21,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源：规格 §1.1-2（数据集原始论文，zenodo supplemental Table S1/S3 一手来源）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 22,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 支撑：sec1 数据集背景；sec5 Table S3 逐维 GB 基线对照",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "references.tex",
+  "line": 26,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 缺字段说明：篇名与合著者名单未内联于规格 §1.5 出处列，按无题名式著录（作者—期刊—卷:页—年份+DOI），不臆补。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 27,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源：规格 §1.5 文献阈值表（t2n 主值 0.05 μg/L，档 2-a）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 28,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 支撑：sec3 假设 A6/A7 阈值区间；sec5 断链维 t2n 阈值；sec6 文献佐证；sec7 敏感性三档主值",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "references.tex",
+  "line": 32,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 缺字段说明：篇名与合著者名单未内联于规格 §1.5 出处列，按无题名式著录（作者—期刊—卷:页—年份），不臆补。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 33,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源：规格 §1.5 文献阈值表（t2n 敏感性下界 0.035 μg/L，档 2-a）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 34,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 支撑：sec3 t2n 区间下界；sec6 文献佐证；sec7 敏感性下档（上界 0.1 无单独文献锚，按区间叙述并入，不单列）",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "references.tex",
+  "line": 38,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 缺字段说明：篇名、卷期页码与合著者名单未内联于规格 §1.5 出处列（仅登记期刊、年份与 PMC 全文标识），不臆补。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 39,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源：规格 §1.5 文献阈值表（limonene R-(+) 200 / S-(-) 500 μg/L，档 2-b）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 40,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 支撑：sec3 假设 A7 对映体阈值；sec5 orange/clove 语义直锚",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "references.tex",
+  "line": 45,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 缺字段说明：作者与篇名均未内联于规格 §1.5 出处列（登记仅\"MDPI Foods 2025, 14(24):4287 综述转引\"），按期刊—卷(期)：文章号—年份著录，不臆补。",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 46,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源：规格 §1.5 文献阈值表（eugenol 40 μg/L，档 2-b）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "references.tex",
+  "line": 47,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 支撑：sec3 假设 A6 eugenol 阈值；sec5 clove 备选锚；sec6 文献佐证",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec1.tex",
+  "line": 1,
+  "kind": "整行",
+  "code": "",
+  "comment": "% sec1.tex 问题重述（L04 产出）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec1.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 契约：大纲契约 §三-§1（0.5 页文字 380 字；表1 三问递进表；不引结果数字）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec1.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图：本节无图（fig0 技术路线落 §2）；表题编号按契约硬编码（表 1），全文图号/表号以契约为准",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec1.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源：数字底表编号以 % SRC: 注释，材料包/日志出处以 % SRC:SRC-xx 注释",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec1.tex",
+  "line": 10,
+  "kind": "行尾",
+  "code": "啤酒的风味不由少数成分决定，而是数百种痕量化合物浓度组合的综合结果；把品评员的感官经验转写为化合物浓度到风味强度的可计算映射，是风味组学与酿造工业共同关心的问题\\cite{schreurs2024}。赛题据此提供一套实测 250 款市售啤酒的定量分析数据集（题面文字记为 226 种，口径澄清见第~\\ref{sec:data}~章），围绕该数据集依次提出三个问题：数据缺失条件下的感官评分、化合物--风味关键因素识别、风格条件生成与跨风格迁移。",
+  "comment": "% SRC:A-017",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec1.tex",
+  "line": 49,
+  "kind": "整行",
+  "code": "",
+  "comment": "% SRC:A-017,A-007,A-019,A-020（行 1）；A-007,A-020（行 2）；A-018,D-010,D-074,D-068（行 3）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec1.tex",
+  "line": 54,
+  "kind": "行尾",
+  "code": "问题一的评分对象经补充核定覆盖全部 250 款——题面未明示范围，协议模板仅含 12 款拷贝；",
+  "comment": "% SRC:A-017,A-028",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec1.tex",
+  "line": 55,
+  "kind": "行尾",
+  "code": "维度集合以品评卡定义为准，题面``约 40 个维度''为约数，实测品评卡 52 个评分项、数据作者汇总口径 50 维；",
+  "comment": "% SRC:A-019,A-020",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 1,
+  "kind": "整行",
+  "code": "",
+  "comment": "% sec2.tex 问题分析（L04 产出）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 契约：大纲契约 §三-§2（1 页文字 740 字；2.1 难点 / 2.2 对策与技术路线（图1=fig0）/ 2.3 备选留痕 / 2.4 贡献与组织）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图：不写图，L10 入文；图1=fig0_技术路线，占位注释见 2.2 节末",
+  "cat": "L阶段标记+脚手架标记"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源：数字底表编号以 % SRC: 注释；留痕参数值以 % SRC:SRC-07 注释（M8 评审记录）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 13,
+  "kind": "行尾",
+  "code": "\\item \\textbf{相关系数口径。}附件说明称三个相关矩阵为皮尔逊相关；经以 1.csv 原始值全量重算 26565 格，与 2.csv 上三角最大偏差 $6.661\\times10^{-16}$（6.csv 2200 格同证），确认均为 Spearman 秩相关。",
+  "comment": "% SRC:C-001,C-002,C-003,C-004",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 15,
+  "kind": "行尾",
+  "code": "\\item \\textbf{量纲混布。}1.csv 的 234 列分属 log10 浓度（173）、原始浓度（48）、理化 log10（6）、派生汇总（4）与标识符（3），理化列以对数形态记录却曾被说明为原始量纲，直接套用会错一个数量级。",
+  "comment": "% SRC:A-001,A-002,A-003,A-004,A-005,A-006",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 16,
+  "kind": "行尾",
+  "code": "\\item \\textbf{共线性混编。}2.csv 的 231 个节点由 221 个化合物、6 个理化参数与 4 个派生汇总列混编而成，高度相关，直接回归将被共线结构支配。",
+  "comment": "% SRC:C-007,C-008",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 17,
+  "kind": "行尾",
+  "code": "\\item \\textbf{小样本对高维。}22 个风格的样本量在 3 到 31 之间，特征维却有 231，深度生成模型无从训练，选型须显式声明。",
+  "comment": "% SRC:A-018,C-007,D-074,D-068",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 18,
+  "kind": "行尾",
+  "code": "\\item \\textbf{阈值口径三档。}官方阈值 43 行、文献档阈值 10 项与相对法（A.U.）并存，气味活度值（odor activity value, OAV）的计算取决于阈值档位的正确使用，边界须预先注册。",
+  "comment": "% SRC:A-010,A-009",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 23,
+  "kind": "行尾",
+  "code": "对策分三层。数据层考据先行：量纲字典（234 列）、命名映射终版（231 条）、感官标签桥接表（94 条）、文献阈值表（10 项）与校准对账构成公共地基，全部差异按口径澄清处理（第~\\ref{sec:data}~章）。",
+  "comment": "% SRC:A-001,A-007,A-008,A-009",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 25,
+  "kind": "行尾",
+  "code": "工程层以程序化校验门收口，27 项检查全部通过。",
+  "comment": "% SRC:E-001",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 26,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图1=fig0_技术路线（L10 入文；SRC-12 示意 flow 图，无数据源；论文图号映射见图表对照表）",
+  "cat": "SRC对账+L阶段标记"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 37,
+  "kind": "行尾",
+  "code": "方法选择均经真实比较，择要留下三条否决记录。其一，Leiden 分辨率若按题面字面取 1.0，CPM（constant Potts model）划分退化为 231 个单例社区，故改用分辨率 0.05 加百次共识的流程；",
+  "comment": "% SRC:C-007；分辨率取值见评审记录（SRC-07 §四）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec2.tex",
+  "line": 39,
+  "kind": "行尾",
+  "code": "其三，统计锚 MLE 的雅可比项曾在``除以 $\\sigma$''与``无因子''两种写法间裁定，双证显示前者在 $\\sigma\\to0$ 时无界退化，维持 $\\times\\sigma$ 写法。",
+  "comment": "% SRC:SRC-07（M8 §四备选留痕）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 1,
+  "kind": "整行",
+  "code": "",
+  "comment": "% sec3.tex 假设与符号（L04 产出）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 契约：大纲契约 §三-§3（0.3 页文字+约 1 页表；表2a 假设 8+1 条自 M2 §6；表2b 符号 37 条自 GLOSSARY §二+六组消歧）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 排版：longtable+\\footnotesize+紧凑列距+单行含义（v2 规程：整处目标一页；37 条为契约固定条数，页数张力已报 L15）",
+  "cat": "L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 表题编号按契约硬编码（表 2a/表 2b）；符号写法与 GLOSSARY §二逐字一致（L12 对接）",
+  "cat": "L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 22,
+  "kind": "行尾",
+  "code": "A1 & 2/5/6.csv 三个相关矩阵均为同一样本（$N{=}250$）上的 Spearman 秩相关 & §1.3-1 \\\\ ",
+  "comment": "% SRC:A-017,C-001（偏差 ≤6.7e-16）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 23,
+  "kind": "行尾",
+  "code": "A2 & 231 个特征列量纲四类：log10 浓度 173、原始浓度 48、理化 log10 6、派生汇总 4；理化列为 log10(真实量纲) & §1.3-2/3 \\\\ ",
+  "comment": "% SRC:A-007,A-002–A-005",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 24,
+  "kind": "行尾",
+  "code": "A3 & $-1.824$（实测指纹 $-1.817819$）为检出限删失编码、校准集 0 值为低于检出限，均非异常值 & §1.3-4/1.4 \\\\ ",
+  "comment": "% SRC:A-011",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 26,
+  "kind": "行尾",
+  "code": "A5 & 1.csv 的 73 个缺失单元格适用风格组内中位数插补（改进``NaN$\\to$0''口径）；7.csv 三个 palate 列结构性缺失，排除不插补 & §1.4 \\\\ ",
+  "comment": "% SRC:A-025；73 见 M1/M2 清点",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 27,
+  "kind": "行尾",
+  "code": "A6 & 官方阈值（threshold\\_mean，43 行）与文献档阈值在啤酒基质中适用，OAV 可作风味强度代理；$\\mathrm{OAV}_{\\mathrm{ref}}{=}10$ 主锚（双重性质披露） & §1.5 \\\\ ",
+  "comment": "% SRC:A-010",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec3.tex",
+  "line": 28,
+  "kind": "行尾",
+  "code": "A7 & limonene 未拆分对映体，取 R-(+) 阈值 200 $\\mu$g/L 并披露（S 型 500 对照） & §1.5 \\\\ ",
+  "comment": "% SRC:文献阈值表（M2 §7 立目）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 1,
+  "kind": "整行",
+  "code": "",
+  "comment": "% sec4.tex 数据核查与口径校准（L04 产出）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 契约：大纲契约 §三-§4（2 页文字；4.1–4.6；表3 八处口径澄清；图2=fig1 占位）",
+  "cat": "契约/评审引用+脚手架标记"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 措辞纪律：一律\"口径澄清\"；表述规则核对单所列四类禁词零命中（正文已扫描）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源：数字底表编号以 % SRC: 注释；材料包/日志出处以 % SRC:SRC-xx 注释",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 10,
+  "kind": "行尾",
+  "code": "附件数据八件：1.csv（250$\\times$234 化合物与理化定量表）、2.csv（231$\\times$231 化合物相关矩阵）、3.xlsx（13 个 sheet 的品评协议）、4.csv（感官 z 值，实测 250$\\times$53，为 50 维加 3 个标识符列）、5.csv（50$\\times$50 感官相关矩阵）、6.csv（44$\\times$50 化合物$\\times$感官交叉相关）、7.csv（250 行、186 个描述符列）与 8.xlsx（感官阈值与校准参照）。",
+  "comment": "% SRC:A-017,A-001,A-028,A-029,A-025,A-020,A-007；4.csv 53 列见 GLOSSARY 冲突 3、5.csv 形状见 M1 复核（SRC-11）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 11,
+  "kind": "行尾",
+  "code": "其中问题一交付机读层为 250$\\times$51（啤酒编号$+$50 维），与 4.csv 实测 53 列是交付口径与原始口径之别，各自成立。",
+  "comment": "% SRC:A-021,A-020",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 27,
+  "kind": "行尾",
+  "code": "1 & ``测量了 226 种啤酒'' & 1/4/7.csv 均为 250 行 & 250 款全量 \\\\ ",
+  "comment": "% SRC:A-017",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 28,
+  "kind": "行尾",
+  "code": "2 & 表格 2 单元格为``皮尔逊相关系数'' & 以 1.csv 原始值重算 26565 格，与 2.csv 上三角最大偏差 $6.661\\times10^{-16}$；6.csv 2200 格同证 & Spearman 秩相关 \\\\ ",
+  "comment": "% SRC:C-001,C-002,C-003,C-004",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 29,
+  "kind": "行尾",
+  "code": "3 & 表格 3/4 含``10 个 sheet'' & 3.xlsx 实为 13 个 sheet（beer\\_1--12 加 summary，同一空白协议的 12 份拷贝） & 13 个 sheet，协议以 beer\\_1 为模板 \\\\ ",
+  "comment": "% SRC:A-028",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 30,
+  "kind": "行尾",
+  "code": "4 & 表格 3/4 为``目标标签'' & 3.xlsx 分数格全空、4.csv 为中心化连续 z 值，无 0--6 真值 & 无真值，按构造性估计定位（第 5 章） \\\\ ",
+  "comment": "% SRC:A-024（澄清清单）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 31,
+  "kind": "行尾",
+  "code": "5 & 表格 6``46$\\times$50'' & 6.csv 实测 44$\\times$50 & 44$\\times$50 \\\\ ",
+  "comment": "% SRC:A-029",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 32,
+  "kind": "行尾",
+  "code": "6 & 表格 7``187 个感官属性'' & 7.csv 为 186 个描述符列（aroma/palate/taste 各 62），其中 3 个 palate 列整列缺失 & 186 列、183 列可用（结构性排除并披露） \\\\ ",
+  "comment": "% SRC:A-025；62$\\times$3 见 M1（SRC-11）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 33,
+  "kind": "行尾",
+  "code": "7 & ``约 40 个感官维度'' & 品评卡实为 52 个评分项（28 强度行$+$24 子项行）；数据作者汇总口径 50 维 & 机读 50 维、卡片 52 项 \\\\ ",
+  "comment": "% SRC:A-019,A-020",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 34,
+  "kind": "行尾",
+  "code": "8 & ``理化参数保留原始量纲'' & 6 个理化列均为 log10 记录（如 pH 列 0.57--0.67 恰为 $\\log_{10}(3.7\\text{--}4.7)$） & 还原真实量纲后使用 \\\\ ",
+  "comment": "% SRC:A-004；pH 例见 M1（SRC-11）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 46,
+  "kind": "行尾",
+  "code": "量纲字典对 1.csv 全部 234 列逐列落档：log10 浓度 173 列、原始浓度 48 列、理化 log10 6 列、派生汇总 4 列，另有标识符 3 列不入特征。",
+  "comment": "% SRC:A-001,A-002,A-003,A-004,A-005,A-006",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 50,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:4_1}",
+  "comment": "% orig: equation*（无编号）",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 53,
+  "kind": "行尾",
+  "code": "即名义值 $-1.824=\\log_{10}(0.015)$（对应 $0.01521\\ \\mu$g/L）的检出限删失编码。这确认该重复值是``低于检出限''的合法状态而非异常值，予以保留。",
+  "comment": "% SRC:A-011,A-012",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 55,
+  "kind": "行尾",
+  "code": "log10 底数另有两重证明。其一来自 8.xlsx 校准集的 70 个共享列：按``中位相对偏差最小者胜出''逐列对账，log10 候选胜出的 37 列（31 列 log10 浓度加 6 列理化）中位相对偏差上界仅 $6.96\\times10^{-10}$；若将同一批列误作原始浓度使用，中位相对偏差至少 $0.843$，极端例 \\texttt{ethyl\\_2.methyl\\_butyrate} 达 $226$——两个数量级以上的实证差距。",
+  "comment": "% SRC:A-013,A-030,A-014,A-015,A-016",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 56,
+  "kind": "行尾",
+  "code": "其二，胜出候选与量纲字典的交叉一致性为 70/70 逐列相符（其余 33 列原始浓度胜 raw），对账通道自洽。",
+  "comment": "% SRC:A-031,A-032",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 57,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图2=fig1_量纲全景与检出限指纹（L10 入文；SRC-13 契约件 F1a_量纲全景.csv + F1b_校准对账.csv）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 68,
+  "kind": "行尾",
+  "code": "品评卡、汇总表（summary）与 4.csv 三方清点的结果：品评卡 52 个评分项由 28 个强度行与 24 个子项行组成；",
+  "comment": "% SRC:A-019",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 69,
+  "kind": "行尾",
+  "code": "summary 与 4.csv 两侧各 50 维，经三处命名变体（\\texttt{ester\\_fruity} 与 \\texttt{esters\\_fruity} 的单复数差异、\\texttt{4vg} 与 \\texttt{X4vg} 的前缀差异）归一后集合完全相等；",
+  "comment": "% SRC:A-027,A-020",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 70,
+  "kind": "行尾",
+  "code": "卡片 52 项即 50 个同构维加 \\texttt{A\\_/F\\_acetaldehyde} 两个附录维。",
+  "comment": "% SRC:A-022",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 75,
+  "kind": "行尾",
+  "code": "1.csv 的 73 个缺失单元格按风格组内中位数插补，以改进上游流程的``NaN$\\to$0''口径——后者会把缺失当作真实零浓度，系统压低对应化合物的水平；",
+  "comment": "% SRC:SRC-02 §4 要点 7（73 见 M1/M2 清点）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 76,
+  "kind": "行尾",
+  "code": "7.csv 的三个 palate 列为整列结构性缺失，作排除处理、不予插补，可用描述符 183 列。",
+  "comment": "% SRC:A-025",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 77,
+  "kind": "行尾",
+  "code": "全流程无行删除、无异常值删除，检出限与插补政策经程序化校验确认在场。",
+  "comment": "% SRC:E-001",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec4.tex",
+  "line": 81,
+  "kind": "行尾",
+  "code": "层 0 特征输入实测 235 行（227 个化合物、4 个内标与 4 个汇总行），与任务口径的 234 相差 1，以实测结果为准披露；",
+  "comment": "% SRC:A-001（234）；235 行拆分见 M2 清点、227 化合物口径见 C-028",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% L05 model-writer ｜ 正文数字一律出自《数字底表》（SRC-03），逐处 % SRC 注释",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 方法唯一依据：SRC-01 §三（规格）+ 规格执行裁定书（Z03/P1/补裁-03/06 终裁）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 5,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图落位（论文图号=文件 fig 原号映射）：图3=fig3、图4=fig4、图5=fig13、",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 12,
+  "kind": "行尾",
+  "code": "品评协议（3.xlsx 空白卡）规定了 0--6 的序数量表语义：0 分记 ``Not present''，6 分记 ``Predominant/overwhelming''；而第 4 节数据核查已实锤：全数据集不含任何可直接监督的 0--6 序数真值，可用的观测只有 4.csv 的 50 维连续、中心化的 $z$ 值。据此，本文将问题一定位为在``量表协议＋连续观测''双约束下的\\textbf{构造性估计}：交付的是最可辩护的 $z\\!\\to\\!0\\text{--}6$ 映射产物，而非对某种隐藏真值的恢复（假设 A8）。可识别性基础相应取\\textbf{序可比可识别性}——标定只要求逐维单调映射良定义、任意两款的评分保序可比，不要求逆变换复原原始 $z$。",
+  "comment": "% SRC: SRC-02 §5 要点1；SRC-06 表述规则①",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 17,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图3=fig3_三锚定标定路线（L10 入文；SRC-12 示意 flow 图，无数据源）",
+  "cat": "SRC对账+L阶段标记"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 24,
+  "kind": "行尾",
+  "code": "框架由三条锚定路径并联组成（图~\\ref{fig:fig3}）：\\textbf{统计锚}以 $z$ 的分布形态为唯一信息源，是全 50 维兜底设计并构成\\textbf{主路径}，最终承接 43 维；\\textbf{化学锚}以官方/文献阈值与气味活度值为绝对语义切点，只录取通过三重校验门的子集（7 维）；\\textbf{附录维} $A$/$F$\\_acetaldehyde 不在 4.csv 中，以纯化学锚定公式补全并作降置信标注。",
+  "comment": "% SRC: B-007, B-008（7/43）；SRC-05 S-1",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 28,
+  "kind": "行尾",
+  "code": "在标定之前，先构建规范特征空间 $X\\in\\mathbb{R}^{250\\times231}$：量纲字典驱动的 log10 浓度与理化 log10 列保持原值，原始浓度与派生汇总列取 $\\log_{10}(c+\\varepsilon)$（$\\varepsilon$ 为列最小正值之半），缺失按风格组内中位数插补（政策见第 4.5 节，假设 A2、A5）；浓度原生单位矩阵 $X_c$（log 列取 $10^{x}$）供气味活度值计算使用。",
+  "comment": "% SRC: SRC-01 §3.1；SRC-02 §3",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 29,
+  "kind": "行尾",
+  "code": "化学重建轨在标准化后的 $X$ 上拟合多输出线性模型族——偏最小二乘（PLS，成分数经预扫描选定）、强正则岭回归与等权 L1/L2 混合正则的多任务弹性网络（ENet）——经 10 折 $\\times$ 5 次重复交叉验证按逐维 $R^2$ 均值择优（ENet 胜出，见 \\S\\ref{subsec:q1-valid}），全数据重训得重建值 $\\hat{z}$；直通轨则直接以观测 $z$ 进入标定层。",
+  "comment": "% SRC: SRC-01 §3.2；B-001–B-004",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 34,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:5_1}",
+  "comment": "% orig: eq:mix",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 38,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:5_2}",
+  "comment": "% orig: eq:calib",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 42,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:5_3}",
+  "comment": "% orig: eq:logL",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 46,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:5_4}",
+  "comment": "% orig: eq:shat",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 49,
+  "kind": "整行",
+  "code": "",
+  "comment": "% SRC: SRC-01 §3.3；补裁-06 终裁（logs\\D9_评审报告.md：似然含雅可比项 $N\\ln\\sigma$，B1 实现即此式）",
+  "cat": "SRC对账+契约/评审引用+logs路径"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 54,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:5_5}",
+  "comment": "% orig: eq:oav",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 58,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:5_6}",
+  "comment": "% orig: eq:cut",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 62,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:5_7}",
+  "comment": "% orig: eq:zeta",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 65,
+  "kind": "行尾",
+  "code": "候选维须依次通过三重校验门：（i）逐维 Spearman $\\rho$ 门——$\\rho\\ge0.30$ 记一级锚、$0.10\\le\\rho<0.30$ 记二级锚、$\\rho<0.10$ 或负相关判为断链；（ii）预检——$|\\beta_1|\\ge\\ln 10/6\\approx0.384$（切点域覆盖的必要条件，先行拦截以省去无效反解）；（iii）域校验——$\\{\\zeta_\\ell\\}$ 排序后须有限、跨度大于 0 且落在 $[-3,3]$ 内。任一环失效按回退链降级：类 OAV 维回退统计锚，语义直锚维按断链处理回退统计锚，断链维明示披露。",
+  "comment": "% SRC: SRC-01 §3.4；裁定书 Z03/P1；SRC-02 §5 要点2",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 69,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:5_8}",
+  "comment": "% orig: eq:grade",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 72,
+  "kind": "行尾",
+  "code": "区间由 bootstrap（$B=1000$，行重采样）给出：重采样下层 0 与标定层逐次重拟合（化学切点全重算、统计锚单起点快拟合、边界反解闭式重解），取 $[2.5\\%,97.5\\%]$ 分位并取整。附录维不走上述链路，直接 $\\hat{s}=\\mathrm{clip}\\bigl(1+5\\log_{10}\\mathrm{OAV}/\\log_{10}\\mathrm{OAV}_{\\mathrm{ref}},\\,0,\\,6\\bigr)$，区间为 $\\mathrm{OAV}_{\\mathrm{ref}}\\in\\{10,100\\}$ 两档的非抽样区间，随交付作降置信标注。",
+  "comment": "% SRC: SRC-01 §3.5/§3.7",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 76,
+  "kind": "行尾",
+  "code": "按上述校验门，50 维的最终归属为：化学锚 7 维（一级锚 5 维＋二级锚 2 维），统计锚 43 维（其中断链回退 3 维单独标注）；按置信标注的四分分布为统计锚 40、一级锚 5、断链--统计锚 3、二级锚 2。",
+  "comment": "% SRC: B-007, B-008, B-020",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 103,
+  "kind": "行尾",
+  "code": "注：数据源 \\texttt{results\\textbackslash figures\\_data\\textbackslash F4\\_锚定分级表.csv}（50 维全表见附录 \\ref{app:tier}）。",
+  "comment": "% SRC: B-009–B-018",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 107,
+  "kind": "行尾",
+  "code": "化学锚 7 维中须如实指出：行为良好的仅 \\texttt{bitternes}、\\texttt{lactic}、\\texttt{alcohol} 三维——V1b 锚定 $\\rho$ 的 bootstrap 95\\% 置信区间显示 \\texttt{alcohol} $[0.77,0.85]$、\\texttt{bitternes} $[0.60,0.75]$ 整体强稳，而 \\texttt{coriander} 区间下限仅 0.045；其余 4 维呈退化形态（表~\\ref{tab:q1-degen}）。",
+  "comment": "% SRC: B-040, B-044, B-045；SRC-05 I-1④",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 108,
+  "kind": "行尾",
+  "code": "等级 5 的全部 17 个格与等级 6 的全部 483 个格恰由两个饱和维贡献。",
+  "comment": "% SRC: B-027, B-028",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 128,
+  "kind": "行尾",
+  "code": "注：计数出自交付机读层逐维 \\texttt{value\\_counts} 复算；成因机制按预注册锚定链路归因。",
+  "comment": "% SRC: B-022–B-026, B-075；SRC-05 I-1②",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 132,
+  "kind": "行尾",
+  "code": "附录 \\ref{app:tier} 对上表五行加注（交付 schema 不变），卡片版交付中附录维``纯化学锚定降置信''批注沿用同一范式。",
+  "comment": "% SRC: SRC-05 S-2",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 136,
+  "kind": "行尾",
+  "code": "交付采用三层形态：机读 CSV（$250\\times51$，beer＋50 维 0--6 整数宽表）、区间 CSV（$\\hat{s}$ 与 95\\% 置信区间及附录置信标注，共 161 列）、卡片式 xlsx（251 sheet，52 维卡片口径＝28 强度行＋24 子项行）。",
+  "comment": "% SRC: A-019, A-021, A-022, A-023",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 141,
+  "kind": "行尾",
+  "code": "验证族从机制一致、重采样稳定与结构保真三面检视。机制层面，化学轨与统计轨的二次加权 $\\kappa$ 为 $V1=0.1159$，两套机制的逐款一致性弱，如实呈现；重采样层面，bootstrap 等级翻转率 $V2=0.2220$（停机线 $\\le0.5$ 达标），跳级率（$|\\Delta|\\ge2$）$V2b=0.0231$，最大跳级 $V2c=6$ 级（与 \\texttt{coriander} 区间宽 6 同源）。",
+  "comment": "% SRC: B-037, B-046–B-048, B-060",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 142,
+  "kind": "行尾",
+  "code": "结构层面，$V3=0.8251$：重建等级的 50 维两两相关结构对 5.csv 真实感官相关矩阵的元素级 Spearman 一致性，达邻域线 $\\ge0.75$。须强调，$V3$ 表征的是\\textbf{维度间相关结构}的一致性（为秩单调变换所保持），而非逐样本预测准确率。",
+  "comment": "% SRC: B-049；SRC-06 表述规则②",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 143,
+  "kind": "行尾",
+  "code": "$V3$ 采用桥接表 50/50 全桥接、成对删除缺失后 1081 对的口径（$\\binom{50}{2}=1225$ 对中 144 对因常数维缺失传播被成对剔除），图~\\ref{fig:fig13} 的图注同此口径。",
+  "comment": "% SRC: B-050, B-051；补裁-03",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 145,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图4=fig4_层0性能对S3（L10 入文；SRC-13 契约件 S1_层0逐维性能对S3.csv，50 行）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 153,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图5=fig13_V3结构对比散点（L10 入文；SRC-13 契约件 D2_V3结构对比.csv，1081 行；图注按补裁-03 写 1081 对口径）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 160,
+  "kind": "行尾",
+  "code": "外部基线方面，化学重建层的交叉验证均值为：ENet $R^2=0.1670$（邻域 $[0.10,0.25]$ 达标）$>$ PLS $0.1134$ $>$ 岭回归 $-0.0169$（负值弃用）。",
+  "comment": "% SRC: B-001–B-004",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 161,
+  "kind": "行尾",
+  "code": "与数据集原始论文的 zenodo Table S3 逐维 GradientBoosting 基线（均值 $0.1894$）\\cite{schreurs2024} 相比，本文模型在 50 维中的 23 维逐维反超，差距集中于近噪声维（图~\\ref{fig:fig4}）。",
+  "comment": "% SRC: B-005, B-006",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 165,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图6=fig15_等级分布与OAV_ref敏感性（L10 入文；SRC-13 契约件 D6_等级分布分锚.csv + D1_OAVref敏感性.csv；双面板）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 172,
+  "kind": "行尾",
+  "code": "等级分布与 $V3$ 的高值并存，须联立解释而非回避：其一，50 维 $\\hat{s}$ 的 85.0\\%（10626/12500）落在 $[0,1.5)$，统计锚路径维 91.7\\%（9863/10750）低于 1.5（其 5\\%/50\\%/95\\% 分位为 $0.03/0.78/1.71$）——统计锚把 $z$ 的 $\\pm2$ 标准差域压进约 2 个等级，0--6 量表的上半段仅化学锚（OAV 型强度）可达，即统计锚维的有效等级分辨率约 2 级；其二，3 个常数维使 $\\binom{50}{2}-1081=144$ 对被成对剔除；其三，$V3$ 是维度间相关结构（秩单调变换保持）的一致性度量，与等级向低端集中的分布形态不矛盾。",
+  "comment": "% SRC: B-052, B-076, B-077；SRC-05 I-2（三句成段）；91.7%（9863/10750）与分位 0.03/0.78/1.71 出自 论文/材料包/复算_统计锚集中度.json（43 维统计锚路径口径实算，修复轮2 M2 更正）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 173,
+  "kind": "行尾",
+  "code": "全量七级计数为 $3524/7102/940/286/148/17/483$（和 12500，等于 $250\\times50$ 的格数硬不变量），分锚型堆叠见图~\\ref{fig:fig15} 左。",
+  "comment": "% SRC: B-029–B-036",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 177,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图7=fig14_断链OAV证据（L10 入文；SRC-13 契约件 D4_断链OAV证据.csv，47 行）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 184,
+  "kind": "行尾",
+  "code": "断链 3 维并非``特征无识别力''：以各自锚化合物的超阈占比衡量，\\texttt{diacetyl} 0.456、\\texttt{dms} 0.672、\\texttt{t2n} 0.160，而 43 个有阈化合物背景的超阈占比中位仅 0.068。",
+  "comment": "% SRC: B-070–B-073",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 185,
+  "kind": "行尾",
+  "code": "断链的主因是\\textbf{阈值跨越}——浓度普遍越过（或低于）阈值时，$\\mathrm{OAV}$ 对 $z$ 的秩信息被压缩，逐维 $\\rho$ 随之失效——而非特征识别失败；仅 \\texttt{t2n} 呈相对亚阈形态（0.160 略高于背景中位，其感官阈值 0.05~$\\mu$g/L 下多数样本接近阈下）\\cite{santos2003}。",
+  "comment": "% SRC: SRC-06 表述规则④；SRC-02 §5 要点10",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 190,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图8=fig16_表面效度热图（L10 入文；SRC-13 契约件 D5_表面效度热图.csv，40 格）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 197,
+  "kind": "行尾",
+  "code": "表面效度按 5 个风格 $\\times$ 8 个关键维的中位等级检视：苦味、酒精与酸味的风格梯度方向全部正确，例如 \\texttt{Tripel} 的 \\texttt{alcohol} 中位 4 级高于其余四风格（均 3 级），酸啤风格 \\texttt{Kriek} 与 \\texttt{Lambic} 在 \\texttt{acetic} 上给出 2 级而 \\texttt{Pils/Lager}、\\texttt{Blond} 为 0 级。",
+  "comment": "% SRC: B-053–B-057",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 198,
+  "kind": "行尾",
+  "code": "热图中 \\texttt{coriander} 行全 6（饱和伪区分）与 \\texttt{orange} 行全 0（恒 0 伪区分）两行明确标注（图~\\ref{fig:fig16}），与表~\\ref{tab:q1-degen} 的披露一致。区间信息量方面，bootstrap 区间的全局中位宽 1.0 级，优于预注册线 2.0（邻域 $\\le2.5$ 亦达标）；逐维区间宽度分布见第 8.3 节图~\\ref{fig:fig17}。",
+  "comment": "% SRC: B-058, B-059；SRC-05 S-2",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 202,
+  "kind": "行尾",
+  "code": "$\\mathrm{OAV}_{\\mathrm{ref}}$ 由 10 增至 100 的敏感性按实跑数字披露：7 个化学锚维的平均逐格等级差异率为 0.564，维度间结构相关 0.988；逐维 $\\hat{s}$ 排序的 Spearman 除 \\texttt{coriander} 0.3395 外均 $\\ge0.9541$（\\texttt{orange}/\\texttt{clove} 为常数维不可计算）。",
+  "comment": "% SRC: B-064–B-067；SRC-06 表述规则③",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 203,
+  "kind": "行尾",
+  "code": "分档锚点对绝对切点影响显著、对保序结构影响有限，明细见附录 \\ref{app:oavref}，与第 8.1 节灵敏度总表对账。双轨对照（直通 $z$ 轨对化学重建轨，共享样本一致性检查、非独立验证）的全 50 维 Spearman 中位为 0.5185；分锚型中位以语义直锚·一级 0.8435 最高、断链 0.4561 居中、语义直锚·二级 $-0.0154$ 最低——后者正由 \\texttt{orange}/\\texttt{coriander} 两个退化维拖累。",
+  "comment": "% SRC: B-068, B-069",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec5.tex",
+  "line": 204,
+  "kind": "行尾",
+  "code": "作为直通路径的参照，7.csv 的 183 个可用描述符列经秩变换与两段 PLS 的路径消融，端到端样本内均值 $R^2=0.2689$。",
+  "comment": "% SRC: A-025, A-026",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% L05 model-writer ｜ 正文数字一律出自《数字底表》（SRC-03），逐处 % SRC 注释",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 方法唯一依据：SRC-01 §四（规格）+ 规格执行裁定书 Z01/P3/补裁-04",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 5,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图落位（论文图号）：图9=fig6（共表达网络）、图10=fig7（Top-3 稳定性）",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 11,
+  "kind": "行尾",
+  "code": "2.csv 的 $231\\times231$ 对称矩阵是唯一图源，其 Spearman 秩相关口径已在第 4 节以 1.csv 原始值重算实锤（对 2.csv 上三角 26565 格与 6.csv 全 2200 格的最大偏差均为 $6.661\\times10^{-16}$）。",
+  "comment": "% SRC: C-001–C-004",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 12,
+  "kind": "行尾",
+  "code": "231 个节点全部保留并作三分标识：221 个化合物、6 个理化参数与 4 个派生汇总列（题面``化合物＋理化参数混编''的数据实况）。",
+  "comment": "% SRC: C-007, C-008",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 13,
+  "kind": "行尾",
+  "code": "建图仅保留正边：$\\rho_{ij}\\ge\\tau$（主值 $\\tau=0.4$）连边、边权取 $\\rho_{ij}$，得正边 1569 条；$\\rho\\le-0.4$ 的负强相关对共 91 条，单独登记披露而不入图——CPM 目标函数不支持负权，这是共表达网络分析的标准处理。",
+  "comment": "% SRC: C-005, C-006",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 17,
+  "kind": "行尾",
+  "code": "社区发现采用 Leiden CPM 共识聚类：以种子 1001--1100 独立重跑 100 次单划分（边权为原始 $\\rho$），将共簇频率矩阵以 $\\ge0.5$ 阈值化为二值共识边，再以同参数 Leiden 在共识图上出终划分。",
+  "comment": "% SRC: SRC-01 §4.2；裁定书 Z01",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 18,
+  "kind": "行尾",
+  "code": "分辨率参数 $\\gamma$ 经原型验证校准为 0.05、迭代至收敛。校准的数学依据是：CPM 目标下两个社区合并的增益为跨边贡献之和 $\\sum(w_{ij}-\\gamma)$；若取 $\\gamma=1$，本图边权 $w\\in[0.4,1]$ 使每条跨边贡献 $w-\\gamma\\le0$，任何合并都不再有正收益，划分必然退化为全单例；取 $\\gamma=0.05$ 后正凝聚恢复，社区数落入 $[30,50]$ 邻域。",
+  "comment": "% SRC: 裁定书 Z01 + D6 数学论证（logs\\D6_原型验证报告.md）",
+  "cat": "SRC对账+契约/评审引用+logs路径"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 19,
+  "kind": "行尾",
+  "code": "同时预注册防退化断言（终划分社区数 $\\in[10,100]$ 且单例占比 $<50\\%$，违反即停机上报）。实测共识划分为 \\textbf{47 个社区}，邻域判定达标；网络着色、47 个代表放大与 $\\tau=0.4$/1569 条正边注记见图~\\ref{fig:fig6}。",
+  "comment": "% SRC: C-009",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 21,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图9=fig6_共表达网络（L10 入文；SRC-13 契约件 F2_网络节点.csv 231 行 + F2_网络边.csv 1569 行）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 31,
+  "kind": "行尾",
+  "code": "簇代表取簇内加权度中心性最大的节点（平局依次按总度、字典序决出），一簇一代表构成去共线后的建模节点集：47 个代表 $=$ 44 个化合物 $+$ 2 个理化 $+$ 1 个派生汇总列。",
+  "comment": "% SRC: C-010, C-011",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 32,
+  "kind": "行尾",
+  "code": "压缩口径须按结构如实陈述：去共线后保留 \\textbf{47 个代表节点}，保留率 $47/231\\approx 20\\%$（即压缩 80\\%）；其中多节点社区一侧 204 个成员归并为 20 个代表、实际压缩 90\\%，27 个单例社区不可压缩、强制保留其节点。",
+  "comment": "% SRC: C-012, C-013",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 33,
+  "kind": "行尾",
+  "code": "预注册的邻域锚点曾给出代表数 100--140 的期望区间，它与社区数锚点 $[30,50]$ 在预注册设定下互斥；按预注册纪律维持聚类参数不变，代表数随社区数定为 47，该张力作为锚点互斥项如实上报（详见第 8.2 节表~\\ref{tab:anchor}）。",
+  "comment": "% SRC: C-009, C-010；裁定书补裁-04；SRC-05 I-3④",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 37,
+  "kind": "行尾",
+  "code": "重要性按``四法设计、三法实现''交付：ENet 系数（化学重建层多任务拟合一次给出全部维度）、逐维梯度提升回归（GBM）的内置重要性（弱学习器为最大深度 3 的回归树、集成 500 棵、步长 0.05）与全数据重排重要性三法实现；SHAP 依预注册砍序砍除，声明随汇总结果文件一同交付。",
+  "comment": "% SRC: C-029",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 39,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:6_1}",
+  "comment": "% orig: eq:borda",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 42,
+  "kind": "行尾",
+  "code": "三法平均后取前 3。",
+  "comment": "% SRC: SRC-01 §4.3；GLOSSARY \\#25/\\#26",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 43,
+  "kind": "行尾",
+  "code": "代表落定后回簇展开：映射回该簇内与目标感官维度秩相关最高的机制成员，交付 50 维 $\\times$ 3 档共 150 行。",
+  "comment": "% SRC: C-030, C-031",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 44,
+  "kind": "行尾",
+  "code": "bootstrap 稳定性（$B=500$）中每个副本含重拟合模型上的重排重要性提取，口径为``模型重拟合＋其上提取''两段。",
+  "comment": "% SRC: SRC-05 S-3①",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 48,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图10=fig7_Top3稳定性（L10 入文；SRC-13 契约件 F3_Jaccard.csv + F3_稳定性频率.csv，50 行）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 56,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:6_2}",
+  "comment": "% orig: eq:jaccard",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 59,
+  "kind": "行尾",
+  "code": "按去共线前后两版报告：三法平均自 0.335 升至 0.416，其中 ENet--GBM $0.158\\to0.308$、ENet--perm $0.156\\to0.282$、GBM--perm $0.692\\to0.658$（图~\\ref{fig:fig7}）。",
+  "comment": "% SRC: C-015–C-022",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 60,
+  "kind": "行尾",
+  "code": "方向性结论稳定成立：去共线提升方法间一致性，而 ENet--GBM 的方法间分歧（$0.158\\to0.308$）仍是题目所设敏感性分析的主线，绝对水平不作美化解释。",
+  "comment": "% SRC: C-016, C-020；SRC-05 I-8",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 61,
+  "kind": "行尾",
+  "code": "Top-1 保持频率三法分别为 0.553、0.528、0.535，全部高于 0.5。",
+  "comment": "% SRC: C-023–C-025",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 62,
+  "kind": "行尾",
+  "code": "$\\tau$ 敏感性扫描结果见表~\\ref{tab:q2-tau}：社区数随 $\\tau$ 单调上升——$\\tau$ 越高图越稀疏、社区越碎化，机制自洽。",
+  "comment": "% SRC: C-014",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 63,
+  "kind": "行尾",
+  "code": "作为外部对照，官方 GBM 重要性（8.xlsx，外部总体偏好评分模型）与本文 Top-20 的重叠为 11/20、秩相关 0.362；二者目标不同质，此对照仅作全局参考，不逐维冒用。",
+  "comment": "% SRC: C-026, C-027",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 77,
+  "kind": "行尾",
+  "code": "注：社区数随 $\\tau$ 单调上升（$\\tau\\uparrow\\Rightarrow$ 图稀疏 $\\Rightarrow$ 社区碎化）；数据源 \\texttt{results\\textbackslash 问题2\\_汇总.json}。",
+  "comment": "% SRC: C-014；SRC-05 I-4",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec6.tex",
+  "line": 83,
+  "kind": "行尾",
+  "code": "Top-3 的化学合理性经四层参照论证：其一，气味活度值按三档阈值口径标注——官方阈值（8.xlsx，43 行有值）优先，文献阈值（档 2）次之，无量纲阈值者以 A.U. 相对法辅助，且后者仅用于论证层、不进入独立切点；其二，origin 分类印证来源结构，227 个化合物归为 Yeast 89、Hops 75、Malt 25、Spices 26、Wild flora 5、Others 7；其三，6.csv 的 $44\\times50$ 共 2200 格化合物--维度相关逐格参照（同数据参照、非独立验证）；其四，文献阈值佐证点名缺陷与驱动化合物 \\cite{santos2003,liegeois2002,chigo2023,mdpi2025}。",
+  "comment": "% SRC: A-010, C-004, C-028, C-034",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% L05 model-writer ｜ 正文数字一律出自《数字底表》（SRC-03），逐处 % SRC 注释",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 方法唯一依据：SRC-01 §五（规格）+ 规格执行裁定书 P2/Z02/补裁-01",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 5,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图落位（论文图号）：图11=fig8、图12=fig10、图13=fig11、图14=fig12",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 11,
+  "kind": "行尾",
+  "code": "22 个风格的样本量 $n=3$--$31$，而特征维 231，深度生成模型（GAN/Diffusion）在此量级下不可辨识亦不可训练，且为题面明令禁用；本文显式选用风格条件 Gaussian copula：结构相关性参数化、边际分布免假设，是小样本条件下可估计、可校验的生成机制。",
+  "comment": "% SRC: SRC-01 §5.1；SRC-02 §7 要点1",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 13,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图11=fig8_生成与迁移机制（L10 入文；SRC-12 示意 flow 图，无数据源）",
+  "cat": "SRC对账+L阶段标记"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 21,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:7_1}",
+  "comment": "% orig: eq:norm-score",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 25,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:7_2}",
+  "comment": "% orig: eq:shrink",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 28,
+  "kind": "行尾",
+  "code": "收缩量 $\\lambda$ 按风格样本量分档（表~\\ref{tab:q3-lambda}）：$n\\ge15$ 取 0.5、$10\\le n\\le14$ 取 0.7、$n<10$ 取 0.85，样本越少收缩越强。",
+  "comment": "% SRC: D-014",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 30,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:7_3}",
+  "comment": "% orig: eq:empinv",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 33,
+  "kind": "行尾",
+  "code": "以组内经验边际精确反形，生成列的边际分布与观测逐列保形；再逐列裁剪至该风格观测值域（化学有效性谓词）。第五步，支撑保障与派生列重写：最近邻判别比（NN 比）超过真实留一最近邻中位 3 倍的样本触发拒绝重采样（上限 10 次，耗尽行为预定义并披露），4 个派生汇总列以全数据线性映射统一重写以保持求和恒等式（评估见 \\S\\ref{subsec:q3-derived}）。",
+  "comment": "% SRC: SRC-01 §5.1；SRC-02 §7 要点1/2",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 34,
+  "kind": "行尾",
+  "code": "实现含组内常数列防护：唯一值列的相关系数置 0、对角置 1、生成值直接取观测常值，避免零方差列令相关估计失效。",
+  "comment": "% SRC: 裁定书 P2（组内常数列防护）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 49,
+  "kind": "行尾",
+  "code": "注：分档规则为 $n\\ge15\\to0.5$、$10$--$14\\to0.7$、$<10\\to0.85$；五档扫描的 NN 比中位单调上升且全部落在门带 $[0.45,2.0]$ 内。数据源 \\texttt{results\\textbackslash 问题3\\_汇总.json}。",
+  "comment": "% SRC: D-014–D-019",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 55,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图12=fig10_质量门与四件套（L10 入文；SRC-13 契约件 S4_质量门覆盖.csv + F5_四件套.csv，各 22 行）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 63,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:7_4}",
+  "comment": "% orig: eq:gate",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 66,
+  "kind": "行尾",
+  "code": "其中 $\\eta_{\\mathrm{chem}}$ 为化学有效率、$q_{\\mathrm{KS}}$ 为逐列 KS 检验（$p\\ge0.05$）的通过列占比；NN 判别比刻画生成样本与真实样本在特征空间的贴近程度，比值接近 1 表示两分布贴合，过小提示记忆、过大提示失真，故取中位落在 $[0.45,2.0]$ 带内为过门。",
+  "comment": "% SRC: SRC-01 §5.2",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 67,
+  "kind": "行尾",
+  "code": "实跑覆盖为 \\textbf{21/22}。唯一未过门的 \\texttt{Brett/cofermented} 样本量 $n=6$、分档已取最高收缩 $\\lambda=0.85$，NN 比仍达 2.111，超上界约 5.5\\%；其列独立基线的 NN 比为 2.644，同样超出带外——$n=6$ 时门带本身区分力不足，归因于极小样本而非生成机制失效。",
+  "comment": "% SRC: D-001–D-005；SRC-05 I-5",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 68,
+  "kind": "行尾",
+  "code": "被点名的 4 个风格全部过门：\\texttt{Tripel}（$n=28$、$\\lambda=0.5$、NN $=1.0933$）、\\texttt{Kriek}（$n=10$、$\\lambda=0.7$、NN $=0.9665$）、\\texttt{Lambic}（$n=11$、$\\lambda=0.7$、NN $=0.8301$）与 \\texttt{Pils/Lager}（$n=11$、$\\lambda=0.7$、NN $=1.0069$），停机条款未触发（图~\\ref{fig:fig10}）。",
+  "comment": "% SRC: D-007–D-010",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 69,
+  "kind": "行尾",
+  "code": "四件套评估结果：22 风格 NN 比中位 0.976、化学有效率全部 100\\%、逐列 KS 通过占比 0.987--1.0；拒绝重采样在全部 22 风格上零耗尽。",
+  "comment": "% SRC: D-011, D-020, D-021, D-057",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 73,
+  "kind": "行尾",
+  "code": "辅助指标只按其证据级别使用：MMD 置换检验 $p$ 与配对半分裂基准的聚合 KS $p$ 中位均为 1.0（全部 22 风格），只能作``不拒绝''的一致性陈述，不得写成生成质量支持。",
+  "comment": "% SRC: D-012, D-013；SRC-05 I-7",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 74,
+  "kind": "行尾",
+  "code": "质量门的区分力边界如实披露：经验边际精确反形使逐列边际保形按构造成立、KS 检验在该设计下几乎不具拒绝力，列独立构造亦可使 NN 比落入带内。",
+  "comment": "% SRC: D-062",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 75,
+  "kind": "行尾",
+  "code": "因此正面区分力以基线反差呈现：\\texttt{Tripel} 生成谱的 KS 通过占比 0.99，而其均值噪声基线仅 0.45——同一门带指标对``有结构的生成''与``无结构的噪声''给出明确分野。",
+  "comment": "% SRC: D-022",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 76,
+  "kind": "行尾",
+  "code": "真正的判别证据是相关结构保真：生成谱与真实谱的 $231\\times231$ 秩相关矩阵元素级 Spearman 对照覆盖 22/22 风格，相关系数落在 $[0.8466,\\,0.9527]$、中位 0.9308，点名风格 \\texttt{Tripel} 为 0.9415；作为对照，列独立与均值噪声两基线的中位分别为 $-0.0026$ 与 $0.0025$，绝对值均不足 0.005。",
+  "comment": "% SRC: D-043–D-049",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 80,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图13=fig11_真实风格谱对比（L10 入文；SRC-13 契约件 F11_真实风格谱对比.csv，176 行=22×8）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 87,
+  "kind": "行尾",
+  "code": "生成谱经问题一管线（化学重建层＋三锚标定）转换为等级与区间，得 22 风格 $\\times$ 50 维共 1100 行画像。",
+  "comment": "% SRC: D-061",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 88,
+  "kind": "行尾",
+  "code": "画像中 \\texttt{coriander} 在 22/22 个风格的中位等级均为 6、\\texttt{orange} 均为 0、\\texttt{stale\\_hops} 呈 1 级 $\\times$17 个风格与 0 级 $\\times$5 个风格的二值形态——这三个维度如实复现了问题一披露的退化结构。",
+  "comment": "% SRC: D-058–D-060",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 89,
+  "kind": "行尾",
+  "code": "因此画像定位为\\textbf{相对画像}：其数值继承问题一标定的全部不确定性，横向比较风格间差异有效，绝对等级不作过度解读；画像链以函数级复用问题一管线，12500 格预测与交付内部件零不一致（图~\\ref{fig:fig11}）。",
+  "comment": "% SRC: SRC-05 S-5；E-003",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 93,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图14=fig12_迁移缺陷OAV对照（L10 入文；SRC-13 契约件 F12_迁移缺陷OAV对照.csv，44 行）",
+  "cat": "SRC对账+L阶段标记+契约/评审引用"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 100,
+  "kind": "行尾",
+  "code": "缺陷约束采用双口径``$4+1$''结构：主口径为严格字面不等式 $\\mathrm{OAV}^{\\text{迁移}}\\le\\mathrm{OAV}^{\\text{源}}$，覆盖 4 个化合物级约束（DMS、diacetyl、4VG 取官方阈值，t2n 取文献阈值）与 1 个感官级约束（\\texttt{stale\\_hops}——陈酒花无单一化合物列，经问题一管线预测等级 $\\le$ 源等级，并披露其对问题一误差的继承）；敏感口径放宽为 $\\le\\max(\\text{源},\\ \\text{目标风格 P95})$，与主口径并列呈现。",
+  "comment": "% SRC: SRC-01 §5.3；SRC-02 §7 要点11",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 102,
+  "kind": "行尾",
+  "code": "\\begin{equation}\\label{eq:7_5}",
+  "comment": "% orig: eq:iqr",
+  "cat": "标签迁移残留"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 127,
+  "kind": "行尾",
+  "code": "11 款 \\texttt{Pils/Lager} 逐款迁移至 \\texttt{Tripel} 的结果按性质逐款区分披露：直接命中 5 款、投影精修 6 款。",
+  "comment": "% SRC: D-023, D-066",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 128,
+  "kind": "行尾",
+  "code": "化合物级约束 44/44 行逐行不等式复核成立，其构成为 24 行后处理满足（投影钉定）＋20 行直接可行；敏感口径并列结果同为 44/44。",
+  "comment": "% SRC: D-024–D-026",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 129,
+  "kind": "行尾",
+  "code": "感官级达标 10/11，唯一超差的 \\texttt{beer}~124 预测等级超源 1 级、落在继承误差内。",
+  "comment": "% SRC: D-027, D-028",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 130,
+  "kind": "行尾",
+  "code": "迁移有效性基准（迁移谱对 \\texttt{Tripel} 质心的距离相对源谱的缩短比）中位 0.343、范围 $[0.232,\\,0.509]$，11/11 款有效基准全部成立（图~\\ref{fig:fig12}）。",
+  "comment": "% SRC: D-029–D-031",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 134,
+  "kind": "行尾",
+  "code": "4 个派生汇总列的线性重建精度按结果文件口径披露（$X$ 的 log10 空间、250 行全数据、语义成员清单无截距 OLS、居中 TSS 的 $R^2$）：\\texttt{esters\\_sum} 0.942、\\texttt{aroma\\_hops\\_sum} 0.962、\\texttt{acids\\_sum} 0.639、\\texttt{sulfur\\_sum} 0.509，四值均未达 0.98 报告线。",
+  "comment": "% SRC: D-050–D-054",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 135,
+  "kind": "行尾",
+  "code": "未达标归因于成员列的检出限删失占位——$-1.818$ 处是检出限指纹而非真值，截断信息使回归无法完备；其中 \\texttt{sulfur\\_sum} 0.51 单独点名。成员集维持语义归类不变，不为凑精度换集。",
+  "comment": "% SRC: SRC-05 I-6；裁定书补裁-01",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 136,
+  "kind": "行尾",
+  "code": "与此相关的谓词豁免亦如实说明：该 4 列的化学有效性由``与全数据映射恒等''复核接管，OLS 统一重写可合理越出风格观测派生值域，不构成化学无效。",
+  "comment": "% SRC: D-063",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec7.tex",
+  "line": 137,
+  "kind": "行尾",
+  "code": "阈值敏感性方面，t2n 感官阈值取 0.035/0.05/0.1~$\\mu$g/L 三档 \\cite{liegeois2002,santos2003} 时，化合物级达标数恒为 4/4，同种子隔离采样噪声后迁移谱变化为 0：主口径约束是相对判据，阈值同除不变，投影钉定在浓度空间取源等值亦不受阈值影响——``不敏感''是判据结构的必然结果而非阈值考据失效。",
+  "comment": "% SRC: D-055, D-056, D-064；SRC-05 S-4",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 1,
+  "kind": "整行",
+  "code": "",
+  "comment": "%======================================================================",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% sec8.tex —— §8 模型检验（L06 result-writer，2026-10-24）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 布线：由 paper\\paper.tex \\input；\\graphicspath 指向 论文\\figures\\（L09/L15 统一布线，本节引 fig17_逐维区间信息量.pdf）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 溯源纪律（表述规则⑦）：正文每个数字挂 % SRC 注释——SRC-03=数字底表.md（240 条接口）、SRC-02=章节素材、SRC-05=M8 清单、SRC-07=M8 评审；一个数字不改写、不外推",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 5,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 图占位五键（L10 对接，图注四要素由 L10 定稿）：论文图号｜fig 文件｜图型｜一句话结论｜数据源契约件",
+  "cat": "L阶段标记+契约/评审引用+脚手架标记"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 6,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 跨引图4/图5/图6 现为字面图号，待 sec5/sec4 落位后由 L09/L15 改 \\ref",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 7,
+  "kind": "整行",
+  "code": "",
+  "comment": "%======================================================================",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 13,
+  "kind": "行尾",
+  "code": "前章结论是否系于个别参数取值？本文不做定性辩解，直接对四个关键量实跑扰动，汇总于表\\ref{tab:sens}。参考锚点 $\\mathrm{OAV}_{\\mathrm{ref}}$ 从主值 10 放宽到 100：7 个化学锚维平均逐格差异率 0.564、维度间结构相关 0.988，连续分 $\\hat{s}$ 排序的 Spearman 系数除 \\texttt{coriander} 0.3395 外均不低于 0.9541（\\texttt{orange}/\\texttt{clove} 两常数维不可算）",
+  "comment": "% SRC-03:B-064/B-065/B-066/B-067",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 14,
+  "kind": "行尾",
+  "code": "——逐格等级确随锚点移动，维度间结构结论则不动摇；\\texttt{orange}、\\texttt{clove} 两常数维的逐格差异率恰为 0，与锚点无关。",
+  "comment": "% SRC-13:D1_OAVref敏感性.csv（orange/clove 行=0.0）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 15,
+  "kind": "行尾",
+  "code": "选择 $\\mathrm{OAV}_{\\mathrm{ref}}=10$ 为主锚，依据是其``文献惯例与工作约定''的双重性质（假设 A6），代价即 0.564 的逐格漂移，故交付以区间层承接（见 \\ref{subsec:err} 节）。",
+  "comment": "% SRC-02:§3（假设A6；GLOSSARY #16，敏感性区间 [10,100]）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 16,
+  "kind": "行尾",
+  "code": "其余三参数的响应形态同表：正边阈值 $\\tau$ 三档下社区数 25/47/84 随图稀疏单调碎化",
+  "comment": "% SRC-03:C-014",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 17,
+  "kind": "行尾",
+  "code": "；收缩参数 $\\lambda$ 五档扫描下 NN 比中位 0.904$\\to$1.009 单调升、全落门带",
+  "comment": "% SRC-03:D-015–D-019（门带 [0.45,2.0]，SRC-02:§7）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 18,
+  "kind": "行尾",
+  "code": "；t2n（反式-2-壬烯醛）阈值三档下缺陷约束达标恒为 4/4、迁移谱变化为 0，属相对判据同除不变的真不敏感。",
+  "comment": "% SRC-03:D-055/D-056",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 20,
+  "kind": "整行",
+  "code": "",
+  "comment": "%----------------------------------------------------------------------",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 21,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 表8 五键｜论文表号:表8｜类型:三线表(booktabs)｜结论:四参数扰动实跑——OAV_ref 逐格敏感而结构稳定、τ/λ 单调、t2n 不敏感｜数据源契约件:D1_OAVref敏感性.csv+问题1_验证族.json+问题2_汇总.json+问题3_汇总.json+问题3_t2n阈值敏感性.csv",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 22,
+  "kind": "整行",
+  "code": "",
+  "comment": "%----------------------------------------------------------------------",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 46,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 数字底表编号 B-046--B-048、B-064--B-067、C-014、D-015--D-019、D-055/D-056（内部溯源索引，不进正文）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 51,
+  "kind": "行尾",
+  "code": "8 项预注册邻域锚点与实测对表（表\\ref{tab:anchor}），\\textbf{达标 6/8}",
+  "comment": "% SRC-03:E-005",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 52,
+  "kind": "行尾",
+  "code": "。两项未达均为已裁定的上报项而非停机项：代表集 47 落在 $[100,140]$ 之外，根因是与社区数锚点 30--50 在``一簇一代表''设定下数学互斥，如实上报、不改参数凑锚",
+  "comment": "% SRC-03:C-010（补裁-04 互斥裁定）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 53,
+  "kind": "行尾",
+  "code": "；质量门 21/22，唯一未过的 Brett 联合发酵风格（\\texttt{Brett/cofermented}）样本量仅 6、其列独立基线 NN 比 2.644 同样超带，而题目点名的 4 个风格全部过门、停机条款未触发",
+  "comment": "% SRC-03:D-001/D-002/D-005（SRC-05:I-5 三要素）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 54,
+  "kind": "行尾",
+  "code": "。验证族中化学锚与统计锚两机制的加权 $\\kappa$ 仅 0.116，机制间等级一致性弱，如实呈现",
+  "comment": "% SRC-03:B-037",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 55,
+  "kind": "行尾",
+  "code": "；基准回归层两个对照模型（PLS 0.1134、岭回归 $-0.0169$）与主模型 ENet 同侧一致。",
+  "comment": "% SRC-03:B-002/B-003",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 56,
+  "kind": "行尾",
+  "code": "整数级偏离以等级 0/1 端集中居首：50 维全口径 85.0\\%（10626/12500），剔 3 个常数维口径 84.1\\%（9876/11750）作注，归因于锚型构成 7/43 与 MLE 雅可比 $\\times\\sigma$ 终裁实现的联合作用。",
+  "comment": "% SRC-03:B-076/B-078；归因 B-007/B-008 + SRC-05:I-2",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 58,
+  "kind": "整行",
+  "code": "",
+  "comment": "%----------------------------------------------------------------------",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 59,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 表9 五键｜论文表号:表9｜类型:三线表(booktabs)｜结论:邻域锚点 6/8 达标，两项未达均为已裁定上报项（互斥锚点、n=6 非点名风格）｜数据源契约件:问题1_验证族.json+问题2_汇总.json+问题3_汇总.json+P_first_round_校验报告.json",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 60,
+  "kind": "整行",
+  "code": "",
+  "comment": "%----------------------------------------------------------------------",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 82,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 数字底表编号 B-001/B-046/B-049/B-058/B-059/C-009/C-010/D-001/D-024/E-005（内部溯源索引，不进正文）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 87,
+  "kind": "行尾",
+  "code": "误差沿锚型分层后呈清晰梯度：统计直通与化学重建双轨对照的逐维 Spearman 中位 0.5185（50 维全量），语义直锚一级维 0.8435 最高、断链维 0.4561、语义直锚二级维 $-0.0154$ 系 \\texttt{orange} 与 \\texttt{coriander} 两饱和退化维拖成负值",
+  "comment": "% SRC-03:B-068/B-069",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 88,
+  "kind": "行尾",
+  "code": "。不确定性证据覆盖四层：化学锚 7 维 bootstrap 95\\% 置信区间（200 次重采样，\\texttt{coriander} 下界 0.045 已低于 $\\rho$ 门 0.10，二级锚资格在重采样下不稳）、250 款 $\\times$ 50 维等级区间（12500 格）、问题二 50 维 $\\times$ 3 法 bootstrap 入选频率、问题三逐风格 NN 比与逐款质心缩短比",
+  "comment": "% SRC-03:B-038/B-042/B-036（层位=M7 §5 尾注四层）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 89,
+  "kind": "行尾",
+  "code": "。等级区间全局中位宽 1.0 级、优于预注册线 2.0，且宽窄两端逐维可辨：\\texttt{coriander}、\\texttt{F\\_hops\\_tropical} 两维宽 6 级，\\texttt{A\\_hops\\_citrus}、\\texttt{F\\_hops\\_citrus}、\\texttt{A\\_hops\\_noble} 三维宽 5 级，\\texttt{orange}、\\texttt{lactic} 两维宽 0（图\\ref{fig:fig17}）",
+  "comment": "% SRC-03:B-058/B-059/B-060/B-061",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 90,
+  "kind": "行尾",
+  "code": "——宽 5--6 级五维与副本内锚定回退摇摆同源（化学锚维中 \\texttt{A\\_hops\\_citrus} 回退率 0.452 最高）",
+  "comment": "% SRC-03:B-062（SRC-07:I-2 同源判读）",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 91,
+  "kind": "行尾",
+  "code": "。区间收窄与第 5.6 节的等级集中现象（图~\\ref{fig:fig15}）联立可解：50 维 $\\hat{s}$ 的 85.0\\% 落于 $[0,1.5)$，统计锚路径维 91.7\\%（9863/10750）低于 1.5（5\\%/50\\%/95\\% 分位为 0.03/0.78/1.71），统计锚把 $z$ 的 $\\pm2$ 标准差域压进约 2 个等级、量表上半段仅化学锚可达；3 个常数维使 144 对被成对剔除（1225 对余 1081 对，散点见图~\\ref{fig:fig13}）",
+  "comment": "% SRC-03:B-076/B-077/B-051/B-052；91.7%（9863/10750）与分位 0.03/0.78/1.71 出自 论文/材料包/复算_统计锚集中度.json（43 维统计锚路径口径实算，修复轮2 M2 更正，更正经过见 B-077 与复算件口径说明）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 92,
+  "kind": "行尾",
+  "code": "；故 V3=0.8251 度量的是维度间相关结构（秩单调变换保持）的一致性而非逐样本准确率，与集中分布并不矛盾",
+  "comment": "% SRC-03:B-049；SRC-06:规则②",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 95,
+  "kind": "整行",
+  "code": "",
+  "comment": "%----------------------------------------------------------------------",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 96,
+  "kind": "整行",
+  "code": "",
+  "comment": "% FIGURE 五键｜论文图号:图15｜文件:fig17_逐维区间信息量.pdf｜图型:分布图（逐维条形+预注册线参考线+置信标注着色）｜一句话结论:等级区间全局中位宽 1.0 级优于预注册线 2.0，宽 6 级（芫荽/酒花热带果香）与宽 0（橙皮/乳酸）两端退化维单列可辨｜数据源契约件:results\\figures_data\\S2_区间信息量.csv（50 行）",
+  "cat": "契约/评审引用"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 97,
+  "kind": "整行",
+  "code": "",
+  "comment": "%----------------------------------------------------------------------",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 106,
+  "kind": "行尾",
+  "code": "复算对账两句事实：程序化校验门 27 项全 PASS（$n_{\\mathrm{fail}}=0$）",
+  "comment": "% SRC-03:E-001/E-007",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 107,
+  "kind": "行尾",
+  "code": "；8 项硬性不变量独立复算与 8 项关键数字交叉抽查均逐位一致，明细入附录 \\ref{app:audit}。",
+  "comment": "% SRC-03:E-006；SRC-02:§8 要点5",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec8.tex",
+  "line": 108,
+  "kind": "行尾",
+  "code": "全部结果文件经 27 项程序化校验复核（见附录~\\ref{app:audit} 与提交附件 results 目录）。",
+  "comment": "% SRC-03:E-001/E-007（修复轮2 M3 补注）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 2,
+  "kind": "整行",
+  "code": "",
+  "comment": "% sec9.tex —— §9 模型评价与推广（L07 收尾章 · 2026-10-24）",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 3,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 契约：论文\\大纲契约.md §三（§9 行）；素材：SRC-02 §9 + SRC-07（M8 §一/§四）",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 4,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 纪律：数字全部引自 SRC-03 数字底表（五键=编号|数字|出处文件|字段路径|含义）；",
+  "cat": "SRC对账+契约/评审引用"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 5,
+  "kind": "整行",
+  "code": "",
+  "comment": "%       优缺点只评模型/方法/结果本身，不引内部质检与修复史（2025B 评价边界）。",
+  "cat": "流程性文字"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 11,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 信息角色：证据呈现。SRC-03：B-007|7|问题1_验证族.json|锚定分级分布.化学锚维数|化学锚维数；",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 16,
+  "kind": "整行",
+  "code": "",
+  "comment": "% SRC-03：C-001|6.661e-16|问题2_复现证明_原始值口径.json|vs2csv.max_dev|Spearman 口径实锤；",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 21,
+  "kind": "整行",
+  "code": "",
+  "comment": "% SRC-03：D-011|0.9763|问题3_汇总.json|四件套摘要.NN比中位|NN 比中位（n=3–31 见 D-074/D-068 风格端点）；",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 28,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 信息角色：边界讨论。SRC-03：B-037|0.1159|问题1_验证族.json|V1|机制加权 κ；B-076|85.0%|问题1_验证族.json|等级分布七计数复算|0/1 端占比；",
+  "cat": "SRC对账"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 36,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 信息角色：展望过渡。SRC-03：B-052|144|logs\\M8_模型评审.md §二 I-2|1225−1081 成对剔除|常数维 NaN 传播（附录工程记录口径）；",
+  "cat": "SRC对账+契约/评审引用+logs路径"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 38,
+  "kind": "整行",
+  "code": "",
+  "comment": "%   A-010|43|logs\\M2_假设与常量核对.md|实测佐证摘要|官方阈值有值行数（附录工程记录口径）。",
+  "cat": "契约/评审引用+logs路径"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 40,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 结论三句（与 L06/L08 口径一致）：B-049/B-058；C-009/C-010（47/231=保留率约 20%）/C-023–C-025/C-034；D-001/D-046/D-024。",
+  "cat": "L阶段标记"
+ },
+ {
+  "file": "sections/sec9.tex",
+  "line": 41,
+  "kind": "整行",
+  "code": "",
+  "comment": "% 回引图1（=fig0 技术路线，落 §2.2；标签名以 L04/L09 定义为准，若为 fig1 之类请 L12/L15 统一）。",
+  "cat": "L阶段标记"
+ }
+]

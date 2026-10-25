@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+
+\caption{问题一验证族全表（结果值出自 results/问题1\_验证族.json，与图~\ref{fig:v3-struct} 配套）}
+\label{tab:appB3}
+\begin{tabular}{p{5.6cm}p{4.2cm}p{4.2cm}}
+\toprule
+验证项 & 结果 & 判读 \\
+\midrule
+化学 vs 统计机制加权 $\kappa$ & 0.128（16 维可算） & 机制独立、差异披露 \\
+bootstrap 等级翻转率（$\ge$1 级） & 0.316 & 多数翻转仅 1 级 \\
+跳级率（$|\Delta|\ge2$ 级） & 0.086（最大跳级 6，个别维） & 大幅跳级为少数 \\
+结构相关 vs 5.csv（903 对） & \textbf{0.805} & 维度间结构一致（非逐样本准确率） \\
+区间信息量 & 中位宽 2.0 级，58\% 维 $\le2$ & 本文预注册工作标准 \\
+风格内锚定方向保持 & 9/9（风格内 $\rho$ 中位 0.329） & 排除风格混杂解释 \\
+\bottomrule
+\end{tabular}
+\end{table}

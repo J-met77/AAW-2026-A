@@ -1,0 +1,90 @@
+\section{模型检验}
+
+本章把前文结论放回``换参数、换重采样还站得住吗''的审视下，依次给出参数灵敏度实跑（\ref{subsec:sens} 节）、预注册邻域锚点对表与偏离登记（\ref{subsec:anchor} 节）、按锚型分层的误差与不确定性（\ref{subsec:err} 节）及复算对账（\ref{subsec:check} 节）。
+
+\subsection{灵敏度总表}\label{subsec:sens}
+前章结论是否系于个别参数取值？本文不做定性辩解，直接对四个关键量实跑扰动，汇总于表\ref{tab:sens}。参考锚点 $\mathrm{OAV}_{\mathrm{ref}}$ 从主值 10 放宽到 100：7 个化学锚维平均逐格差异率 0.564、维度间结构相关 0.988，连续分 $\hat{s}$ 排序的 Spearman 系数除 \texttt{coriander} 0.3395 外均不低于 0.9541（\texttt{orange}/\texttt{clove} 两常数维不可算）
+——逐格等级确随锚点移动，维度间结构结论则不动摇；\texttt{orange}、\texttt{clove} 两常数维的逐格差异率恰为 0，与锚点无关。
+选择 $\mathrm{OAV}_{\mathrm{ref}}=10$ 为主锚，依据是其``文献惯例与工作约定''的双重性质（假设 A6），代价即 0.564 的逐格漂移，故交付以区间层承接（见 \ref{subsec:err} 节）。
+其余三参数的响应形态同表：正边阈值 $\tau$ 三档下社区数 25/47/84 随图稀疏单调碎化
+；收缩参数 $\lambda$ 五档扫描下 NN 比中位 0.904$\to$1.009 单调升、全落门带
+；t2n（反式-2-壬烯醛）阈值三档下缺陷约束达标恒为 4/4、迁移谱变化为 0，属相对判据同除不变的真不敏感。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{参数灵敏度总表（全部为本次实跑数字，OAV\_ref 行为敏感性实跑行）}
+  \label{tab:sens}
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{p{2.6cm}p{3.3cm}p{6.0cm}p{2.4cm}}
+    \toprule
+    扰动参数 & 扰动设定 & 实测响应 & 判读 \\
+    \midrule
+    \textbf{$\mathrm{OAV}_{\mathrm{ref}}$ 参考锚点} & $10\to100$（7 化学锚维） & 逐格差异率均值 \textbf{0.564}；结构相关 \textbf{0.988}； & 逐格等级敏感，\\
+     &  & 排序 Spearman \texttt{coriander} 0.3395、其余 $\ge$0.9541 & 维度间结构稳定 \\
+    \addlinespace
+    等级 bootstrap 扰动 & 副本重采样 & 翻转率 0.2220；跳级率 0.0231；最大跳级 6 级 & 停机线 $\le$0.5，达标 \\
+    \addlinespace
+    正边阈值 $\tau$ & 0.3/0.4/0.5 & 共表达社区数 25/47/84 & 随图稀疏单调碎化 \\
+    \addlinespace
+    收缩参数 $\lambda$ & 0.3/0.5/0.7/0.85/0.95 & NN 比中位 0.904/0.946/0.980/0.997/1.009 & 单调升，全落门带 \\
+    \addlinespace
+    t2n 阈值 & 0.035/0.05/0.1 & 缺陷约束达标恒 4/4；迁移谱变化 0 & 不敏感（同除不变） \\
+    \bottomrule
+  \end{tabular}\\[2pt]
+  \begin{footnotesize}
+  注：跳级率为 $\lvert\Delta r\rvert\ge 2$ 的格子占比。数据源文件：D1\_OAVref敏感性.csv、问题1\_验证族.json、问题2\_汇总.json、问题3\_汇总.json、问题3\_t2n阈值敏感性.csv；$\mathrm{OAV}_{\mathrm{ref}}$ 敏感性 7 维明细见附录 \ref{app:oavref}。
+  \end{footnotesize}
+\end{table}
+
+\subsection{邻域锚点与偏离登记}\label{subsec:anchor}
+8 项预注册邻域锚点与实测对表（表\ref{tab:anchor}），\textbf{达标 6/8}
+。两项未达均为已裁定的上报项而非停机项：代表集 47 落在 $[100,140]$ 之外，根因是与社区数锚点 30--50 在``一簇一代表''设定下数学互斥，照实上报、不改参数凑锚
+；质量门 21/22，唯一未过的 Brett 联合发酵风格（\texttt{Brett/cofermented}）样本量仅 6、其列独立基线 NN 比 2.644 同样超带，而题目点名的 4 个风格全部过门、停机条款未触发
+。验证族中化学锚与统计锚两机制的加权 $\kappa$ 仅 0.116，机制间等级一致性弱，如实呈现
+；基准回归层两个对照模型（PLS 0.1134、岭回归 $-0.0169$）与主模型 ENet 同侧一致。
+整数级偏离以等级 0/1 端集中居首：50 维全口径 85.0\%（10626/12500），剔 3 个常数维后为 84.1\%（9876/11750）作注，归因于锚型构成 7/43 与 MLE 雅可比 $\times\sigma$ 终裁实现的联合作用。
+
+\begin{table}[htbp]
+  \centering\small
+  \caption{预注册邻域锚点总表（8 项，\textbf{达标 6/8}）}
+  \label{tab:anchor}
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{p{2.9cm}p{1.7cm}p{2.1cm}p{6.2cm}}
+    \toprule
+    检验锚点 & 实测 & 预注册邻域 & 判定 \\
+    \midrule
+    V3 维度间结构相关 & 0.8251 & $\ge$0.75 & 达标 \\
+    Leiden 共识社区数 & 47 & $[30,50]$ & 达标 \\
+    代表集规模 & 47 & $[100,140]$ & \textbf{未达}（与社区数锚点数学互斥） \\
+    质量门覆盖 & 21/22 & 22/22 & \textbf{未达}（唯一未过 \texttt{Brett/cofermented}，$n{=}6$；点名 4 风格全过） \\
+    迁移化合物级约束 & 44/44 & 44/44 & 达标 \\
+    基准回归层 ENet 交叉验证 $R^2$ & 0.1670 & $[0.10,0.25]$ & 达标 \\
+    等级区间全局中位宽 & 1.0 & $\le$2.5（预注册线 2.0） & 达标 \\
+    V2 等级翻转率 & 0.2220 & $\le$0.5 & 达标 \\
+    \bottomrule
+  \end{tabular}\\[2pt]
+  \begin{footnotesize}
+  注：数据源文件：问题1\_验证族.json、问题2\_汇总.json、问题3\_汇总.json、P\_first\_round\_校验报告.json。
+  \end{footnotesize}
+\end{table}
+
+\subsection{误差分层与不确定性}\label{subsec:err}
+误差沿锚型分层后呈清晰梯度：统计直通与化学重建双轨对照的逐维 Spearman 中位 0.5185（50 维全量），语义直锚一级维 0.8435 最高、断链维 0.4561、语义直锚二级维 $-0.0154$ 系 \texttt{orange} 与 \texttt{coriander} 两饱和退化维拖成负值
+。不确定性证据覆盖四层：化学锚 7 维 bootstrap 95\% 置信区间（200 次重采样，\texttt{coriander} 下界 0.045 已低于 $\rho$ 门 0.10，二级锚资格在重采样下不稳）、250 款 $\times$ 50 维等级区间（12500 格）、问题二 50 维 $\times$ 3 法 bootstrap 入选频率、问题三逐风格 NN 比与逐款质心缩短比
+。等级区间全局中位宽 1.0 级、优于预注册线 2.0，且宽窄两端逐维可辨：\texttt{coriander}、\texttt{F\_hops\_tropical} 两维宽 6 级，\texttt{A\_hops\_citrus}、\texttt{F\_hops\_citrus}、\texttt{A\_hops\_noble} 三维宽 5 级，\texttt{orange}、\texttt{lactic} 两维宽 0（图\ref{fig:fig17}）
+——宽 5--6 级五维与副本内锚定回退摇摆同源（化学锚维中 \texttt{A\_hops\_citrus} 回退率 0.452 最高）
+。区间收窄与第 5.6 节的等级集中现象（图~\ref{fig:fig15}）联立可解：50 维 $\hat{s}$ 的 85.0\% 落于 $[0,1.5)$，统计锚路径维 91.7\%（9863/10750）低于 1.5（5\%/50\%/95\% 分位为 0.03/0.78/1.71），统计锚把 $z$ 的 $\pm2$ 标准差域压进约 2 个等级、量表上半段仅化学锚可达；3 个常数维使 144 对被成对剔除（1225 对余 1081 对，散点见图~\ref{fig:fig13}）
+；故 V3=0.8251 度量的是维度间相关结构（秩单调变换保持）的一致性而非逐样本准确率，与集中分布并不矛盾
+；外部基线侧的逐维误差另见图~\ref{fig:fig4}。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{fig17_interval_width}
+  \caption{把 50 个感官维的 bootstrap 95\% 等级区间中位宽度逐维排开（$B=1000$ 行重采样，250 款全样本；条形按置信标注着色，虚线为预注册线 2.0 级）：全局中位宽 1.0 级优于预注册线，但两端相差 6 级——\texttt{coriander} 与 \texttt{F\_hops\_tropical} 宽 6 级（与副本内锚定回退摇摆同源），\texttt{orange} 与 \texttt{lactic} 宽 0 级。逐维条形依据 S2\_区间信息量.csv（50 行）绘制。}
+  \label{fig:fig17}
+\end{figure}
+
+\subsection{校验与交叉抽查}\label{subsec:check}
+复算对账给出两项事实：程序化校验门 27 项全 PASS（$n_{\mathrm{fail}}=0$）
+；8 项硬性不变量独立复算与 8 项关键数字交叉抽查均逐位一致，明细入附录 \ref{app:audit}。
+全部结果文件另经 27 项程序化校验复核，见附录~\ref{app:audit} 与提交附件 results 目录。

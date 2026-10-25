@@ -1,0 +1,232 @@
+﻿节点,列名,类别,加权度,总度,社区,是否代表
+Acetaldehyde,acetaldehyde,化合物,6.680470577601439,13,2,False
+Carbon disulfide,CS2,化合物,0.0,0,48,True
+Diethyl sulfide,DES,化合物,1.474038953516415,3,49,True
+Dimethyl sulfide,DMS,化合物,1.554409721159155,3,50,True
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,化合物,5.393842488420523,11,15,False
+Ethyl acetate,ethyl_acetate,化合物,9.254865333818888,17,2,False
+Ethyl decanoate,ethyl_decanoate,化合物,10.636489990170872,19,51,True
+Ethyl hexanoate,ethyl_hexanoate,化合物,8.868449353146568,16,2,False
+Ethyl 3-methylbutyrate,ethyl_isovalerate,化合物,5.993979977822669,12,15,True
+Ethyl octanoate,ethyl_octanoate,化合物,13.292386249270699,26,2,True
+Ethyl propionate,ethyl_propionate,化合物,0.873187184629935,2,52,True
+Hydrogen sulfide,H2S,化合物,4.089710034245404,8,17,False
+Isoamyl alcohol,isoamyl_alcohol,化合物,8.888466052415147,17,10,False
+Isobutanol,isobutanol,化合物,6.707589497551854,13,10,False
+Isobutyl acetate,isobutyl_acetate,化合物,8.138343190350604,14,10,False
+Isoamyl acetate,isopentyl_acetate,化合物,9.16301395246504,16,10,True
+Methanethiol,MeSH,化合物,5.62439375757592,12,17,True
+Octyl acetate,octyl_acetate,化合物,0.54912395948838,1,33,False
+Phenethyl acetate,phenethyl_acetate,化合物,4.234063923127738,8,37,True
+Phenethyl alcohol,phenethyl_alcohol,化合物,0.400293073545454,1,54,True
+4-vinylguaiacol,X4VG,化合物,0.482149648620191,1,22,False
+Sulfur dioxide,SO2.mg.L.,化合物,0.0,0,55,True
+Acetic acid,acetic_acid.g.L.,化合物,2.318592026147721,4,34,False
+Ammonia,ammonia.mg.L.,化合物,0.0,0,56,True
+Color,color.EBC.,理化参数,3.5372444079963214,6,6,False
+Betaglucan,betaglucan.mg.L.,化合物,0.0,0,57,True
+Lactic acid,lactic_acid.mg.L.,化合物,5.253025058140765,11,15,False
+Glycerol,glycerol,理化参数,7.900625520378991,14,2,False
+Iron,iron,化合物,1.323187343071979,3,58,True
+pH,pH,理化参数,0.973100765977108,2,29,False
+Protein,protein.g.L.,化合物,3.660033786808812,7,6,False
+Iso-alpha acids,bitterness,理化参数,3.6572387295841917,8,29,True
+Sugars,GFS,化合物,0.42300052435564,1,59,True
+Ethanol,ethanol..v.v.,理化参数,10.593755707201078,17,2,False
+Carbon dioxide,CO2.PSI.,理化参数,0.0,0,60,True
+Unfermentables,unfermentables,化合物,0.511583558681538,1,61,True
+Caloric value,kcalperc,化合物,9.928665705175613,18,2,False
+1-propanol,X1.propanol,化合物,4.234590035312075,8,7,False
+Diacetyl,X2.3.butanedione,化合物,5.031401282920256,10,11,True
+3-methylbutanal,X3.methylbutanal,化合物,1.426642564596236,3,62,True
+Propylene glycol,propylene.glycol,化合物,0.0,0,63,True
+N-propyl acetate,propyl.acetate,化合物,1.6438311643319827,3,32,False
+N-pentanol,n.pentanol,化合物,4.3925472226056845,8,7,False
+2-methyl-1-butanol,X2.methyl.1.butanol,化合物,6.9721755161638574,13,7,True
+Isopentyl formate,isopentyl.formate,化合物,5.800902332409536,11,7,False
+Ethyl isobutyrate,ethyl.isobutyrate,化合物,0.404101288925928,1,64,True
+3-methyl-2-butenal,X3.methyl.2.butenal,化合物,2.733093391805381,5,32,True
+2-methyltetrahydrofuran-3-one,X2.methyltetrahydrofuran.3.one,化合物,0.0,0,65,True
+Ethyl butyrate,ethyl.butyrate,化合物,7.395057977165298,15,2,False
+Butyl acetate,butyl.acetate,化合物,2.266808759711771,5,66,True
+Methylpyrazine,methylpyrazine,化合物,3.47581615394076,7,6,False
+Furfural,furfural,化合物,1.9222304214508712,4,33,True
+Ethyl lactate,ethyl.lactate,化合物,0.0,0,67,True
+Cis-3-hexenol,X3Z.hexenol,化合物,0.876347852392663,2,68,True
+N-hexanol,n.hexanol,化合物,8.290211406834887,17,53,True
+Styrene,styrene,化合物,0.0,0,69,True
+Furfuryl alcohol,X2.furanmethanol,化合物,2.383174504214838,5,70,True
+3-methyl-2-hexanol,X3.methyl.2.hexanol,化合物,13.163862046687296,25,3,False
+3-furanmethanol,X3.furanmethanol,化合物,14.858905172966555,29,3,False
+2-acetylfuran,X2.acetylfuran,化合物,9.991050833858948,19,6,False
+"2,6-dimethylpyrazine",X2.6.dimethyl.pyrazine,化合物,2.624741554365157,5,45,False
+Amyl acetate,amyl.acetate,化合物,1.887210772238971,4,11,False
+Ethyl tiglate,ethyl.tiglate,化合物,1.478134990847987,3,71,True
+Benzaldehyde,benzaldehyde,化合物,2.374976112319005,5,11,False
+5-methylfurfural,X5.methylfurfural,化合物,4.603690847261284,9,6,False
+N-heptanol,n.heptanol,化合物,14.345046772928747,30,3,False
+1-octen-3-ol,X1.octen.3.ol,化合物,22.580611991666075,46,18,True
+Methionol,X3.methylthio.propanol,化合物,1.773385408924024,4,38,False
+Isomaltol,isomaltol,化合物,14.266942631552734,30,72,True
+Methyl heptenone,X6.methyl.5.hepten.2.one,化合物,1.2913142013277379,3,73,True
+2-pentyl furan,X2.pentyl.furan,化合物,5.063269141743171,11,44,False
+Ethyl 3-hexanoate,ethyl.hex..3E..enoate,化合物,5.987521150717645,13,74,True
+α-phellandrene,alpha.phellandrene,化合物,2.938928366604517,6,41,False
+Dehydroxy-cis-linalool oxide,dehydroxy.cis.linalool.oxide,化合物,1.35985426561006,3,75,True
+Hexyl acetate,hexyl.acetate,化合物,0.821648273091919,2,76,True
+Isopentyl butanoate,isopentyl.butanoate,化合物,5.560567161463499,12,77,True
+2-ethyl-1-hexanol,X2.ethyl.1.hexanol,化合物,5.506478977233437,11,40,True
+Beta-phellandrene,beta.phellandrene,化合物,7.343040409589627,14,14,False
+Limonene,limonene,化合物,4.720316938647485,10,41,True
+Eucalyptol,eucalyptol,化合物,2.183523580310742,5,78,True
+Benzyl alcohol,benzyl.alcohol,化合物,4.461702071843871,10,19,True
+Ethyl 2-hexenoate,ethyl.hex..2E..enoate,化合物,19.47033460191845,40,18,False
+Phenylacetaldehyde,phenylacetaldehyde,化合物,1.4938935666377609,3,47,False
+E-β-ocimene,X.E..beta.ocimene,化合物,1.650455101278365,3,47,True
+Prenyl isobutyrate,prenyl.isobutyrate,化合物,16.2554514577288,32,5,False
+Ethyl furoate,ethyl.furoate,化合物,10.18469782811988,20,6,True
+O-cresol,ortho.cresol,化合物,17.95249850463836,36,3,True
+Ethyl 5-methylhexanoate,ethyl.5.methylhexanoate,化合物,13.108991570631675,27,25,False
+2-acetylpyrrole,X2.acetylpyrrole,化合物,5.4717614191399955,11,45,True
+Isoamyl lactate,isoamyl.lactate,化合物,7.661745942997628,16,5,False
+N-octanol,n.octanol,化合物,15.453290357985468,32,3,False
+Cis-linalool oxide,cis.linalool.oxide,化合物,2.9271697398516663,7,79,True
+Meta-cymenene,meta.cymenene,化合物,0.878679708109827,2,80,True
+Terpinolene,terpinolene,化合物,7.603408250657084,16,14,True
+Linalool,linalool,化合物,6.144375449613949,11,9,False
+2-nonanol,nonan.2.ol,化合物,14.837179886109507,31,25,True
+N-nonanal,n.nonanal,化合物,0.495860068994236,1,81,True
+2-methyl-benzofuran,X2.methyl.benzofuran,化合物,5.622158788654598,12,14,False
+Heptyl acetate,heptyl.acetate,化合物,2.766051175563427,6,82,True
+4-methyl-1-pentanol,X4.methyl.1.pentanol,化合物,11.77816465859427,22,3,False
+Neo-allo-ocimene,neo.allo.ocimene,化合物,2.282241518381938,5,46,True
+X-methyl-1-octanol,x.methyl.1.octanol,化合物,6.905907244952493,14,42,False
+Trans-dihydro-β-terpineol,trans.dihydro.beta.terpineol,化合物,8.140226385273499,18,42,True
+Cis-β-terpineol,cis.beta.terpineol,化合物,0.0,0,83,True
+Y-methyl-1-octanol,y.methyl.1.octanol,化合物,10.860492124054993,23,16,False
+Camphor,camphor,化合物,5.330320422117617,11,12,False
+Isobutyl hexanoate,isobutyl.hexanoate,化合物,17.299849227666787,33,0,False
+Nerol oxide,nerol.oxide,化合物,24.979114050268706,46,0,True
+E-2-nonenal,X.E..2.nonenal,化合物,14.117957375661174,29,16,True
+Cis-dihydro-β-terpineol,cis.dihydro.beta.terpineol,化合物,10.136694297440703,21,16,False
+4-ethyl-phenol,X4.ethyl.phenol,化合物,6.860686693530357,14,13,False
+Isoborneol,isoborneol,化合物,19.35713381170975,40,12,True
+Ethyl benzoate,ethyl.benzoate,化合物,19.052349301529027,41,5,False
+N-nonanol,n.nonanol,化合物,13.92786884368499,28,84,True
+Terpinen-4-ol,terpinen.4.ol,化合物,10.19392777708059,19,12,False
+Diethyl succinate,diethyl.succinate,化合物,2.6499441947250713,5,19,False
+Vinyl caprylate,vinyl.caprylate,化合物,0.0,0,85,True
+Alpha-terpineol,X1.alpha.terpineol,化合物,7.668238932896384,15,9,True
+Ethyl linalool,ethyl..E..linalool,化合物,14.403804560487854,29,12,False
+Ethyl nicotinate,ethyl.nicotinate,化合物,3.3624897701580525,7,19,False
+Citronellol,citronellol,化合物,5.166677033522392,10,9,False
+Nerol,nerol,化合物,7.607735504688912,17,39,False
+5-hydroxymethylfurfural,hydroxy.methyl.furfural,化合物,3.146210047159915,7,28,False
+Ocimenone,E.ocimenone,化合物,7.822711790361308,17,28,True
+Cumin aldehyde,cumin.aldehyde,化合物,4.890943944508688,10,86,True
+Ethyl phenylacetate,ethyl.phenylacetate,化合物,19.542732254051053,37,5,True
+Isopentyl hexanoate,isopentyl.hexanoate,化合物,20.8174487141598,36,0,False
+Geraniol,geraniol,化合物,3.249387493456709,7,87,True
+β-cyclohomocitral,beta.cyclohomocitral,化合物,4.050497754140562,9,38,True
+Cinnamaldehyde,E.cinnamaldehyde,化合物,2.85464813871049,6,37,False
+N-decanol,n.decanol,化合物,6.446789410643881,14,8,False
+Neryl formate,neryl.formate,化合物,17.072475139995483,35,13,True
+4-ethyl-guaiacol,X4.ethyl.guaiacol,化合物,8.694842956474677,17,13,False
+2-undecanone,X2.undecanone,化合物,1.259443929906764,3,88,True
+Trans-dihydro-α-terpinyl acetate,trans.dihydro.alpha.terpinyl.acetate,化合物,21.126465806563907,38,0,False
+Terpinen-4-ol acetate,terpinen.4.ol.acetate,化合物,11.085282898134192,24,39,True
+2-undecanol,X2.undecanol,化合物,17.41731715680943,34,1,False
+Terpiryl acetate,delta.terpinyl.acetate,化合物,0.967425695147001,2,22,True
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,化合物,4.369191214338102,9,11,False
+Methyl geranate,methyl.geranate,化合物,14.552496974151913,28,1,False
+Car-3-en-2-one,car.3.en.2.one,化合物,1.652108000485769,3,31,True
+Dimethoxy-E-citral,dimethoxy..E..citral,化合物,1.286739529845881,2,31,False
+2-butyl octanoate,X2.butyloctanoate,化合物,17.14605969068928,30,0,False
+4-methoxysalicylaldehyde,X4.methoxysalicylaldehyde,化合物,9.704817749020945,22,27,True
+Ethyl hydrocinnamate,ethyl.hydrocinnamate,化合物,3.0376296290918656,6,27,False
+Eugenol,eugenol,化合物,1.855268341469742,4,24,True
+Gamma-nonalactone,gamma.nonalactone,化合物,3.403152249194265,7,30,True
+Methyl para-anisate,methyl.para.anisate,化合物,4.5317325018785475,10,89,True
+E-β-damascenone,X.E..beta.damascenone,化合物,0.665397077865724,1,30,False
+Ethyl 9-decenoate,ethyl..9..decenoate,化合物,14.934374139172046,29,0,False
+Vanillin,vanillin,化合物,9.110894132317734,21,90,True
+Geosmin,geosmin,化合物,1.7862072656430472,4,91,True
+Dodecanal,dodecanal,化合物,0.849056351215282,2,92,True
+"4,8-α-epoxy-caryophyllane",X4.8.alpha.epoxy.caryophyllane,化合物,0.0,0,93,True
+Caryophyllene,E.caryophyllene,化合物,0.903038480478995,2,24,False
+E-α-ionone,X.E..alpha.ionone,化合物,10.11854074530436,22,94,True
+Perillyl acetate,perillyl.acetate,化合物,14.289214368314777,30,5,False
+β-humulene,beta.humulene,化合物,0.0,0,95,True
+2-phenyl ethyl butyrate,X2.phenyl.ethyl.butyrate,化合物,16.191605361200534,27,0,False
+Z-β-farnesene,X.Z..beta.farnesene,化合物,19.01343993789559,32,0,False
+Pentyl octanoate,pentyl.octanoate,化合物,20.94952495368563,35,0,False
+E-β-farnesene,X.E..beta.farnesene,化合物,5.418809118474296,12,44,True
+2-methylbutyl octanoate,X2.methylbutyl.octanoate,化合物,20.326298714973184,34,0,False
+Alpha-humulene,alpha.humulene,化合物,2.3529141504876607,5,96,True
+Neryl propanoate,neryl.propanoate,化合物,22.46861520572229,45,18,False
+9-epi-E-caryophyllene,X9.epi..E..caryophyllene,化合物,6.158599758930286,13,4,False
+Ethyl cinnamate,ethyl..E..cinnamate,化合物,3.657691414165066,8,40,False
+Linalool isovalerate,linalool.isovalerate,化合物,0.817416829054041,2,98,True
+α-terpinyl isobutanoate,alpha.terpinyl.isobutanoate,化合物,11.261854692149107,24,4,True
+N-dodecanol,n.dodecanol,化合物,10.431583680889839,21,4,False
+Germacrene D,germacrene.D,化合物,14.133731463605974,30,5,False
+E-β-ionone,X.E..beta.ionone,化合物,17.394545863311208,35,97,True
+Valencene,valencene,化合物,1.294043127309832,3,99,True
+Neryl isobutanoate,neryl.isobutanoate,化合物,6.260932803820515,14,100,True
+Methyl isoeugenol,E.methyl.isoeugenol,化合物,1.276070808718992,2,23,True
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,化合物,2.9286870933696063,7,101,True
+Butylated hydroxytoluene,butylated.hydroxytoluene,化合物,0.869216243551411,1,23,False
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,化合物,1.238344251926228,3,102,True
+Z-nerolidol,Z.nerolidol,化合物,1.2697174570557261,3,103,True
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,化合物,13.622009683185885,30,26,True
+α-calacorene,alpha.calacorene,化合物,27.500634334585374,53,1,True
+E-nerolidol,E.nerolidol,化合物,6.981622900615141,13,8,True
+Tobacarol,dihydroisocaryophyllene.epoxide,化合物,5.939569689783457,11,8,False
+Caryophyllene alcohol,caryophyllene.alcohol,化合物,8.403047619556814,17,104,True
+Neryl isovalerate,neryl.isovalerate,化合物,9.56535363994646,21,105,True
+Spathulenol,spathulenol,化合物,1.870231502087826,4,26,False
+Caryophyllene oxide,caryophyllene.oxide,化合物,13.215067977567319,26,1,False
+Humulene epoxide II,humulene.epoxide.II,化合物,16.842622196703285,32,1,False
+Allo-aromadendrene epoxide,alloaromadendrene.epoxide,化合物,17.520900662682816,32,1,False
+Epicubenol,X1.10.di.epi.cubenol,化合物,18.661954282566775,34,1,False
+Isopropyl laurate,isopropyl.laurate,化合物,0.471177923407332,1,106,True
+"Caryophylla-4,8-dien-5-ol",caryophylla.4.12..8.13..dien.5.alpha.ol,化合物,18.149784004663573,33,1,False
+Gamma-eudesmol,gamma.eudesmol,化合物,1.4408015073500962,3,21,False
+α-muurolol,alpha.muurolol,化合物,20.318581299097318,38,1,False
+"1,2-dihydro-8-hydroxy-2E-linalool",X1.2.dihydro.8.hydroxy..2E..linalool,化合物,18.260385067540483,30,0,False
+Tau-cadinol,tau.cadinol,化合物,1.767833507631019,4,107,True
+Kongol,selin.11.en.4.alpha.ol,化合物,9.46434604432538,19,1,False
+α-eudesmol,alpha.eudesmol,化合物,4.545515428834895,10,108,True
+14-hydroxy-9-epi-(E)-caryophyllene,X14.hydroxy.9.epi..E..caryophyllene,化合物,2.557131141637934,5,7,False
+Tau-muurolol,tau.muurolol,化合物,11.996990418603088,21,1,False
+N-tetradecanol,n.tetradecanol,化合物,7.758611502603176,16,4,False
+Eoeniculin,foeniculin,化合物,0.0,0,109,True
+Cadalene,cadalene,化合物,3.4845810206611407,8,110,True
+"2,3-dihydro-farnesol",X2.3.dihydro.farnesol,化合物,6.329011104230165,12,8,False
+"E,Z-farnesal",X2E.6Z.farnesal,化合物,3.5027582754986337,7,43,True
+Caryophyllene acetate,caryophyllene.acetate,化合物,1.343022766661936,3,111,True
+14-hydroxy-α-humulene,X14.hydroxy.alpha.humulene,化合物,4.074113677055975,9,112,True
+"Z,E-farnesal",X2Z.6E.farnesal,化合物,3.361282921737836,7,43,False
+"Z,Z-farnesol",X2Z.6Z.farnesol,化合物,1.273185580063074,3,113,True
+"Z,E-farnesol",X2Z.6E.farnesol,化合物,6.41852542016232,12,8,False
+Ambroxide,ambroxide,化合物,11.082336925834236,24,35,True
+Benzyl benzoate,benzyl.benzoate,化合物,2.7382092724969067,6,35,False
+"2E,6E-methyl farnesoate",X2E.6E.methyl.farnesoate,化合物,2.628009650582805,6,114,True
+Ethyl tetradecanoate,ethyl.tetradecanoate,化合物,18.927010686253332,33,0,False
+2-ethylhexyl acrylate,X2.ethylhexylsalicylate,化合物,0.0,0,115,True
+Isopropyl tetradecanoate,isopropyl.tetradecanoate,化合物,6.919435710530923,15,4,False
+Ethyl pentadecanoate,ethyl.pentadecanoate,化合物,17.43835940975203,31,0,False
+Methyl hexadecanoate,methyl.hexadecanoate,化合物,3.36213116500228,7,20,True
+"Z,Z-geranyl linalool",Z.Z.geranyl.linalool,化合物,8.336858897072247,16,36,False
+Ethyl hexadecanoate,ethyl.hexadecanoate,化合物,12.734808626819001,21,0,False
+Manool oxide,manool.oxide,化合物,2.078195975045421,4,20,False
+13-epi manool oxide,X13.epi.manool.oxide,化合物,1.8646360132108049,4,46,False
+Isopropyl hexadecanoate,isopropyl.hexadecanoate,化合物,1.783837714760231,3,20,False
+Manool,manool,化合物,6.664637165433639,13,4,False
+Ethyl octadecanoate,ethyl.octadecanoate,化合物,8.938019144451795,17,36,True
+Ethyl pentanoate,ethyl.pentanoate,化合物,2.443022399610308,5,21,True
+2-ethyl-3-methylpyrazine,X2.ethyl.3.methylpyrazine,化合物,0.412132606639548,1,116,True
+Total ester compounds,esters_sum,Σ汇总列,11.189538456651745,18,2,False
+Total hop aroma compounds,aroma_hops_sum,Σ汇总列,6.604681477364576,12,9,False
+Total acids,acids_sum,Σ汇总列,5.174969295184024,10,34,True
+Total sulfur compounds,sulfur_sum,Σ汇总列,5.203588298370618,10,17,False

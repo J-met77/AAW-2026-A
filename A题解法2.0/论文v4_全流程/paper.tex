@@ -1,0 +1,135 @@
+% !TeX program = xelatex
+% 主文档：导言区沿模板体例；正文各节以 \input 载入 sections/。
+% 编译：xelatex，工作目录 = 本目录，无 .bib（内嵌 thebibliography）。
+\documentclass[12pt,a4paper]{ctexart}
+
+% ==================== 页面与宏包 ====================
+\usepackage[left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm,footskip=1.9cm,headheight=15pt]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\thepage}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{hyperref}
+\usepackage{setspace}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue
+}
+
+\lstset{
+    basicstyle=\ttfamily\footnotesize,
+    keywordstyle=\color{blue!70!black},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red!70!black},
+    numbers=left,
+    numberstyle=\tiny,
+    frame=single,
+    breaklines=true,
+    breakatwhitespace=false,
+    showstringspaces=false,
+    tabsize=4,
+    language=Python
+}
+
+\onehalfspacing
+
+\newcommand{\keywords}[1]{
+    \vspace{0.4em}
+    \noindent\textbf{关键词：}#1
+}
+
+\graphicspath{{figures/}}
+
+\title{\heiti\zihao{2} 基于三锚定标定与风格条件生成的啤酒风味\\建模研究}
+\author{队伍编号：XXXXXXX}
+\date{}
+
+\begin{document}
+
+% ==================== 标题与摘要 ====================
+\maketitle
+\thispagestyle{empty}% P0-8：摘要页不编页码
+
+\input{sections/abstract.tex}
+
+\newpage
+\setcounter{tocdepth}{1}
+\thispagestyle{empty}% P0-8：目录页不编页码
+\tableofcontents
+\newpage
+\setcounter{page}{1}% P0-8：页码自正文（§1 问题重述）起编
+
+% ==================== 正文 ====================
+\input{sections/s1_问题重述.tex}
+
+\input{sections/s2_问题分析.tex}
+
+\input{sections/s3_假设与符号.tex}
+
+\section{模型建立与求解}
+
+\input{sections/s41_数据预处理.tex}
+
+\input{sections/s42_特征工程.tex}
+
+\input{sections/s431_模型一建立.tex}
+
+\input{sections/s432_模型一结果.tex}
+
+\input{sections/s441_模型二建立.tex}
+
+\input{sections/s442_模型二结果.tex}
+
+\input{sections/s451_模型三建立.tex}
+
+\input{sections/s452_模型三结果.tex}
+
+\section{模型检验}
+
+\input{sections/s51_误差分析.tex}
+
+\input{sections/s52_灵敏度分析.tex}
+
+\input{sections/s53_鲁棒性分析.tex}
+
+\input{sections/s6_评价与推广.tex}
+
+% ==================== 参考文献（照搬 v3；P0-7：按正文首次引用次序重排，条目内容零改动） ====================
+\begin{thebibliography}{99}\zihao{5}
+\bibitem{schreurs2024} Schreurs M, Piampongsant S, Roncoroni M, et al. Predicting and improving complex beer flavor through machine learning[J]. Nature Communications, 2024, 15: 2368.
+\bibitem{zou2005} Zou H, Hastie T. Regularization and variable selection via the elastic net[J]. JRSS-B, 2005, 67(2): 301-320.
+\bibitem{friedman2001} Friedman J H. Greedy function approximation: a gradient boosting machine[J]. The Annals of Statistics, 2001, 29(5): 1189-1232.
+\bibitem{efron1979} Efron B. Bootstrap methods: another look at the jackknife[J]. The Annals of Statistics, 1979, 7(1): 1-26.
+\bibitem{meilgaard1979} Meilgaard M C, Dalgliesh C E, Clapperton J F. Beer flavour terminology[J]. Journal of the Institute of Brewing, 1979, 85(1): 38-42.
+\bibitem{wold1975} Wold H. Path models with latent variables: The NIPALS approach[M]//Quantitative Sociology. New York: Academic Press, 1975: 307-357.
+\bibitem{chigo2023} Chigo-Hernandez M M, Tomasino E. Aroma perception of limonene, linalool and $\alpha$-terpineol combinations in Pinot Gris wine[J]. Foods, 2023, 12(12): 2389. DOI: 10.3390/foods12122389.
+\bibitem{cohen1968} Cohen J. Weighted kappa[J]. Psychological Bulletin, 1968, 70(4): 213-220.
+\bibitem{beeraroma2025} \c{S}utea C M, Mudura E, Pop C R, et al. Beer aroma compounds: key odorants, off-flavour compounds and improvement proposals[J]. Foods, 2025, 14(24): 4287. DOI: 10.3390/foods14244287.
+\bibitem{traag2019} Traag V A, Waltman L, van Eck N J. From Louvain to Leiden: guaranteeing well-connected communities[J]. Scientific Reports, 2019, 9: 5233.
+\bibitem{nelsen2006} Nelsen R B. An Introduction to Copulas[M]. 2nd ed. New York: Springer, 2006.
+\bibitem{ledoit2004} Ledoit O, Wolf M. A well-conditioned estimator for large-dimensional covariance matrices[J]. Journal of Multivariate Analysis, 2004, 88(2): 365-411.
+\bibitem{santos2003} Santos J R, Carneiro J R, Guido L F, et al. Determination of E-2-nonenal by high-performance liquid chromatography with UV detection[J]. Journal of Chromatography A, 2003, 985(1-2): 395-402.
+\bibitem{liegeois2002} Li\'egois C, Meurens N, Badot C, et al. Release of deuterated (E)-2-nonenal during beer aging[J]. Journal of Agricultural and Food Chemistry, 2002, 50(26): 7634-7638.
+\end{thebibliography}
+
+% ==================== 附录（\appendix + 核心代码节） ====================
+\input{sections/appendix.tex}
+
+\end{document}

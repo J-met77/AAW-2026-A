@@ -1,0 +1,61 @@
+\subsubsection{结果分析}
+\label{sec:q1-result}
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\textwidth}
+\includegraphics[width=\linewidth]{fig3_三锚定标定路线图.pdf}
+\caption{三锚定标定路线}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.49\textwidth}
+\includegraphics[width=\linewidth]{fig4_层0性能对S3基线.pdf}
+\caption{层0 逐维 $R^2$ 对论文基线}
+\end{subfigure}
+\caption{问题一标定路线与层0 重建性能}
+\label{fig:calib-route}
+\end{figure}
+
+层0 的成色先行检验：三法交叉验证均值 $R^2$ 与原始论文\cite{schreurs2024} Table S3 基线逐维对表（图~\ref{fig:calib-route}(b)），弹性网以 0.167 居本模型族首位，优于 PLS（0.113）与 Ridge（$-0.017$）；整体均值仍低于原始论文梯度提升基线的 0.189，但 50 维中 23 维反超，差距集中于 z 标准差极小的近噪声维度，属任务内禀难度（逐维误差结构见 \ref{sec:error} 节）。以下依次给出锚定分级、验证族与两项分布核验的结果。
+
+锚定分级实测落地为语义直锚 9 维、类 OAV blend 锚 16 维、统计兜底 25 维。语义直锚的实测关联由强到弱为：酒感—乙醇 $\rho=0.817$（95\% CI 0.768--0.858）、苦度—苦度值 $\rho=0.682$（0.599--0.750）、酚香 4VG—4-乙烯基愈创木酚 $\rho=0.473$（0.358--0.570）、乳酸—乳酸 $\rho=0.448$（0.327--0.537）、醋酸—醋酸 $\rho=0.354$（0.248--0.462）、橙皮—柠檬烯\cite{chigo2023} $\rho=0.296$（0.166--0.404）等 9 个语义直锚；9 个置信区间均不含零且下界为正\footnote{9 维锚定 $\rho$ 的 bootstrap 95\% 置信区间全值：alcohol 0.768--0.858、bitternes 0.599--0.750、X4vg 0.358--0.570、lactic 0.327--0.537、acetic 0.248--0.462、clove 0.210--0.448、orange 0.166--0.404、metallic 0.130--0.359、coriander 0.075--0.310。}，$\rho$ 的全样本中位约 0.35，按预注册阈值 6 维为一级锚、3 维为二级锚。口径说明：其中 X4vg、metallic、orange、clove 四维的交付等级全样本恒定，按设计以切点区间与锚定 $\rho$ 交付——等级恒定是锚定强的表现。
+
+预注册验证族逐项检验如下：化学锚与统计锚在 16 个可算维度上的加权 $\kappa$\cite{cohen1968} 为 0.128——$\kappa$ 偏小说明两套机制并非互为翻版，机制分歧如实披露；bootstrap 全链路重拟合（$B=1000$）下等级翻转率（$\ge1$ 级）为 0.316，多数翻转仅 1 级；$|\Delta|\ge2$ 跳级率为 0.086、最大跳级 6（个别维），大幅跳级为少数事件；重建等级的维度间相关结构对官方 5.csv 的元素级 Spearman 达 0.805（903 对\footnote{903$=\binom{43}{2}$：50 维中 7 维（A\_malt\_bread、A\_esters\_flower、X4vg、diacetyl、metallic、orange、clove）交付等级全样本恒定，元素级相关无定义而剔除（筛选逻辑见附件 \texttt{q1\_pipeline.py}）；其中 4 个语义直锚维的口径说明见上文。}，图~\ref{fig:v3-struct}），其性质是\textbf{维度间结构一致性}而非逐样本准确率——后者因真值缺失原则上不可验证；区间中位宽 2.0 级、58\% 的维 $\le2$ 级，验收线系本文预注册的工作标准而非领域标准。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig13_V3结构对比.pdf}
+\caption{重建等级维度间相关结构与官方 5.csv 的对比（903 对，Spearman $=0.805$）}
+\label{fig:v3-struct}
+\end{figure}
+
+六项验证之外的诚实披露是断链维：dms、diacetyl、t2n 三个缺陷感官维\cite{beeraroma2025}与同名化合物的秩相关分别为 0.088、$-0.091$、$-0.150$，均落入断链区，按预注册规则回退统计锚。图~\ref{fig:broken-oav} 给出其数据现实：三个维度的驱动化合物超阈（$\mathrm{OAV}>1$）占比中位 45.6\%、最大 67.2\%，而全数据集全部阈值化合物的超阈占比中位仅 6.8\%——缺陷化合物并不稀少，浓度普遍可观。但超阈只回答“能否被感知”：品评维记录的是特征强度印象而非浓度本身，\textbf{阈值跨越不等于风味特征被识别}，$\rho$ 因此可以接近零；dms 感官维另受其他含硫化合物的混杂，t2n 维则叠加驱动化合物 (E)-2-nonenal 普遍亚阈的现实（$\rho\approx-0.15$）。回退统计锚的决策不变，误差代价在 \ref{sec:error} 节复核。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{fig14_断链OAV证据.pdf}
+\caption{断链维驱动化合物的超阈占比与全数据集背景中位 6.8\% 的对照}
+\label{fig:broken-oav}
+\end{figure}
+
+等级分布按锚型分解（图~\ref{fig:grade-dist}(a)）揭示两套机制各自的工作方式：化学锚维度的等级堆在量表两端——0 级 1220、5 级 1962、6 级 2286，合计占其 6250 个等级单元的近九成；统计锚维度的等级集中在 1--4 的中段（801、1315、1229、914）。全表 0 级合计 2109（1220+889），七个等级合计恰为 $250\times50=12500$。分野的机制解释直接：化学锚由 OAV 阈值定切点，大量化合物浓度落在感知阈值之下（\ref{sec:preprocess} 节的检出限删失背景），0 级（Not present）是数据的真实状态；统计锚从 z 分布形态反解尺度，中段等级对应 z 值的连续变化。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{fig15_等级分布与敏感性.pdf}
+\caption{等级分布与敏感性：(a) 按锚型分列的等级分布；(b) $\mathrm{OAV}_{\mathrm{ref}}$ 取 10 与 100 两档的逐维等级变动}
+\label{fig:grade-dist}
+\end{figure}
+
+表面效度按风格核验（图~\ref{fig:surface}）：5 风格 $\times$ 8 维的中位等级与风格学常识同向——Kriek 的果香 6 级对应樱桃兰比的果香主导；Lambic 的醋酸 3 级高于 Tripel、Pils/Lager、Blond 等风格的 1 级（Kriek 亦为 3 级）；Pils/Lager 的酯类果香为 5 风格最低（嗅觉侧 1 级、风味侧 2 级），与拉格低温发酵、酯类收敛的工艺一致；双乙酰维在 5 风格上均为 0 级。表面效度为定性核验，与 0.805 的定量结构证据互补。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{fig16_表面效度热图.pdf}
+\caption{表面效度核验：5 风格 $\times$ 8 个代表维度的中位等级热图}
+\label{fig:surface}
+\end{figure}
+
+验证族的末项回应混杂性追问：锚定关联是否只是风格间差异的影子？把 4.csv 与化合物列分别去除风格均值后重算，9 个语义直锚的方向全部保持（9/9），风格内 $\rho$ 中位 0.329（对照全样本中位约 0.35）——锚定关联主要来自风格内的化学--感官联动；作为对照，6.csv 全部 2 200 个单元格在风格内的方向保持率为 71.5\%——边际相关确含约三成的风格混杂成分，而本文结论依赖的锚定关联不在其列。
+
+直通轨对照（\ref{sec:analysis-q1} 节）的实算结果一并报告：重建轨与直通轨的逐维 Spearman $\rho$ 中位为 0.494（化学锚维 0.596、统计锚维 0.468；等级恒定维相关无定义未计入，落盘件 \texttt{D3\_双轨对照.csv}）——直通标定与化学重建在多数维度同向，且化学锚维的一致性高于统计锚维，与层0 重建承载化学信号、直通轨仅作一致性检查的分工一致。交付口径最后说明：主交付为 250 行 $\times$ 50 维的（等级，$\hat s$，区间）三列组，与 4.csv 维度对齐；协议 52 维中 A/F\_acetaldehyde 两维无感官观测列，以纯化学锚定降置信补全，合计覆盖协议全集。

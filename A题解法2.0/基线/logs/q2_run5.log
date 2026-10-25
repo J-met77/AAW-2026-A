@@ -1,0 +1,39 @@
+============================== Q2 pipeline v2 ==============================
+[复现] 重算 231×231 Spearman vs 2.csv ...
+  偏差 max=0.067415 mean=0.000679
+[建图] τ=0.4: 节点=231 边=1571 负强对=89
+[Leiden] 社区(≥2)=46 大小=[14, 11, 9, 6, 6, 6, 6, 6] | 代表数=119
+  τ=0.3: 边=3476 社区=35
+  τ=0.5: 边=628 社区=34
+[重要性] 去共线后（代表集）bootstrap 500×(EN+GBM MDI) 并行 ...
+[Parallel(n_jobs=6)]: Using backend LokyBackend with 6 concurrent workers.
+[Parallel(n_jobs=6)]: Done   6 tasks      | elapsed:  8.5min
+[Parallel(n_jobs=6)]: Done  14 out of  20 | elapsed: 25.5min remaining: 10.9min
+[Parallel(n_jobs=6)]: Done  20 out of  20 | elapsed: 33.5min finished
+  [ckpt] C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\results\_q2_ckpt_freq_reps.csv
+  用时 2012s
+[重要性] 全特征版 bootstrap 500 ...
+[Parallel(n_jobs=6)]: Using backend LokyBackend with 6 concurrent workers.
+[Parallel(n_jobs=6)]: Done   6 tasks      | elapsed: 16.4min
+[Parallel(n_jobs=6)]: Done  14 out of  20 | elapsed: 48.7min remaining: 20.9min
+[Parallel(n_jobs=6)]: Done  20 out of  20 | elapsed: 63.8min finished
+  [ckpt] C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\results\_q2_ckpt_freq_all.csv
+  用时 3829s
+[重要性] 全数据三法（含 permutation）...
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    5.3s
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed:   19.9s finished
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    8.3s
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed:   36.9s finished
+Traceback (most recent call last):
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q2_pipeline.py", line 330, in <module>
+    main()
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q2_pipeline.py", line 248, in main
+    t_en, t_mdi, t_perm = sets_from(imp_en, fs_r), sets_from(imp_mdi, fs_r), sets_from(imp_perm, fs_r)
+                          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\21732\Desktop\mathorcup正赛\A题\流水线\code\src\q2_pipeline.py", line 246, in sets_from
+    return [set(top3(imp[j], fs)) for j in range(imps.shape[0])]
+                ^^^^
+NameError: name 'top3' is not defined. Did you mean: 'topk'?
+Q2 exit: 1

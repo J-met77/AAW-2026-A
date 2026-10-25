@@ -1,0 +1,114 @@
+{
+  "agent": "P16 ai-detector（复检轮）",
+  "date": "2026-10-25",
+  "target": "流水线/论文/paper v4（Z1 降 AI 改写后定稿：abstract+sec1-9+appendix+references+main.pdf）",
+  "scope_note": "复检口径：提交面=PDF+code（附件 zip 仅 8 个赛方数据文件、不含 tex 源；tex 源不随提交交付）。code 侧 AI 检测归 P18 口径（本报告 S7 直接引用 P18 结论 0.429，不重复检测）。论文源注释层已净化，S3 按提交面口径计分，另附 tex 源外泄假设口径供风控。",
+  "verdict": {
+    "prose_layer": 0.32,
+    "prose_layer_note": "散文层（PDF 编译可见文本，不含注释/源码/时间线；S1/S2/S4/S5/S6/S8 加权归一）。首轮同式复算 0.38（首轮报告值 0.36）。降约 0.05，落入低-中疑似带。",
+    "overall_submission_surface": 0.38,
+    "overall_source_leak_hypothetical": 0.42,
+    "overall_first_round": 0.54,
+    "delta": "-0.16",
+    "grade": "中疑似低位（30-69），未达 ≥70 上报阈值，不触发 aidetect_flag",
+    "form_judgment": "形态不变：全文疑似生成（单一中枢风格贯穿、无局部代写断点）；暴露面大幅收敛。与已知流水线撰写背景相符。",
+    "aidetect_flag": null
+  },
+  "z1_claims_verification": [
+    {"claim": "400 条源注释归档移出", "result": "核实（抽样+全扫）", "evidence": "重扫 abstract+sec1-9+appendix+references 注释层：SRC注释/L阶段标记/契约/logs路径/评审引用/数字底表/措辞纪律 全部 0 命中；12 文件注释行仅 8 行（sec5/6/7 各 1 行文件题名、appendix 4 行功能性）。归档件 溯源注释归档.md+cuts.json/cuts2.json 在位。400 条总数未逐条点数，采信登记件。"},
+    {"claim": "图注'数据源：'同构 12→0", "result": "核实", "evidence": "全文 33 条 caption 含'数据源：'尾注=0；尾句 top 分布全部唯一（tail_top 无重复簇）。fig1 类题注仍以 .csv 文件名收尾（'…量纲全景.csv与F1b_校准对账.csv'）——文件名为数字零漂移要求，句式已异构。"},
+    {"claim": "'机制示意图，不含数据'逐字 3→0", "result": "核实（含 1 处弱残留）", "evidence": "三处现为三种异构表述：'本图属机制示意，不含数据；框内数字为…'（fig0）/'机制流转示意，不含任何数据'（fig3）/'此图为流程示意，不涉及数据'（fig8）。fig0 仍含'机制示意，不含数据'近似子串，属弱残留不计逐字重复。"},
+    {"claim": "指纹词 口径69→60/披露28→22/如实14→6/实锤4→0", "result": "方向一致核实", "evidence": "本方口径（注释剥离全可见层，含表格题注）：口径58/披露20/如实6/实锤0/坐实1/钉4/点名10/兜底7/门带7/指纹6，合计密度 19.51 次/千字（首轮同族口径 21.3，降约 9%）。与 Z1 数差为统计范围差。"},
+    {"claim": "锚 163 不稀释", "result": "核实（我方口径 152，含表格题注）", "evidence": "统计锚/化学锚/三锚定/锚点等为 §3 符号表与交付 schema 定义术语，语义不可安全替换——维持'如实进复盘'。"},
+    {"claim": "低 CV 段 6→2（余摘要 2 段五句式）", "result": "采信+部分独立", "evidence": "Z1 metrics_after.json para_cv_lt030：仅 abstract 2 段。本方段落切分受 LaTeX 单行源限制（n_para=1，与首轮同局限），无法独立复算段落 CV，采信 Z1 机检并注明。章级句长 CV 0.431-0.624 无一章恶化（sec2 0.624/sec7 0.619/sec5 0.560）。"},
+    {"claim": "枚举'其一–其四'降密 5 处", "result": "超额核实", "evidence": "重扫 abstract+sec1-9：其一/其二/其三/其四 全部 0 命中（实际全文清零）。"},
+    {"claim": "叙事 4 句零新数字", "result": "采信", "evidence": "抽验 sec5 化学锚段/统计锚段叙事句在位；'零新数字'依赖 Z1 2140 token 多重集门禁，未独立复算全部 token，关键数字（91.7%/9863/0.8251/0.9308/6.661e-16）抽验在位。"},
+    {"claim": "公式与引用键零变动", "evidence": "references.tex 与 _pre_v4_backup 差异仅为注释行删除，著录条目未动；sec5/sec7 \\eqref 计数=1/1、eq 标签 8/5，与首轮'全文仅 2 处回引'一致。"}
+  ],
+  "signals": {
+    "S1_统计风格": {"score": 45, "first_round": 52, "confidence": 0.6, "weight": 0.14, "evidence": [
+      "章级句长 CV：abstract 0.577、sec1 0.431、sec2 0.624、sec3 0.496、sec4 0.543、sec5 0.560、sec6 0.494、sec7 0.619、sec8 0.535、sec9 0.491——突发度带维持，无一章恶化",
+      "指纹词总密度 19.51 次/千字（首轮 21.3，降约 9%）；锚 152 仍为定义术语不可稀释",
+      "'其一/其二/其三/其四'枚举全文 0 命中（首轮高频）",
+      "章间字符 Jaccard 0.201-0.377 与首轮持平——中央风格均匀性未变（结构性）"]},
+    "S2_模板词库": {"score": 20, "first_round": 22, "confidence": 0.8, "weight": 0.08, "evidence": [
+      "一级 AI 套话（值得注意的是/综上所述/总而言之/delve/In conclusion 等）维持 0 命中",
+      "全文模板词仅 5 处（本文将×2、因此×3）≈0.35 次/千字（首轮 7 处 0.51）",
+      "首轮证据链中的'禁词纪律头注'已随注释归档删除，低密度成因由'清洗痕迹'转为'文风本身'——该信号区分度进一步下降"]},
+    "S3_流水线痕迹": {"score": 38, "first_round": 92, "confidence": 0.9, "weight": 0.2,
+      "source_leak_hypothetical": 55,
+      "evidence": [
+        "注释层重扫（12 tex）：SRC注释/L阶段/契约/logs\\/评审/数字底表/措辞纪律 全部 0 命中——首轮 250+ 处源码层痕迹清零（归档件可回查）",
+        "提交面可见残留（进 PDF）：appendix.tex L26/28/29 A1 表 3 行内部出处（'C_D7 报告 §三（E-003，工程记录）''M8 模型评审 §一（E-002，工程记录）''C_D7 报告 §七（E-004，工程记录）'）+ L33 '工程记录'脚注；L213 '《数字底表》（240 条）''首轮全序实测约 1 小时 46 分'；L159/164 代码清单描述列 'figures_data 契约件导出''m7 关键数字底表生成'；sec1.tex L50 正文'（表述规则见第\\ref{sec:analysis}章）'——sec2 全文无'表述规则'术语，属悬空规格术语引用（新发现，轻微）",
+        "守卫死代码（Z1 已披露、永不渲染）：appendix \\pendingtable 宏×7（含'L15 从 results 落盘件生成后注入'字样）、\\IfFileExists 兜底框×8（含'待 L10 生成注入'）——当前全部文件在位、不出现在 PDF",
+        "对话残留/Markdown/emoji/未编译 $..$ 残留：0（正文层重扫）",
+        "提交面=PDF+code、tex 不交付 → 注释层即使保留也不暴露；可见面仅上述附录工程术语群与 1 处悬空引用"]},
+    "S4_文风断点": {"score": 40, "first_round": 42, "confidence": 0.5, "weight": 0.14, "evidence": [
+      "章间 Jaccard 0.201-0.377（首轮同带）：无断点；句长均值台阶 sec3→sec4 21.5、sec8→sec9 15.9 保留",
+      "新增 4 句叙事未制造风格突变（sec5 0.560/sec6 0.494/sec7 0.619）",
+      "形态判定不变：同一中枢风格贯穿全文——均匀性本身仍是机器生成特征，但该信号无提交面暴露面，属复盘项"]},
+    "S5_公式一致性": {"score": 14, "first_round": 14, "confidence": 0.8, "weight": 0.08, "evidence": [
+      "16 条公式编号与 \\eqref 计数与首轮一致（sec5 eqref 1/标签 8；sec7 eqref 1/标签 5）；Z1 零漂移门禁声明公式逐字节未动，本轮抽验一致",
+      "局限：未逐式重推数学一致性，采信首轮结论+Z1 多重集比对"]},
+    "S6_引用核查": {"score": 16, "first_round": 16, "confidence": 0.45, "weight": 0.07, "evidence": [
+      "references.tex 相对改前备份仅注释行删除，5 条著录与正文 \\cite 关系未动",
+      "禁联网维持：DOI/PMC 外部核验仍标'未验证'；'无题名式著录'反虚构形态保留（已列入复盘清单）"]},
+    "S7_代码特征": {"score": 42.9, "first_round": 48, "confidence": 0.7, "weight": 0.1,
+      "delegated": "归 P18 口径：直接引用 评审/P18_代码AI检测.json overall=0.429（中），S3_风格结构一致性 85.2 与 S6_Notebook与文件元数据 85 为 code 侧两大项；本报告不重复检测"},
+    "S8_图表特征": {"score": 35, "first_round": 63, "confidence": 0.85, "weight": 0.1, "evidence": [
+      "'数据源：'同构尾注 12→0（33 条 caption 重扫）；题注尾句 top 分布全部唯一",
+      "'机制示意图，不含数据'逐字 3→0，三图三种异构表述（fig0 弱残留'机制示意，不含数据'子串 1 处）",
+      "题注仍保留 .csv 文件名（数字零漂移要求）；题注长度双峰（表题短/图注长）形态未变，属 L10 四要素模板余韵"]},
+    "S9_文件元数据": {"score": 78, "first_round": 85, "confidence": 0.9, "weight": 0.09, "evidence": [
+      "12 tex mtime：2026-10-25 09:30:41–09:40:55（10.2 分钟窗口内完成全稿改写，较首轮 114 分钟更集中）；main.pdf mtime 09:41:48",
+      "本轮成功提取 PDF 元数据（补首轮局限）：Producer=xdvipdfmx (20260113)、Creator=LaTeX with hyperref、CreationDate=D:20261025094147+08'00'——与 mtime 自洽，工具链正常（非 AI 生成器直出 PDF）",
+      "提交面暴露点：PDF CreationDate 单轮时间戳（若提交该 PDF 原件）；tex mtime 不随提交暴露",
+      "Z1 已如实声明不擅改时间戳；是否重存/重编译分散由用户决定"]}
+  },
+  "segment_scores": [
+    {"segment": "abstract", "suspicion": 0.40, "first_round": 0.58, "notes": "19 处 SRC 注释归档清零；五句式契约 2 段低突发残留（复盘项）"},
+    {"segment": "sec1", "suspicion": 0.32, "first_round": 0.45, "notes": "残留'表述规则见第2章'悬空规格术语引用（新发现，轻微）"},
+    {"segment": "sec2", "suspicion": 0.36, "first_round": 0.50, "notes": "三否决留痕枚举改写；披露腔稀释"},
+    {"segment": "sec3", "suspicion": 0.38, "first_round": 0.42, "notes": "表格章基本未动"},
+    {"segment": "sec4", "suspicion": 0.35, "first_round": 0.55, "notes": "23 处 SRC 注释清零；'禁词零命中'头注删除"},
+    {"segment": "sec5", "suspicion": 0.42, "first_round": 0.62, "notes": "29 处 SRC+21 处评审引用注释清零；化学锚配对叙事句注入；全文指纹词最密章"},
+    {"segment": "sec6", "suspicion": 0.36, "first_round": 0.50, "notes": "Leiden 校准值退化叙事句注入"},
+    {"segment": "sec7", "suspicion": 0.38, "first_round": 0.52, "notes": "常数列防护叙事句注入"},
+    {"segment": "sec8", "suspicion": 0.36, "first_round": 0.55, "notes": "32 处评审引用注释清零"},
+    {"segment": "sec9", "suspicion": 0.38, "first_round": 0.50, "notes": "局限自省句注入（语态转写、零新事实）"},
+    {"segment": "appendix", "suspicion": 0.48, "first_round": 0.70, "notes": "DATA/FIGURE/LSTINPUT 脚手架标记清零；残留可见层工程术语群（工程记录×4/数字底表×3/契约件）+守卫死代码（永不渲染）"},
+    {"segment": "references", "suspicion": 0.42, "first_round": 0.60, "notes": "立目纪律头注归档；无题名式著录保留（反虚构纪律，复盘项）"}
+  ],
+  "remaining_top_signals": [
+    "S9 元数据（78）：10.2 分钟改写+编译机器时间线；提交面仅 PDF CreationDate 暴露，如需分散须用户提交前重存/重编译（Z1 无权改时间戳）",
+    "S1 指纹词单源（45）：锚 152 为符号表/交付 schema 定义术语，语义不可安全稀释；口径 58/兜底 7/门带 7/点名 10 均已定义概念",
+    "S3 附录可见工程术语群（38）：A1 表 3 行内部出处（M8/C_D7/工程记录）+脚注、'数字底表（240 条）''首轮全序实测约 1 小时 46 分'、代码清单'契约件'描述——L13 已核诚实溯源形态、位于表格保护带",
+    "S4 中央均匀风格（40）：章间 Jaccard 高、无断点，结构性特征，进一步处理须以破坏一致性为代价",
+    "S7 code 侧（42.9，P18 口径）：P18 侧 S3 风格结构 85.2/S6 元数据 85 为 code 两大项——归 P18 报告处置"
+  ],
+  "no_action_watchlist": [
+    "锚 163 处（Z1 口径）术语一致性锁定，放弃稀释（Z1 已声明，本方认同）",
+    "摘要 2 段五句式低突发：摘要契约锁定，强行拆句违反已裁定结构",
+    "附录 A1 三行内部出处+工程记录脚注：诚实溯源形态、表格保护带、L13 已核",
+    "守卫死代码 \\pendingtable×7/\\IfFileExists×8：删除将破坏零漂移门禁与缺件守卫，永不渲染",
+    "tex/PDF 时间线：Z1 不擅改文件时间戳，是否分散由用户提交前自行决定",
+    "题注 .csv 文件名保留：数字零漂移要求",
+    "参考文献无题名式著录：反虚构纪律（严禁编造篇名），L13/规格裁定",
+    "fig0 弱残留'机制示意，不含数据'子串 1 处：非逐字重复，改动收益低于数字 token 风险",
+    "sec1'表述规则见第2章'悬空引用：轻微，如需处理仅删括注 6 字，不动数字（唯一可选微修项，交 Z0 裁定）"
+  ],
+  "false_positive_protection": [
+    "公式密集章句长 CV 天然偏高，突发度保留不构成 AI 证据",
+    "中文竞赛技术文模板化与术语复用（锚/口径/兜底）是定义术语体系特征，非生成指纹",
+    "附录工程术语群属'诚实溯源'工程形态，与'AI 对话残留'性质不同",
+    "PDF Producer=xdvipdfmx/LaTeX with hyperref 为正常 LaTeX 工具链，非 AI 直出痕迹"
+  ],
+  "limitations": [
+    "AI 检测为概率判断，本复检不构成确定性证据，不下'确系 AI 生成'结论（尽管已知流水线撰写背景）",
+    "禁联网：参考文献外部核验维持'未验证'",
+    "段落级 CV 无法独立复算（LaTeX 单行源切分限制），采信 Z1 metrics_after.json 并注明",
+    "400 条归档与 2140 数字 token 零漂移未逐条独立复点，采信归档登记件+关键数字抽验",
+    "code 侧结论整体引用 P18（0.429），未重复检测"
+  ],
+  "artifacts": ["评审/_p16_tmp/p16_recheck.py", "评审/_p16_tmp/p16_recheck2.py", "评审/_p16_tmp/p16_recheck.json"]
+}

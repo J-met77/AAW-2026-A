@@ -1,0 +1,91 @@
+% 结构：首页（队伍信息表+题目+摘要+关键词，无页码）→ 目录页（无页码）→
+%       正文 §1–§9（\pagenumbering{arabic} 自 1 起，脚中纯数字）→ 参考文献 → 附录 A1–A8
+% 编译：xelatex main.tex（×3 至目录稳定；手排 thebibliography，无须 bibtex）。
+% 附录：表格件 tabs/（脚本自 results 生成）、源程序 src_listing/（code\ 字节等价副本）。
+\documentclass[12pt,a4paper]{ctexart}
+\input{preamble}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}            % 英文/数字 Times New Roman（模板西文字体事实）
+\usepackage{array}
+\usepackage{float}                      % 附录表格 [H] 就位（防 longtable 挡浮导致漂移乱序）
+\usepackage{caption}
+\captionsetup{labelsep=quad,font=small,skip=6pt}   % 图表题注统一"图 1　题注"式
+\usepackage{listings}
+\renewcommand{\lstlistingname}{代码}
+\lstset{
+  basicstyle=\ttfamily\scriptsize,
+  keywordstyle=\bfseries,
+  commentstyle=\itshape,
+  stringstyle=\itshape,
+  columns=fullflexible,
+  keepspaces=true,
+  breaklines=true,
+  breakatwhitespace=false,
+  showstringspaces=false,
+  tabsize=4,
+  captionpos=b,
+  xleftmargin=1.2em,
+  framexleftmargin=1.2em
+}
+\setlength{\emergencystretch}{3em}   % 断行救急（纯排版：消除少量 Overfull，不改文字）
+\pagestyle{plain}                    % 模板事实：无页眉、页码脚中纯数字（ctexart 默认 headings 须覆盖）
+
+\begin{document}
+
+% ==================== 首页：队伍信息表 + 题目 + 摘要 + 关键词（无页码） ====================
+\pagenumbering{gobble}
+
+\begin{center}
+\vspace*{0.5em}
+\renewcommand{\arraystretch}{1.8}
+\begin{tabular}{|>{\centering\arraybackslash}p{3.4cm}|>{\centering\arraybackslash}p{7.6cm}|}
+\hline
+队伍编号 & MCB260XXXX \\ \hline
+赛道 & A \\ \hline
+\end{tabular}
+\end{center}
+
+\vspace{1.8em}
+\begin{center}
+{\zihao{4}\bfseries 啤酒酿造化合物分析与啤酒风味预测}
+\end{center}
+\vspace{0.8em}
+
+\input{abstract}
+
+% ==================== 目录页（无页码，第 2 页） ====================
+\clearpage
+\begin{center}
+{\zihao{4}\heiti 目录}
+\end{center}
+\vspace{-0.6em}
+\begingroup
+\makeatletter
+\renewcommand{\contentsname}{}
+\tableofcontents
+\endgroup
+
+% ==================== 正文（页码自 1 起，脚中纯阿拉伯数字，无页眉） ====================
+\clearpage
+\pagenumbering{arabic}
+
+\input{sections/sec1}
+\input{sections/sec2}
+\input{sections/sec3}
+\input{sections/sec4}
+\input{sections/sec5}
+\input{sections/sec6}
+\input{sections/sec7}
+\input{sections/sec8}
+\input{sections/sec9}
+
+% ==================== 参考文献（手排 thebibliography） ====================
+\phantomsection
+\addcontentsline{toc}{section}{参考文献}
+\input{references}
+
+% ==================== 附录（A1–A8，不限页） ====================
+\input{appendix}
+
+\end{document}

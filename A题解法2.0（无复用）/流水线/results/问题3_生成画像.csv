@@ -1,0 +1,1101 @@
+﻿风格,维度,等级中位,ŝ中位,lo,hi
+Amber,A_malt_all,1,1.2519297922732155,1,2
+Amber,A_malt_grain,1,0.6107864198180587,0,1
+Amber,A_malt_bread,1,0.8861329220366527,1,1
+Amber,A_malt_cara,1,1.3465747813187523,1,2
+Amber,A_malt_burn,1,0.5503418636475228,0,1
+Amber,A_hops_all,1,0.7838526808236381,0,1
+Amber,A_hops_citrus,6,5.93809792195756,6,6
+Amber,A_hops_tropical,1,0.5831940474603894,0,1
+Amber,A_hops_noble,1,0.6600911115959622,0,1
+Amber,A_hops_woody,1,0.87181021658495,1,1
+Amber,A_esters_all,1,0.7754100695385873,0,1
+Amber,A_esters_ethac,1,0.7688459729176156,0,1
+Amber,A_esters_isoaa,1,1.155813743407561,1,1
+Amber,A_esters_flower,1,0.9529799160234905,1,1
+Amber,A_esters_fruity,1,0.6413022726127187,0,1
+Amber,F_malt_all,1,1.463494740503981,1,2
+Amber,F_malt_grain,1,0.6941396297321123,0,1
+Amber,F_malt_bread,1,1.1056089991517608,1,1
+Amber,F_malt_cara,1,1.1483812969275282,1,2
+Amber,F_malt_burn,1,0.9032534808459785,1,1
+Amber,F_hops_all,1,0.9059170167306511,0,2
+Amber,F_hops_citrus,1,0.8222988392764035,1,1
+Amber,F_hops_tropical,1,0.5643984179505286,0,1
+Amber,F_hops_noble,1,1.061996401182852,1,2
+Amber,F_hops_woody,1,0.8087480619408847,1,1
+Amber,F_esters_all,1,0.9082756726111043,0,2
+Amber,F_esters_ethac,1,0.7830789853240461,0,1
+Amber,F_esters_isoaa,1,0.6650621213016965,0,1
+Amber,F_esters_flower,1,0.7102633531460826,0,1
+Amber,F_esters_fruity,0,0.48874629759545335,0,1
+Amber,acidity,0,0.4629730325084618,0,1
+Amber,bitternes,3,2.897691864212691,2,3
+Amber,sweetness,1,0.5021763342249409,0,1
+Amber,X4vg,1,0.8027364178652703,0,1
+Amber,diacetyl,1,0.7027749264889993,0,1
+Amber,dms,1,1.0191563898351341,1,1
+Amber,metallic,1,1.2394027200218711,1,1
+Amber,stale_hops,1,0.5919467287312944,0,1
+Amber,t2n,1,1.2072279057651791,1,1
+Amber,orange,0,0.0,0,0
+Amber,coriander,6,6.0,6,6
+Amber,clove,0,0.0,0,0
+Amber,lactic,0,0.0,0,0
+Amber,acetic,0,0.19677659161967898,0,1
+Amber,barnyard,1,0.5353756659455537,0,1
+Amber,alcohol,3,3.4592894362530675,3,4
+Amber,aftertaste,1,0.9254010431207373,0,2
+Amber,body,1,0.8290331331058332,0,2
+Amber,co2,1,1.2352498982567346,1,2
+Amber,overall,1,1.0849601377660198,1,2
+Blond,A_malt_all,1,0.9121659441540194,1,1
+Blond,A_malt_grain,1,0.5129352109932244,0,1
+Blond,A_malt_bread,1,0.7115297070909221,0,1
+Blond,A_malt_cara,1,0.9642682287531634,0,1
+Blond,A_malt_burn,0,0.3534268839331396,0,1
+Blond,A_hops_all,1,0.9544671504311093,0,2
+Blond,A_hops_citrus,6,6.0,6,6
+Blond,A_hops_tropical,1,0.6384796640688368,0,1
+Blond,A_hops_noble,1,0.7732700379477471,0,1
+Blond,A_hops_woody,1,0.7951464423221282,0,1
+Blond,A_esters_all,1,0.588299323193882,0,1
+Blond,A_esters_ethac,1,0.6545545361260137,0,1
+Blond,A_esters_isoaa,1,1.170672164033463,1,1
+Blond,A_esters_flower,1,0.8820839557179896,1,1
+Blond,A_esters_fruity,1,0.5594669842260482,0,1
+Blond,F_malt_all,1,1.1419805693723108,1,2
+Blond,F_malt_grain,1,0.6591418260020516,0,1
+Blond,F_malt_bread,1,0.9449343810068886,1,1
+Blond,F_malt_cara,1,0.8846438849472137,0,1
+Blond,F_malt_burn,1,0.6375523688334175,0,1
+Blond,F_hops_all,1,1.0663116017120289,0,2
+Blond,F_hops_citrus,1,1.0680880814791913,1,2
+Blond,F_hops_tropical,1,0.6015286947580215,0,1
+Blond,F_hops_noble,1,1.184378442133794,1,2
+Blond,F_hops_woody,1,0.7636791714517692,0,1
+Blond,F_esters_all,1,0.6650624426859975,0,1
+Blond,F_esters_ethac,1,0.5764286953370616,0,1
+Blond,F_esters_isoaa,1,0.6131253646199788,0,1
+Blond,F_esters_flower,1,0.6200875870675653,0,1
+Blond,F_esters_fruity,0,0.3189500904295087,0,1
+Blond,acidity,0,0.37083133515871347,0,1
+Blond,bitternes,3,3.0426161754399086,2,4
+Blond,sweetness,0,0.39385264511547136,0,1
+Blond,X4vg,1,0.9280465122374155,1,1
+Blond,diacetyl,1,0.6902931123821274,0,1
+Blond,dms,1,1.131752300264938,1,1
+Blond,metallic,1,1.3552603790148798,1,2
+Blond,stale_hops,1,0.542217827836704,0,1
+Blond,t2n,1,1.2893198621141753,1,2
+Blond,orange,0,0.0,0,0
+Blond,coriander,6,6.0,6,6
+Blond,clove,0,0.0,0,0
+Blond,lactic,0,0.0,0,0
+Blond,acetic,0,0.08597513344571628,0,0
+Blond,barnyard,0,0.4986885503665901,0,1
+Blond,alcohol,3,3.402916968652905,3,4
+Blond,aftertaste,1,0.6966041050209504,0,2
+Blond,body,1,0.5332754900826786,0,1
+Blond,co2,1,1.3043706191350537,1,2
+Blond,overall,1,1.0948459917388402,1,2
+Brett/cofermented,A_malt_all,1,1.0486674869329558,1,1
+Brett/cofermented,A_malt_grain,0,0.41584489523414697,0,1
+Brett/cofermented,A_malt_bread,1,0.778147392247977,1,1
+Brett/cofermented,A_malt_cara,1,1.0086528802390142,1,1
+Brett/cofermented,A_malt_burn,1,0.5648120426601552,0,1
+Brett/cofermented,A_hops_all,1,1.363017483939621,1,2
+Brett/cofermented,A_hops_citrus,6,6.0,6,6
+Brett/cofermented,A_hops_tropical,1,0.8130516190451755,1,1
+Brett/cofermented,A_hops_noble,1,1.202266482439351,1,2
+Brett/cofermented,A_hops_woody,1,1.2378034584975874,1,1
+Brett/cofermented,A_esters_all,0,0.2919380100790172,0,1
+Brett/cofermented,A_esters_ethac,1,0.6760792687180465,0,1
+Brett/cofermented,A_esters_isoaa,1,0.7774605820132059,1,1
+Brett/cofermented,A_esters_flower,1,0.9188113948194765,1,1
+Brett/cofermented,A_esters_fruity,1,0.565804481853397,0,1
+Brett/cofermented,F_malt_all,1,1.2926250876351064,1,2
+Brett/cofermented,F_malt_grain,0,0.34833889387632966,0,1
+Brett/cofermented,F_malt_bread,1,0.8980786388936979,1,1
+Brett/cofermented,F_malt_cara,1,0.9272672096724265,1,1
+Brett/cofermented,F_malt_burn,1,1.0244754797354036,1,1
+Brett/cofermented,F_hops_all,2,1.712552859962975,1,2
+Brett/cofermented,F_hops_citrus,1,1.1956466047540482,1,1
+Brett/cofermented,F_hops_tropical,1,0.7519759411324456,1,1
+Brett/cofermented,F_hops_noble,2,1.6710267650477841,1,2
+Brett/cofermented,F_hops_woody,1,1.246183141961164,1,1
+Brett/cofermented,F_esters_all,0,0.49817560285409573,0,1
+Brett/cofermented,F_esters_ethac,1,0.5767203621316994,0,1
+Brett/cofermented,F_esters_isoaa,0,0.3824109150859711,0,1
+Brett/cofermented,F_esters_flower,1,0.6567937319223911,0,1
+Brett/cofermented,F_esters_fruity,0,0.4109702883090825,0,1
+Brett/cofermented,acidity,1,0.7362581150183617,0,1
+Brett/cofermented,bitternes,3,3.480837792528246,3,4
+Brett/cofermented,sweetness,0,0.09052958671890132,0,1
+Brett/cofermented,X4vg,1,0.6028334944660196,0,1
+Brett/cofermented,diacetyl,0,0.3492009848353104,0,1
+Brett/cofermented,dms,1,0.9480757929019035,1,1
+Brett/cofermented,metallic,1,0.9577101746893034,1,1
+Brett/cofermented,stale_hops,1,0.7936502704305174,1,1
+Brett/cofermented,t2n,1,1.046210263154268,1,1
+Brett/cofermented,orange,0,0.0,0,0
+Brett/cofermented,coriander,6,6.0,6,6
+Brett/cofermented,clove,0,0.0,0,0
+Brett/cofermented,lactic,0,0.0,0,0
+Brett/cofermented,acetic,0,0.38655302085079785,0,1
+Brett/cofermented,barnyard,1,0.7240076752898594,1,1
+Brett/cofermented,alcohol,3,3.415364602381887,3,4
+Brett/cofermented,aftertaste,2,1.5453044005849115,1,2
+Brett/cofermented,body,1,0.866305245419919,0,2
+Brett/cofermented,co2,1,1.3675848420258974,1,2
+Brett/cofermented,overall,1,1.0469749953683336,1,1
+Brown,A_malt_all,2,1.6629666474949731,1,2
+Brown,A_malt_grain,1,0.7912553744573158,0,1
+Brown,A_malt_bread,1,1.04292125083376,1,1
+Brown,A_malt_cara,2,1.7817749459061722,1,2
+Brown,A_malt_burn,1,0.7861830946138914,1,1
+Brown,A_hops_all,1,0.596757413716785,0,1
+Brown,A_hops_citrus,6,5.7743055849860205,6,6
+Brown,A_hops_tropical,0,0.47404601647982975,0,1
+Brown,A_hops_noble,1,0.5473001333374801,0,1
+Brown,A_hops_woody,1,0.8539351427959371,1,1
+Brown,A_esters_all,1,0.8906134247087989,0,1
+Brown,A_esters_ethac,1,0.9196117916800479,1,1
+Brown,A_esters_isoaa,1,1.1573386892217652,1,1
+Brown,A_esters_flower,1,0.9268594871047174,1,1
+Brown,A_esters_fruity,1,0.6016342021413463,0,1
+Brown,F_malt_all,2,1.909767160155316,1,2
+Brown,F_malt_grain,1,0.8070714438670814,0,1
+Brown,F_malt_bread,1,1.3391092705395802,1,2
+Brown,F_malt_cara,2,1.5562781485217523,1,2
+Brown,F_malt_burn,1,1.2178638949244627,1,2
+Brown,F_hops_all,1,0.7790985434268303,0,1
+Brown,F_hops_citrus,1,0.6185994943361186,0,1
+Brown,F_hops_tropical,0,0.4742103581116701,0,1
+Brown,F_hops_noble,1,0.9658045195331394,1,1
+Brown,F_hops_woody,1,0.829516541540293,1,1
+Brown,F_esters_all,1,1.094507802113425,1,2
+Brown,F_esters_ethac,1,0.924470190703341,1,1
+Brown,F_esters_isoaa,1,0.7220513256920307,1,1
+Brown,F_esters_flower,1,0.6957855247801359,1,1
+Brown,F_esters_fruity,1,0.5312783329854327,0,1
+Brown,acidity,0,0.35996543658272534,0,1
+Brown,bitternes,3,2.856802248301248,2,3
+Brown,sweetness,1,0.7211847233755567,0,1
+Brown,X4vg,1,0.69691009055941,1,1
+Brown,diacetyl,1,0.8564693664770785,1,1
+Brown,dms,1,0.9533090614637287,1,1
+Brown,metallic,1,1.2431551415125184,1,1
+Brown,stale_hops,1,0.5200255535145408,0,1
+Brown,t2n,1,1.204199581861113,1,1
+Brown,orange,0,0.0,0,0
+Brown,coriander,6,6.0,6,6
+Brown,clove,0,0.0,0,0
+Brown,lactic,0,0.0,0,0
+Brown,acetic,0,0.17684878440749852,0,0
+Brown,barnyard,0,0.4521872215673366,0,1
+Brown,alcohol,4,3.6224586235585083,3,4
+Brown,aftertaste,1,1.0580277072037525,0,2
+Brown,body,1,1.1930848335594773,1,2
+Brown,co2,1,1.2405224722629327,1,2
+Brown,overall,1,1.119656276043021,1,2
+Brut,A_malt_all,1,0.7953154564233527,0,1
+Brut,A_malt_grain,1,0.8401409275788352,1,1
+Brut,A_malt_bread,1,0.745780568752723,1,1
+Brut,A_malt_cara,1,0.9267811027504183,1,1
+Brut,A_malt_burn,0,0.15451946045044573,0,0
+Brut,A_hops_all,1,0.8720959783969517,1,1
+Brut,A_hops_citrus,6,5.934725643016332,6,6
+Brut,A_hops_tropical,0,0.4676609348637092,0,1
+Brut,A_hops_noble,1,0.8890029577965345,1,1
+Brut,A_hops_woody,1,0.8443108036910312,1,1
+Brut,A_esters_all,1,1.3117228380133492,1,2
+Brut,A_esters_ethac,1,0.7869270035888077,0,1
+Brut,A_esters_isoaa,1,1.3261051597053026,1,2
+Brut,A_esters_flower,1,1.087680403130355,1,1
+Brut,A_esters_fruity,1,0.9812539601098851,1,2
+Brut,F_malt_all,1,1.0302115633031592,1,1
+Brut,F_malt_grain,1,1.3169150975371409,1,2
+Brut,F_malt_bread,1,0.9674065866486528,1,1
+Brut,F_malt_cara,1,1.0796865693101623,1,1
+Brut,F_malt_burn,0,0.43650176129175333,0,1
+Brut,F_hops_all,1,0.855173332001129,0,1
+Brut,F_hops_citrus,1,0.8370620787676797,1,1
+Brut,F_hops_tropical,1,0.5390597874509654,0,1
+Brut,F_hops_noble,1,1.1052917715506028,1,1
+Brut,F_hops_woody,1,0.6103240147097544,0,1
+Brut,F_esters_all,1,1.4032064899796206,1,2
+Brut,F_esters_ethac,1,0.9534781087675274,1,1
+Brut,F_esters_isoaa,1,0.9270277749943311,1,1
+Brut,F_esters_flower,1,0.8574222747928044,1,1
+Brut,F_esters_fruity,1,0.7996507196382188,1,1
+Brut,acidity,1,1.3066364926180212,1,2
+Brut,bitternes,3,2.581443014842157,2,3
+Brut,sweetness,1,0.6283206121011344,0,1
+Brut,X4vg,1,0.6191630284017412,0,1
+Brut,diacetyl,1,0.7512646078602528,0,1
+Brut,dms,1,1.1942643196437415,1,1
+Brut,metallic,1,1.1697724923420578,1,1
+Brut,stale_hops,0,0.471371841290604,0,1
+Brut,t2n,1,1.28675037452189,1,2
+Brut,orange,0,0.0,0,0
+Brut,coriander,6,6.0,6,6
+Brut,clove,0,0.0,0,0
+Brut,lactic,0,0.0,0,1
+Brut,acetic,1,0.8296467040015532,0,1
+Brut,barnyard,0,0.4355134812804423,0,1
+Brut,alcohol,4,3.5127588055485157,3,4
+Brut,aftertaste,1,1.2270203934642736,1,2
+Brut,body,1,0.9938353691216845,0,2
+Brut,co2,2,1.6572319766733852,1,2
+Brut,overall,1,1.2542472744302282,1,2
+Christmas,A_malt_all,2,1.6794534030343646,1,2
+Christmas,A_malt_grain,1,0.7402877722801049,0,1
+Christmas,A_malt_bread,1,1.0775499488193254,1,1
+Christmas,A_malt_cara,2,1.853483380165338,1,2
+Christmas,A_malt_burn,1,0.831763269435486,0,1
+Christmas,A_hops_all,1,0.8680305531933867,0,1
+Christmas,A_hops_citrus,6,5.933515515205927,6,6
+Christmas,A_hops_tropical,1,0.6474725960655594,0,1
+Christmas,A_hops_noble,1,0.7200034692553055,0,1
+Christmas,A_hops_woody,1,0.9683105885112137,1,1
+Christmas,A_esters_all,1,1.248750921824381,1,2
+Christmas,A_esters_ethac,1,1.0356426641639431,1,1
+Christmas,A_esters_isoaa,1,1.2518820755807214,1,1
+Christmas,A_esters_flower,1,1.071669602575907,1,1
+Christmas,A_esters_fruity,1,0.7389923630964634,0,1
+Christmas,F_malt_all,2,1.9682347150108659,1,2
+Christmas,F_malt_grain,1,0.7219504476158178,0,1
+Christmas,F_malt_bread,1,1.3338208882979126,1,2
+Christmas,F_malt_cara,2,1.6503983871660877,1,2
+Christmas,F_malt_burn,1,1.3189317229253716,1,2
+Christmas,F_hops_all,1,1.1590570105184312,1,2
+Christmas,F_hops_citrus,1,0.733879649165562,0,1
+Christmas,F_hops_tropical,1,0.6598373317886586,0,1
+Christmas,F_hops_noble,1,1.1660066477861504,1,2
+Christmas,F_hops_woody,1,1.0112223846556891,1,1
+Christmas,F_esters_all,1,1.4009765131109533,1,2
+Christmas,F_esters_ethac,1,1.0472148909857135,1,1
+Christmas,F_esters_isoaa,1,0.8233285147050704,1,1
+Christmas,F_esters_flower,1,0.8272661815020044,1,1
+Christmas,F_esters_fruity,1,0.7034820270480702,0,1
+Christmas,acidity,0,0.33914313637110005,0,1
+Christmas,bitternes,3,3.020388871301854,2,4
+Christmas,sweetness,1,0.8252886500779428,0,1
+Christmas,X4vg,1,0.6564311460629657,0,1
+Christmas,diacetyl,1,0.7009858941353152,0,1
+Christmas,dms,1,0.8485298339321508,1,1
+Christmas,metallic,1,1.1503200665672348,1,1
+Christmas,stale_hops,1,0.535615224134462,0,1
+Christmas,t2n,1,1.0071180925428425,1,1
+Christmas,orange,0,0.0,0,0
+Christmas,coriander,6,6.0,6,6
+Christmas,clove,0,0.0,0,0
+Christmas,lactic,0,0.0,0,0
+Christmas,acetic,0,0.15078200290218907,0,0
+Christmas,barnyard,0,0.4548952357666475,0,1
+Christmas,alcohol,4,3.8082213649277605,3,4
+Christmas,aftertaste,1,1.4413179975985706,1,2
+Christmas,body,2,1.5843442118489262,1,2
+Christmas,co2,2,1.591785523373043,1,2
+Christmas,overall,1,1.2847477964294503,1,2
+Dubbel,A_malt_all,2,1.6316527819253768,1,2
+Dubbel,A_malt_grain,1,0.6875281292496607,0,1
+Dubbel,A_malt_bread,1,1.0510191043297372,1,1
+Dubbel,A_malt_cara,2,1.6736196770472584,1,2
+Dubbel,A_malt_burn,1,0.812680929393232,1,1
+Dubbel,A_hops_all,1,0.5703382163970541,0,1
+Dubbel,A_hops_citrus,6,5.811861302200889,6,6
+Dubbel,A_hops_tropical,0,0.4806686542038547,0,1
+Dubbel,A_hops_noble,1,0.5385414837250603,0,1
+Dubbel,A_hops_woody,1,0.8489351015789335,1,1
+Dubbel,A_esters_all,1,0.7783309603010152,0,1
+Dubbel,A_esters_ethac,1,0.8719921722036467,1,1
+Dubbel,A_esters_isoaa,1,1.0996648174729051,1,1
+Dubbel,A_esters_flower,1,0.9697302214618,1,1
+Dubbel,A_esters_fruity,1,0.525432410414284,0,1
+Dubbel,F_malt_all,2,1.8526362555612181,1,2
+Dubbel,F_malt_grain,1,0.6546021956814607,0,1
+Dubbel,F_malt_bread,1,1.3299343840693634,1,2
+Dubbel,F_malt_cara,1,1.429345228439996,1,2
+Dubbel,F_malt_burn,1,1.2360457108713034,1,2
+Dubbel,F_hops_all,1,0.7591621335573394,0,1
+Dubbel,F_hops_citrus,1,0.6666379463195661,0,1
+Dubbel,F_hops_tropical,0,0.47340671536836476,0,1
+Dubbel,F_hops_noble,1,0.9565340654965933,1,1
+Dubbel,F_hops_woody,1,0.8137682770210217,1,1
+Dubbel,F_esters_all,1,0.9432520702199516,1,1
+Dubbel,F_esters_ethac,1,0.8497857316109727,1,1
+Dubbel,F_esters_isoaa,1,0.628615577252972,0,1
+Dubbel,F_esters_flower,1,0.7180779001846933,1,1
+Dubbel,F_esters_fruity,0,0.4324529960857407,0,1
+Dubbel,acidity,0,0.3920671697635542,0,1
+Dubbel,bitternes,3,2.869682044218795,2,3
+Dubbel,sweetness,1,0.6394879476826691,0,1
+Dubbel,X4vg,1,0.6850168111937671,0,1
+Dubbel,diacetyl,1,0.7267561560309113,0,1
+Dubbel,dms,1,0.9408796881462993,1,1
+Dubbel,metallic,1,1.3163512983403443,1,2
+Dubbel,stale_hops,1,0.5129654751998448,0,1
+Dubbel,t2n,1,1.1976238807333888,1,1
+Dubbel,orange,0,0.0,0,0
+Dubbel,coriander,6,6.0,6,6
+Dubbel,clove,0,0.0,0,0
+Dubbel,lactic,0,0.0,0,0
+Dubbel,acetic,0,0.16740765383933853,0,0
+Dubbel,barnyard,0,0.4489061121523086,0,1
+Dubbel,alcohol,4,3.553808547791589,3,4
+Dubbel,aftertaste,1,1.0283223033686473,1,2
+Dubbel,body,1,1.0358558414488734,1,2
+Dubbel,co2,1,1.2173015482690326,1,2
+Dubbel,overall,1,1.0462737927627828,1,1
+Faro,A_malt_all,1,0.9126599416888238,1,1
+Faro,A_malt_grain,1,0.7701157565685587,1,1
+Faro,A_malt_bread,1,0.5734623673715495,0,1
+Faro,A_malt_cara,1,1.165076327635803,1,1
+Faro,A_malt_burn,0,0.2280952450719581,0,0
+Faro,A_hops_all,0,0.0,0,0
+Faro,A_hops_citrus,6,5.51592669491467,5,6
+Faro,A_hops_tropical,0,0.34577912823422385,0,0
+Faro,A_hops_noble,0,0.0,0,0
+Faro,A_hops_woody,1,0.729162861456191,1,1
+Faro,A_esters_all,1,0.9778779328195046,1,1
+Faro,A_esters_ethac,0,0.4237422478357621,0,1
+Faro,A_esters_isoaa,1,1.102471833293162,1,1
+Faro,A_esters_flower,1,1.0492827750208165,1,1
+Faro,A_esters_fruity,1,0.9168602893502324,1,1
+Faro,F_malt_all,1,0.7842640440495727,1,1
+Faro,F_malt_grain,1,0.6994551604564547,0,1
+Faro,F_malt_bread,1,0.5421963312842984,0,1
+Faro,F_malt_cara,1,0.9571397838584306,1,1
+Faro,F_malt_burn,0,0.22140898696917027,0,0
+Faro,F_hops_all,0,0.0,0,0
+Faro,F_hops_citrus,0,0.4365894599972431,0,1
+Faro,F_hops_tropical,1,0.5195723560806902,0,1
+Faro,F_hops_noble,0,0.21915220961629767,0,0
+Faro,F_hops_woody,0,0.28650780817552957,0,0
+Faro,F_esters_all,1,1.168052479465182,1,1
+Faro,F_esters_ethac,0,0.3359919682018485,0,1
+Faro,F_esters_isoaa,1,0.8020179149983264,1,1
+Faro,F_esters_flower,1,0.8291940463387993,1,1
+Faro,F_esters_fruity,1,1.0931140450390238,1,1
+Faro,acidity,2,1.9786817495136926,2,2
+Faro,bitternes,1,1.4556235963275066,1,2
+Faro,sweetness,2,1.5138897911181912,1,2
+Faro,X4vg,0,0.16915867496513387,0,0
+Faro,diacetyl,1,1.1994812120913552,1,1
+Faro,dms,1,0.8673388960330989,1,1
+Faro,metallic,1,0.9811394902822752,1,1
+Faro,stale_hops,1,0.5426891170093242,0,1
+Faro,t2n,1,1.459502636491938,1,2
+Faro,orange,0,0.0,0,0
+Faro,coriander,6,6.0,6,6
+Faro,clove,0,0.0,0,0
+Faro,lactic,1,0.980873087757949,1,1
+Faro,acetic,1,1.3649401054171617,1,2
+Faro,barnyard,0,0.4986613010450386,0,1
+Faro,alcohol,3,2.548555008389733,2,3
+Faro,aftertaste,0,0.48868743497651235,0,1
+Faro,body,0,0.0,0,0
+Faro,co2,0,0.0,0,0
+Faro,overall,0,0.35291277460780135,0,1
+Flanders old brown,A_malt_all,1,1.249243444591511,1,2
+Flanders old brown,A_malt_grain,1,0.8389338063936951,1,1
+Flanders old brown,A_malt_bread,1,0.7751230564567851,1,1
+Flanders old brown,A_malt_cara,1,1.4283190908794687,1,2
+Flanders old brown,A_malt_burn,0,0.45871461938647057,0,1
+Flanders old brown,A_hops_all,0,0.0,0,0
+Flanders old brown,A_hops_citrus,5,5.433646988750674,5,6
+Flanders old brown,A_hops_tropical,0,0.19942945742180482,0,0
+Flanders old brown,A_hops_noble,0,0.0,0,0
+Flanders old brown,A_hops_woody,1,0.7369799055929882,1,1
+Flanders old brown,A_esters_all,1,1.059700353842882,1,2
+Flanders old brown,A_esters_ethac,1,0.6766309681745364,0,1
+Flanders old brown,A_esters_isoaa,1,1.1216082515885208,1,1
+Flanders old brown,A_esters_flower,1,1.1168731945840868,1,1
+Flanders old brown,A_esters_fruity,1,0.9095407174271094,1,1
+Flanders old brown,F_malt_all,1,1.094838830507753,1,1
+Flanders old brown,F_malt_grain,1,0.701903681035307,0,1
+Flanders old brown,F_malt_bread,1,0.8097168405378325,1,1
+Flanders old brown,F_malt_cara,1,1.1172234946037536,1,1
+Flanders old brown,F_malt_burn,0,0.489163772502454,0,1
+Flanders old brown,F_hops_all,0,0.0,0,0
+Flanders old brown,F_hops_citrus,0,0.3055561195564889,0,0
+Flanders old brown,F_hops_tropical,0,0.32373142997535564,0,0
+Flanders old brown,F_hops_noble,0,0.12731078916597338,0,0
+Flanders old brown,F_hops_woody,0,0.32321480635530275,0,1
+Flanders old brown,F_esters_all,1,1.2272397508381654,1,2
+Flanders old brown,F_esters_ethac,1,0.6927547258341641,0,1
+Flanders old brown,F_esters_isoaa,1,0.765494146196737,1,1
+Flanders old brown,F_esters_flower,1,0.9237499953341473,1,1
+Flanders old brown,F_esters_fruity,1,1.0173240718485714,1,1
+Flanders old brown,acidity,2,1.8000626996995166,1,2
+Flanders old brown,bitternes,1,1.4953556712267622,1,2
+Flanders old brown,sweetness,1,1.2522025450239611,1,2
+Flanders old brown,X4vg,0,0.2516957049438233,0,0
+Flanders old brown,diacetyl,1,1.210206630239337,1,1
+Flanders old brown,dms,1,0.8564001563772654,1,1
+Flanders old brown,metallic,1,1.0393293244526647,1,1
+Flanders old brown,stale_hops,1,0.5295691043864852,0,1
+Flanders old brown,t2n,1,1.4116734313414394,1,2
+Flanders old brown,orange,0,0.0,0,0
+Flanders old brown,coriander,6,6.0,6,6
+Flanders old brown,clove,0,0.0,0,0
+Flanders old brown,lactic,1,0.5680698511741623,0,1
+Flanders old brown,acetic,1,1.2367825340925584,1,2
+Flanders old brown,barnyard,0,0.48667684447062654,0,1
+Flanders old brown,alcohol,3,2.7352469386886074,2,3
+Flanders old brown,aftertaste,0,0.3897978181680458,0,1
+Flanders old brown,body,0,0.0,0,1
+Flanders old brown,co2,0,0.016597181020071905,0,1
+Flanders old brown,overall,1,0.5223835340143997,0,1
+Fruitbeer,A_malt_all,0,0.4648393995761971,0,1
+Fruitbeer,A_malt_grain,0,0.34542476045236475,0,1
+Fruitbeer,A_malt_bread,0,0.3874933692876217,0,1
+Fruitbeer,A_malt_cara,1,0.8861248986018808,0,1
+Fruitbeer,A_malt_burn,0,0.1615535851179518,0,0
+Fruitbeer,A_hops_all,0,0.0,0,0
+Fruitbeer,A_hops_citrus,6,5.546630895237513,5,6
+Fruitbeer,A_hops_tropical,1,0.6119927327852982,0,1
+Fruitbeer,A_hops_noble,0,0.0,0,0
+Fruitbeer,A_hops_woody,1,0.6144224358311263,0,1
+Fruitbeer,A_esters_all,2,1.5628997127400817,1,2
+Fruitbeer,A_esters_ethac,0,0.1006542329090509,0,0
+Fruitbeer,A_esters_isoaa,2,1.5733407922363307,1,2
+Fruitbeer,A_esters_flower,1,1.4619776402679903,1,2
+Fruitbeer,A_esters_fruity,1,1.3944155636746582,1,2
+Fruitbeer,F_malt_all,0,0.2655723162379769,0,1
+Fruitbeer,F_malt_grain,0,0.0,0,0
+Fruitbeer,F_malt_bread,0,0.1812844514759922,0,0
+Fruitbeer,F_malt_cara,1,0.7772283507223066,0,1
+Fruitbeer,F_malt_burn,0,0.06625210311619995,0,0
+Fruitbeer,F_hops_all,0,0.0,0,0
+Fruitbeer,F_hops_citrus,1,0.5389113910636658,0,1
+Fruitbeer,F_hops_tropical,1,0.9333711489351658,1,1
+Fruitbeer,F_hops_noble,0,0.0,0,0
+Fruitbeer,F_hops_woody,0,0.20176510168371914,0,0
+Fruitbeer,F_esters_all,1,1.4062265461933428,1,2
+Fruitbeer,F_esters_ethac,0,0.0,0,0
+Fruitbeer,F_esters_isoaa,1,1.0640850795989572,1,1
+Fruitbeer,F_esters_flower,1,1.240942043968658,1,1
+Fruitbeer,F_esters_fruity,2,1.604358909964789,1,2
+Fruitbeer,acidity,2,1.5811656090151711,1,2
+Fruitbeer,bitternes,1,1.1074357806578135,1,2
+Fruitbeer,sweetness,2,1.8762693538558777,1,2
+Fruitbeer,X4vg,0,0.12380556938946413,0,0
+Fruitbeer,diacetyl,1,0.7660000647843093,0,1
+Fruitbeer,dms,1,0.7800498282353503,1,1
+Fruitbeer,metallic,1,0.8236897209096214,1,1
+Fruitbeer,stale_hops,0,0.40954207857051317,0,1
+Fruitbeer,t2n,1,1.2701463043049048,1,1
+Fruitbeer,orange,0,0.0,0,0
+Fruitbeer,coriander,6,6.0,6,6
+Fruitbeer,clove,0,0.0,0,0
+Fruitbeer,lactic,1,0.5138206667410763,0,1
+Fruitbeer,acetic,1,0.9989708687845633,1,1
+Fruitbeer,barnyard,0,0.34180742981370715,0,1
+Fruitbeer,alcohol,2,2.2042324031620915,2,3
+Fruitbeer,aftertaste,0,0.005767273609780299,0,1
+Fruitbeer,body,0,0.0,0,0
+Fruitbeer,co2,0,0.0,0,0
+Fruitbeer,overall,0,0.030791759977315314,0,0
+Hoppy,A_malt_all,1,0.9484925796215338,1,2
+Hoppy,A_malt_grain,0,0.32745692955038913,0,1
+Hoppy,A_malt_bread,1,0.7469333166888235,1,1
+Hoppy,A_malt_cara,1,1.0339882108123322,1,2
+Hoppy,A_malt_burn,0,0.4891217212816634,0,1
+Hoppy,A_hops_all,2,1.5785298480510077,1,2
+Hoppy,A_hops_citrus,6,6.0,6,6
+Hoppy,A_hops_tropical,1,1.0172191371905455,1,1
+Hoppy,A_hops_noble,1,1.2875077779257702,1,2
+Hoppy,A_hops_woody,1,1.1340034657140774,1,1
+Hoppy,A_esters_all,1,0.7013560900720748,0,1
+Hoppy,A_esters_ethac,1,0.6772417090142356,0,1
+Hoppy,A_esters_isoaa,1,1.1374937420436306,1,1
+Hoppy,A_esters_flower,1,0.9962566573457208,1,1
+Hoppy,A_esters_fruity,1,0.6288658253556658,0,1
+Hoppy,F_malt_all,1,1.2416270832120366,1,2
+Hoppy,F_malt_grain,0,0.29838868176552313,0,1
+Hoppy,F_malt_bread,1,0.8785843274949574,1,1
+Hoppy,F_malt_cara,1,0.9849904166664145,1,1
+Hoppy,F_malt_burn,1,0.8977355490060149,0,1
+Hoppy,F_hops_all,2,1.9329764412183925,1,3
+Hoppy,F_hops_citrus,1,1.3658409951011983,1,2
+Hoppy,F_hops_tropical,1,0.9920127594359646,1,1
+Hoppy,F_hops_noble,2,1.7188675411174492,1,2
+Hoppy,F_hops_woody,1,1.2679897159563902,1,2
+Hoppy,F_esters_all,1,0.7695562936403851,0,1
+Hoppy,F_esters_ethac,1,0.5437498589207791,0,1
+Hoppy,F_esters_isoaa,1,0.633134789823859,0,1
+Hoppy,F_esters_flower,1,0.6887156549970207,0,1
+Hoppy,F_esters_fruity,0,0.44117856138810585,0,1
+Hoppy,acidity,0,0.2525574529024449,0,1
+Hoppy,bitternes,4,3.5682232920337156,3,4
+Hoppy,sweetness,0,0.32856748342776965,0,1
+Hoppy,X4vg,1,0.7378995326340656,0,1
+Hoppy,diacetyl,0,0.32894811605172,0,1
+Hoppy,dms,1,0.9544917649624116,1,1
+Hoppy,metallic,1,1.0289073400075202,1,1
+Hoppy,stale_hops,1,0.6937332235193385,1,1
+Hoppy,t2n,1,0.981276390314183,1,1
+Hoppy,orange,0,0.0,0,0
+Hoppy,coriander,6,6.0,6,6
+Hoppy,clove,0,0.0,0,0
+Hoppy,lactic,0,0.0,0,0
+Hoppy,acetic,0,0.0,0,0
+Hoppy,barnyard,1,0.6239993561203829,0,1
+Hoppy,alcohol,4,3.5510894682708343,3,4
+Hoppy,aftertaste,1,1.4376180934719258,1,2
+Hoppy,body,1,0.9378962702931619,0,2
+Hoppy,co2,2,1.6408380969928666,1,2
+Hoppy,overall,1,1.2949311819300253,1,2
+Kriek,A_malt_all,1,0.6433920642820324,0,1
+Kriek,A_malt_grain,0,0.37723808558180116,0,1
+Kriek,A_malt_bread,1,0.5031847370766952,0,1
+Kriek,A_malt_cara,1,0.7142004038818941,0,1
+Kriek,A_malt_burn,0,0.2766931765584424,0,0
+Kriek,A_hops_all,0,0.0,0,0
+Kriek,A_hops_citrus,6,5.601811088524559,5,6
+Kriek,A_hops_tropical,0,0.3071843014599378,0,0
+Kriek,A_hops_noble,0,0.0,0,0
+Kriek,A_hops_woody,1,0.7414305869390344,1,1
+Kriek,A_esters_all,1,1.3961062000009383,1,2
+Kriek,A_esters_ethac,1,0.5392003019502937,0,1
+Kriek,A_esters_isoaa,1,1.193369181458219,1,2
+Kriek,A_esters_flower,1,1.3571860253514905,1,2
+Kriek,A_esters_fruity,1,1.3619905089728104,1,2
+Kriek,F_malt_all,0,0.4657515748087564,0,1
+Kriek,F_malt_grain,0,0.19055798174820116,0,1
+Kriek,F_malt_bread,0,0.38000861071482706,0,1
+Kriek,F_malt_cara,1,0.5912492385660857,0,1
+Kriek,F_malt_burn,0,0.288421187290223,0,1
+Kriek,F_hops_all,0,0.0,0,0
+Kriek,F_hops_citrus,0,0.49674222493001124,0,1
+Kriek,F_hops_tropical,0,0.406191161290412,0,1
+Kriek,F_hops_noble,0,0.1722375417595272,0,1
+Kriek,F_hops_woody,0,0.3351813264117356,0,1
+Kriek,F_esters_all,1,1.292513260540126,1,2
+Kriek,F_esters_ethac,1,0.5733961816489492,0,1
+Kriek,F_esters_isoaa,1,0.735953770198198,0,1
+Kriek,F_esters_flower,1,1.1696778061086208,1,1
+Kriek,F_esters_fruity,1,1.3447011829283744,1,2
+Kriek,acidity,2,2.4889109795814237,2,3
+Kriek,bitternes,2,1.5507724445278175,1,2
+Kriek,sweetness,1,0.9598149871033159,1,2
+Kriek,X4vg,0,0.10843578227984318,0,0
+Kriek,diacetyl,1,0.5070692747076722,0,1
+Kriek,dms,1,0.7616896284582285,1,1
+Kriek,metallic,1,0.9508091473768885,1,1
+Kriek,stale_hops,1,0.6374052896494646,0,1
+Kriek,t2n,1,1.081095857982521,1,1
+Kriek,orange,0,0.0,0,0
+Kriek,coriander,6,6.0,6,6
+Kriek,clove,0,0.0,0,0
+Kriek,lactic,1,1.325627445929916,0,2
+Kriek,acetic,2,1.601793152018996,1,2
+Kriek,barnyard,1,0.5876040463256227,0,1
+Kriek,alcohol,3,2.633300770239697,2,3
+Kriek,aftertaste,1,0.8607503849736039,0,1
+Kriek,body,0,0.0,0,0
+Kriek,co2,0,0.15438039525869912,0,1
+Kriek,overall,1,0.6458024891692375,0,1
+Lambic,A_malt_all,0,0.4742199091058652,0,1
+Lambic,A_malt_grain,0,0.44509384230114674,0,1
+Lambic,A_malt_bread,0,0.41515225340423445,0,1
+Lambic,A_malt_cara,1,0.5590733589924558,0,1
+Lambic,A_malt_burn,0,0.07176044528802564,0,0
+Lambic,A_hops_all,0,0.2694493169002127,0,1
+Lambic,A_hops_citrus,6,5.721154756178285,6,6
+Lambic,A_hops_tropical,0,0.31722509726443515,0,1
+Lambic,A_hops_noble,0,0.390520502039236,0,1
+Lambic,A_hops_woody,1,0.8035444659140536,1,1
+Lambic,A_esters_all,1,0.8312111355682805,0,1
+Lambic,A_esters_ethac,1,0.6043826208268306,0,1
+Lambic,A_esters_isoaa,1,0.95262820137098,1,1
+Lambic,A_esters_flower,1,1.0404602878709635,1,1
+Lambic,A_esters_fruity,1,0.9086531898714421,1,1
+Lambic,F_malt_all,0,0.38275858731261414,0,1
+Lambic,F_malt_grain,1,0.5216762708378968,0,1
+Lambic,F_malt_bread,0,0.40882536056743035,0,1
+Lambic,F_malt_cara,0,0.44103108167952626,0,1
+Lambic,F_malt_burn,0,0.08842857901173734,0,0
+Lambic,F_hops_all,0,0.0,0,0
+Lambic,F_hops_citrus,1,0.6765552637378434,0,1
+Lambic,F_hops_tropical,0,0.336878644218341,0,1
+Lambic,F_hops_noble,1,0.5587793159063787,0,1
+Lambic,F_hops_woody,0,0.3577773238377776,0,1
+Lambic,F_esters_all,1,0.8383756348571163,0,1
+Lambic,F_esters_ethac,1,0.5696849503392544,0,1
+Lambic,F_esters_isoaa,1,0.5453339683381564,0,1
+Lambic,F_esters_flower,1,0.7684231469872926,1,1
+Lambic,F_esters_fruity,1,0.8213983747328416,1,1
+Lambic,acidity,3,2.5177554730825378,2,3
+Lambic,bitternes,2,1.8743104456550062,1,2
+Lambic,sweetness,1,0.6207669619007079,0,1
+Lambic,X4vg,0,0.23462632123694943,0,0
+Lambic,diacetyl,1,0.8066653282799781,1,1
+Lambic,dms,1,1.0156865908232569,1,1
+Lambic,metallic,1,1.1376798850753111,1,1
+Lambic,stale_hops,1,0.7213028269880224,1,1
+Lambic,t2n,1,1.3658397966536686,1,2
+Lambic,orange,0,0.0,0,0
+Lambic,coriander,6,6.0,6,6
+Lambic,clove,0,0.0,0,0
+Lambic,lactic,1,1.4391701479158585,1,2
+Lambic,acetic,2,1.6799696023189994,1,2
+Lambic,barnyard,1,0.6885352795747082,0,1
+Lambic,alcohol,3,2.7429255589681456,2,3
+Lambic,aftertaste,1,0.8788283251037601,0,1
+Lambic,body,0,0.0,0,0
+Lambic,co2,0,0.486023239744645,0,1
+Lambic,overall,1,0.8853570147668934,0,1
+Low/No alcohol,A_malt_all,1,0.847273909921243,0,1
+Low/No alcohol,A_malt_grain,1,0.7836387759490163,0,1
+Low/No alcohol,A_malt_bread,0,0.42016528334034275,0,1
+Low/No alcohol,A_malt_cara,1,0.7270583207623024,0,1
+Low/No alcohol,A_malt_burn,0,0.25430595317283394,0,1
+Low/No alcohol,A_hops_all,0,0.0,0,0
+Low/No alcohol,A_hops_citrus,6,5.666207522862696,5,6
+Low/No alcohol,A_hops_tropical,0,0.3266672998662208,0,1
+Low/No alcohol,A_hops_noble,0,0.0,0,0
+Low/No alcohol,A_hops_woody,0,0.4427369928770127,0,1
+Low/No alcohol,A_esters_all,0,0.0,0,0
+Low/No alcohol,A_esters_ethac,0,0.0,0,0
+Low/No alcohol,A_esters_isoaa,1,0.5554202396092063,0,1
+Low/No alcohol,A_esters_flower,1,0.6202547685114159,0,1
+Low/No alcohol,A_esters_fruity,1,0.5668513863790583,0,1
+Low/No alcohol,F_malt_all,1,0.7098721869741462,0,1
+Low/No alcohol,F_malt_grain,1,0.5883717603840912,0,1
+Low/No alcohol,F_malt_bread,0,0.38065411669816984,0,1
+Low/No alcohol,F_malt_cara,0,0.4977997944373998,0,1
+Low/No alcohol,F_malt_burn,0,0.20334322512836056,0,1
+Low/No alcohol,F_hops_all,0,0.0,0,0
+Low/No alcohol,F_hops_citrus,1,0.7752992322042491,0,1
+Low/No alcohol,F_hops_tropical,0,0.4403770179313248,0,1
+Low/No alcohol,F_hops_noble,0,0.0,0,0
+Low/No alcohol,F_hops_woody,0,0.2205263833664058,0,0
+Low/No alcohol,F_esters_all,0,0.0,0,0
+Low/No alcohol,F_esters_ethac,0,0.0,0,0
+Low/No alcohol,F_esters_isoaa,0,0.36564053008600295,0,1
+Low/No alcohol,F_esters_flower,1,0.6566504034430218,0,1
+Low/No alcohol,F_esters_fruity,1,0.6460383826947216,0,1
+Low/No alcohol,acidity,0,0.29704812117111146,0,1
+Low/No alcohol,bitternes,1,1.4875929709314755,1,2
+Low/No alcohol,sweetness,1,1.048122517746935,0,2
+Low/No alcohol,X4vg,0,0.45624630223749296,0,1
+Low/No alcohol,diacetyl,1,1.0610940451900794,1,1
+Low/No alcohol,dms,1,1.0155987184083415,1,1
+Low/No alcohol,metallic,1,1.013128914181486,1,1
+Low/No alcohol,stale_hops,0,0.4233989159968572,0,1
+Low/No alcohol,t2n,2,1.6925136254724238,1,2
+Low/No alcohol,orange,0,0.0,0,0
+Low/No alcohol,coriander,6,6.0,6,6
+Low/No alcohol,clove,0,0.0,0,0
+Low/No alcohol,lactic,0,0.0,0,0
+Low/No alcohol,acetic,0,0.09044674122755433,0,0
+Low/No alcohol,barnyard,0,0.3984388598549214,0,1
+Low/No alcohol,alcohol,2,1.6596648993121046,1,2
+Low/No alcohol,aftertaste,0,0.0,0,0
+Low/No alcohol,body,0,0.0,0,0
+Low/No alcohol,co2,0,0.0,0,0
+Low/No alcohol,overall,0,0.0,0,0
+Pils/Lager,A_malt_all,1,0.7153690899611719,0,1
+Pils/Lager,A_malt_grain,1,0.5898090057038992,0,1
+Pils/Lager,A_malt_bread,1,0.5135731326441952,0,1
+Pils/Lager,A_malt_cara,1,0.7550112346528337,0,1
+Pils/Lager,A_malt_burn,0,0.1589372030377558,0,0
+Pils/Lager,A_hops_all,0,0.2949954721938941,0,1
+Pils/Lager,A_hops_citrus,6,5.808020094220838,6,6
+Pils/Lager,A_hops_tropical,0,0.44196256901786585,0,1
+Pils/Lager,A_hops_noble,0,0.16796581873510696,0,1
+Pils/Lager,A_hops_woody,1,0.5599221725198245,0,1
+Pils/Lager,A_esters_all,0,0.0,0,0
+Pils/Lager,A_esters_ethac,0,0.05735586011883598,0,0
+Pils/Lager,A_esters_isoaa,1,0.9063258570763202,1,1
+Pils/Lager,A_esters_flower,1,0.7183866257755165,1,1
+Pils/Lager,A_esters_fruity,0,0.4634238514360911,0,1
+Pils/Lager,F_malt_all,1,0.8349519417225216,1,1
+Pils/Lager,F_malt_grain,1,0.7761717263336679,0,1
+Pils/Lager,F_malt_bread,1,0.6587131283996035,0,1
+Pils/Lager,F_malt_cara,1,0.6428033846168466,0,1
+Pils/Lager,F_malt_burn,0,0.25768950361829257,0,0
+Pils/Lager,F_hops_all,0,0.1836283075771621,0,1
+Pils/Lager,F_hops_citrus,1,0.8296949133970366,1,1
+Pils/Lager,F_hops_tropical,0,0.4461039558686797,0,1
+Pils/Lager,F_hops_noble,1,0.60637716106416,0,1
+Pils/Lager,F_hops_woody,0,0.4389155903529814,0,1
+Pils/Lager,F_esters_all,0,0.0,0,0
+Pils/Lager,F_esters_ethac,0,0.0,0,0
+Pils/Lager,F_esters_isoaa,0,0.45845049446929864,0,1
+Pils/Lager,F_esters_flower,1,0.5567551063151484,0,1
+Pils/Lager,F_esters_fruity,0,0.34229355657631166,0,1
+Pils/Lager,acidity,0,0.3456567505234945,0,1
+Pils/Lager,bitternes,2,2.331574499158667,2,3
+Pils/Lager,sweetness,1,0.5249530851386188,0,1
+Pils/Lager,X4vg,1,0.6527447814985511,0,1
+Pils/Lager,diacetyl,1,0.9427586394435545,1,1
+Pils/Lager,dms,1,1.2229581224453674,1,1
+Pils/Lager,metallic,1,1.2818658887539376,1,1
+Pils/Lager,stale_hops,1,0.5488247434778666,0,1
+Pils/Lager,t2n,2,1.6861494458276294,1,2
+Pils/Lager,orange,0,0.0,0,0
+Pils/Lager,coriander,6,6.0,6,6
+Pils/Lager,clove,0,0.0,0,0
+Pils/Lager,lactic,0,0.0,0,0
+Pils/Lager,acetic,0,0.0716948706591829,0,0
+Pils/Lager,barnyard,1,0.5155283843031395,0,1
+Pils/Lager,alcohol,3,2.6239463620906136,2,3
+Pils/Lager,aftertaste,0,0.0,0,0
+Pils/Lager,body,0,0.0,0,0
+Pils/Lager,co2,0,0.019969504398948734,0,1
+Pils/Lager,overall,0,0.10114049979978296,0,1
+Saison,A_malt_all,1,0.6827875685983391,0,1
+Saison,A_malt_grain,0,0.222459706138839,0,0
+Saison,A_malt_bread,1,0.6140920512295707,0,1
+Saison,A_malt_cara,1,0.6741581650401809,0,1
+Saison,A_malt_burn,0,0.3727357308234365,0,1
+Saison,A_hops_all,1,1.4684802518371933,1,2
+Saison,A_hops_citrus,6,6.0,6,6
+Saison,A_hops_tropical,1,0.9461039482813238,1,1
+Saison,A_hops_noble,1,1.1797401130859089,1,1
+Saison,A_hops_woody,1,1.1805339771331562,1,1
+Saison,A_esters_all,0,0.28438152821293505,0,1
+Saison,A_esters_ethac,1,0.5187356845298833,0,1
+Saison,A_esters_isoaa,1,0.9601002545124273,1,1
+Saison,A_esters_flower,1,0.9369993221641055,1,1
+Saison,A_esters_fruity,1,0.5884795277463266,0,1
+Saison,F_malt_all,1,0.9119394164362409,1,1
+Saison,F_malt_grain,0,0.2001620693561968,0,0
+Saison,F_malt_bread,1,0.6976197431565535,0,1
+Saison,F_malt_cara,1,0.6471455753484856,0,1
+Saison,F_malt_burn,1,0.6889493483825587,0,1
+Saison,F_hops_all,2,1.679688808805603,1,2
+Saison,F_hops_citrus,1,1.4427606814605947,1,2
+Saison,F_hops_tropical,1,0.9063709823704137,1,1
+Saison,F_hops_noble,2,1.5699858029827982,1,2
+Saison,F_hops_woody,1,1.1475692150214227,1,1
+Saison,F_esters_all,0,0.3827953218445768,0,1
+Saison,F_esters_ethac,0,0.3930699492405431,0,1
+Saison,F_esters_isoaa,0,0.4596434281438455,0,1
+Saison,F_esters_flower,1,0.6454133770260335,0,1
+Saison,F_esters_fruity,0,0.35888863533533355,0,1
+Saison,acidity,0,0.44768237655607906,0,1
+Saison,bitternes,3,3.3806832954487485,3,4
+Saison,sweetness,0,0.1092634379568895,0,0
+Saison,X4vg,1,0.8425635340972564,1,1
+Saison,diacetyl,0,0.3088822918742397,0,1
+Saison,dms,1,1.0637404984297036,1,1
+Saison,metallic,1,1.0503673041739403,1,1
+Saison,stale_hops,1,0.7750856442033239,1,1
+Saison,t2n,1,1.079115078890283,1,1
+Saison,orange,0,0.0,0,0
+Saison,coriander,6,6.0,6,6
+Saison,clove,0,0.0,0,0
+Saison,lactic,0,0.0,0,0
+Saison,acetic,0,0.10793727386821604,0,0
+Saison,barnyard,1,0.7120653421470626,1,1
+Saison,alcohol,3,3.2634552169693913,3,4
+Saison,aftertaste,1,1.0600043994202304,1,1
+Saison,body,0,0.3051889031350275,0,1
+Saison,co2,1,1.3180328029453006,1,2
+Saison,overall,1,1.0383993741732023,1,1
+Scotch,A_malt_all,2,1.8574766614421492,2,2
+Scotch,A_malt_grain,1,0.9853947715027983,1,1
+Scotch,A_malt_bread,1,1.143637835003255,1,1
+Scotch,A_malt_cara,2,2.085826475838715,2,2
+Scotch,A_malt_burn,1,0.8175397196055662,1,1
+Scotch,A_hops_all,0,0.46014949662815535,0,1
+Scotch,A_hops_citrus,6,5.676348704921574,6,6
+Scotch,A_hops_tropical,0,0.46184207158787877,0,1
+Scotch,A_hops_noble,0,0.4035266146075194,0,1
+Scotch,A_hops_woody,1,0.6700301146452554,0,1
+Scotch,A_esters_all,1,1.1321340873361554,1,2
+Scotch,A_esters_ethac,1,0.8775826964399731,1,1
+Scotch,A_esters_isoaa,1,1.2955062858905535,1,1
+Scotch,A_esters_flower,1,1.0256334640123916,1,1
+Scotch,A_esters_fruity,1,0.6711215578642966,0,1
+Scotch,F_malt_all,2,2.0939264121825336,2,2
+Scotch,F_malt_grain,1,0.9081371474544844,1,1
+Scotch,F_malt_bread,1,1.412062603153513,1,2
+Scotch,F_malt_cara,2,1.8127516366280996,2,2
+Scotch,F_malt_burn,1,1.2522560898415116,1,1
+Scotch,F_hops_all,1,0.7649030889937134,0,1
+Scotch,F_hops_citrus,1,0.5062733092937732,0,1
+Scotch,F_hops_tropical,1,0.5409478889635402,0,1
+Scotch,F_hops_noble,1,0.9673433828321393,1,1
+Scotch,F_hops_woody,1,0.760264936685592,1,1
+Scotch,F_esters_all,1,1.4078768537616222,1,2
+Scotch,F_esters_ethac,1,0.9537589930038746,1,1
+Scotch,F_esters_isoaa,1,0.9387892658041792,1,1
+Scotch,F_esters_flower,1,0.8097774190275648,1,1
+Scotch,F_esters_fruity,1,0.7549982279004873,0,1
+Scotch,acidity,0,0.19558001503511566,0,0
+Scotch,bitternes,3,2.76269583573957,2,3
+Scotch,sweetness,1,1.03538685086964,1,1
+Scotch,X4vg,1,0.5735032281169381,0,1
+Scotch,diacetyl,1,1.0416915884190199,1,1
+Scotch,dms,1,0.8449656188177596,1,1
+Scotch,metallic,1,1.0876118710223732,1,1
+Scotch,stale_hops,0,0.38467557831500454,0,1
+Scotch,t2n,1,1.1439077471123729,1,1
+Scotch,orange,0,0.0,0,0
+Scotch,coriander,6,6.0,6,6
+Scotch,clove,0,0.0,0,0
+Scotch,lactic,0,0.0,0,0
+Scotch,acetic,0,0.10901091929048057,0,0
+Scotch,barnyard,0,0.3198930930633321,0,0
+Scotch,alcohol,4,3.604955400062781,3,4
+Scotch,aftertaste,1,0.9920516912910474,1,1
+Scotch,body,1,1.358041954949285,1,2
+Scotch,co2,1,1.0338087330334962,1,1
+Scotch,overall,1,0.985147744370216,1,1
+Stout/Porter,A_malt_all,2,2.0115146981799876,2,3
+Stout/Porter,A_malt_grain,1,0.772962015328881,0,1
+Stout/Porter,A_malt_bread,1,1.1875864875866733,1,1
+Stout/Porter,A_malt_cara,2,1.9650839126848174,2,2
+Stout/Porter,A_malt_burn,1,1.1458616431593287,1,2
+Stout/Porter,A_hops_all,1,0.8270542103256158,0,1
+Stout/Porter,A_hops_citrus,6,5.888963451426484,6,6
+Stout/Porter,A_hops_tropical,1,0.5804372545808776,0,1
+Stout/Porter,A_hops_noble,1,0.7549256562881812,0,1
+Stout/Porter,A_hops_woody,1,1.0834491511195474,1,1
+Stout/Porter,A_esters_all,1,0.7073648741611873,0,1
+Stout/Porter,A_esters_ethac,1,0.8899027487683826,1,1
+Stout/Porter,A_esters_isoaa,1,1.0484324614928928,1,1
+Stout/Porter,A_esters_flower,1,0.904000043589378,1,1
+Stout/Porter,A_esters_fruity,1,0.5435446815225287,0,1
+Stout/Porter,F_malt_all,2,2.2697749334783426,2,3
+Stout/Porter,F_malt_grain,1,0.5214270570391168,0,1
+Stout/Porter,F_malt_bread,1,1.473932972460976,1,2
+Stout/Porter,F_malt_cara,2,1.7087203226246543,1,2
+Stout/Porter,F_malt_burn,2,1.7286247290355403,1,2
+Stout/Porter,F_hops_all,1,1.2008024461759448,1,2
+Stout/Porter,F_hops_citrus,1,0.6785539755269996,0,1
+Stout/Porter,F_hops_tropical,1,0.5493939460926853,0,1
+Stout/Porter,F_hops_noble,1,1.2482350158897897,1,2
+Stout/Porter,F_hops_woody,1,1.1290192030388058,1,1
+Stout/Porter,F_esters_all,1,0.986984961419954,0,2
+Stout/Porter,F_esters_ethac,1,0.9043811421069008,1,1
+Stout/Porter,F_esters_isoaa,1,0.636040932182186,0,1
+Stout/Porter,F_esters_flower,1,0.6544267098012001,0,1
+Stout/Porter,F_esters_fruity,0,0.4276857114963786,0,1
+Stout/Porter,acidity,0,0.28776779215078463,0,1
+Stout/Porter,bitternes,3,3.227865652788889,3,4
+Stout/Porter,sweetness,1,0.565710316361824,0,1
+Stout/Porter,X4vg,1,0.5782298155259071,0,1
+Stout/Porter,diacetyl,1,0.5907037477736625,0,1
+Stout/Porter,dms,1,0.7970932108024367,1,1
+Stout/Porter,metallic,1,1.070074152568155,1,1
+Stout/Porter,stale_hops,1,0.5731293881680801,0,1
+Stout/Porter,t2n,1,1.0225687536572896,1,1
+Stout/Porter,orange,0,0.0,0,0
+Stout/Porter,coriander,6,6.0,6,6
+Stout/Porter,clove,0,0.0,0,0
+Stout/Porter,lactic,0,0.0,0,0
+Stout/Porter,acetic,0,0.11052433698885139,0,0
+Stout/Porter,barnyard,0,0.48438658457800254,0,1
+Stout/Porter,alcohol,4,3.7161577637300036,3,4
+Stout/Porter,aftertaste,2,1.656717326957093,1,2
+Stout/Porter,body,2,1.566777980644447,1,2
+Stout/Porter,co2,1,1.249341669760665,1,2
+Stout/Porter,overall,1,1.0678831824998578,1,1
+Strong ale,A_malt_all,2,1.7973950401605423,1,2
+Strong ale,A_malt_grain,1,0.8276886004047299,1,1
+Strong ale,A_malt_bread,1,1.1573787024396296,1,1
+Strong ale,A_malt_cara,2,1.978365330961899,1,2
+Strong ale,A_malt_burn,1,0.8395559729025467,0,1
+Strong ale,A_hops_all,1,0.8935415067698831,0,1
+Strong ale,A_hops_citrus,6,5.901312459984971,6,6
+Strong ale,A_hops_tropical,1,0.6230461596160184,0,1
+Strong ale,A_hops_noble,1,0.7941565375459224,0,1
+Strong ale,A_hops_woody,1,0.9064476094253973,1,1
+Strong ale,A_esters_all,1,1.3947876122154126,1,2
+Strong ale,A_esters_ethac,1,1.2013594627649071,1,2
+Strong ale,A_esters_isoaa,1,1.3197780563097052,1,2
+Strong ale,A_esters_flower,1,1.0480359882359505,1,1
+Strong ale,A_esters_fruity,1,0.6450223862427265,0,1
+Strong ale,F_malt_all,2,2.1168027323417755,2,3
+Strong ale,F_malt_grain,1,0.8961012186036713,0,1
+Strong ale,F_malt_bread,2,1.5261245686662113,1,2
+Strong ale,F_malt_cara,2,1.7789786917575168,1,2
+Strong ale,F_malt_burn,1,1.3349007292492137,1,2
+Strong ale,F_hops_all,1,1.245230188825073,1,2
+Strong ale,F_hops_citrus,1,0.7210632299225139,0,1
+Strong ale,F_hops_tropical,1,0.6282412991856107,0,1
+Strong ale,F_hops_noble,1,1.2651522292757402,1,2
+Strong ale,F_hops_woody,1,0.9746721590214112,1,1
+Strong ale,F_esters_all,2,1.5507112950375597,1,2
+Strong ale,F_esters_ethac,1,1.222577093073607,1,2
+Strong ale,F_esters_isoaa,1,0.8722036051748016,1,1
+Strong ale,F_esters_flower,1,0.771587717600087,1,1
+Strong ale,F_esters_fruity,1,0.5910807849268622,0,1
+Strong ale,acidity,0,0.25387313146888174,0,1
+Strong ale,bitternes,3,3.163652515327765,3,4
+Strong ale,sweetness,1,0.8112042554803033,0,1
+Strong ale,X4vg,1,0.7365647274318918,1,1
+Strong ale,diacetyl,1,0.8236697712617633,1,1
+Strong ale,dms,1,0.8927386199388234,1,1
+Strong ale,metallic,1,1.2681849274926427,1,2
+Strong ale,stale_hops,0,0.47205850688062956,0,1
+Strong ale,t2n,1,1.04252424945019,1,1
+Strong ale,orange,0,0.0,0,0
+Strong ale,coriander,6,6.0,6,6
+Strong ale,clove,0,0.0,0,0
+Strong ale,lactic,0,0.0,0,0
+Strong ale,acetic,0,0.11565276184371831,0,0
+Strong ale,barnyard,0,0.3994120116058112,0,1
+Strong ale,alcohol,4,4.0076730130388345,4,4
+Strong ale,aftertaste,2,1.5724942075697925,1,2
+Strong ale,body,2,1.8629338244342717,1,3
+Strong ale,co2,2,1.8589525518019023,1,2
+Strong ale,overall,2,1.5331291590916885,1,2
+Tripel,A_malt_all,1,1.0234066962469948,1,1
+Tripel,A_malt_grain,1,0.5318893688149979,0,1
+Tripel,A_malt_bread,1,0.8272808425982467,1,1
+Tripel,A_malt_cara,1,1.1936608185714852,1,2
+Tripel,A_malt_burn,0,0.3649346954003573,0,1
+Tripel,A_hops_all,1,1.0648206823091515,1,2
+Tripel,A_hops_citrus,6,6.0,6,6
+Tripel,A_hops_tropical,1,0.7069170034054391,0,1
+Tripel,A_hops_noble,1,0.902268871123739,0,1
+Tripel,A_hops_woody,1,0.8109367262101566,0,1
+Tripel,A_esters_all,1,1.1330164192757386,1,2
+Tripel,A_esters_ethac,1,0.9266265940111993,1,1
+Tripel,A_esters_isoaa,1,1.286373630068942,1,2
+Tripel,A_esters_flower,1,1.0500256004348891,1,1
+Tripel,A_esters_fruity,1,0.6572577047517829,0,1
+Tripel,F_malt_all,1,1.34239933196897,1,2
+Tripel,F_malt_grain,1,0.8103654905288429,0,1
+Tripel,F_malt_bread,1,1.1167224675932674,1,1
+Tripel,F_malt_cara,1,1.1273788356271393,1,2
+Tripel,F_malt_burn,1,0.6937138599091162,0,1
+Tripel,F_hops_all,1,1.2509317926377643,1,2
+Tripel,F_hops_citrus,1,1.0104046068190942,1,1
+Tripel,F_hops_tropical,1,0.6957214503222111,0,1
+Tripel,F_hops_noble,1,1.297872395843254,1,2
+Tripel,F_hops_woody,1,0.8276144769364449,0,1
+Tripel,F_esters_all,1,1.160000119076693,1,2
+Tripel,F_esters_ethac,1,0.9006170201734589,1,1
+Tripel,F_esters_isoaa,1,0.7668699081037695,1,1
+Tripel,F_esters_flower,1,0.7527123127715939,1,1
+Tripel,F_esters_fruity,1,0.5113734644722925,0,1
+Tripel,acidity,0,0.3815181694214032,0,1
+Tripel,bitternes,3,3.140576042124211,3,4
+Tripel,sweetness,1,0.5385259221059507,0,1
+Tripel,X4vg,1,0.8241871032997545,1,1
+Tripel,diacetyl,1,0.6909639122679483,0,1
+Tripel,dms,1,1.0693627693952008,1,1
+Tripel,metallic,1,1.3546763721556396,1,2
+Tripel,stale_hops,1,0.5580762733353846,0,1
+Tripel,t2n,1,1.1578804084806533,1,1
+Tripel,orange,0,0.0,0,0
+Tripel,coriander,6,6.0,6,6
+Tripel,clove,0,0.0,0,0
+Tripel,lactic,0,0.0,0,0
+Tripel,acetic,0,0.126746707122471,0,0
+Tripel,barnyard,1,0.5027818634414494,0,1
+Tripel,alcohol,4,3.733129716145771,3,4
+Tripel,aftertaste,1,1.129691151788584,0,2
+Tripel,body,1,1.1317376895617288,1,2
+Tripel,co2,2,1.8277801897267214,1,2
+Tripel,overall,1,1.4745590550460743,1,2
+West Flanders ale,A_malt_all,1,1.3235530168214793,1,2
+West Flanders ale,A_malt_grain,1,0.7905528466173974,1,1
+West Flanders ale,A_malt_bread,1,0.807879641630397,1,1
+West Flanders ale,A_malt_cara,2,1.512488700954351,1,2
+West Flanders ale,A_malt_burn,1,0.5145902376885829,0,1
+West Flanders ale,A_hops_all,0,0.0,0,0
+West Flanders ale,A_hops_citrus,6,5.509546631572357,5,6
+West Flanders ale,A_hops_tropical,0,0.24261503952209512,0,0
+West Flanders ale,A_hops_noble,0,0.053855083815572746,0,0
+West Flanders ale,A_hops_woody,1,0.8017962991380517,1,1
+West Flanders ale,A_esters_all,1,1.1685559170633735,1,2
+West Flanders ale,A_esters_ethac,1,0.7950251436852847,1,1
+West Flanders ale,A_esters_isoaa,1,1.0548301341343467,1,1
+West Flanders ale,A_esters_flower,1,1.0642980193112048,1,1
+West Flanders ale,A_esters_fruity,1,0.8877057728497396,1,1
+West Flanders ale,F_malt_all,1,1.233849753455965,1,2
+West Flanders ale,F_malt_grain,1,0.7628875920523475,0,1
+West Flanders ale,F_malt_bread,1,0.8924160182046637,1,1
+West Flanders ale,F_malt_cara,1,1.2102284885345158,1,2
+West Flanders ale,F_malt_burn,1,0.6304598211260048,0,1
+West Flanders ale,F_hops_all,0,0.0,0,0
+West Flanders ale,F_hops_citrus,0,0.3610990570172595,0,1
+West Flanders ale,F_hops_tropical,0,0.3114874760152866,0,1
+West Flanders ale,F_hops_noble,0,0.3564298092065421,0,1
+West Flanders ale,F_hops_woody,0,0.4158535974549217,0,1
+West Flanders ale,F_esters_all,1,1.3317825535826566,1,2
+West Flanders ale,F_esters_ethac,1,0.8468520717664426,1,1
+West Flanders ale,F_esters_isoaa,1,0.7484264952413092,1,1
+West Flanders ale,F_esters_flower,1,0.85835009753065,1,1
+West Flanders ale,F_esters_fruity,1,0.970527230424815,1,1
+West Flanders ale,acidity,2,1.966331176314636,1,3
+West Flanders ale,bitternes,2,1.7635395611120293,1,2
+West Flanders ale,sweetness,1,1.1294369352128348,1,1
+West Flanders ale,X4vg,0,0.3029908631460908,0,0
+West Flanders ale,diacetyl,1,1.1892620703643317,1,1
+West Flanders ale,dms,1,0.8436049955907465,1,1
+West Flanders ale,metallic,1,1.1338239232667606,1,1
+West Flanders ale,stale_hops,1,0.5536014062349409,0,1
+West Flanders ale,t2n,1,1.281920788284885,1,1
+West Flanders ale,orange,0,0.0,0,0
+West Flanders ale,coriander,6,6.0,6,6
+West Flanders ale,clove,0,0.0,0,0
+West Flanders ale,lactic,1,0.7284975124568344,0,2
+West Flanders ale,acetic,1,1.4033543052063768,1,2
+West Flanders ale,barnyard,1,0.5049066658145485,0,1
+West Flanders ale,alcohol,3,3.008294290149193,3,3
+West Flanders ale,aftertaste,1,0.8955107656048004,1,1
+West Flanders ale,body,1,0.576371888014038,0,1
+West Flanders ale,co2,1,0.5279011203304027,0,1
+West Flanders ale,overall,1,0.7916911721913569,0,1
+Wheat,A_malt_all,0,0.3676590731079723,0,1
+Wheat,A_malt_grain,0,0.1888956703610455,0,0
+Wheat,A_malt_bread,0,0.41593561576739535,0,1
+Wheat,A_malt_cara,0,0.49489293636467196,0,1
+Wheat,A_malt_burn,0,0.06276399919235809,0,0
+Wheat,A_hops_all,1,0.9669578019541895,1,1
+Wheat,A_hops_citrus,6,6.0,6,6
+Wheat,A_hops_tropical,1,0.7538643480840772,1,1
+Wheat,A_hops_noble,1,0.5988384874611674,0,1
+Wheat,A_hops_woody,1,0.8650254691043682,1,1
+Wheat,A_esters_all,0,0.26472132957329586,0,1
+Wheat,A_esters_ethac,0,0.1787927018832625,0,1
+Wheat,A_esters_isoaa,1,1.02397274018462,1,1
+Wheat,A_esters_flower,1,0.9862255813625097,1,1
+Wheat,A_esters_fruity,1,0.7302161986600502,1,1
+Wheat,F_malt_all,1,0.5168407853628811,0,1
+Wheat,F_malt_grain,1,0.5182918289575302,0,1
+Wheat,F_malt_bread,1,0.5370262106905553,0,1
+Wheat,F_malt_cara,1,0.5080442132172955,0,1
+Wheat,F_malt_burn,0,0.22895752308481673,0,1
+Wheat,F_hops_all,1,0.7538460488894896,0,1
+Wheat,F_hops_citrus,1,1.2234772622485002,1,1
+Wheat,F_hops_tropical,1,0.7218123774823436,1,1
+Wheat,F_hops_noble,1,0.8187559274619888,0,1
+Wheat,F_hops_woody,1,0.6536727290083653,0,1
+Wheat,F_esters_all,0,0.441957044086815,0,1
+Wheat,F_esters_ethac,0,0.1225458338432393,0,1
+Wheat,F_esters_isoaa,1,0.5599821877407959,0,1
+Wheat,F_esters_flower,1,0.8133324887282924,1,1
+Wheat,F_esters_fruity,0,0.4877990143101027,0,1
+Wheat,acidity,0,0.3986956883900731,0,1
+Wheat,bitternes,3,2.5341468641041853,2,3
+Wheat,sweetness,0,0.4580633552935015,0,1
+Wheat,X4vg,1,1.1120500808921348,1,1
+Wheat,diacetyl,1,0.5111488497368636,0,1
+Wheat,dms,1,1.194655039094782,1,1
+Wheat,metallic,1,1.3865842643571982,1,2
+Wheat,stale_hops,1,0.6881754966777871,1,1
+Wheat,t2n,1,1.2807172341713349,1,1
+Wheat,orange,0,0.0,0,0
+Wheat,coriander,6,6.0,6,6
+Wheat,clove,0,0.0,0,0
+Wheat,lactic,0,0.0,0,0
+Wheat,acetic,0,0.045685115460692566,0,0
+Wheat,barnyard,1,0.639383110547169,0,1
+Wheat,alcohol,3,2.976294488944612,2,3
+Wheat,aftertaste,0,0.033955979955341276,0,1
+Wheat,body,0,0.0,0,1
+Wheat,co2,1,1.109644004985243,0,2
+Wheat,overall,1,0.6101905778085668,0,1

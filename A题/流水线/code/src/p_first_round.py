@@ -72,6 +72,151 @@ def p06():
         print("[PASS] P06 交付物硬校验全部通过")
 
 
+# ---------- P06b 卡片版主交付校验（解法2.0 增补裁定 A1；填分机制=勾选刻度，2026-10-24 用户裁定）----------
+def p06_card():
+    from openpyxl import load_workbook
+    p = R + r"\问题1_感官评分表_卡片版.xlsx"
+    p_new = p.replace(".xlsx", "_new.xlsx")
+    # _new = 规范文件被占用（Excel 打开）时生成器降级另存的最新版；按修改时间取新
+    if os.path.exists(p_new) and (not os.path.exists(p)
+                                  or os.path.getmtime(p_new) > os.path.getmtime(p)):
+        p = p_new
+    if not os.path.exists(p):
+        sev("致命", "P06", "卡片版主交付缺失（A1）")
+        return
+    from q1_card_delivery import get_card_map, BOX_COLS, SUB_ROWS, MARK, sub_category
+    card = get_card_map()
+    m = pd.read_csv(R + r"\问题1_感官评分表.csv", encoding="utf-8-sig")
+    c = pd.read_csv(R + "\问题1_连续分与区间.csv", encoding="utf-8-sig")
+    dims50 = [x for x in m.columns if x != "beer"]
+    mi, ci = m.set_index("beer"), c.set_index("beer")
+    exp = {}
+    for n in range(1, 251):
+        d = {x: int(mi.at[n, x]) for x in dims50}
+        d["A_acetaldehyde"] = int(ci.at[n, "A_acetaldehyde_等级"])
+        d["F_acetaldehyde"] = int(ci.at[n, "F_acetaldehyde_等级"])
+        exp[n] = d
+    wb = load_workbook(p, read_only=True, data_only=False)
+    expect_names = [f"beer_{i}" for i in range(1, 251)] + ["summary"]
+    if wb.sheetnames != expect_names:
+        sev("致命", "P06", f"卡片版 sheet 结构不符：{len(wb.sheetnames)} sheet，首尾={wb.sheetnames[:1]}+{wb.sheetnames[-1:]}")
+        return
+    # need：(row,col) -> 校验规格；覆盖 52 显示格 + Beer# + 强度行勾选格 + 子项出现标记格
+    rowdim = {}                      # (row, side) -> dim
+    need = {card["beer_cell"]: ("beer",)}
+    for (row, col), dim in card["cells"].items():
+        side = "left" if col == 17 else "right"
+        rowdim[(row, side)] = dim
+        if row in SUB_ROWS:
+            need[(row, col)] = ("proj", dim)                          # 显示格=协议投影
+            need[(row, 3 if side == "left" else 19)] = ("mark", dim)  # C/S 出现标记
+        else:
+            need[(row, col)] = ("score", dim)                         # 显示格=等级
+            for k, cc in enumerate(BOX_COLS[side]):
+                need[(row, cc)] = ("tick", side, k)
+    max_row = max(r for r, _ in need)
+    sub_dims = {dim for (row, _), dim in card["cells"].items() if row in SUB_ROWS}
+    bad = []
+    for n in range(1, 251):
+        ws = wb[f"beer_{n}"]
+        got = {}
+        for i_row, row in enumerate(ws.iter_rows(min_row=1, max_row=max_row), start=1):
+            for j, cell in enumerate(row, start=1):
+                k = (i_row, j)
+                if k in need:
+                    got[k] = cell.value
+        for k, spec in need.items():
+            v = got.get(k)
+            tag = spec[0]
+            if tag == "beer":
+                if v != n:
+                    bad.append(f"beer_{n}: Beer#={v}")
+            elif tag == "score":
+                dim = spec[1]
+                if not (isinstance(v, (int, float)) and float(v).is_integer()
+                        and 0 <= v <= 6 and int(v) == exp[n][dim]):
+                    bad.append(f"beer_{n}: {dim} 显示值={v}≠{exp[n][dim]}")
+            elif tag == "proj":
+                dim = spec[1]
+                e = exp[n][sub_category(dim)] if exp[n][dim] > 0 else 0
+                if not (isinstance(v, (int, float)) and float(v).is_integer() and int(v) == e):
+                    bad.append(f"beer_{n}: {dim} 投影显示={v}≠{e}")
+            elif tag == "mark":
+                dim = spec[1]
+                marked = v is not None and str(v).strip() != ""
+                if marked != (exp[n][dim] > 0):
+                    bad.append(f"beer_{n}: {dim} 出现标记={v!r} 应为{'x' if exp[n][dim] > 0 else '空'}")
+            else:  # tick：1–6 勾在分数对应列；0 分或 0 格一律留空
+                side, k_idx = spec[1], spec[2]
+                s = exp[n][rowdim[(k[0], side)]]
+                ticked = v is not None and str(v).strip() != ""
+                if (k_idx == s and s >= 1) and not ticked:
+                    bad.append(f"beer_{n}: {rowdim[(k[0], side)]} 第{k_idx}强度格应勾未勾")
+                if not (k_idx == s and s >= 1) and ticked:
+                    bad.append(f"beer_{n}: {rowdim[(k[0], side)]} 第{k_idx}强度格不应有标记（got={v!r}）")
+        if len(bad) > 20:
+            break
+    # summary 双层校验：①公式文本=模板同款镜像（data_only=False）②缓存值=卡片显示（data_only=True）
+    dimcell = {dim: ("Q" if col == 17 else "AG", row) for (row, col), dim in card["cells"].items()}
+    inv = {"A_ester_fruity": "A_esters_fruity", "F_ester_fruity": "F_esters_fruity", "4vg": "X4vg"}
+    ws_sum = wb["summary"]
+    colkey = None
+    for i, row in enumerate(ws_sum.iter_rows(min_row=1, max_row=251)):
+        if i == 0:
+            colkey = {}
+            for j, cell in enumerate(row, start=1):
+                h = cell.value
+                if h is None:
+                    continue
+                h = str(h).strip()
+                colkey[j] = "beer" if h == "Beer" else (None if h == "comments" else inv.get(h, h))
+            req = {v for v in colkey.values() if v not in ("beer", None)}
+            if req != set(dims50):
+                sev("致命", "P06", "summary 表头维度与主交付不一致")
+                return
+            continue
+        n = i                      # 模板行 2 = beer 1（枚举自 0 起：i 即 beer 号）
+        for j, cell in enumerate(row, start=1):
+            key = colkey.get(j)
+            if key is None:
+                continue
+            if key == "beer":
+                if cell.value != n:
+                    bad.append(f"summary r{n}: beer={cell.value}")
+            else:
+                qag, rw = dimcell[key]
+                expect_f = f"=beer_{n}!${qag}${rw}"
+                if cell.value != expect_f:
+                    bad.append(f"summary r{n}: {key} 公式={cell.value!r}≠{expect_f}")
+        if len(bad) > 20:
+            break
+    wb.close()
+    wb2 = load_workbook(p, read_only=True, data_only=True)   # 缓存值层
+    ws2 = wb2["summary"]
+    for i, row in enumerate(ws2.iter_rows(min_row=2, max_row=251), start=2):
+        n = i - 1
+        for j, cell in enumerate(row, start=1):
+            key = colkey.get(j)
+            if key in (None, "beer"):
+                continue
+            dval = exp[n][key]
+            e = (exp[n][sub_category(key)] if dval > 0 else 0) if key in sub_dims else dval
+            if cell.value != e:
+                bad.append(f"summary r{n}: {key} 缓存值={cell.value}≠{e}")
+        if len(bad) > 30:
+            break
+    wb2.close()
+    if bad:
+        for b in bad[:5]:
+            sev("致命", "P06", f"卡片版与规范不一致：{b}")
+        if len(bad) > 5:
+            sev("致命", "P06", f"卡片版不一致共 {len(bad)} 处（仅示前 5）")
+    else:
+        print(f"[PASS] P06b 卡片版主交付（{os.path.basename(p)}）：251 sheet 结构 / Beer# 序列 / "
+              f"52 显示格（强度=等级、子项=投影） / 强度行勾位 / 子项出现标记 / "
+              f"summary 公式镜像（文本+缓存值双层） 全部通过")
+
+
 # ---------- P04 红线 ----------
 def p04():
     src = open(os.path.join(os.path.dirname(__file__), "common.py"), encoding="utf-8").read()
@@ -115,6 +260,7 @@ def p11():
 
 
 p06()
+p06_card()
 p04()
 p11()
 with open(C.PIPE + r"\评审\P首轮_程序化校验.md", "w", encoding="utf-8") as f:

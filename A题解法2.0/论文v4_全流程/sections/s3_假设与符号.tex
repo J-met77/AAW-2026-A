@@ -1,0 +1,39 @@
+\section{模型假设与符号说明}
+\label{sec:assumption}
+
+\subsection{模型假设}
+\label{sec:assumption-list}
+\begin{enumerate}
+    \item 感官目标真值缺失假设：3.xlsx 仅定义量表协议，数据集不含任何 0--6 序数真值，4.csv 的 z 值在本 250 样本上可比（实测全列中心化、无格点）。
+    \item 相关系数口径假设：2/5/6.csv 均为 Spearman 秩相关且在本 250 样本上计算（原始值重算偏差 $\le 6.7\times10^{-16}$ 实锤）。
+    \item 量纲体系假设：1.csv 特征列按量纲字典分四类处理（log10 浓度/原始浓度/理化 log10/派生汇总），负值非异常（log 列），$-1.824=\log_{10}0.015$ 为检出限删失而非错误值，校准集 0 值为低于检出限。
+    \item 样品独立与风格代表性假设：250 款啤酒相互独立，细风格标签可靠，风格内样本可支撑条件分布估计（经质量门校验）。
+    \item 数据真实与噪声合理假设：化学测量与感官平均 z 值真实反映啤酒属性，残余噪声经品评员平均已部分抵消。
+\end{enumerate}
+
+\subsection{符号说明}
+\label{sec:assumption-notation}
+本文使用的主要符号及含义如表~\ref{tab:symbols}所示。
+\begin{table}[H]
+\centering
+\caption{符号说明}
+\label{tab:symbols}
+\begin{tabular}{cll}
+\toprule
+符号 & 含义 & 单位 \\
+\midrule
+$X\in\mathbb{R}^{250\times231}$ & 规范特征矩阵（对数空间） & -- \\
+$Z\in\mathbb{R}^{250\times50}$ & 4.csv 标准化感官 z 值 & -- \\
+$\hat z,\ \hat s$ & 层0 重建 z 与连续评分估计 & -- \\
+$\mu_d,\ \sigma_d$ & 维度 $d$ 统计锚的尺度参数 & -- \\
+$\mathrm{OAV}_j=c_j/T_j$ & 化合物 $j$ 的香味活性值（浓度/阈值） & -- \\
+$o_\ell=\mathrm{OAV}_{\mathrm{ref}}^{(\ell-1)/5}$ & $\ell$ 级切点的 OAV 当量 & -- \\
+$\rho$ & Spearman 秩相关系数 & -- \\
+$\tau$ & 共表达图边阈值 & -- \\
+$\lambda$ & copula 相关收缩系数 & -- \\
+$\Sigma_\lambda$ & 收缩后的正态得分相关阵 & -- \\
+$G,\ \mathcal{C}$ & 共表达图与社区划分 & -- \\
+$g_{id}$ & 啤酒 $i$ 在维度 $d$ 的整数等级（0--6） & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

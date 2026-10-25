@@ -1,0 +1,12 @@
+{
+ "n_communities": 12,
+ "n_representatives": 9,
+ "jaccard_pre": 0.148,
+ "jaccard_post": 0.231,
+ "top1_freq": {
+  "ENet": 0.44,
+  "GBM": 0.38,
+  "Permutation": 0.31
+ },
+ "负强对数": 89
+}

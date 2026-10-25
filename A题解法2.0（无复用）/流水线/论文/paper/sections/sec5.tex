@@ -1,0 +1,192 @@
+% sec5.tex — 模型一：数据缺失下的感官评分三锚定标定（Q1）
+\section{模型一：数据缺失下的感官评分三锚定标定}\label{sec:q1}
+
+\subsection{问题定位与可识别性}\label{subsec:q1-position}
+
+品评协议（3.xlsx 空白卡）规定了 0--6 的序数量表语义：0 分记 ``Not present''，6 分记 ``Predominant/overwhelming''；而第 4 节数据核查已查明：全数据集不含任何可直接监督的 0--6 序数真值，可用的观测只有 4.csv 的 50 维连续、中心化的 $z$ 值。据此，本文将问题一定位为在``量表协议＋连续观测''双约束下的\textbf{构造性估计}：交付的是最可辩护的 $z\!\to\!0\text{--}6$ 映射产物，而非对某种隐藏真值的恢复（假设 A8）。可识别性基础相应取\textbf{序可比可识别性}——标定只要求逐维单调映射良定义、任意两款的评分保序可比，不要求逆变换复原原始 $z$。
+这一定位直接规定了设计原则：任何一维的评分机制都必须在数据内部可校验，且失效时必须有预注册的回退路径。前者引出化学锚的``三重校验门''，后者引出贯穿全框架的``回退链''。二者共同构成本模型的层级机制。
+
+\subsection{三锚定标定框架}\label{subsec:q1-framework}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig3_three_anchor}
+\caption{统计锚、化学锚与附录维三条路径并联构成本文的标定框架：统计锚（全 50 维兜底，最终承接 43 维）、化学锚（语义直锚 12 候选＋blend 30 维类 OAV，经 $\rho$ 门、$|\beta_1|\ge0.384$ 预检与 $\zeta$ 域三重校验录取 7 维）与附录维，同层 0 化学重建轨一并汇入融合层，再经 bootstrap（$B=1000$，行重采样）产出三层交付。任一校验环节失效即按预注册回退链降级，落点恒为统计锚兜底。机制流转示意，不含任何数据。}
+\label{fig:fig3}
+\end{figure}
+框架由三条锚定路径并联组成（图~\ref{fig:fig3}）：\textbf{统计锚}以 $z$ 的分布形态为唯一信息源，是全 50 维兜底设计并构成\textbf{主路径}，最终承接 43 维；\textbf{化学锚}以官方/文献阈值与气味活度值为绝对语义切点，只录取通过三重校验门的子集（7 维）；\textbf{附录维} $A$/$F$\_acetaldehyde 不在 4.csv 中，以纯化学锚定公式补全并作降置信标注。
+``校验门＋回退链''的层级机制是框架的核心：化学锚候选逐维过门，任一环失效即按预注册回退链降级，断链回退按主路径设计而非异常处理，最终落点恒为统计锚兜底——无真值条件下，每一维的评分来源与置信水平因此始终可审计。
+
+\paragraph{化学重建层（双轨之一）}
+在标定之前，先构建规范特征空间 $X\in\mathbb{R}^{250\times231}$：量纲字典驱动的 log10 浓度与理化 log10 列保持原值，原始浓度与派生汇总列取 $\log_{10}(c+\varepsilon)$（$\varepsilon$ 为列最小正值之半），缺失按风格组内中位数插补（政策见第 4.5 节，假设 A2、A5）；浓度原生单位矩阵 $X_c$（log 列取 $10^{x}$）供气味活度值计算使用。
+化学重建轨在标准化后的 $X$ 上拟合多输出线性模型族——偏最小二乘（PLS，成分数经预扫描选定）、强正则岭回归与等权 L1/L2 混合正则的多任务弹性网络（ENet）——经 10 折 $\times$ 5 次重复交叉验证按逐维 $R^2$ 均值择优（ENet 胜出，见 \S\ref{subsec:q1-valid}），全数据重训得重建值 $\hat{z}$；直通轨则直接以观测 $z$ 进入标定层。
+两轨对照见 \S\ref{subsec:q1-sens}。
+
+\paragraph{统计锚（主路径）}
+统计锚把 $z$ 的分布形态映射为连续分。0 分语义``Not present''在 $z$ 轴上的落点由软原子位置刻画：取左半区（$\le 40\%$ 分位）24 格直方图的峰中心为 $z_{\mathrm{atom}}$。模型设 0 膨胀软原子与 Beta 正部的混合密度
+\begin{equation}\label{eq:5_1}
+f(s)=\varepsilon_{0}\,\varphi_{0,\,0.35}(s)+\bigl(1-\varepsilon_{0}\bigr)\cdot\frac{1}{6}\,\mathrm{B}\!\left(\frac{s}{6};\,\alpha,\beta\right),\qquad s\in[0,6],
+\end{equation}
+其中 $\varphi_{0,\,0.35}$ 为原子宽 0.35 的正态核，$\mathrm{B}(\cdot;\alpha,\beta)$ 为 Beta 密度，$\varepsilon_{0}\in[10^{-3},0.6]$ 为 0 膨胀权重，$\alpha,\beta\in[0.5,50]$，尺度 $\sigma\in[0.05,10]$。线性标定
+\begin{equation}\label{eq:5_2}
+\tilde{s}_i=\mu+\sigma z_i,\qquad \mu=-\sigma\,z_{\mathrm{atom}}
+\end{equation}
+把 $z_{\mathrm{atom}}$ 固定在 0 分原点上。观测数据是 $z$ 本身，视 $\tilde{s}$ 为潜在分数经式 \eqref{eq:5_2} 诱导，由变量替换 $\mathrm{d}\tilde{s}/\mathrm{d}z=\sigma$ 得对数似然
+\begin{equation}\label{eq:5_3}
+\ell=\sum_{i=1}^{N}\ln f(\tilde{s}_i)+N\ln\sigma ,
+\end{equation}
+以 L-BFGS-B 多起点（0.5/1/2）数值极大化；连续分为
+\begin{equation}\label{eq:5_4}
+\hat{s}=\mathrm{clip}(\mu+\sigma z,\,0,\,6).
+\end{equation}
+当极大似然解的中位等级大于 4.5 时触发退化回退，改以边界反解闭式 $\sigma=6/(z_{\max}-z_{\min})$ 重新标定，保证 0--6 值域被铺满。
+
+\paragraph{化学锚（通过校验门的子集）}
+化学锚分两类候选。\textbf{语义直锚}（12 维候选）将感官维与单一化合物一一对应，如 \texttt{bitternes}$\leftrightarrow$ bitterness、\texttt{alcohol}$\leftrightarrow$ ethanol（官方档 1，ethanol 阈 1.757~\%vol）、\texttt{coriander}$\leftrightarrow$ linalool（官方档 1）、\texttt{orange}/\texttt{clove}$\leftrightarrow$ limonene（文献档 2-b，R-(+) 型阈值 200~$\mu$g/L，1.csv 未拆分对映体取 R 型并披露，假设 A7；\texttt{clove} 备选 eugenol 40~$\mu$g/L）\cite{chigo2023,mdpi2025}；被题面点名的 \texttt{dms}/\texttt{diacetyl}/\texttt{t2n} 亦在候选表中。\textbf{blend 维}（30 维）无单一对应物，改用 origin 类 OAV 锚：气味活度值
+\begin{equation}\label{eq:5_5}
+\mathrm{OAV}_{jc}=(X_{c})_{jc}\,/\,T_c
+\end{equation}
+（$T_c$ 为化合物 $c$ 的感官阈值，单位对齐至 $\mu$g/L，假设 A4、A6），类内有官方阈值成员者取 max 聚合。切点按 Fechner 对数等比分档设定：
+\begin{equation}\label{eq:5_6}
+o_\ell=\mathrm{OAV}_{\mathrm{ref}}^{(\ell-1)/5},\qquad \ell=1,\dots,6,
+\end{equation}
+即 $\mathrm{OAV}=1$ 锚 1 级下界、$\mathrm{OAV}_{\mathrm{ref}}=10$ 锚 6 级（其``文献惯例＋工作约定''双重性质见假设 A6）。逐维以 $z\to\ln\mathrm{OAV}$ 线性回归 $\ln\widehat{\mathrm{OAV}}=\beta_0+\beta_1 z$ 反解 $z$ 尺度切点
+\begin{equation}\label{eq:5_7}
+\zeta_\ell=(\ln o_\ell-\beta_0)\,/\,\beta_1 ,
+\end{equation}
+候选维须依次通过三重校验门：（i）逐维 Spearman $\rho$ 门——$\rho\ge0.30$ 记一级锚、$0.10\le\rho<0.30$ 记二级锚、$\rho<0.10$ 或负相关判为断链；（ii）预检——$|\beta_1|\ge\ln 10/6\approx0.384$（切点域覆盖的必要条件，先行拦截以省去无效反解）；（iii）域校验——$\{\zeta_\ell\}$ 排序后须有限、跨度大于 0 且落在 $[-3,3]$ 内。任一环失效按回退链降级：类 OAV 维回退统计锚，语义直锚维按断链处理回退统计锚，断链维明确标注。这套固定配对并非一步到位：最初的设计是让候选维按秩相关绝对值最大的原则自动寻找匹配化合物，原型试算中酯类候选却几乎全部被引到酒精一维上，语义对应被整体淹没，此后才改为按语义与 origin 归类的固定映射。
+
+\paragraph{融合与 bootstrap 区间}
+化学锚维以结点 $(\zeta_\ell,\ \ell-0.5)$ 的分段线性映射 $g(\cdot)$ 融合（截断于 $[0,6]$），统计锚维直接取 $\hat{s}$ 等级化；等级统一为
+\begin{equation}\label{eq:5_8}
+r=\mathrm{round}(\hat{s}).
+\end{equation}
+区间由 bootstrap（$B=1000$，行重采样）给出：重采样下层 0 与标定层逐次重拟合（化学切点全重算、统计锚单起点快拟合、边界反解闭式重解），取 $[2.5\%,97.5\%]$ 分位并取整。附录维不走上述链路，直接 $\hat{s}=\mathrm{clip}\bigl(1+5\log_{10}\mathrm{OAV}/\log_{10}\mathrm{OAV}_{\mathrm{ref}},\,0,\,6\bigr)$，区间为 $\mathrm{OAV}_{\mathrm{ref}}\in\{10,100\}$ 两档的非抽样区间，随交付作降置信标注。
+
+\subsection{锚定分级与退化维披露}\label{subsec:q1-tier}
+
+按上述校验门，50 维的最终归属为：化学锚 7 维（一级锚 5 维＋二级锚 2 维），统计锚 43 维（其中断链回退 3 维单独标注）；按置信标注的四分分布为统计锚 40、一级锚 5、断链--统计锚 3、二级锚 2。
+表~\ref{tab:q1-tier} 节选 7 个化学锚维与 3 个断链维的锚定 $\rho$，50 维全表见附录 \ref{app:tier}。
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{锚定分级节选：7 个化学锚维与 3 个断链维的逐维 Spearman $\rho$}
+\label{tab:q1-tier}
+\begin{tabular}{llll}
+\toprule
+感官维度 & 锚定对象（阈值档） & 锚型 & 锚定 $\rho$ \\
+\midrule
+\texttt{alcohol} & ethanol（官方档 1） & 语义直锚·一级 & 0.8171 \\
+\texttt{bitternes} & bitterness 理化（官方档 1） & 语义直锚·一级 & 0.6822 \\
+\texttt{lactic} & lactic（官方档 1） & 语义直锚·一级 & 0.4475 \\
+\texttt{A\_hops\_citrus} & Hops 类 OAV（max 聚合） & 类 OAV·一级 & 0.3526 \\
+\texttt{clove} & limonene（文献档 2-b） & 语义直锚·一级 & 0.3423 \\
+\texttt{orange} & limonene（文献档 2-b，R 型） & 语义直锚·二级 & 0.2960 \\
+\texttt{coriander} & linalool（官方档 1） & 语义直锚·二级 & 0.1774 \\
+\midrule
+\texttt{diacetyl} & ---（断链） & 断链$\to$统计锚 & $-0.0915$ \\
+\texttt{dms} & ---（断链） & 断链$\to$统计锚 & $0.0879$ \\
+\texttt{t2n} & ---（断链） & 断链$\to$统计锚 & $-0.1505$ \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\small
+注：数据源 \texttt{results\textbackslash figures\_data\textbackslash F4\_锚定分级表.csv}（50 维全表见附录 \ref{app:tier}）。
+\end{flushleft}
+\end{table}
+
+化学锚 7 维中必须指出：行为良好的仅 \texttt{bitternes}、\texttt{lactic}、\texttt{alcohol} 三维——V1b 锚定 $\rho$ 的 bootstrap 95\% 置信区间显示 \texttt{alcohol} $[0.77,0.85]$、\texttt{bitternes} $[0.60,0.75]$ 整体强稳，而 \texttt{coriander} 区间下限仅 0.045；其余 4 维呈退化形态（表~\ref{tab:q1-degen}）。
+等级 5 的全部 17 个格与等级 6 的全部 483 个格恰由两个饱和维贡献。
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\caption{退化维披露表（常数 3 维＋饱和 2 维的形态与成因）}
+\label{tab:q1-degen}
+\begin{tabular}{@{}lllp{6.6cm}@{}}
+\toprule
+维度 & 退化形态 & 等级分布 & 成因机制 \\
+\midrule
+\texttt{orange} & 常数维 & $250/250=0$ & limonene 阈 200~$\mu$g/L 普遍亚阈，全体低于 1 级切点 \\
+\texttt{clove} & 常数维 & $250/250=0$ & 同上（limonene 直锚，备选 eugenol 40~$\mu$g/L） \\
+\texttt{dms} & 常数维 & $250/250=1$ & 断链回退统计锚路径上的分布集中 \\
+\texttt{coriander} & 饱和维 & $249/250=6$ & linalool 阈 27~$\mu$g/L 下 OAV 普遍超过 $\mathrm{OAV}_{\mathrm{ref}}=10$ \\
+\texttt{A\_hops\_citrus} & 饱和维 & $234/250=6$ & 类内 OAV max 聚合普遍越过第 6 切点 \\
+\bottomrule
+\end{tabular}
+\begin{flushleft}\small
+注：计数出自交付机读层逐维 \texttt{value\_counts} 复算；成因机制按预注册锚定链路归因。
+\end{flushleft}
+\end{table}
+
+附录 \ref{app:tier} 对上表五行加注（交付 schema 不变），卡片版交付中附录维``纯化学锚定降置信''批注沿用同一范式。
+
+\subsection{三层交付形态}
+
+交付采用三层形态：机读 CSV（$250\times51$，beer＋50 维 0--6 整数宽表）、区间 CSV（$\hat{s}$ 与 95\% 置信区间及附录置信标注，共 161 列）、卡片式 xlsx（251 sheet，52 维卡片口径＝28 强度行＋24 子项行）。
+子项行显示格取协议投影（出现时继承所属分类的强度），此为对品评协议填表规范的事实性转写。样卡截图见附录 \ref{app:card}。
+
+\subsection{验证族与外部基线}\label{subsec:q1-valid}
+
+验证族从机制一致、重采样稳定与结构保真三面检视。机制层面，化学轨与统计轨的二次加权 $\kappa$ 为 $V1=0.1159$，两套机制的逐款一致性弱，如实呈现；重采样层面，bootstrap 等级翻转率 $V2=0.2220$（停机线 $\le0.5$ 达标），跳级率（$|\Delta|\ge2$）$V2b=0.0231$，最大跳级 $V2c=6$ 级（与 \texttt{coriander} 区间宽 6 同源）。
+结构层面，$V3=0.8251$：重建等级的 50 维两两相关结构对 5.csv 真实感官相关矩阵的元素级 Spearman 一致性，达邻域线 $\ge0.75$。须强调，$V3$ 表征的是\textbf{维度间相关结构}的一致性（为秩单调变换所保持），而非逐样本预测准确率。
+$V3$ 采用桥接表 50/50 全桥接、成对删除缺失后 1081 对的统计范围（$\binom{50}{2}=1225$ 对中 144 对因常数维缺失传播被成对剔除），图~\ref{fig:fig13} 的图注同此。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.6\textwidth]{fig4_layer0_vs_s3}
+\caption{把层 0 化学重建的逐维交叉验证 $R^2$（弹性网络，10 折 $\times$ 5 次重复，纵轴）与外部基线 zenodo Table S3 GradientBoosting 逐维 $R^2$（横轴）对照：50 维中 23 维（三角形）落在 $y=x$ 参考线上方实现逐维反超，均值 0.1670 对 0.1894 的总差距由右下侧近噪声维集中贡献。依据 S1\_层0逐维性能对S3.csv 绘制。}
+\label{fig:fig4}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.6\textwidth]{fig13_v3_scatter}
+\caption{V3 结构一致性对比：本文重建等级的维度间 Spearman $\rho$（横轴）对 5.csv 真实感官相关矩阵 $\rho$（纵轴）的散点与线性拟合 $y=0.588x+0.026$，点云整体沿对角方向延展，V3$=$0.8251 即该批点上的元素级 Spearman。口径为桥接表 50 维全桥接、成对删 NaN 后 1081 对上三角（$\binom{50}{2}=1225$ 对中 144 对因常数维缺失传播被成对剔除）；若仅取 43 个统计锚维则为 903 对，本文统一按 50 维全桥接口径计。图中散点取自 D2\_V3结构对比.csv（1081 行）。}
+\label{fig:fig13}
+\end{figure}
+外部基线方面，化学重建层的交叉验证均值为：ENet $R^2=0.1670$（邻域 $[0.10,0.25]$ 达标）$>$ PLS $0.1134$ $>$ 岭回归 $-0.0169$（负值弃用）。
+与数据集原始论文的 zenodo Table S3 逐维 GradientBoosting 基线（均值 $0.1894$）\cite{schreurs2024} 相比，本文模型在 50 维中的 23 维逐维反超，差距集中于近噪声维（图~\ref{fig:fig4}）。
+
+\subsection{等级分布与结构一致性联立解释}\label{subsec:q1-dist}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{fig15_grade_oavref}
+\caption{等级分布与 OAV$_{\mathrm{ref}}$ 敏感性双面板：左面板为 12500 个交付格（250 款 $\times$ 50 维）按锚型堆叠的七级计数（0--6 级依次 3524/7102/940/286/148/17/483），等级 5/6 两端合计 500 格恰由 coriander 与 A\_hops\_citrus 两个饱和维贡献；右面板为 OAV$_{\mathrm{ref}}$（气味活度值 6 级锚点）由 10 增至 100 时 7 个化学锚维的逐格等级差异率（均值 0.564，虚线）与维度间结构相关 0.988——逐格等级随锚点显著移动、coriander 维排序 Spearman 0.3395 为最低维，不作``多数维不变''表述。两个面板分别依据 D6\_等级分布分锚.csv 与 D1\_OAVref敏感性.csv 绘制。}
+\label{fig:fig15}
+\end{figure}
+等级分布与 $V3$ 的高值并存，须联立解释而非回避。最直接的一条是等级集中：50 维 $\hat{s}$ 的 85.0\%（10626/12500）落在 $[0,1.5)$，统计锚路径维 91.7\%（9863/10750）低于 1.5（其 5\%/50\%/95\% 分位为 $0.03/0.78/1.71$）——统计锚把 $z$ 的 $\pm2$ 标准差域压进约 2 个等级，0--6 量表的上半段仅化学锚（OAV 型强度）可达，即统计锚维的有效等级分辨率约 2 级。分布集中还连带一个技术后果：3 个常数维使 $\binom{50}{2}-1081=144$ 对被成对剔除。至于 $V3$，它度量的是维度间相关结构（秩单调变换保持）的一致性，与等级向低端集中的分布形态并不矛盾。
+全量七级计数为 $3524/7102/940/286/148/17/483$（和 12500，等于 $250\times50$ 的格数硬不变量），分锚型堆叠见图~\ref{fig:fig15} 左。
+
+\subsection{断链归因}\label{subsec:q1-broken}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.6\textwidth]{fig14_broken_oav}
+\caption{以超阈占比为标尺检视三个断链维：\texttt{diacetyl} 0.456、\texttt{dms} 0.672、\texttt{t2n} 0.160（圆点）全部高于 43 个有官方阈值背景化合物的中位 0.068（虚线），其中 \texttt{dms} 已达背景中位的近十倍——断链成因是浓度普遍越阈压缩了 OAV（气味活度值）的秩信息（阈值跨越），而非特征识别失败；仅 \texttt{t2n} 呈相对亚阈形态。超阈占比按各维 250 款中 OAV$>$1 的比例计。作图依据为 D4\_断链OAV证据.csv。}
+\label{fig:fig14}
+\end{figure}
+断链 3 维并非``特征无识别力''：以各自锚化合物的超阈占比衡量，\texttt{diacetyl} 0.456、\texttt{dms} 0.672、\texttt{t2n} 0.160，而 43 个有阈化合物背景的超阈占比中位仅 0.068。
+断链的主因是\textbf{阈值跨越}——浓度普遍越过（或低于）阈值时，$\mathrm{OAV}$ 对 $z$ 的秩信息被压缩，逐维 $\rho$ 随之失效——而非特征识别失败；仅 \texttt{t2n} 呈相对亚阈形态（0.160 略高于背景中位，其感官阈值 0.05~$\mu$g/L 下多数样本接近阈下）\cite{santos2003}。
+图~\ref{fig:fig14} 给出三断链维对背景分布的对照。
+
+\subsection{表面效度与区间信息量}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.6\textwidth]{fig16_surface_heatmap}
+\caption{表面效度热图（5 风格 $\times$ 8 关键维，格值为中位等级 0--6）：苦味、酒精与酸味的风格梯度方向全部正确——\texttt{Tripel} 的 \texttt{alcohol} 中位 4 级高于其余四风格（均 3 级），\texttt{Kriek} 与 \texttt{Lambic} 的 \texttt{acetic} 为 2 级而其余风格为 0；\texttt{coriander} 行全 6（饱和伪区分）与 \texttt{orange} 行全 0（恒 0 伪区分）两行即表~\ref{tab:q1-degen} 披露的退化维。图中各格数值取自 D5\_表面效度热图.csv。}
+\label{fig:fig16}
+\end{figure}
+表面效度按 5 个风格 $\times$ 8 个关键维的中位等级检视：苦味、酒精与酸味的风格梯度方向全部正确，例如 \texttt{Tripel} 的 \texttt{alcohol} 中位 4 级高于其余四风格（均 3 级），酸啤风格 \texttt{Kriek} 与 \texttt{Lambic} 在 \texttt{acetic} 上给出 2 级而 \texttt{Pils/Lager}、\texttt{Blond} 为 0 级。
+热图中 \texttt{coriander} 行全 6（饱和伪区分）与 \texttt{orange} 行全 0（恒 0 伪区分）两行明确标注（图~\ref{fig:fig16}），与表~\ref{tab:q1-degen} 的披露一致。区间信息量方面，bootstrap 区间的全局中位宽 1.0 级，优于预注册线 2.0（邻域 $\le2.5$ 亦达标）；逐维区间宽度分布见第 8.3 节图~\ref{fig:fig17}。
+
+\subsection{OAV\_ref 敏感性与双轨对照}\label{subsec:q1-sens}
+
+$\mathrm{OAV}_{\mathrm{ref}}$ 由 10 增至 100 的敏感性按实跑数字披露：7 个化学锚维的平均逐格等级差异率为 0.564，维度间结构相关 0.988；逐维 $\hat{s}$ 排序的 Spearman 除 \texttt{coriander} 0.3395 外均 $\ge0.9541$（\texttt{orange}/\texttt{clove} 为常数维不可计算）。
+分档锚点对绝对切点影响显著、对保序结构影响有限，明细见附录 \ref{app:oavref}，与第 8.1 节灵敏度总表对账。双轨对照（直通 $z$ 轨对化学重建轨，共享样本一致性检查、非独立验证）的全 50 维 Spearman 中位为 0.5185；分锚型中位以语义直锚·一级 0.8435 最高、断链 0.4561 居中、语义直锚·二级 $-0.0154$ 最低——后者正由 \texttt{orange}/\texttt{coriander} 两个退化维拖累。
+作为直通路径的参照，7.csv 的 183 个可用描述符列经秩变换与两段 PLS 的路径消融，端到端样本内均值 $R^2=0.2689$。
+50 维明细见附录 \ref{app:dual}。

@@ -1,0 +1,39 @@
+% ============================================================================
+% preamble.tex —— L09 公式 LaTeX 支撑（2026-10-24）
+% 用法：L15 主文件 main.tex/paper.tex 中 \input{preamble}（须在 \documentclass
+%       [12pt,a4paper]{ctexart} 之后、\begin{document} 之前）。
+% 依据：论文\大纲契约.md §五-2/3/7（ctexart、xelatex、公式按章节编号(5.3)、
+%       图表全文连续编号）；specs\GLOSSARY.md §二（符号记法）。
+% ============================================================================
+% ---- 数学与表格基础 ----
+\usepackage{amsmath}          % equation/align/aligned/\text/\eqref/\binom
+\usepackage{amssymb}          % \mathbb 等
+\usepackage{booktabs}         % 三线表 \toprule\midrule\bottomrule（契约 §五-8）
+\usepackage{longtable}        % 长表（sec3 表2b、附录 A5/A6）
+\usepackage{threeparttable}   % 表注脚标（备用，L15 可用）
+\usepackage{graphicx}         % \includegraphics
+\graphicspath{{../figures/}{figures/}}  % 契约 §五-6：论文\figures\（PDF 矢量件）
+% ---- 伪代码（sec7 投影精修算法用；algorithmic 语法 \REQUIRE/\STATE/\IF）----
+\usepackage{algorithm}
+\usepackage{algorithmic}
+% ---- 版式（契约 §五-3：上下 2.0cm、左右 2.5cm、无页眉、页码脚中）----
+\usepackage[a4paper,top=2.0cm,bottom=2.0cm,left=2.5cm,right=2.5cm,
+            footskip=1.0cm]{geometry}  % 页脚距 1.75cm 由 L15 按模板微调
+% ---- 编号 ----
+\setcounter{secnumdepth}{3}   % 编号到 subsubsection
+\setcounter{tocdepth}{2}      % 目录只到 subsection（契约 §五-5）
+\allowdisplaybreaks           % 长推导跨页
+% 公式编号：按章节前缀 (5.3)（契约 §五-7；ctexart 无 \thechapter，用 \thesection）
+\numberwithin{equation}{section}
+% 图表编号：全文连续 图1–图15 / 表1–表9（契约 §五-6/8）——不按章分组；
+% 附录 A 前缀切换由 appendix.tex 自带 \renewcommand{\thetable}{A\arabic{table}} 等完成。
+% ---- 符号缩写（与 GLOSSARY §二逐字一致；正文中已按此记法书写，宏供后续章节复用）----
+\newcommand{\zhat}{\hat{z}}                            % ẑ：层0化学重建 z 预测值（#4）
+\newcommand{\shat}{\hat{s}}                            % ŝ：连续分（#10）
+\newcommand{\OAVref}{\mathrm{OAV}_{\mathrm{ref}}}      % OAV_ref 分档锚点常数（#16）
+\newcommand{\Slambda}{\Sigma_{\lambda}}                % Σ_λ 收缩相关矩阵（#27）
+\newcommand{\Rnum}{\mathbb{R}}                         % 实数集
+\newcommand{\ind}{\mathbf{1}}                          % 指示函数（sec7 质量门）
+% ---- 超链接（最后加载；匿名版无彩色边框）----
+\usepackage[hidelinks]{hyperref}
+% ============================================================================

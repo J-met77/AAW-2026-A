@@ -1,0 +1,10 @@
+﻿dim,compound,rho_total,rho_within,sign_keep
+bitternes,bitterness,0.6821667025713191,0.426,True
+X4vg,X4VG,0.4726175296122828,0.436,True
+metallic,iron,0.2441312687216218,0.345,True
+orange,limonene,0.2960482247188436,0.314,True
+coriander,linalool,0.17735070058689378,0.288,True
+clove,limonene,0.3423166863770366,0.329,True
+lactic,lactic_acid.mg.L.,0.4475322568342476,0.256,True
+acetic,acetic_acid.g.L.,0.3543263650185447,0.1,True
+alcohol,ethanol..v.v.,0.8171474389230695,0.52,True

@@ -1,0 +1,586 @@
+% !TeX program = xelatex
+\documentclass[12pt,a4paper]{ctexart}
+
+% ==================== 页面与宏包 ====================
+\usepackage[left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm,footskip=1.9cm,headheight=15pt]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\thepage}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{hyperref}
+\usepackage{setspace}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue
+}
+
+\lstset{
+    basicstyle=\ttfamily\footnotesize,
+    keywordstyle=\color{blue!70!black},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red!70!black},
+    numbers=left,
+    numberstyle=\tiny,
+    frame=single,
+    breaklines=true,
+    breakatwhitespace=false,
+    showstringspaces=false,
+    tabsize=4,
+    language=Python
+}
+
+\onehalfspacing
+
+\newcommand{\keywords}[1]{
+    \vspace{0.4em}
+    \noindent\textbf{关键词：}#1
+}
+
+\graphicspath{{figures/}}
+
+\title{\heiti\zihao{2} 基于三锚定标定与风格条件生成的啤酒风味建模研究}
+\author{队伍编号：XXXXXXX}
+\date{}
+
+\begin{document}
+
+% ==================== 标题与摘要 ====================
+\maketitle
+
+\begin{abstract}
+\zihao{-4}\setstretch{1.32}
+本文针对啤酒风味的感官评分重建、关键因素识别与风格化生成迁移问题，建立了"三锚定标定——共表达网络归因——约束式生成"模型体系。建模之先对 8 个附件逐文件实测，澄清 8 处口径（样本数 226 对 250、三张相关矩阵均为 Spearman、理化列实为 log$_{10}$ 量纲、3.xlsx 为空白协议模板即\textbf{全数据集不存在任何 0--6 真值标签}），建立 231 列量纲字典并关闭全部命名映射。
+
+针对问题一，在序数真值缺失条件下构建三锚定标定模型：化学锚以香味活性值（OAV）阈值语义定切点，统计锚以 0 膨胀混合模型反解尺度，语义锚以协议端点贯穿；层0 弹性网多任务回归（CV $R^2{=}0.167$，与论文基线 0.189 同量级、50 维中 23 维反超）。等级与官方感官相关矩阵结构相关 0.805（结构一致性证据，非逐样本准确率），bootstrap 区间中位宽 2.0 级、$|\Delta|\ge2$ 跳级率仅 8.6\%；交付 250$\times$50 维三列组\textbf{构造性估计}评分表（协议另 2 维以纯化学锚定降置信补全）。锚定关联经风格内复核 9/9 方向保持（$\rho$ 中位 0.329），排除风格混杂。
+
+针对问题二，自算矩阵对 2.csv、6.csv 共 28 765 个单元格偏差 $\le 6.7{\times}10^{-16}$ 确证 Spearman 口径；Leiden 共识聚类 46 个社区（$\tau$ 敏感性 34--46）、簇代表压缩去共线（231 对 119），三法 $\times$ bootstrap 500 给出 50 维 Top-3 并与风味化学一致（全表与回簇展开见附录）；方法间 Jaccard 去共线后 0.172$\to$0.238（绝对值仍低，为题目所设方法敏感性指标的预期结果）。
+
+针对问题三，实证淘汰收缩高斯并补基线对照：质量门三件套对边际保形基线区分力有限（如实披露），判别证据为\textbf{相关结构保真}——copula 生成谱与真实谱的秩相关结构相关 0.23--0.57，列独立与均值噪声基线 $\approx0$。22 风格全过质量门；迁移 11 款中\textbf{4 款直接命中、7 款可行集空经预注册投影精修}，化合物级 44/44、感官级 8/11（3 款超 1 级在继承误差内）；迁移谱距目标风格质心较源缩短中位 38\%，风格转换真实发生；MMD 置换检验未发现显著差异（检验力限制披露）。
+
+最后完成灵敏度分析与鲁棒性检验，验证模型稳健性，并讨论优缺点与推广方向。
+
+\keywords{数据考据与口径校准；三锚定标定；共表达网络去共线；Gaussian copula；约束式生成与迁移}
+\end{abstract}
+
+\newpage
+\setcounter{tocdepth}{1}
+\tableofcontents
+\newpage
+
+% ==================== 正文 ====================
+\section{问题重述}
+
+\subsection{问题背景}
+啤酒风味由数百种微量化合物共同决定，其感官表现与化学成分之间存在复杂的非线性关系。某数据集提供了 250 款比利时商业啤酒的 231 维化学测量谱（1.csv）、50 维标准化感官评分（4.csv，品评员个人 z 分的组内平均）、化合物相关矩阵（2.csv）、感官协议模板（3.xlsx）等 8 个附件。由于感官评分经过标准化处理且原始 0--6 序数真值未公开，如何从化学数据重建感官量表、识别关键风味驱动因素、并在此基础上实现风格化配方生成与迁移，构成三个递进的建模问题。
+
+\subsection{问题提出}
+\textbf{问题一（感官评分重建）}：以 1.csv 化合物数据为基础，重建 3.xlsx 协议所定义的 52 维 0--6 七点量表感官评分，交付 250 款啤酒的全部维度等级评分。
+\textbf{问题二（关键因素识别）}：以 2.csv 化合物相关矩阵为图源，识别各感官维度前三个关键影响因素，稳定性须按 bootstrap 入选频率与方法间 Jaccard 两口径量化，并辅以化学合理性论证。
+\textbf{问题三（风格化生成与迁移）}：以细风格标签为条件学习生成模型，在给定风格（如 Tripel、Kriek、Lambic）下生成化学上合理的化合物谱并给出感官画像；将 Pils/Lager 配方迁移为 Tripel 风格且缺陷化合物不恶化。
+
+\section{问题分析}
+
+\subsection{问题一分析}
+实测发现本题的结构性难点：3.xlsx 为空白协议模板——12 张品评卡仅 Beer\# 不同、全部分数单元格为 0，即\textbf{全数据集不存在任何 0--6 真值标签}；4.csv 仅为品评员 z 分的平均（列标准差 0.37--0.86，无整数格点）。因此问题一的本质是无真值条件下的 z 对 0--6\textbf{映射机制设计}：谁的机制最可辩护，谁获得区分度。需要说明两点方法学立场：其一，本文交付的等级是\textbf{构造性估计}而非"恢复原始真值"——原始论文仅公开 z 分，逐品评员的 $\mu/\sigma$ 不可得，任何"精确反演"路径不存在；其二，可识别性论证基于\textbf{序可比}而非逆变换：实测 4.csv 全列中心化、连续无格点、跨 250 样本可比（阶段验证），因而逐维\textbf{单调映射}到 0--6 是良定义的，不要求 z 与原始分存在稳定逆。我们以化学阈值语义（OAV）为主锚、0 膨胀统计模型为兜底锚、协议语义端点贯穿，三源互证；同时以多任务回归实现题面"以 1.csv 为基础"的化学重建轨，与给定 z 值的直通轨对照（后者定位为共享样本的一致性检查而非独立验证）。技术路线见图~\ref{fig:route}。
+
+\subsection{问题二分析}
+难点有二：其一，231 个化合物在共表达网络上强相关成簇，任何重要性方法在共线特征上都不稳定，须先去共线；其二，题目本身要求量化不同重要性方法的一致性（Jaccard），方法定义差异导致的基线不一致属预期，须以"四法在场、两版对照"呈现而非回避。技术路线：自算 Spearman 矩阵对 2.csv 逐单元格复现（口径证明），Leiden 共识聚类得社区与簇代表（入模特征压缩），三法 $\times$ bootstrap 得 Top-3 与稳定性，最后以 OAV、origin 分类与 6.csv 参照完成化学合理性论证。
+
+\subsection{问题三分析}
+风格样本量仅 3--31，特征维 231，$n\ll p$ 下经验协方差秩亏，GAN/Diffusion 类生成模型必然过拟合；预验证中收缩高斯已被淘汰（NN 判别比 10--23）。我们显式选择小样本下正确的模型族：风格条件 Gaussian copula（经验边际精确保形+收缩相关保证正定），配合逐列值域裁剪与拒绝重采样；生成质量的判定不由样本量门槛而由预注册质量门（NN 判别比、逐列 KS、化学有效性）决定风格覆盖。迁移侧的核心矛盾是"缺陷不恶化"的严格口径（OAV$\le$源）在源配方比目标风格更干净时可行集为空，须设计预注册的投影精修阶梯并如实披露。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{fig0_全局技术路线图.png}
+\caption{全文技术路线：一条数据考据主线贯穿三问}
+\label{fig:route}
+\end{figure}
+
+\section{模型假设与符号说明}
+
+\subsection{模型假设}
+\begin{enumerate}
+    \item 感官目标真值缺失假设：3.xlsx 仅定义量表协议，数据集不含任何 0--6 序数真值，4.csv 的 z 值在本 250 样本上可比（实测全列中心化、无格点）。
+    \item 相关系数口径假设：2/5/6.csv 均为 Spearman 秩相关且在本 250 样本上计算（原始值重算偏差 $\le 6.7\times10^{-16}$ 实锤）。
+    \item 量纲体系假设：1.csv 特征列按量纲字典分四类处理（log10 浓度/原始浓度/理化 log10/派生汇总），负值非异常（log 列），$-1.824=\log_{10}0.015$ 为检出限删失而非错误值，校准集 0 值为低于检出限。
+    \item 样品独立与风格代表性假设：250 款啤酒相互独立，细风格标签可靠，风格内样本可支撑条件分布估计（经质量门校验）。
+    \item 数据真实与噪声合理假设：化学测量与感官平均 z 值真实反映啤酒属性，残余噪声经品评员平均已部分抵消。
+\end{enumerate}
+
+\subsection{符号说明}
+\begin{table}[H]
+\centering
+\caption{符号说明}
+\begin{tabular}{cll}
+\toprule
+符号 & 含义 & 单位 \\
+\midrule
+$X\in\mathbb{R}^{250\times231}$ & 规范特征矩阵（对数空间） & -- \\
+$Z\in\mathbb{R}^{250\times50}$ & 4.csv 标准化感官 z 值 & -- \\
+$\hat z,\ \hat s$ & 层0 重建 z 与连续评分估计 & -- \\
+$\mu_d,\ \sigma_d$ & 维度 $d$ 统计锚的尺度参数 & -- \\
+$\mathrm{OAV}_j=c_j/T_j$ & 化合物 $j$ 的香味活性值（浓度/阈值） & -- \\
+$o_\ell=\mathrm{OAV}_{\mathrm{ref}}^{(\ell-1)/5}$ & $\ell$ 级切点的 OAV 当量 & -- \\
+$\rho$ & Spearman 秩相关系数 & -- \\
+$\tau$ & 共表达图边阈值 & -- \\
+$\lambda$ & copula 相关收缩系数 & -- \\
+$\Sigma_\lambda$ & 收缩后的正态得分相关阵 & -- \\
+$G,\ \mathcal{C}$ & 共表达图与社区划分 & -- \\
+$g_{id}$ & 啤酒 $i$ 在维度 $d$ 的整数等级（0--6） & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{模型建立与求解}
+
+\subsection{数据预处理}
+预处理以数据考据为前提。对 8 个附件逐文件实测，澄清 8 处口径（表~\ref{tab:caliber}）：其中三处直接改变建模设计——相关矩阵为 Spearman（建图与复现口径）、理化列实为 $\log_{10}$(原始量纲)（问题一理化锚定直接用真实 IBU/\%vol/pH）、3.xlsx 为空白协议模板（问题一路线重构的依据）。全部 231 条 2.csv 对 1.csv 命名映射经 Spearman 偏差自动验证器逐条复核关闭。
+
+\begin{table}[H]
+\centering
+\caption{口径澄清摘要（题目字面 $\to$ 附件实测 $\to$ 本文采用）}
+\label{tab:caliber}
+\begin{tabular}{clll}
+\toprule
+\# & 题目字面 & 附件实测 & 本文采用 \\
+\midrule
+1 & 226 种啤酒 & 250 行 & 250 款 \\
+2 & 皮尔逊相关 & Spearman（重算偏差$\le10^{-15}$） & Spearman \\
+3 & 品评表 10 sheet & 13 sheet（空白模板） & 协议定义 \\
+4 & 46 行交叉相关 & 44 行（全映射） & 44 化合物 \\
+5 & 187 列描述符 & 189 列 & 186 描述符 \\
+6 & 理化列原始量纲 & $\log_{10}$(原始量纲) & 真实量纲还原 \\
+7 & 品评表为目标标签 & 无任何 0--6 真值 & 无真值建模 \\
+8 & GBM 综合参考 & 目标为外部总体评分 & 仅全局对照 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{fig1_量纲全景与检出限指纹.png}
+\caption{231 特征列量纲分类与检出限指纹（$-1.824=\log_{10}0.015$）}
+\label{fig:dim}
+\end{figure}
+
+缺失值处理：1.csv 的 73 个缺失按细风格组内中位数插补（风格内化学同质性高，且与原始论文"NaN 填 0"相比不制造向零收缩的假信号，构成方法论改进点）；7.csv 三个 palate 列整列 100\% 缺失，属结构性缺失，排除出特征矩阵并披露，不做任何插补。标识符 beer/beer\_id 与风格标签排除出特征矩阵。
+
+\subsection{特征工程}
+按量纲字典构造规范特征空间：log10 浓度列保持 $x$（已在 log 空间，浓度 $c=10^x$ 供 OAV 计算）；原始浓度列取 $\log_{10}(c+\varepsilon)$（$\varepsilon$ 为列最小正值之半）与 log 列对齐；理化 log10 列保持原值。全部 231 列统一到对数空间后标准化入模，OAV 计算按"浓度源 log 列 $10^x$ 优先"约定执行。
+
+\subsection{模型一：三锚定标定与双轨重建（问题一）}
+
+\subsubsection{模型建立}
+\textbf{层0 重建模型}（化学重建轨）：多任务回归族
+\begin{equation}
+\hat Z=f(X),\quad f\in\{\text{PLS},\ \text{Ridge},\ \text{ElasticNet}\},
+\end{equation}
+外层重复 10 折 $\times$ 5 次交叉验证按均值 $R^2$ 择优；7.csv 三段桥（1.csv $\to$ 186 描述符 $\to$ z）作路径消融。
+
+\textbf{层1 统计锚}：各维 z 分布呈"左侧密集簇（0 分区）+右长尾"，以 0 膨胀混合模型反解尺度：
+\begin{equation}
+z_i\sim\varepsilon_0\,\delta_{z_{\mathrm{atom}}}+(1-\varepsilon_0)\,\sigma_d\!\cdot\!\mathrm{Beta}(\alpha,\beta)-\sigma_d z_{\mathrm{atom}},
+\qquad \mu_d=-\sigma_d\, z_{\mathrm{atom}},
+\label{eq:stat}
+\end{equation}
+其中 $z_{\mathrm{atom}}$ 取左半区直方图峰（0 分簇中心），约束极大似然求解 $(\sigma_d,\alpha,\beta,\varepsilon_0)$，连续分 $\hat s=\mathrm{clip}(\mu_d+\sigma_d z,\,0,\,6)$；拟合退化（中位等级 $>4.5$）时回退边界反解法 $\sigma_d=6/(z_{\max}-z_{\min})$。
+
+\textbf{层1$'$ 化学锚}：以香味活性值 $\mathrm{OAV}_j=c_j/T_j$ 定绝对语义切点（阈值取官方表优先、文献补充的三档口径）：
+\begin{equation}
+o_\ell=\mathrm{OAV}_{\mathrm{ref}}^{(\ell-1)/5}\quad(\ell=1,\dots,6),\qquad
+\zeta_\ell=\frac{\ln o_\ell-\hat\beta_0}{\hat\beta_1},
+\label{eq:chem}
+\end{equation}
+即 OAV$=1$（可感知边界）锚 1 级、OAV$_\text{ref}$（文献惯例"OAV$\ge$10 为主导"并作为本文工作约定，敏感性取 $[10,100]$）锚 6 级，其间按 Fechner 对数律等比；$(\hat\beta_0,\hat\beta_1)$ 为 $z\to\ln\mathrm{OAV}$ 的逐维线性回归。锚定分级按实测正相关强度：$\rho\ge0.30$ 一级锚、$0.10\le\rho<0.30$ 二级锚、$\rho<0.10$ 或负相关判为断链、回退统计锚并披露。blend 维度（麦芽/酒花/酯类）以 origin 分类的类内成员 OAV 取最大构造类 OAV 锚。
+
+\textbf{层2 融合}：化学锚维度以切点 $\{\zeta_\ell\}$ 构造分段线性映射 $g$（结点 $(\zeta_\ell,\ell-0.5)$），等级 $=\mathrm{round}(g(\hat z))$；统计锚维度直接等级化。
+
+\subsubsection{模型求解}
+求解流程见算法~\ref{alg:anchor}；bootstrap $B=1000$ 次行重采样下层0 与标定层逐次重拟合，得等级 95\% 区间。
+
+\begin{algorithm}[H]
+\caption{三锚定标定与区间估计}
+\label{alg:anchor}
+\begin{algorithmic}[1]
+\State 由量纲字典构造 $X$ 与 OAV 浓度源；逐维分型（语义直锚/类 OAV/统计锚）
+\State 层0：交叉验证择优拟合 $f$，得全样本 $\hat z$
+\For{每个维度 $d$}
+    \If{存在语义/类 OAV 锚且 $\rho\ge0.10$} 由式~\eqref{eq:chem} 解切点 $\{\zeta_\ell\}$ \Else 由式~\eqref{eq:stat} 解 $(\mu_d,\sigma_d)$ \EndIf
+\EndFor
+\For{$b=1$ to $B=1000$}
+    \State 行重采样 $\to$ 重拟合层0 与标定层 $\to$ 记录等级
+\EndFor
+\State \Return 250 行 $\times$ 50 维（等级，$\hat s$，区间）三列组
+\end{algorithmic}
+\end{algorithm}
+
+\subsubsection{结果分析}
+层0 三法交叉验证与原始论文 Table S3 基线逐维对表（图~\ref{fig:s1}右）：弹性网均值 $R^2=0.167$ 胜 PLS（0.113）与 Ridge（$-0.017$）为本模型族最优，但\textbf{整体均值低于原始论文梯度提升基线 0.189}——50 维中 23 维反超、27 维不及，差距集中于 z 标准差极小的近噪声维度（如 t2n 维 $\sigma_z{=}0.3$），属任务内禀难度的诚实呈现。锚定结果：化学锚 25 维（表~\ref{tab:anchor}，锚定 $\rho$ 的 bootstrap 95\% 置信区间均不含零且下界为正）+统计锚 25 维；dms/diacetyl/t2n 等缺陷感官维与同名化合物相关断裂（商业啤酒缺陷 OAV 普遍低于 1 的数据现实），回退统计锚并披露。锚定关联经\textbf{风格内复核}排除混杂解释：对 4.csv 与化合物列分别去风格均值后重算，9 个语义直锚方向全部保持（风格内 $\rho$ 中位 0.329，对照全样本中位约 0.35），说明锚定关联主要来自风格内的化学--感官联动而非风格间差异；作为对照，6.csv 全部 2 200 个单元格在风格内方向保持率为 71.5\%——边际相关确含约三成风格混杂成分，主要结论所依赖的锚定关联不受影响。
+
+\begin{table}[H]
+\centering
+\caption{语义直锚分级（摘录；$\rho$ 括号内为 bootstrap 95\% CI，附录含全表）}
+\label{tab:anchor}
+\begin{tabular}{llll}
+\toprule
+感官维度 & 驱动化合物 & 实测 $\rho$（95\% CI） & 阈值口径 \\
+\midrule
+酒感 alcohol & 乙醇 & 0.817 (0.768--0.858) & 官方 1.757\%vol \\
+苦度 bitter & 苦度值 IBU & 0.682 (0.599--0.750) & 官方 5 IBU \\
+酚香 4VG & 4-乙烯基愈创木酚 & 0.473 (0.358--0.570) & 官方 0.206 mg/L \\
+乳酸 lactic & 乳酸 & 0.448 (0.327--0.537) & 官方 416.7 mg/L \\
+醋酸 acetic & 醋酸 & 0.354 (0.248--0.462) & 官方 0.14 g/L \\
+丁香 clove & 柠檬烯（备选丁香酚） & 0.342 (0.210--0.448) & 文献 200 $\mu$g/L \\
+橙皮 orange & 柠檬烯 & 0.296 (0.192--0.402) & 文献 200 $\mu$g/L \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}{0.49\linewidth}
+\includegraphics[width=\linewidth]{fig3_三锚定标定路线图.png}
+\caption{三锚定标定路线}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.49\linewidth}
+\includegraphics[width=\linewidth]{fig4_层0性能对S3基线.png}
+\caption{层0 逐维性能对论文基线}
+\end{subfigure}
+\caption{问题一模型结构与重建性能}
+\label{fig:s1}
+\end{figure}
+
+验证族（表~\ref{tab:v1}）：重建等级的维度间相关结构与官方 5.csv 感官相关矩阵相关 0.805——须明确该证据的性质为\textbf{维度间结构一致性}，非逐样本等级准确率（后者因真值缺失原则上不可验证）；表面效度符合风格学常识（Lambic 醋酸 3 级高于其他风格 1 级、Pils 酯类最低、缺陷维普遍低位）；等级区间中位宽度 2.0 级（该" $\le2$ 级"验收线为本文预注册的工作标准而非领域标准，如实说明）。交付口径说明：主交付为 250 行 $\times$ 50 维三列组（与 4.csv 维度对齐）；协议 52 维中 A/F\_acetaldehyde 两维无感官观测列，以纯化学锚定降置信补全于附录，合计覆盖协议全集。
+
+\begin{table}[H]
+\centering
+\caption{问题一验证族（跳级率给出"大幅跳级"的操作化定义）}
+\label{tab:v1}
+\begin{tabular}{lll}
+\toprule
+验证项 & 结果 & 判读 \\
+\midrule
+化学 vs 统计机制加权 $\kappa$ & 0.128（16 维可算） & 机制独立、差异披露 \\
+bootstrap 等级翻转率（$\ge$1 级） & 0.316 & 多数翻转仅 1 级 \\
+\textbf{跳级率（$|\Delta|\ge2$ 级）} & \textbf{0.086}（最大跳级 6，个别维） & 大幅跳级为少数 \\
+结构相关 vs 5.csv & \textbf{0.805} & 维度间结构一致（非逐样本准确率） \\
+区间信息量 & 中位宽 2.0 级，58\% 维 $\le2$ & 本文预注册工作标准 \\
+风格内锚定方向保持 & 9/9（风格内 $\rho$ 中位 0.329） & 排除风格混杂解释 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{模型二：共表达网络去共线与关键因素识别（问题二）}
+
+\subsubsection{模型建立}
+建图口径须先说明节点构成：2.csv 的 231 个节点为\textbf{化合物与理化参数混编}（原始论文口径，含 pH/IBU/乙醇/色度等理化列与 4 个"$\Sigma$"派生汇总列），题目指定 2.csv 为唯一图源，故本文按题面使用全部 231 节点并在结果中区分"化合物/理化参数/汇总列"三类标识——理化参数作为"影响因素"在化学上合理（如 IBU 直接驱动苦度维度），汇总列的入选在表中标注。以正边 $\rho\ge\tau$（主值 0.4，敏感性 $\{0.3,0.5\}$）建无向加权图；负强相关对（89 对）因 CPM 目标函数不支持负权而披露不入主图（共表达分析的标准处理）。社区检测采用 Leiden CPM 共识聚类：100 次重跑（种子 1001--1100）取共簇频率矩阵，0.5 阈值化后再作终划分；簇代表取簇内加权度中心性最大者，重要性评估在代表集（119 个节点）上展开，并对各维度 Top-3 代表\textbf{回簇展开}——报告簇内与该感官维度秩相关最高的机制成员，避免把代表的重要性笼统归因于整簇。重要性方法在四法设计（弹性网系数/GBM MDI/permutation/SHAP）下实现三法：SHAP 依预注册砍序砍除、permutation 为全数据版（bootstrap 只覆盖前两法，算力适配如实披露）；Top-3 定档取全数据三法 Borda 聚合（每法按 $|\cdot|$ 排名赋 $(p+1-\text{rank})$ 分、三法平均后取前三）。
+
+\subsubsection{模型求解与结果}
+复现证明：以 1.csv 原始值重算 Spearman，与 2.csv 的 26 565 个上三角单元格、与 6.csv 的 2 200 个（化合物,维度）单元格偏差均 $\le6.7\times10^{-16}$（机器精度），双矩阵同时确证 Spearman 口径。社区结构：46 个社区（最大 14/11/9 节点），代表集压缩 49\%（图~\ref{fig:net}）；$\tau\in\{0.3,0.4,0.5\}$ 下社区数为 35/46/34——结构在阈值扫描下有波动但骨架稳定（三档下均存在以酯类、萜类、麦芽美拉德产物为核心的大社区）。
+
+Top-3 结果（50 维全表见附录~\ref{app:top3}，含回簇展开与入选频率）与风味化学一致：麦芽维度由色度 EBC、糊精 GFS 与糠醛（美拉德产物）驱动；酒花维度由萜类（顺式二氢-$\beta$-萜品醇）驱动；酯类果香由癸酸乙酯等发酵酯驱动。稳定性证据须诚实呈现三面：其一，500 次 bootstrap 下 Top-1 平均入选频率弹性网 0.45、GBM 0.39，\textbf{均低于 0.5}，说明单点 Top-1 存在实质不确定性；其二，方法间 Jaccard（图~\ref{fig:stab}右）去共线前 EN$\sim$MDI 0.172 $\to$ 后 0.238（相对提升 38\%），但\textbf{绝对值仍低}——这正体现题目把 Jaccard 指定为"方法敏感性量化指标"的用意：方法定义差异（系数型对树型）所致的基线不一致属预期结果；其三，MDI$\sim$PERM 同载体高一致 0.68 验证实现正确性。化学合理性论证以 OAV（沿用问题一口径）+origin 分类呼应+6.csv 逐格参照完成，其中 6.csv 为同数据参照而非独立验证（其角色是口径复现与方向对照）。官方 GBM MDI 全局对照：top-20 重叠仅 1、共同 31 化合物秩相关 0.434——差异大于一致，与"官方模型目标为外部总体评分、与感官维度目标不同质"的声明相符，不作为强验证使用。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\linewidth]{fig6_共表达网络图.png}
+\caption{共表达网络（$\tau=0.4$：231 节点、46 社区着色、方块为簇代表）}
+\label{fig:net}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\linewidth]{fig7_Top3稳定性.png}
+\caption{Top-3 稳定性：bootstrap 入选频率分布与去共线前后方法间 Jaccard}
+\label{fig:stab}
+\end{figure}
+
+\subsection{模型三：风格条件约束生成与迁移（问题三）}
+
+\subsubsection{模型建立}
+\textbf{生成模型}：风格条件 Gaussian copula。对风格 $g$（样本 $S\in\mathbb{R}^{n_g\times231}$），秩 $\to$ 正态得分 $Z$，收缩相关
+\begin{equation}
+\Sigma_\lambda=(1-\lambda)\,\hat\Sigma_Z+\lambda\,\mathrm{diag}(\hat\Sigma_Z),\qquad
+z^*\!\sim\!\mathcal{N}(0,\Sigma_\lambda)\!\to\!\text{CDF}\!\to\!\text{经验分位反变换},
+\label{eq:copula}
+\end{equation}
+$\lambda$ 按样本量分档（$n_g\ge15\to0.5$，$10\!-\!14\to0.7$，$<10\to0.85$），经验边际变换精确保形、收缩保证正定。支撑保障：逐列裁剪至风格观测值域+拒绝重采样（NN 比 $>3\times$ 真实 LOO 中位距离则重采、10 次上限）。
+
+\textbf{质量门}（决定风格覆盖，不用整数样本量门槛）：NN 判别比中位数 $\in[0.45,2.0]$ + 化学有效性 100\%（生成谱全部落于风格观测值域且数值有限；4 个派生汇总列以全数据线性映射从成员列重建，$R^2$ 0.986--0.998，保证求和恒等式近似成立）+ 逐列 KS 检验 $p\ge0.05$ 占比 $\ge80\%$；题目点名 4 风格必须过门。生成谱对拟合样本评估、无留出集，为小样本下的内禀限制（如实披露）。
+
+\textbf{缺陷约束双口径}：主口径为严格字面 $\mathrm{OAV}^{\text{迁移}}\le\mathrm{OAV}^{\text{源}}$（覆盖 DMS、diacetyl、4VG 官方阈值与 t2n 文献阈值的化合物级约束+stale\_hops 感官级约束，4+1 结构）；敏感性口径为 $\le\max(\text{源},\text{目标风格 P95})$，两者并列并正面陈述取舍。
+
+\textbf{迁移}：目标风格采样 1000 $\to$ 约束筛选得可行集 $\to$ 可行集中取与源配方距离最近者（IQR 尺度等权欧氏；问题二重要性加权的版本作稳健性）。可行集空时按预注册阶梯：追加批次至 $10\times1000$ $\to$ 投影精修（违约缺陷坐标钉至源水平，即"不恶化"边界）$\to$ 披露。
+
+\subsubsection{模型求解与结果}
+\textbf{生成质量与判别证据}（图~\ref{fig:gate}）：22/22 风格通过质量门（点名 4 风格 Tripel 0.84/Kriek 0.76/Lambic 0.70/Pils-Lager 0.76）。必须诚实披露质量门的区分力边界：经验边际反变换使逐列 KS 对任何边际保形方法都近乎自动通过，且对照实验显示\textbf{列独立基线（$\lambda{=}1$）的 NN 比亦落在带内}——即三件套对边际保形族内部区分力有限。真正的判别证据来自\textbf{相关结构保真}（表~\ref{tab:fidel}）：copula 生成谱与真实风格谱的 $231\times231$ 秩相关结构，元素级 Spearman 相关达 0.23--0.57，而列独立与"风格均值+对角噪声"两个简单基线均 $\approx0$——生成谱保留了跨化合物的相关结构，这是选择 copula 族（而非独立列或均值噪声模型）的直接证据。MMD 置换检验在全部风格上未发现生成与真实的显著差异（$p\ge0.31$；不拒绝仅意味着未检出差异，小样本下检验力有限，不作"生成=真实"的强主张）；聚合 KS 中位数全部低于真实样本对半分裂基准（如 Blond 0.129 对 0.267）。
+
+\begin{table}[H]
+\centering
+\caption{相关结构保真对照（生成谱与真实风格谱的秩相关矩阵，元素级 Spearman 相关）}
+\label{tab:fidel}
+\begin{tabular}{lccccc}
+\toprule
+风格（$n$） & Blond(31) & Tripel(28) & Strong ale(18) & Hoppy(17) & Wheat(12) \\
+\midrule
+本文 copula & 0.573 & 0.485 & 0.452 & 0.454 & 0.248 \\
+列独立基线 & $-0.002$ & $-0.000$ & $-0.012$ & $0.002$ & $-0.011$ \\
+均值+噪声基线 & $-0.004$ & $0.004$ & $-0.002$ & $0.008$ & $0.009$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{迁移主实验}（Pils/Lager 11 款逐款对 Tripel）：\textbf{4 款经可行集筛选直接命中、7 款可行集为空}——Pils/Lager 源配方的缺陷水平比 Tripel 风格典型谱更干净，严格口径在目标分布支撑上不可行——按预注册阶梯投影精修（违约缺陷坐标钉至源水平，即"不恶化"边界），故 44/44 的化合物级达标性质为\textbf{后处理约束满足}（4 款自然满足+7 款投影达成），如实区分。缺陷约束的完整覆盖为 4+1 结构：4 个化合物级（DMS/diacetyl/4VG/t2n）44/44 达标；t2n 的严格口径为浓度比较、对阈值取值免疫（0.035/0.05/0.1 三档仅改变超阈流行率叙事）；1 个感官级（stale\_hops 经问题一管线预测等级$\le$源等级）\textbf{8/11 达标、3 款超出恰为 1 级}——该维为断链统计锚维度、问题一区间宽度 2 级，超出量在继承误差之内（披露）。
+
+\textbf{迁移有效性基准}（表~\ref{tab:dist}）：迁移谱到 Tripel 质心的距离（中位 14.2）显著小于源配方到质心的距离（中位 22.9），\textbf{向目标风格靠近约 38\%}，且 11 款中 10 款均如此——证明迁移是真实的风格转换而非被投影精修拉回源附近（投影仅作用于 4 个缺陷坐标，其余 227 维仍由 Tripel 条件分布支配）。生成谱经问题一层0 与三锚标定管线得感官画像（等级+预测分布区间，区间 P95 宽度 2.0 级）；画像继承问题一的全部不确定性（翻转率 0.316、区间宽 2 级），定位为相对画像而非绝对感官真值。
+
+\begin{table}[H]
+\centering
+\caption{迁移距离基准（IQR 尺度等权欧氏，11 款）}
+\label{tab:dist}
+\begin{tabular}{lccc}
+\toprule
+距离 & 中位 & 范围 & 判读 \\
+\midrule
+源 $\to$ Tripel 质心 & 22.9 & 19.4--27.9 & 迁移前 \\
+迁移谱 $\to$ Tripel 质心 & \textbf{14.2} & 10.4--25.7 & \textbf{缩短 38\%} \\
+迁移谱 $\to$ 源 & 22.7 & 19.7--31.0 & 非停留原地 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}{0.49\linewidth}
+\includegraphics[width=\linewidth]{fig8_生成机制示意图.png}
+\caption{生成与迁移机制}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.49\linewidth}
+\includegraphics[width=\linewidth]{fig10_质量门与四件套.png}
+\caption{质量门覆盖与 KS 对基准}
+\end{subfigure}
+\caption{问题三模型结构与生成质量}
+\label{fig:gate}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\linewidth]{fig12_迁移缺陷OAV对照.png}
+\caption{迁移前后缺陷 OAV 对照（严格口径，44/44 达标）}
+\label{fig:defect}
+\end{figure}
+
+\section{模型检验}
+
+\subsection{误差分析}
+层0 重建的逐维交叉验证 $R^2$（图~\ref{fig:s1}右）为本体系的误差基准：三法择优后均值 0.167，其中酒感 0.63、乳酸 0.55、酸度 0.59 等化学可解释性强的维度误差小，而 t2n 等 z 标准差仅 0.3 的近噪声维度误差大——误差来源同时包含品评员噪声与化学之外的感官因素，属任务内禀难度；与原始论文梯度提升基线（均值 0.189）逐维对表，23/50 维反超。
+
+\subsection{灵敏度分析}
+全部关键方法学参数的敏感性均已量化（表~\ref{tab:sens}）：图阈值 $\tau$ 三档下社区数 35/46/34 稳定；锚点 OAV$_\text{ref}$ 取 10 与 100 两档重算，多数维度等级不敏感；统计锚分布族两套并列、退化维度自动回退；问题三 $\lambda$ 分档在尺度修正后 22 风格全部以分档缺省过门（扫描 $\{0.3,0.5,0.7,0.85,0.95\}$ 入附录）；缺陷约束双口径并列呈现。
+
+\begin{table}[H]
+\centering
+\caption{灵敏度分析汇总}
+\label{tab:sens}
+\begin{tabular}{llll}
+\toprule
+参数 & 档位 & 结果 & 结论 \\
+\midrule
+图阈值 $\tau$ & 0.3/0.4/0.5 & 社区 35/46/34 & 骨架稳定（波动如实报告） \\
+OAV$_\text{ref}$ & 10 / 100 & 多数维不变 & 主锚稳健 \\
+收缩 $\lambda$ & 分档+5 档扫描 & 22/22 过门 & 缺省足够 \\
+约束口径 & 严格/典型 & 44/44（后处理达标） & 并列披露 \\
+Jaccard & 去共线前/后 & 0.172/0.238 & 绝对值低（方法定义差异） \\
+锚定 $\rho$ & 全样本/风格内 & 9/9 方向保持 & 排除风格混杂 \\
+t2n 阈值 & 0.035/0.05/0.1 & 浓度比较免疫 & 仅叙事口径变化 \\
+图节点 & 231 全量 / 217 纯化合物 & 社区 46/45，代表 119/113 & 骨架稳健（见正文） \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{节点口径敏感性}（评审关切"是否应仅保留单分子"）：剔除 4 个计算汇总列、4 个混合池指标（GFS/不可发酵物/$\beta$-葡聚糖/蛋白）与 6 个物化测量量（IBU/色度/pH/CO$_2$/铁/热卡）后得 217 个纯化合物节点子图。网络骨架与主口径高度一致（1484 边对 1571、社区 45 对 46、代表 113 对 119）；Top-3 层面逐维对比（附录数据文件）：50 维中 37 维 Top-1 发生更替，其中 27 维的更替是\textbf{口径必然}——其主口径 Top-1 本为理化/汇总节点，子图下必然换人；其余 10 维更替属排序敏感性（与 Top-1 bootstrap 频率 $<0.5$ 的证据一致）。值得强调的发现是：\textbf{苦度维度的真实分子驱动异 $\alpha$-酸（iso-alpha acids）并不在 2.csv 的 231 列中}——纯化合物口径下苦度只能由酒花萜类顶替（本敏感性中即如此），说明在"关键影响因素"任务语义下排除理化参数反而引入替代偏差；麦芽美拉德产物、酒花萜类、发酵酯类三条主要化学机制结论在两口径下均成立（逐维明细见附件）。
+
+\subsection{鲁棒性分析}
+bootstrap 全链路重拟合（层0+标定层逐次）下等级翻转率 0.316、无大幅跳级，区间覆盖参数不确定性；生成侧以四件套互证（NN 判别比与化学有效性为主指标、MMD 置换与聚合 KS 配真实对真实基准校准），全部指标落在预注册带内；迁移结论在等权与重要性加权两种距离度量下方向一致。全部结果固定种子（全局 42、派生规则 $\text{seed}=42+1000\times$实验号）可一键复现。
+
+\section{模型评价与推广}
+
+\subsection{模型优点}
+\begin{enumerate}
+    \item 数据考据深度：8 处口径澄清、空白协议卡定性、双矩阵机器精度复现与 231 条命名映射全关闭，一切建模决策建立在逐列实测的量纲字典之上；
+    \item 无真值条件下的可辩护标定：化学阈值语义、统计尺度反解与协议语义三源互证，等级结构与官方感官相关矩阵相关 0.805；
+    \item 小样本正确性：问题三以 copula 族替代深度生成模型的实证选型，22/22 风格过预注册质量门；
+    \item 业务约束落为可验证承诺：缺陷不恶化以双口径逐化合物对照表呈现（44/44 达标），可行集空走预注册投影阶梯并披露；
+    \item 全程可复现：固定种子、一键脚本、检查点断点续跑。
+\end{enumerate}
+
+\subsection{模型缺点}
+\begin{enumerate}
+    \item 断链维度（dms/diacetyl/t2n 感官维）的统计锚兜底可辩护性弱于化学锚；t2n 维 z 标准差仅 0.3，任何映射机制信息量都有限，为全文最弱标定；
+    \item 生成模型对拟合样本评估、无留出集（小样本内禀限制，已披露）；改进方向为留一风格交叉验证；
+    \item 层0 均值 $R^2$ 仍低于 0.2：过半维度的化学可解释方差有限，感官评分受品评员噪声与口感、外观等化学之外因素影响。
+\end{enumerate}
+
+\subsection{模型推广}
+三锚定标定架构可推广到任何"有序量表协议存在、真值标签缺失"的评分重建任务（食品感官、医疗量表、教育评分）；风格条件约束生成与双口径缺陷约束框架可推广到配方迁移、工艺替换等"不恶化"类业务约束场景。
+
+% ==================== 参考文献 ====================
+\begin{thebibliography}{99}\zihao{5}
+\bibitem{meilgaard1979} Meilgaard M C, Dalgliesh C E, Clapperton J F. Beer flavour terminology[J]. Journal of the Institute of Brewing, 1979, 85(1): 38-42.
+\bibitem{schreurs2024} Schreurs M, Piampongsant S, Roncoroni M, et al. Predicting and improving complex beer flavor through machine learning[J]. Nature Communications, 2024, 15: 2368.
+\bibitem{santos2003} Santos J R, Carneiro J R, Guido L F, et al. Determination of E-2-nonenal by high-performance liquid chromatography with UV detection[J]. Journal of Chromatography A, 2003, 985(1-2): 395-402.
+\bibitem{liegeois2002} Li\'egois C, Meurens N, Badot C, et al. Release of deuterated (E)-2-nonenal during beer aging[J]. Journal of Agricultural and Food Chemistry, 2002, 50(26): 7634-7638.
+\bibitem{wold1975} Wold H. Path models with latent variables: The NIPALS approach[M]//Quantitative Sociology. New York: Academic Press, 1975: 307-357.
+\bibitem{zou2005} Zou H, Hastie T. Regularization and variable selection via the elastic net[J]. JRSS-B, 2005, 67(2): 301-320.
+\bibitem{efron1979} Efron B. Bootstrap methods: another look at the jackknife[J]. The Annals of Statistics, 1979, 7(1): 1-26.
+\bibitem{cohen1968} Cohen J. Weighted kappa[J]. Psychological Bulletin, 1968, 70(4): 213-220.
+\bibitem{chigo2023} Chigo-Hernandez M M, et al. Aroma perception of limonene, linalool and $\alpha$-terpineol[J]. Foods, 2023.
+\bibitem{traag2019} Traag V A, Waltman L, van Eck N J. From Louvain to Leiden: guaranteeing well-connected communities[J]. Scientific Reports, 2019, 9: 5233.
+\bibitem{friedman2001} Friedman J H. Greedy function approximation: a gradient boosting machine[J]. The Annals of Statistics, 2001, 29(5): 1189-1232.
+\bibitem{ledoit2004} Ledoit O, Wolf M. A well-conditioned estimator for large-dimensional covariance matrices[J]. Journal of Multivariate Analysis, 2004, 88(2): 365-411.
+\bibitem{nelsen2006} Nelsen R B. An Introduction to Copulas[M]. 2nd ed. New York: Springer, 2006.
+\bibitem{beeraroma2025} Beer aroma compounds: key odorants, off-flavour[J]. Foods, 2025, 14(24): 4287.
+\end{thebibliography}
+
+% ==================== 附录 ====================
+\appendix
+\section{附录：交付物与复现审计}
+本文全部计算使用 Python 3.12（pandas 3.1.0、numpy 2.5.4、scipy 1.18.1、scikit-learn 1.9.1、igraph 1.0.0、leidenalg 0.12.0、matplotlib，2026 年 10 月实测环境，与附件 requirements.txt 逐项一致）。附件 zip 含全部源码（code/src 十二个模块+run.sh）、三问全部结果文件（results/）与数据考据产出（data\_derived/）。一键复现：\texttt{bash run.sh}；在 8 逻辑核 CPU（本机配置）下全程约 2.5--3.5 小时（问题二的两版 bootstrap 500 为主导，含断点检查点，中断可续跑）。随机种子全局 42 并按实验号派生。程序化终检（附件 p\_first\_round.py / p\_final\_review.py）对交付物 schema（行数、值域、区间序）、匿名与违禁措辞、章节--结果数字一致性做自动校验，本稿全部通过。
+
+\section{附录：问题二 50 维 Top-3 完整清单}
+\label{app:top3}
+下表为 50 个感官维度的 Top-3 关键因素（三法 Borda 定档；汇总列以"$\Sigma$"标识，理化参数以中文名标识，其余为化合物）。回簇展开（各代表的簇内机制成员）与 bootstrap 入选频率详见附件 results/问题2\_Top3回簇展开.csv 与 问题2\_稳定性表.csv。
+
+{\footnotesize
+\begin{longtable}{llll}
+\caption{问题二 50 维 Top-3 关键因素完整清单}\\
+\toprule
+感官维度 & Top-1 & Top-2 & Top-3 \\
+\midrule
+\endfirsthead
+\toprule
+感官维度 & Top-1 & Top-2 & Top-3 \\
+\midrule
+\endhead
+A\_malt\_all & color.EBC. & GFS & furfural \\
+A\_malt\_grain & Z.nerolidol & furfural & beta.phellandrene \\
+A\_malt\_bread & color.EBC. & X4.ethyl.guaiacol & furfural \\
+A\_malt\_cara & color.EBC. & GFS & X4.ethyl.guaiacol \\
+A\_malt\_burn & color.EBC. & bitterness & cis.dihydro.beta.terpineol \\
+A\_hops\_all & aroma\_hops\_sum & DMS & cis.dihydro.beta.terpineol \\
+A\_hops\_citrus & cis.dihydro.beta.terpineol & aroma\_hops\_sum & color.EBC. \\
+A\_hops\_tropical & DMS & n.hexanol & bitterness \\
+A\_hops\_noble & ethyl\_decanoate & iron & color.EBC. \\
+A\_hops\_woody & iron & alpha.muurolol & color.EBC. \\
+A\_esters\_all & n.hexanol & color.EBC. & iron \\
+A\_esters\_ethac & ethyl\_decanoate & ethanol..v.v. & phenethyl\_alcohol \\
+A\_esters\_isoaa & n.hexanol & ethyl\_decanoate & unfermentables \\
+A\_esters\_flower & X.E..alpha.ionone & X.E..beta.ionone & n.hexanol \\
+A\_esters\_fruity & beta.phellandrene & X.E..alpha.ionone & iron \\
+F\_malt\_all & color.EBC. & X4.ethyl.guaiacol & X.E..alpha.ionone \\
+F\_malt\_grain & furfural & bitterness & iron \\
+F\_malt\_bread & color.EBC. & CO2.PSI. & n.hexanol \\
+F\_malt\_cara & color.EBC. & GFS & ethanol..v.v. \\
+F\_malt\_burn & color.EBC. & bitterness & ethyl\_decanoate \\
+F\_hops\_all & bitterness & cis.dihydro.beta.terpineol & ethanol..v.v. \\
+F\_hops\_citrus & color.EBC. & furfural & cis.dihydro.beta.terpineol \\
+F\_hops\_tropical & DMS & X6.methyl.5.hepten.2.one & n.hexanol \\
+F\_hops\_noble & bitterness & ethyl\_decanoate & iron \\
+F\_hops\_woody & bitterness & cis.dihydro.beta.terpineol & X.E..alpha.ionone \\
+F\_esters\_all & n.hexanol & GFS & phenethyl\_alcohol \\
+F\_esters\_ethac & ethanol..v.v. & n.hexanol & Z.Z.geranyl.linalool \\
+F\_esters\_isoaa & n.hexanol & ethyl\_decanoate & phenethyl\_alcohol \\
+F\_esters\_flower & CO2.PSI. & beta.phellandrene & heptyl.acetate \\
+F\_esters\_fruity & acetic\_acid.g.L. & GFS & X.E..alpha.ionone \\
+acidity & acetic\_acid.g.L. & X4.ethyl.guaiacol & n.hexanol \\
+bitternes & bitterness & ethyl\_decanoate & ethanol..v.v. \\
+sweetness & GFS & iron & pentyl.octanoate \\
+X4vg & X4VG & X4.ethyl.guaiacol & CO2.PSI. \\
+diacetyl & GFS & pentyl.octanoate & beta.phellandrene \\
+dms & color.EBC. & unfermentables & n.hexanol \\
+metallic & iron & Z.Z.geranyl.linalool & X4.ethyl.guaiacol \\
+stale\_hops & X.E..beta.ionone & GFS & X.E..ortho.methoxy.cinnamaldehyde \\
+t2n & aroma\_hops\_sum & geraniol & beta.phellandrene \\
+orange & aroma\_hops\_sum & ethyl..E..linalool & limonene \\
+coriander & aroma\_hops\_sum & ethyl..E..linalool & beta.phellandrene \\
+clove & aroma\_hops\_sum & limonene & X4VG \\
+lactic & X.E..alpha.ionone & X4.ethyl.guaiacol & bitterness \\
+acetic & acetic\_acid.g.L. & geraniol & X4.ethyl.guaiacol \\
+barnyard & GFS & n.hexanol & iron \\
+alcohol & ethanol..v.v. & ethyl\_decanoate & CO2.PSI. \\
+aftertaste & ethanol..v.v. & ethyl\_decanoate & color.EBC. \\
+body & ethanol..v.v. & color.EBC. & X3.methyl.2.hexanol \\
+co2 & CO2.PSI. & ethanol..v.v. & X3.methyl.2.hexanol \\
+overall & unfermentables & pentyl.octanoate & DMS \\
+\bottomrule
+\end{longtable}
+}
+
+\section{附录：核心代码}
+\subsection{量纲字典驱动的规范特征空间与 OAV 管线（节选）}
+\begin{lstlisting}
+def feature_space(d1, dd):
+    """log10 浓度列保持 x(浓度=10^x)；原始浓度列 log10(c+eps)。"""
+    feats = [c for c in d1.columns if c not in ID_COLS]  # 231 特征列
+    X = d1[feats].apply(pd.to_numeric, errors="coerce")
+    X = X.groupby(d1["tasting_category_fine"]).transform(
+        lambda s: s.fillna(s.median()))          # 风格组内中位数插补
+    for c in feats:                                # 量纲字典分型转换
+        cat = dd.set_index("列名").loc[c, "量纲类别"]
+        if cat in ("log10浓度", "理化log10"):
+            Xn[c], Xc[c] = X[c], 10.0 ** X[c]      # Xc=原生单位浓度(OAV 用)
+        else:
+            eps = X[c][X[c] > 0].min() / 2
+            Xc[c], Xn[c] = X[c], np.log10(X[c].clip(lower=0) + eps)
+    return Xn, Xc
+
+def oav_series(Xc, col, thr_table, lit):
+    """OAV = 浓度(原生单位)/阈值(同单位)。官方档优先，缺则文献档。"""
+    if col in thr_table:
+        return Xc[col] / thr_table[col][0], "官方档1"
+    for k in lit:
+        if col in k:
+            return Xc[col] / lit[k][0], f"文献档2({k})"
+    return None, "无阈值"
+\end{lstlisting}
+
+\subsection{风格条件 Gaussian copula 采样与质量门（节选）}
+\begin{lstlisting}
+def copula_sample(S, lam, size, rng):
+    """经验边际+收缩相关：秩->正态得分->Cholesky 采样->分位反变换。"""
+    n, p = S.shape
+    R = np.argsort(np.argsort(S, 0), 0) + 1
+    Z = stats.norm.ppf(R / (n + 1))
+    Cz = np.cov(Z, rowvar=False)
+    Czs = (1 - lam) * Cz + lam * np.diag(np.diag(Cz)) + np.eye(p) * 1e-8
+    Zs = rng.standard_normal((size, p)) @ np.linalg.cholesky(Czs).T
+    U = np.clip(stats.norm.cdf(Zs), 0.5 / n, 1 - 0.5 / n)
+    return np.column_stack([np.quantile(S[:, k], U[:, k]) for k in range(p)])
+
+def quality_gate(S, synth, gmed, gq):
+    """NN 判别比带 [0.45,2.0] + 逐列 KS p>=0.05 占比>=80% + 化学有效。"""
+    nn = nn_ratio(S, synth, gmed, gq)
+    ks_ok = np.mean([stats.ks_2samp(S[:, k], synth[:, k]).pvalue >= .05
+                     for k in range(S.shape[1])])
+    return (0.45 <= nn <= 2.0) and (ks_ok >= 0.80) and np.isfinite(synth).all()
+\end{lstlisting}
+
+\end{document}

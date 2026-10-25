@@ -1,0 +1,100 @@
+% 附录：核心代码（节选自重跑版 code/src/）
+\appendix
+
+\section{附录：核心代码}
+\label{app:code}
+\sloppy
+
+以下两段为本方法核心实现的节选，摘自重跑版 \texttt{code/src/common.py} 与 \texttt{code/src/q3\_pipeline.py}（与附件 zip 一致）。v3 基座所引 \texttt{feature\_space}/\allowbreak \texttt{oav\_series} 在重跑版中重构为量纲字典逐行分型驱动（并补整组缺失兜底），\texttt{copula\_sample} 重构为秩--正态得分函数化实现，数学含义不变，此处以重跑版为准。
+
+
+\subsection{量纲字典驱动的规范特征空间与 OAV 管线（节选）}
+\begin{lstlisting}
+def feature_space(d1=None, dd=None):
+    """规范特征空间（M4-S1）：log10浓度列 c=10^x 后即已在 log10 空间（保持 x）；
+    原始浓度列 log10(c+eps)；理化log10 列保持 x；派生汇总 log10(c+eps)。
+    返回 (X_norm DataFrame 250x231, X_conc 浓度原生单位 DataFrame)。
+    浓度原生单位 = 阈值表单位（OAV 直接相除）。"""
+    if d1 is None:
+        d1, *_ = load_raw()
+    if dd is None:
+        dd = load_dict()
+    feats = [c for c in d1.columns if c not in ID_COLS]
+    assert len(feats) == 231
+    X = d1[feats].apply(pd.to_numeric, errors="coerce")
+    # 风格组内中位数插补（7.csv 政策同源；1.csv NaN 共 73 个，见 M3-#5 报告）
+    grp = d1["tasting_category_fine"]
+    X = X.groupby(grp).transform(lambda s: s.fillna(s.median()))
+    X = X.apply(lambda s: s.fillna(s.median()))  # 兜底：整组缺失
+    dd_i = dd.set_index("列名")
+    Xn = pd.DataFrame(index=X.index)
+    Xc = pd.DataFrame(index=X.index)
+    for c in feats:
+        cat = dd_i.loc[c, "量纲类别"]
+        v = X[c]
+        if cat in ("log10浓度", "理化log10"):
+            Xn[c] = v            # 已在 log10 空间
+            Xc[c] = 10.0 ** v    # 原生单位浓度
+        elif cat in ("原始浓度", "派生汇总"):
+            eps = v[v > 0].min() / 2 if (v > 0).any() else 1e-9
+            Xc[c] = v
+            Xn[c] = np.log10(v.clip(lower=0) + eps)
+        else:
+            Xn[c], Xc[c] = v, v
+    return Xn, Xc
+
+def oav_series(Xc: pd.DataFrame, col: str, thr_table: dict, lit: dict):
+    """OAV = 浓度(原生单位) / 阈值(同单位)。官方档1 优先，缺则文献档2（逐值标注）。"""
+    if col in thr_table:
+        return Xc[col] / thr_table[col][0], "官方档1"
+    key = [k for k in lit if col in k or k.split(" ")[0] in col]
+    if key:
+        return Xc[col] / lit[key[0]][0], f"文献档2({key[0]})"
+    return None, "无阈值"
+\end{lstlisting}
+
+\subsection{风格条件 Gaussian copula 采样与质量门（节选）}
+门判据在主流程内联执行：NN 判别比 $\in[0.45,2.0]$、逐列 KS $p\ge0.05$ 占比 $\ge80\%$、化学有效（\texttt{q3\_pipeline.py::main}）；以下节选采样、判别比与门驱动 $\lambda$ 选择三个函数（文档字符串中的 $\lambda$ 以 lambda 记，系列表环境字体不含希腊字母所致；仅注释文字，代码逻辑与源文件一致）。
+\begin{lstlisting}
+def copula_sample(S, lam, size, rng):
+    """经验边际 Gaussian copula：正态得分→收缩相关→采样→经验分位反变换。返回新样本。"""
+    n, p = S.shape
+    Z = norm_scores(S)
+    Cz = np.cov(Z, rowvar=False)
+    Czs = (1 - lam) * Cz + lam * np.diag(np.diag(Cz))
+    Czs += np.eye(p) * 1e-8
+    L = np.linalg.cholesky(Czs)
+    Zs = rng.standard_normal((size, p)) @ L.T
+    U = np.clip(stats.norm.cdf(Zs), 0.5 / n, 1 - 0.5 / n)
+    out = np.empty_like(U)
+    for k in range(p):
+        out[:, k] = np.quantile(S[:, k], U[:, k])
+    return out
+
+def nn_ratio(real, synth, gmed, gq):
+    """NN 判别比（IQR 尺度，同 D6 原型口径）。"""
+    R = (real - gmed) / gq
+    Sy = (synth - gmed) / gq
+
+    def dmin(A, B):
+        D = np.sqrt(((A[:, None, :] - B[None, :, :]) ** 2).sum(-1))
+        return D.min(1)
+    dd = np.sqrt(((R[:, None] - R[None]) ** 2).sum(-1)) + np.eye(len(R)) * 1e9
+    d_real = np.median(dd.min(1))
+    return float(np.median(dmin(Sy, R)) / d_real)
+
+def generate_style_tuned(S, lam_default, size, rng, gmed, gq):
+    """门驱动 lambda 选择：先按分档缺省；若门未过（NN 比出 [0.45,2.0] 带），在 lambda 阶梯内择优。
+    返回 (syn, r, lam_used, retries, tuned:bool)。"""
+    lam_list = [lam_default] + [l for l in [0.5, 0.7, 0.85, 0.95] if l != lam_default]
+    best = None
+    for lam in lam_list:
+        syn, r, att = generate_style(S, lam, size, rng, gmed, gq)
+        ok = 0.45 <= r <= 2.0
+        if ok:
+            return syn, r, lam, att, (lam != lam_default)
+        if best is None or abs(r - 1.0) < abs(best[1] - 1.0):
+            best = (syn, r, lam, att)
+    syn, r, lam, att = best
+    return syn, r, lam, att, True
+\end{lstlisting}

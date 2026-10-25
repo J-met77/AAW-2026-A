@@ -1,0 +1,249 @@
+﻿compound_1csv,origin_main,桥接路径,原始标签
+X2.acetylfuran,Malt,L1_直配(去X前缀/连写键),"Malt, Aging"
+X2.acetylpyrrole,Malt,L1_直配(去X前缀/连写键),Malt
+acetaldehyde,Yeast,L1_直配,"Yeast, Aging"
+acetic_acid.g.L.,Wild flora,L2_映射终版,Bacteria
+alloaromadendrene.epoxide,Hops,L2_映射终版,Hops
+ambroxide,Spices,L1_直配,Spices
+ammonia.mg.L.,Malt,L2_映射终版,Malt
+amyl.acetate,Yeast,L1_直配,Yeast
+X2.3.butanedione,Yeast,L1_直配(去X前缀/连写键),"Yeast, Aging"
+X2.butyloctanoate,Yeast,L2_映射终版,Yeast
+benzaldehyde,Yeast,L1_直配,"Yeast, Aging"
+benzyl.alcohol,Hops,L1_直配,Hops
+benzyl.benzoate,Others,L1_直配,Additive
+betaglucan.mg.L.,Malt,L2_映射终版,"Malt, Yeast"
+butyl.acetate,Yeast,L1_直配,Yeast
+butylated.hydroxytoluene,Others,L1_直配,Additive
+X9.epi..E..caryophyllene,Hops,L1_直配(去X前缀/连写键),Hops
+cadalene,Hops,L1_直配,Hops
+kcalperc,Malt,L2_映射终版,"Malt, Yeast"
+camphor,Spices,L1_直配,Spices
+car.3.en.2.one,Hops,L1_直配,Hops
+CO2.PSI.,Yeast,L2_映射终版,Yeast
+CS2,Yeast,L2_映射终版,Yeast
+caryophylla.4.12..8.13..dien.5.alpha.ol,Hops,L2_映射终版,Hops
+caryophyllene.acetate,Hops,L1_直配,Hops
+caryophyllene.alcohol,Hops,L1_直配,Hops
+caryophyllene.oxide,Hops,L1_直配,Hops
+E.caryophyllene,Hops,L2_映射终版,Hops
+E.cinnamaldehyde,Spices,L2_映射终版,Spices
+citronellol,Hops,L1_直配,"Hops, Spices"
+color.EBC.,Malt,L1_直配,Malt
+cumin.aldehyde,Spices,L1_直配(去X前缀/连写键),Spices
+meta.cymenene,Hops,L1_直配,Hops
+ortho.cresol,Yeast,L2_映射终版,Yeast
+tau.cadinol,Hops,L1_直配,Hops
+alpha.calacorene,Hops,L1_直配,Hops
+beta.cyclohomocitral,Hops,L1_直配,Hops
+X1.2.dihydro.8.hydroxy..2E..linalool,Hops,L1_直配(去X前缀/连写键),Hops
+X2.3.dihydro.farnesol,Hops,L1_直配(去X前缀/连写键),Hops
+X2.6.dimethyl.pyrazine,Malt,L2_映射终版,Malt
+cis.dihydro.beta.terpineol,Hops,L1_直配,Hops
+dehydroxy.cis.linalool.oxide,Hops,L1_直配,Hops
+diethyl.succinate,Yeast,L1_直配,"Aging, Yeast"
+DES,Yeast,L2_映射终版,Yeast
+dihydroisocaryophyllene.epoxide,Hops,L1_直配,Hops
+dimethoxy..E..citral,Hops,L1_直配,Hops
+DMS,Wild flora,L2_映射终版,"Bacteria, Aging"
+dodecanal,Spices,L1_直配,Spices
+X.E.E..2.4.decadienal,Yeast,L2_映射终版,"Aging, Yeast"
+X.E..dihydro.apofarnesal,Hops,L2_映射终版,Hops
+X.E..beta.damascenone,Hops,L2_映射终版,"Hops, Aging"
+n.decanol,Yeast,L1_直配,Yeast
+n.dodecanol,Yeast,L1_直配,Yeast
+trans.dihydro.alpha.terpinyl.acetate,Hops,L1_直配,Hops
+trans.dihydro.beta.terpineol,Spices,L1_直配,"Spices, Hops"
+X.Z..dihydro.apofarnesal,Hops,L2_映射终版,Hops
+X2.ethyl.1.hexanol,Yeast,L1_直配(去X前缀/连写键),Yeast
+X2.ethyl.3.methylpyrazine,Malt,L1_直配(去X前缀/连写键),Malt
+X2.ethylhexylsalicylate,Hops,L1_直配(去X前缀/连写键),Hops
+X4.8.alpha.epoxy.caryophyllane,Hops,L2_映射终版(唯一近邻),Hops
+X4.ethyl.guaiacol,Yeast,L1_直配(去X前缀/连写键),"Yeast, Wood"
+X4.ethyl.phenol,Yeast,L1_直配(去X前缀/连写键),"Yeast, Wood"
+X1.10.di.epi.cubenol,Hops,L2_映射终版,Hops
+ethanol..v.v.,Yeast,L2_映射终版,Yeast
+ethyl.hex..2E..enoate,Yeast,L2_映射终版,Yeast
+ethyl_2.methyl_butyrate,Yeast,L2_映射终版,"Yeast, Aging"
+ethyl.hex..3E..enoate,Yeast,L2_映射终版,Yeast
+ethyl.5.methylhexanoate,Yeast,L1_直配,Yeast
+ethyl..9..decenoate,Yeast,L1_直配,Yeast
+ethyl_acetate,Yeast,L1_直配,Yeast
+ethyl.benzoate,Yeast,L1_直配,Yeast
+ethyl.butyrate,Yeast,L1_直配,Yeast
+ethyl..E..cinnamate,Spices,L2_映射终版,"Aging, Spices"
+ethyl_decanoate,Yeast,L1_直配,Yeast
+ethyl.furoate,Malt,L1_直配,Malt
+ethyl.hexadecanoate,Yeast,L1_直配,Yeast
+ethyl_hexanoate,Yeast,L1_直配,Yeast
+ethyl.hydrocinnamate,Spices,L1_直配,Spices
+ethyl.isobutyrate,Yeast,L1_直配,Yeast
+ethyl_isovalerate,Yeast,L1_直配,"Yeast, Aging"
+ethyl.lactate,Yeast,L1_直配,"Yeast, Aging"
+ethyl..E..linalool,Hops,L2_映射终版,Hops
+ethyl.nicotinate,Yeast,L1_直配,"Yeast, Aging"
+ethyl.octadecanoate,Yeast,L1_直配,Yeast
+ethyl_octanoate,Yeast,L1_直配,Yeast
+ethyl.pentadecanoate,Yeast,L1_直配,Yeast
+ethyl.pentanoate,Yeast,L1_直配,Yeast
+ethyl.phenylacetate,Yeast,L1_直配,"Aging, Yeast"
+ethyl_propionate,Yeast,L1_直配,Yeast
+ethyl.tetradecanoate,Yeast,L1_直配,Yeast
+ethyl.tiglate,Yeast,L1_直配,Yeast
+eucalyptol,Hops,L1_直配,Hops
+eugenol,Spices,L1_直配,"Spices, Yeast, Wood"
+gamma.eudesmol,Spices,L1_直配,Spicy
+alpha.eudesmol,Spices,L1_直配,Spices
+X3.furanmethanol,Malt,L1_直配(去X前缀/连写键),Malt
+（未匹配：内标，1.csv无此列）,Others,L3_8xlsx化学名,Internal standard solution
+X2E.6Z.farnesal,Hops,L2_映射终版,Hops
+X.E..beta.farnesene,Hops,L2_映射终版,Hops
+foeniculin,Spices,L1_直配,Spices
+furfural,Malt,L1_直配,"Malt, Aging, Wood"
+X2Z.6E.farnesal,Hops,L2_映射终版,Hops
+X2Z.6E.farnesol,Hops,L2_映射终版,Hops
+X2Z.6Z.farnesol,Hops,L2_映射终版,Hops
+X.Z..beta.farnesene,Hops,L2_映射终版,Hops
+X2.furanmethanol,Others,L2_映射终版,Aging
+geosmin,Wild flora,L1_直配,Bacteria
+geraniol,Hops,L1_直配,Hops
+germacrene.D,Hops,L1_直配,Hops
+glycerol,Yeast,L1_直配,Yeast
+（未匹配：内标，1.csv无此列）,Others,L3_8xlsx化学名,Internal standard solution
+Z.Z.geranyl.linalool,Hops,L1_直配,Hops
+X14.hydroxy.9.epi..E..caryophyllene,Spices,L1_直配(去X前缀/连写键),Spices
+X14.hydroxy.alpha.humulene,Hops,L1_直配(去X前缀/连写键),Hops
+（未匹配：内标，1.csv无此列）,Others,L3_8xlsx化学名,Internal standard solution
+（未匹配：内标，1.csv无此列）,Others,L3_8xlsx化学名,Internal standard solution
+hydroxy.methyl.furfural,Malt,L2_映射终版,Malt
+X3Z.hexenol,Hops,L2_映射终版,Hops
+heptyl.acetate,Yeast,L1_直配,Yeast
+hexyl.acetate,Yeast,L1_直配,Yeast
+humulene.epoxide.II,Hops,L1_直配,Hops
+H2S,Yeast,L2_映射终版,Yeast
+n.heptanol,Yeast,L1_直配,Yeast
+n.hexanol,Yeast,L1_直配,Yeast
+alpha.humulene,Hops,L1_直配,Hops
+beta.humulene,Hops,L1_直配,Hops
+X.E..alpha.ionone,Hops,L2_映射终版,Hops
+X.E..beta.ionone,Hops,L2_映射终版,Hops
+iron,Malt,L1_直配,Malt
+isopentyl_acetate,Yeast,L2_映射终版,Yeast
+isoamyl_alcohol,Yeast,L1_直配,Yeast
+isoamyl.lactate,Wild flora,L1_直配,Bacteria
+isoborneol,Others,L1_直配,Additive
+isobutanol,Yeast,L1_直配,"Yeast, Aging"
+isobutyl_acetate,Yeast,L1_直配,Yeast
+isobutyl.hexanoate,Yeast,L1_直配,Yeast
+isomaltol,Malt,L1_直配,Malt
+isopentyl.butanoate,Yeast,L1_直配,Yeast
+isopentyl.formate,Yeast,L1_直配,Yeast
+isopentyl.hexanoate,Yeast,L1_直配,Yeast
+isopropyl.hexadecanoate,Yeast,L1_直配,Yeast
+isopropyl.laurate,Yeast,L1_直配,Yeast
+isopropyl.tetradecanoate,Yeast,L1_直配,Yeast
+bitterness,Hops,L2_映射终版,Hops
+selin.11.en.4.alpha.ol,Hops,L2_映射终版,Hops
+cis.linalool.oxide,Hops,L1_直配,Hops
+limonene,Spices,L1_直配,"Spices, Hops"
+linalool.isovalerate,Hops,L2_映射终版(唯一近邻),Hops
+lactic_acid.mg.L.,Wild flora,L2_映射终版,Bacteria
+linalool,Yeast,L1_直配,"Yeast, Hops, Spices"
+X13.epi.manool.oxide,Spices,L2_映射终版(唯一近邻),Spices
+X2E.6E.methyl.farnesoate,Hops,L1_直配(去X前缀/连写键),Hops
+X2.methyl.1.butanol,Yeast,L1_直配(去X前缀/连写键),Yeast
+X2.methyl.benzofuran,Malt,L1_直配(去X前缀/连写键),Malt
+X2.methylbutyl.octanoate,Yeast,L1_直配(去X前缀/连写键),Yeast
+X2.methyltetrahydrofuran.3.one,Malt,L1_直配(去X前缀/连写键),"Malt, Aging"
+X3.methyl.2.butenal,Yeast,L1_直配(去X前缀/连写键),Yeast
+X3.methyl.2.hexanol,Yeast,L1_直配(去X前缀/连写键),Yeast
+X3.methylbutanal,Malt,L1_直配(去X前缀/连写键),"Malt, Aging"
+X4.methoxysalicylaldehyde,Spices,L1_直配(去X前缀/连写键),Spices
+X4.methyl.1.pentanol,Yeast,L1_直配(去X前缀/连写键),Yeast
+X5.methylfurfural,Malt,L1_直配(去X前缀/连写键),"Malt, Wood"
+X.E..ortho.methoxy.cinnamaldehyde,Spices,L2_映射终版,Spices
+manool.oxide,Spices,L1_直配,Spices
+manool,Spices,L1_直配,Spices
+MeSH,Malt,L2_映射终版,"Malt, Yeast"
+X3.methylthio.propanol,Others,L2_映射终版,Aging
+methyl.geranate,Hops,L1_直配,Hops
+X6.methyl.5.hepten.2.one,Yeast,L2_映射终版,Yeast
+methyl.hexadecanoate,Yeast,L1_直配,Yeast
+E.methyl.isoeugenol,Spices,L2_映射终版,Spices
+methyl.para.anisate,Spices,L1_直配,Spices
+methylpyrazine,Malt,L1_直配,Malt
+tau.muurolol,Hops,L1_直配,Hops
+x.methyl.1.octanol,Yeast,L1_直配,Yeast
+y.methyl.1.octanol,Yeast,L1_直配,Yeast
+alpha.muurolol,Hops,L1_直配,Hops
+nonan.2.ol,Hops,L2_映射终版,Hops
+X.E..2.nonenal,Malt,L2_映射终版,"Malt, Aging"
+E.nerolidol,Hops,L1_直配,Hops
+gamma.nonalactone,Yeast,L1_直配,"Aging, Yeast"
+neo.allo.ocimene,Hops,L1_直配,Hops
+nerol.oxide,Hops,L1_直配,Hops
+nerol,Hops,L1_直配,Hops
+neryl.formate,Hops,L1_直配,Hops
+neryl.isobutanoate,Hops,L1_直配,Hops
+neryl.isovalerate,Hops,L1_直配,Hops
+neryl.propanoate,Hops,L1_直配,Hops
+n.nonanal,Yeast,L1_直配,Yeast
+n.nonanol,Yeast,L1_直配,Yeast
+Z.nerolidol,Hops,L1_直配,Hops
+X1.octen.3.ol,Yeast,L1_直配(去X前缀/连写键),Yeast
+X.E..beta.ocimene,Hops,L2_映射终版,Hops
+n.octanol,Yeast,L1_直配,Yeast
+E.ocimenone,Hops,L2_映射终版,Hops
+octyl_acetate,Yeast,L1_直配,Yeast
+X1.propanol,Yeast,L1_直配(去X前缀/连写键),Yeast
+X2.pentyl.furan,Malt,L1_直配(去X前缀/连写键),Malt
+X2.phenyl.ethyl.butyrate,Yeast,L1_直配(去X前缀/连写键),Yeast
+n.pentanol,Yeast,L1_直配,Yeast
+propyl.acetate,Yeast,L2_映射终版,Yeast
+pentyl.octanoate,Yeast,L1_直配,Yeast
+perillyl.acetate,Spices,L1_直配,Spices
+pH,Others,L1_直配,nan
+phenethyl_acetate,Yeast,L1_直配,Yeast
+phenethyl_alcohol,Yeast,L1_直配,Yeast
+phenylacetaldehyde,Yeast,L1_直配,"Yeast, Aging"
+prenyl.isobutyrate,Yeast,L1_直配,Yeast
+propylene.glycol,Others,L1_直配,Additive
+protein.g.L.,Malt,L2_映射终版,"Malt, Yeast"
+alpha.phellandrene,Hops,L1_直配,"Hops, Spices"
+beta.phellandrene,Hops,L1_直配,Hops
+spathulenol,Spices,L1_直配,Spices
+styrene,Yeast,L1_直配,Yeast
+GFS,Malt,L2_映射终版,Malt
+SO2.mg.L.,Yeast,L2_映射终版,Yeast
+acids_sum,（汇总行）,L0_汇总行,nan
+esters_sum,（汇总行）,L0_汇总行,nan
+aroma_hops_sum,（汇总行）,L0_汇总行,nan
+sulfur_sum,（汇总行）,L0_汇总行,nan
+X1.alpha.terpineol,Hops,L1_直配(去X前缀/连写键),"Hops, Yeast"
+cis.beta.terpineol,Hops,L1_直配,Hops
+n.tetradecanol,Yeast,L1_直配,Yeast
+terpinen.4.ol.acetate,Hops,L1_直配,Hops
+terpinen.4.ol,Spices,L1_直配,Spices
+terpinolene,Spices,L1_直配,Spices
+delta.terpinyl.acetate,Hops,L2_映射终版,Hops
+alpha.terpinyl.isobutanoate,Hops,L1_直配,Hops
+X2.undecanol,Hops,L1_直配(去X前缀/连写键),Hops
+X2.undecanone,Hops,L1_直配(去X前缀/连写键),"Hops, Yeast"
+unfermentables,Malt,L1_直配,Malt
+X4VG,Yeast,L2_映射终版,"Yeast, Wood"
+valencene,Spices,L1_直配,Spices
+vanillin,Yeast,L1_直配,"Yeast, Spices, Wood"
+vinyl.caprylate,Yeast,L1_直配,Yeast
+
+# origin_main 计数汇总（仅 227 个匹配 1.csv 列的化合物，落盘为准，R20）
+# Yeast,89
+# Hops,75
+# Spices,26
+# Malt,25
+# Wild flora,5
+# Others,7
+# 合计,227
+# 桥接路径分布（全 235 行）: L1_直配=134; L2_映射终版=57; L1_直配(去X前缀/连写键)=33; L3_8xlsx化学名=4; L0_汇总行=4; L2_映射终版(唯一近邻)=3
+# S1 结构实测：235 数据行 = 227 化合物（全部命中 1.csv 特征列，无重复映射）+ 4 内标（4-fluorobenzaldehyde/guaiacol/2，3-hexanedione/2-heptanol，8.xlsx 阈值表有 field_name_R 但 1.csv 无列，未匹配披露不入统计）+ 4 汇总行（sum of esters/hop aroma/acids/sulfur compounds→四派生列，非化合物不入统计）；任务口径 234 行 未能复现（差 1 行）
+# 主类规则（D1-R20）：拆分标签集按 {Hops→Hops;Yeast→Yeast;Spices/Spicy→Spices;Malt→Malt;Bacteria→Wild flora} 优先映射，多主类取首标签，仅非主类（Aging/Wood/Additive/Internal standard/None）→Others；原始 Origin 28 种标签含   已清洗
+# 规范化规则： /换行→空格、希腊字母转写（α→alpha 等，含 8.xlsx mojibake Î±）、小写、点/横线→空格、非字母数字→空格、折叠；L1 附加键=1.csv X 前缀 R 命名还原（X2.3.butanedione→2 3 butanedione）与去空格连写键；L2=命名映射-终版.csv（含唯一近邻，编辑距离≤2 且次优排他，共 3 行：caryophyllene↔caryophyllane/linalyl↔linalool/manoyl↔manool）；L3=8.xlsx Sensory thresholds chemical_name/short

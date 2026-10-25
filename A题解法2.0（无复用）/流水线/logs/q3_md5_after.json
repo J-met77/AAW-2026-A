@@ -1,0 +1,15 @@
+{
+ "results/问题3_t2n阈值敏感性.csv": "026bd2b79ec5a81341a6ab1a27f4cbcf",
+ "results/问题3_四件套评估.csv": "1907a4996b325f186d499037e32e281b",
+ "results/问题3_基线对照.csv": "37fd096df25bb40f5cac4ead006b9f33",
+ "results/问题3_汇总.json": "926e16195c573965834509b32d8ed4b6",
+ "results/问题3_生成画像.csv": "c883c62fd599a13dc2e8069786c5be97",
+ "results/问题3_相关结构保真对照.csv": "c78406136398362dbd2e712fd5b7ee34",
+ "results/问题3_缺陷约束严格口径.csv": "42c6ad9555054eb0607627102b81716c",
+ "results/问题3_缺陷约束感官级stale_hops.csv": "b46a9f298654affaeca2aaf4f49d07ca",
+ "results/问题3_质量门覆盖.json": "4f8de45352882b21bb6b35ac6dad73aa",
+ "results/问题3_迁移结果.csv": "35845fc83a1ce93394b284ca2c4e77d9",
+ "results/问题3_迁移谱.csv": "c2f97affea239482efb2abfd6195720d",
+ "results/figures_data/F5_四件套.csv": "f167a38363265d5b16493f594f338d89",
+ "results/figures_data/S4_质量门覆盖.csv": "3af5380d931fe48717cb1e10eb2c6018"
+}

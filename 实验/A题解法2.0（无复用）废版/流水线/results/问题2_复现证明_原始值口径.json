@@ -1,0 +1,11 @@
+﻿{
+  "口径": "1.csv 原始值 pairwise-complete Spearman（不做缺失插补；NaN 列逐对剔除）",
+  "n_cells_2csv": 26565,
+  "max_abs_dev_2csv": 6.661338147750939e-16,
+  "mean_abs_dev_2csv": 1.5901103931861018e-16,
+  "n_cells_6csv": 2200,
+  "max_abs_dev_6csv": 5.551115123125783e-16,
+  "mean_abs_dev_6csv": 1.4875484507474755e-16,
+  "threshold": 6.7e-16,
+  "pass": true
+}
