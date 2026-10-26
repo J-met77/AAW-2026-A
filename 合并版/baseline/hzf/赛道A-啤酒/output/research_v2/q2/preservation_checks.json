@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "protected_file_count": 206,
+  "changed_before_run": [],
+  "changed_during_run": [],
+  "baseline_manifest_sha256": "f55285639b575c6d03e747be3a3968208ea5ff7d6bc71878dcf38971b57d1f70",
+  "boundary": "Frozen legacy code/output/paper and official attachments, not another member v2 scope"
+}

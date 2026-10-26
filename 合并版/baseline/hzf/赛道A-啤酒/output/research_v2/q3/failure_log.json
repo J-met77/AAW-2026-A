@@ -1,0 +1,24 @@
+{
+  "failed_fit_blocks": [],
+  "solver_or_constraint_events": [
+    {
+      "candidate_id": "1_119_19",
+      "solver_status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "rejection_reason": "",
+      "retained": true
+    },
+    {
+      "candidate_id": "7_230_57",
+      "solver_status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "rejection_reason": "",
+      "retained": true
+    },
+    {
+      "candidate_id": "7_209_54",
+      "solver_status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "rejection_reason": "",
+      "retained": true
+    }
+  ],
+  "policy": "Every candidate retained. A solver warning is not hidden, or automatically a chemical failure."
+}

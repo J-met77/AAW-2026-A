@@ -1,0 +1,152 @@
+{
+  "total": 45936,
+  "events": [
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/scipy/linalg/_basic.py",
+      "line": 1542,
+      "count": 148
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/scipy/linalg/_basic.py",
+      "line": 1542,
+      "count": 148
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/scipy/linalg/_basic.py",
+      "line": 1542,
+      "count": 148
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_linear_loss.py",
+      "line": 203,
+      "count": 1022
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_linear_loss.py",
+      "line": 203,
+      "count": 1022
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_linear_loss.py",
+      "line": 203,
+      "count": 1022
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_linear_loss.py",
+      "line": 336,
+      "count": 1022
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_linear_loss.py",
+      "line": 336,
+      "count": 1022
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_linear_loss.py",
+      "line": 336,
+      "count": 1022
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/utils/extmath.py",
+      "line": 203,
+      "count": 2095
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/utils/extmath.py",
+      "line": 203,
+      "count": 2095
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/utils/extmath.py",
+      "line": 203,
+      "count": 2095
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_ridge.py",
+      "line": 292,
+      "count": 360
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_ridge.py",
+      "line": 292,
+      "count": 360
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_ridge.py",
+      "line": 292,
+      "count": 360
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_ridge.py",
+      "line": 296,
+      "count": 360
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_ridge.py",
+      "line": 296,
+      "count": 360
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_ridge.py",
+      "line": 296,
+      "count": 360
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_base.py",
+      "line": 279,
+      "count": 10305
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_base.py",
+      "line": 279,
+      "count": 10305
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/sklearn/linear_model/_base.py",
+      "line": 279,
+      "count": 10305
+    }
+  ]
+}

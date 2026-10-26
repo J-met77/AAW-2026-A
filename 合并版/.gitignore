@@ -1,0 +1,10 @@
+# Original data stay local. No raw official competition attachments in new commits.
+inputs/
+.build_submission/
+baseline/hzf/题目/
+*.joblib
+__pycache__/
+*.pyc
+paper/build/
+results/**/*.log
+results/**/.mplconfig/

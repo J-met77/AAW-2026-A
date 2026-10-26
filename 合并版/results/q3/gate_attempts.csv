@@ -1,0 +1,596 @@
+split,config,style,attempt,clipping,gate_status,gate_pass,nn_ratio_A,ks_pass_fraction_A,gate_n_A,finite_coordinate_fraction,support_violation_fraction,constant_columns,constant_columns_fixed,covariance_status,gate_evaluated_on
+0,per_style_copula_gate,Amber,0,0.0,pass,True,0.6568235285783608,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Blond,0,0.0,pass,True,0.9416964137537205,1.0,10,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.4672823141335866,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Brown,0,0.0,pass,True,0.691779210605082,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Brut,0,0.0,pass,True,0.4782133713495392,1.0,2,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Christmas,0,0.0,pass,True,0.588211496066455,1.0,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.583938616206155,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,per_style_copula_gate,Flanders old brown,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.6383457054581311,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.7081525198535081,1.0,5,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6004795565985317,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Lambic,0,0.0,pass,True,0.5957712462694251,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.6110617519013147,1.0,3,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.6418558356206393,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Saison,0,0.0,pass,True,0.7727357717136547,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Scotch,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,0.6008813968656028,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.7157347541578359,1.0,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Tripel,0,0.0,pass,True,1.0215865678368088,1.0,9,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.6213585101624501,1.0,3,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+0,per_style_copula_gate,Wheat,0,0.0,pass,True,0.7852083170995645,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Amber,0,0.0,pass,True,0.6733395539400588,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Blond,0,0.0,pass,True,1.022064196254407,1.0,10,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.49311328891353584,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Brown,0,0.0,pass,True,0.6969962465812235,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Brut,0,0.0,pass,True,0.5127793299033236,1.0,2,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Christmas,0,0.0,pass,True,0.6000987268397615,1.0,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Dubbel,0,0.0,pass,True,0.579413794694059,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,independent_marginal,Flanders old brown,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,independent_marginal,Fruitbeer,0,0.0,pass,True,0.656457404339612,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Hoppy,0,0.0,pass,True,0.7091065284172502,1.0,5,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Kriek,0,0.0,pass,True,0.6245830322042167,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Lambic,0,0.0,pass,True,0.6442761205186636,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.6563342512314373,1.0,3,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Pils/Lager,0,0.0,pass,True,0.6485196970021583,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Saison,0,0.0,pass,True,0.7902546298307306,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Scotch,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,independent_marginal,Stout/Porter,0,0.0,pass,True,0.6079955011731987,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Strong ale,0,0.0,pass,True,0.7257971926912888,1.0,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Tripel,0,0.0,pass,True,0.9904237969393149,1.0,9,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,West Flanders ale,0,0.0,pass,True,0.6378499832395251,1.0,3,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+0,independent_marginal,Wheat,0,0.0,pass,True,0.7958167742156588,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Amber,0,0.2949134199134199,pass,True,0.727461163205227,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Blond,0,0.22067099567099568,pass,True,1.2795168353643673,0.9090909090909091,10,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Brett/cofermented,0,0.4556277056277056,pass,True,0.56075658584462,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Brown,0,0.2922077922077922,pass,True,0.8680606622129696,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Brut,0,0.44502164502164504,pass,True,0.5910234104514679,1.0,2,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Christmas,0,0.35898268398268396,pass,True,0.7043397893010811,1.0,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Dubbel,0,0.34393939393939393,pass,True,0.7836699816479626,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,mean_diagonal_noise,Flanders old brown,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,mean_diagonal_noise,Fruitbeer,0,0.34653679653679653,pass,True,0.746907614698439,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Hoppy,0,0.24285714285714285,pass,True,0.8237396540573629,0.9956709956709957,5,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Kriek,0,0.287987012987013,pass,True,0.7868704170448496,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Lambic,0,0.2833333333333333,pass,True,0.6931114854309646,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Low/No alcohol,0,0.3436147186147186,pass,True,0.7431388841640441,1.0,3,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Pils/Lager,0,0.28993506493506493,pass,True,0.8054141746292969,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Saison,0,0.2933982683982684,pass,True,1.086948623147114,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Scotch,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+0,mean_diagonal_noise,Stout/Porter,0,0.2807359307359307,pass,True,0.7904966567410099,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Strong ale,0,0.23603896103896105,pass,True,0.9334536408112604,0.9826839826839827,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Tripel,0,0.19826839826839826,pass,True,1.1315529132870732,0.9264069264069265,9,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,West Flanders ale,0,0.3406926406926407,pass,True,0.7045414688866322,1.0,3,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+0,mean_diagonal_noise,Wheat,0,0.279978354978355,pass,True,1.050177057863893,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Amber,0,0.0,pass,True,0.6771709303481996,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Blond,0,0.0,pass,True,1.104578586461178,1.0,11,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.49592146976164947,1.0,2,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Brown,0,0.0,pass,True,0.6701219968265365,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+1,per_style_copula_gate,Christmas,0,0.0,pass,True,0.6274153284431468,1.0,3,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.683471060865681,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+1,per_style_copula_gate,Flanders old brown,0,0.0,pass,True,0.48196385633927613,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.47501245384936974,1.0,2,1.0,0.0,23,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.7858604842707249,1.0,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6023504937433886,1.0,3,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Lambic,0,0.0,pass,True,0.7188781055721977,1.0,4,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.6739869268584071,1.0,3,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.6827614546916989,1.0,3,1.0,0.0,17,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Saison,0,0.0,pass,True,0.6509828962850448,1.0,3,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Scotch,0,0.0,pass,True,0.4776399730505033,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,0.660300888948492,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.7614729456747411,1.0,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Tripel,0,0.0,pass,True,0.7385553048164222,1.0,9,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.4691200938356765,1.0,2,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+1,per_style_copula_gate,Wheat,0,0.0,pass,True,0.6400837979927838,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Amber,0,0.0,pass,True,0.7143502293337335,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Blond,0,0.0,pass,True,1.2099226339084808,1.0,11,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.5007348337127617,1.0,2,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Brown,0,0.0,pass,True,0.6819238287116959,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+1,independent_marginal,Christmas,0,0.0,pass,True,0.6540947138026304,1.0,3,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Dubbel,0,0.0,pass,True,0.7121900698307139,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+1,independent_marginal,Flanders old brown,0,0.0,pass,True,0.506839326679441,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Fruitbeer,0,0.0,pass,True,0.49890739705130044,1.0,2,1.0,0.0,23,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Hoppy,0,0.0,pass,True,0.8090700536708363,1.0,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Kriek,0,0.0,pass,True,0.6453125712280924,1.0,3,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Lambic,0,0.0,pass,True,0.7160094555353452,1.0,4,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.6990885824888358,1.0,3,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Pils/Lager,0,0.0,pass,True,0.7314873725645521,1.0,3,1.0,0.0,17,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Saison,0,0.0,pass,True,0.6812466807170023,1.0,3,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Scotch,0,0.0,pass,True,0.5042957581230232,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Stout/Porter,0,0.0,pass,True,0.6770775688485584,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Strong ale,0,0.0,pass,True,0.7910066568075207,1.0,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Tripel,0,0.0,pass,True,0.7544238937473002,1.0,9,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,West Flanders ale,0,0.0,pass,True,0.5043308515547785,1.0,2,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+1,independent_marginal,Wheat,0,0.0,pass,True,0.6553633525162301,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Amber,0,0.28939393939393937,pass,True,0.8515752019034567,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Blond,0,0.20064935064935066,pass,True,1.6443523705629746,0.8571428571428571,11,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Brett/cofermented,0,0.4693722943722944,pass,True,0.5775492929986829,1.0,2,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Brown,0,0.28484848484848485,pass,True,0.7635949561574502,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+1,mean_diagonal_noise,Christmas,0,0.3433982683982684,pass,True,0.7429138029840986,1.0,3,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Dubbel,0,0.2884199134199134,pass,True,0.8308048796536471,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+1,mean_diagonal_noise,Flanders old brown,0,0.4485930735930736,pass,True,0.5878421072565377,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Fruitbeer,0,0.4331168831168831,pass,True,0.571462098451838,1.0,2,1.0,0.0,23,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Hoppy,0,0.2274891774891775,pass,True,0.9902101686836192,0.9913419913419913,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Kriek,0,0.3431818181818182,pass,True,0.6837748305596645,1.0,3,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Lambic,0,0.2804112554112554,pass,True,0.9221494613240211,1.0,4,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Low/No alcohol,0,0.33225108225108224,pass,True,0.8365018991689461,1.0,3,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Pils/Lager,0,0.3436147186147186,pass,True,0.8492502543635888,1.0,3,1.0,0.0,17,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Saison,0,0.3548701298701299,pass,True,0.7684396293898874,1.0,3,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Scotch,0,0.43333333333333335,pass,True,0.5796525528634221,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Stout/Porter,0,0.29448051948051945,pass,True,0.7645993664052859,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Strong ale,0,0.23744588744588743,pass,True,0.9131087132577275,0.9783549783549783,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Tripel,0,0.18896103896103897,pass,True,0.8207051825136106,0.948051948051948,9,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,West Flanders ale,0,0.4446969696969697,pass,True,0.5782269237594482,1.0,2,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+1,mean_diagonal_noise,Wheat,0,0.29285714285714287,pass,True,0.7932953630175416,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Amber,0,0.0,pass,True,0.6750866348898232,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Blond,0,0.0,pass,True,0.8726948501552197,1.0,10,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.48574616135191445,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Brown,0,0.0,pass,True,0.8110192515218498,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Brut,0,0.0,insufficient_n_A,False,,0.9826839826839827,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+2,per_style_copula_gate,Christmas,0,0.0,pass,True,0.6537912609917863,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.6533423342985195,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+2,per_style_copula_gate,Flanders old brown,0,0.0,pass,True,0.4683427789801773,1.0,2,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.6465194727061873,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.7147882217140153,1.0,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6654260453785472,1.0,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Lambic,0,0.0,pass,True,0.6420696824131288,1.0,3,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.4740181505772244,1.0,2,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.8196081315687503,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Saison,0,0.0,pass,True,0.5942059478111963,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Scotch,0,0.0,pass,True,0.4758574819608817,1.0,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,1.0324075491065658,1.0,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.8608467434626116,1.0,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Tripel,0,0.0,pass,True,0.9836626691821494,1.0,10,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.4614350431758899,1.0,2,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+2,per_style_copula_gate,Wheat,0,0.0,pass,True,0.7277648109999176,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Amber,0,0.0,pass,True,0.6813164598428876,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Blond,0,0.0,pass,True,0.8780325417901681,1.0,10,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.5092931042841332,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Brown,0,0.0,pass,True,0.8229333067281113,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Brut,0,0.0,insufficient_n_A,False,,0.9826839826839827,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+2,independent_marginal,Christmas,0,0.0,pass,True,0.6898654112835986,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Dubbel,0,0.0,pass,True,0.6876099102784422,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+2,independent_marginal,Flanders old brown,0,0.0,pass,True,0.4971716791112608,1.0,2,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Fruitbeer,0,0.0,pass,True,0.6765346588928159,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Hoppy,0,0.0,pass,True,0.7382638503560054,1.0,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Kriek,0,0.0,pass,True,0.6762645980662219,1.0,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Lambic,0,0.0,pass,True,0.649861908923165,1.0,3,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.5024460336781876,1.0,2,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Pils/Lager,0,0.0,pass,True,0.8894746255949002,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Saison,0,0.0,pass,True,0.5906111004879521,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Scotch,0,0.0,pass,True,0.5106130291394552,1.0,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Stout/Porter,0,0.0,pass,True,1.0696924775652448,1.0,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Strong ale,0,0.0,pass,True,0.8630630287256218,1.0,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Tripel,0,0.0,pass,True,1.031082691941911,1.0,10,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,West Flanders ale,0,0.0,pass,True,0.48951943428500994,1.0,2,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+2,independent_marginal,Wheat,0,0.0,pass,True,0.7788917995594684,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Amber,0,0.288961038961039,pass,True,0.7943939368306728,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Blond,0,0.19567099567099566,pass,True,0.9943681782175935,0.9653679653679653,10,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Brett/cofermented,0,0.4383116883116883,pass,True,0.595584788712585,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Brown,0,0.2813852813852814,pass,True,1.0826397001593229,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Brut,0,0.0,insufficient_n_A,False,,0.9826839826839827,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+2,mean_diagonal_noise,Christmas,0,0.3395021645021645,pass,True,0.8158504408906115,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Dubbel,0,0.34653679653679653,pass,True,0.8519595961440332,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+2,mean_diagonal_noise,Flanders old brown,0,0.4543290043290043,pass,True,0.5594050241011336,1.0,2,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Fruitbeer,0,0.346969696969697,pass,True,0.7726203994833674,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Hoppy,0,0.24274891774891774,pass,True,0.8794039968565793,0.987012987012987,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Kriek,0,0.33430735930735933,pass,True,0.7612894909150132,1.0,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Lambic,0,0.3340909090909091,pass,True,0.755506648102782,1.0,3,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Low/No alcohol,0,0.4367965367965368,pass,True,0.579928894113635,1.0,2,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Pils/Lager,0,0.2846320346320346,pass,True,1.155929949279176,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Saison,0,0.3523809523809524,pass,True,0.6679463773143672,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Scotch,0,0.4322510822510823,pass,True,0.5854576230127332,1.0,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Stout/Porter,0,0.2707792207792208,pass,True,1.5221188228866736,1.0,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Strong ale,0,0.23506493506493506,pass,True,1.0751573302497823,0.974025974025974,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Tripel,0,0.21991341991341992,pass,True,1.3383222716720062,0.8961038961038961,10,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,West Flanders ale,0,0.4577922077922078,pass,True,0.5434780838657329,1.0,2,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+2,mean_diagonal_noise,Wheat,0,0.2877705627705628,pass,True,0.9642200932645139,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Amber,0,0.0,pass,True,0.6433138126748557,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Blond,0,0.0,pass,True,0.88272338161198,1.0,10,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.49014580034348826,1.0,2,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Brown,0,0.0,pass,True,0.6550200385317934,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Brut,0,0.0,pass,True,0.4635736733047992,1.0,2,1.0,0.0,27,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Christmas,0,0.0,pass,True,0.5628149725704266,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.5628549104707136,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,per_style_copula_gate,Flanders old brown,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.665087650884404,1.0,3,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.7199260438537731,1.0,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6710642983647707,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Lambic,0,0.0,pass,True,0.661290240029394,1.0,4,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.6378069352261295,1.0,3,1.0,0.0,23,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.8392221730544163,1.0,4,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Saison,0,0.0,pass,True,0.6687655662266261,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Scotch,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,0.5869810411961066,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.7356397732263549,1.0,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Tripel,0,0.0,pass,True,0.8577567871897688,1.0,9,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.6715145201419381,1.0,3,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+3,per_style_copula_gate,Wheat,0,0.0,pass,True,0.6881763532070507,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Amber,0,0.0,pass,True,0.6662174359967034,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Blond,0,0.0,pass,True,0.8970719093551771,1.0,10,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.5122048631883589,1.0,2,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Brown,0,0.0,pass,True,0.6655693697139736,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Brut,0,0.0,pass,True,0.4978890187240843,1.0,2,1.0,0.0,27,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Christmas,0,0.0,pass,True,0.5761368982710746,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Dubbel,0,0.0,pass,True,0.587358194550519,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,independent_marginal,Flanders old brown,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,independent_marginal,Fruitbeer,0,0.0,pass,True,0.6925417053026344,1.0,3,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Hoppy,0,0.0,pass,True,0.7330669502389965,1.0,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Kriek,0,0.0,pass,True,0.6970598535027519,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Lambic,0,0.0,pass,True,0.649725488546029,1.0,4,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.663939071969367,1.0,3,1.0,0.0,23,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Pils/Lager,0,0.0,pass,True,0.8325538599781185,1.0,4,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Saison,0,0.0,pass,True,0.7039838201748876,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Scotch,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,independent_marginal,Stout/Porter,0,0.0,pass,True,0.6576861034537078,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Strong ale,0,0.0,pass,True,0.7412954253233285,1.0,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Tripel,0,0.0,pass,True,0.8911420535494857,1.0,9,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,West Flanders ale,0,0.0,pass,True,0.701160081520212,1.0,3,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+3,independent_marginal,Wheat,0,0.0,pass,True,0.6869808388246756,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Amber,0,0.2865800865800866,pass,True,0.8249254734460891,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Blond,0,0.18149350649350648,pass,True,1.0283797756533477,0.9567099567099567,10,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Brett/cofermented,0,0.4550865800865801,pass,True,0.5787256007120166,1.0,2,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Brown,0,0.29383116883116883,pass,True,0.7536793720466538,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Brut,0,0.41688311688311686,pass,True,0.5739733147625601,1.0,2,1.0,0.0,27,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Christmas,0,0.3538961038961039,pass,True,0.7180974420740395,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Dubbel,0,0.3488095238095238,pass,True,0.6592217715148089,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,mean_diagonal_noise,Flanders old brown,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,mean_diagonal_noise,Fruitbeer,0,0.33690476190476193,pass,True,0.8039458791939811,1.0,3,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Hoppy,0,0.25465367965367963,pass,True,0.9809220382346729,0.9956709956709957,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Kriek,0,0.2915584415584416,pass,True,0.7981988886139765,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Lambic,0,0.283008658008658,pass,True,0.8810589108380061,1.0,4,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Low/No alcohol,0,0.320995670995671,pass,True,0.7209534821452733,1.0,3,1.0,0.0,23,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Pils/Lager,0,0.3011904761904762,pass,True,1.0012490600404251,1.0,4,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Saison,0,0.2804112554112554,pass,True,0.8554583079959113,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Scotch,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+3,mean_diagonal_noise,Stout/Porter,0,0.2840909090909091,pass,True,0.7223614458952252,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Strong ale,0,0.2331168831168831,pass,True,0.8482621718424344,0.9956709956709957,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Tripel,0,0.2041125541125541,pass,True,1.0231245506265645,0.9264069264069265,9,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,West Flanders ale,0,0.3294372294372294,pass,True,0.8095638357886501,1.0,3,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+3,mean_diagonal_noise,Wheat,0,0.29448051948051945,pass,True,0.7536220479451277,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Amber,0,0.0,pass,True,0.6883733051775055,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Blond,0,0.0,pass,True,0.948228398126648,1.0,11,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.4763292891383306,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Brown,0,0.0,pass,True,0.6655628044572584,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+4,per_style_copula_gate,Christmas,0,0.0,pass,True,0.7232041361284803,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.7517649997500325,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.987012987012987,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+4,per_style_copula_gate,Flanders old brown,0,0.0,pass,True,0.4818196669117873,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.48204932281969304,1.0,2,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.6597151971612568,1.0,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6501721164071316,1.0,3,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Lambic,0,0.0,pass,True,0.684938449825926,1.0,4,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.7521027268971384,1.0,3,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.7088758056632675,1.0,3,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Saison,0,0.0,pass,True,0.730040727726431,1.0,3,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Scotch,0,0.0,fail,False,0.437297112688156,1.0,2,1.0,0.0,21,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Scotch,1,0.0,pass,True,0.4846995121577148,1.0,2,1.0,0.0,21,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,0.7037107770723854,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.6970097948616589,1.0,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Tripel,0,0.0,pass,True,0.8158897908195575,1.0,9,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.47202316936992256,1.0,2,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+4,per_style_copula_gate,Wheat,0,0.0,pass,True,0.671140358012902,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Amber,0,0.0,pass,True,0.7197639151808395,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Blond,0,0.0,pass,True,1.0071881566567704,1.0,11,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.5108056163207838,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Brown,0,0.0,pass,True,0.698999667348161,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+4,independent_marginal,Christmas,0,0.0,pass,True,0.7123966271335703,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Dubbel,0,0.0,pass,True,0.7779666380904098,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.987012987012987,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+4,independent_marginal,Flanders old brown,0,0.0,pass,True,0.5092437387937969,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Fruitbeer,0,0.0,pass,True,0.4967610872147391,1.0,2,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Hoppy,0,0.0,pass,True,0.6944889839744375,1.0,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Kriek,0,0.0,pass,True,0.6860819489444016,1.0,3,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Lambic,0,0.0,pass,True,0.7170141659585466,1.0,4,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.7664462537587564,1.0,3,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Pils/Lager,0,0.0,pass,True,0.7214317607877428,1.0,3,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Saison,0,0.0,pass,True,0.7336876645610887,1.0,3,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Scotch,0,0.0,pass,True,0.485511362406223,1.0,2,1.0,0.0,21,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Stout/Porter,0,0.0,pass,True,0.7508082726198707,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Strong ale,0,0.0,pass,True,0.7205962594589854,1.0,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Tripel,0,0.0,pass,True,0.806894366531266,1.0,9,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,West Flanders ale,0,0.0,pass,True,0.5040303979915205,1.0,2,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+4,independent_marginal,Wheat,0,0.0,pass,True,0.6636260992995738,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Amber,0,0.2845238095238095,pass,True,0.9454463074000387,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Blond,0,0.20974025974025973,pass,True,1.2932114594552564,0.8528138528138528,11,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Brett/cofermented,0,0.4458874458874459,pass,True,0.5895325458999038,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Brown,0,0.28354978354978355,pass,True,0.7959013163699502,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+4,mean_diagonal_noise,Christmas,0,0.3471861471861472,pass,True,0.8449847456969066,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Dubbel,0,0.2774891774891775,pass,True,0.9205568033438825,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.987012987012987,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+4,mean_diagonal_noise,Flanders old brown,0,0.4491341991341991,pass,True,0.5944720272782359,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Fruitbeer,0,0.44826839826839826,pass,True,0.565204571902153,1.0,2,1.0,0.0,15,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Hoppy,0,0.2392857142857143,pass,True,0.7912649314756638,0.9956709956709957,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Kriek,0,0.3329004329004329,pass,True,0.7685119235617159,1.0,3,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Lambic,0,0.28095238095238095,pass,True,0.8537438189141984,1.0,4,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Low/No alcohol,0,0.33235930735930735,pass,True,0.9142606036671544,1.0,3,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Pils/Lager,0,0.34015151515151515,pass,True,0.8849237754395456,1.0,3,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Saison,0,0.35465367965367967,pass,True,0.8869983595642751,1.0,3,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Scotch,0,0.4382034632034632,pass,True,0.5513190518175051,1.0,2,1.0,0.0,21,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Stout/Porter,0,0.2908008658008658,pass,True,1.0343479887507216,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Strong ale,0,0.24069264069264068,pass,True,0.860252465546734,0.9783549783549783,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Tripel,0,0.1920995670995671,pass,True,0.8794252881958375,0.9653679653679653,9,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,West Flanders ale,0,0.4511904761904762,pass,True,0.5759717190545032,1.0,2,1.0,0.0,14,True,estimated_on_active_columns,final_native_after_all_repairs
+4,mean_diagonal_noise,Wheat,0,0.2856060606060606,pass,True,0.8113469720754624,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Amber,0,0.0,pass,True,0.7047119520359283,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Blond,0,0.0,pass,True,0.9602247448513693,1.0,10,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.4759809139104783,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Brown,0,0.0,pass,True,0.692491677997568,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+5,per_style_copula_gate,Christmas,0,0.0,pass,True,0.6205136231613856,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.713756571434449,1.0,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+5,per_style_copula_gate,Flanders old brown,0,0.0,pass,True,0.48151020188674654,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.630605972821718,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.7324736632701017,1.0,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6195407594086084,1.0,3,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Lambic,0,0.0,pass,True,0.6046708373154005,1.0,3,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.4867817213962607,1.0,2,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.6998248080545635,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Saison,0,0.0,pass,True,0.6083288621422238,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Scotch,0,0.0,pass,True,0.4525598730401139,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,0.8188542913256075,1.0,5,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.7295168299248003,1.0,6,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Tripel,0,0.0,pass,True,1.1070433077149018,1.0,10,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.4952668037209989,1.0,2,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+5,per_style_copula_gate,Wheat,0,0.0,pass,True,0.7438454107403045,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Amber,0,0.0,pass,True,0.7273611352456203,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Blond,0,0.0,pass,True,1.0306230615125127,1.0,10,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.48703800561889593,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Brown,0,0.0,pass,True,0.7377027383399407,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+5,independent_marginal,Christmas,0,0.0,pass,True,0.6499001797848915,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Dubbel,0,0.0,pass,True,0.7479441562612791,1.0,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+5,independent_marginal,Flanders old brown,0,0.0,pass,True,0.5119969398314277,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Fruitbeer,0,0.0,pass,True,0.6530243727988574,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Hoppy,0,0.0,pass,True,0.7532972799207253,1.0,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Kriek,0,0.0,pass,True,0.6408168931297671,1.0,3,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Lambic,0,0.0,pass,True,0.6057172151938505,1.0,3,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.5083683732907459,1.0,2,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Pils/Lager,0,0.0,pass,True,0.7510024908134671,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Saison,0,0.0,pass,True,0.6278344619763087,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Scotch,0,0.0,pass,True,0.4931275655572084,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Stout/Porter,0,0.0,pass,True,0.8787973995180268,1.0,5,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Strong ale,0,0.0,pass,True,0.7355100029212273,1.0,6,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Tripel,0,0.0,pass,True,1.1703863873844407,1.0,10,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,West Flanders ale,0,0.0,pass,True,0.5118206259852802,1.0,2,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+5,independent_marginal,Wheat,0,0.0,pass,True,0.7420049790333384,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Amber,0,0.29534632034632036,pass,True,0.8918946278548409,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Blond,0,0.2128787878787879,pass,True,1.354831019413763,0.8874458874458875,10,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Brett/cofermented,0,0.46655844155844156,pass,True,0.5385682041912236,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Brown,0,0.28744588744588745,pass,True,0.8541765961399147,1.0,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+5,mean_diagonal_noise,Christmas,0,0.34155844155844156,pass,True,0.7159928123533935,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Dubbel,0,0.3577922077922078,pass,True,0.8785103766142106,1.0,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.9913419913419913,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+5,mean_diagonal_noise,Flanders old brown,0,0.4544372294372294,pass,True,0.5886044927617958,1.0,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Fruitbeer,0,0.33625541125541125,pass,True,0.7377015247947765,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Hoppy,0,0.2292207792207792,pass,True,0.8737011646271515,0.9956709956709957,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Kriek,0,0.32987012987012987,pass,True,0.7469493778436607,1.0,3,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Lambic,0,0.3395021645021645,pass,True,0.723710486601921,1.0,3,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Low/No alcohol,0,0.4305194805194805,pass,True,0.5927774030654241,1.0,2,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Pils/Lager,0,0.2856060606060606,pass,True,0.8120846033155323,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Saison,0,0.3483766233766234,pass,True,0.7135236826435721,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Scotch,0,0.4327922077922078,pass,True,0.5544851607949512,1.0,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Stout/Porter,0,0.28484848484848485,pass,True,1.1707781655807328,1.0,5,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Strong ale,0,0.23679653679653678,pass,True,0.9304031835572506,0.9826839826839827,6,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Tripel,0,0.22272727272727272,pass,True,1.585945522995778,0.9264069264069265,10,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,West Flanders ale,0,0.4646103896103896,pass,True,0.5820419733842733,1.0,2,1.0,0.0,11,True,estimated_on_active_columns,final_native_after_all_repairs
+5,mean_diagonal_noise,Wheat,0,0.2741341991341991,pass,True,0.9176332359030215,1.0,4,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Amber,0,0.0,pass,True,0.7372075114246303,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Blond,0,0.0,pass,True,1.0535772100130012,1.0,10,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.47711538389663727,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Brown,0,0.0,pass,True,0.7382336704598135,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Brut,0,0.0,pass,True,0.48438385804205497,1.0,2,1.0,0.0,20,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Christmas,0,0.0,pass,True,0.5939743594791546,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.730803582679912,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,per_style_copula_gate,Flanders old brown,0,0.0,insufficient_n_A,False,,0.974025974025974,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.6482258658316541,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.7213736198834275,1.0,5,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6740528085631273,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Lambic,0,0.0,pass,True,0.603113801992312,1.0,4,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.6519080987198663,1.0,3,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.7128069370597492,1.0,4,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Saison,0,0.0,pass,True,0.6855700873710492,1.0,4,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Scotch,0,0.0,insufficient_n_A,False,,1.0,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,0.6539396382422548,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.735030957704575,1.0,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Tripel,0,0.0,pass,True,0.742397340104736,1.0,9,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.5907581437783124,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,per_style_copula_gate,Wheat,0,0.0,pass,True,0.7026562762348793,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Amber,0,0.0,pass,True,0.7466377929928749,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Blond,0,0.0,pass,True,1.0540952647022468,1.0,10,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.49158902454826403,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Brown,0,0.0,pass,True,0.7447931648092248,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Brut,0,0.0,pass,True,0.510652353036575,1.0,2,1.0,0.0,20,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Christmas,0,0.0,pass,True,0.6010001357964893,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Dubbel,0,0.0,pass,True,0.729861929078361,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,independent_marginal,Flanders old brown,0,0.0,insufficient_n_A,False,,0.974025974025974,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,independent_marginal,Fruitbeer,0,0.0,pass,True,0.7017686777537415,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Hoppy,0,0.0,pass,True,0.7372757749333059,1.0,5,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Kriek,0,0.0,pass,True,0.710523513048619,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Lambic,0,0.0,pass,True,0.6297772867967446,1.0,4,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.6683378506875216,1.0,3,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Pils/Lager,0,0.0,pass,True,0.7288037952362303,1.0,4,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Saison,0,0.0,pass,True,0.7090867973751391,1.0,4,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Scotch,0,0.0,insufficient_n_A,False,,1.0,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,independent_marginal,Stout/Porter,0,0.0,pass,True,0.6651165740926375,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Strong ale,0,0.0,pass,True,0.7766188566293573,1.0,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Tripel,0,0.0,pass,True,0.7855376306406585,1.0,9,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,West Flanders ale,0,0.0,pass,True,0.6300918990823069,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,independent_marginal,Wheat,0,0.0,pass,True,0.7081288495407697,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Amber,0,0.28625541125541126,pass,True,0.9262461930400961,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Blond,0,0.21623376623376622,pass,True,1.473868413743659,0.8787878787878788,10,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Brett/cofermented,0,0.4609307359307359,pass,True,0.5512419365210941,1.0,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Brown,0,0.28095238095238095,pass,True,0.8522392076198145,1.0,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Brut,0,0.437987012987013,pass,True,0.5813879772788388,1.0,2,1.0,0.0,20,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Christmas,0,0.3432900432900433,pass,True,0.6497286786858483,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Dubbel,0,0.35465367965367967,pass,True,0.8476451574808326,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,mean_diagonal_noise,Flanders old brown,0,0.0,insufficient_n_A,False,,0.974025974025974,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,mean_diagonal_noise,Fruitbeer,0,0.34794372294372294,pass,True,0.7819336555048126,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Hoppy,0,0.26201298701298703,pass,True,0.8948684808601558,1.0,5,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Kriek,0,0.2863636363636364,pass,True,0.7788339302984736,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Lambic,0,0.2878787878787879,pass,True,0.7377626619806188,1.0,4,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Low/No alcohol,0,0.336038961038961,pass,True,0.7410670856969819,1.0,3,1.0,0.0,22,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Pils/Lager,0,0.28344155844155844,pass,True,0.8189524417069122,1.0,4,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Saison,0,0.29264069264069265,pass,True,0.8360430451167119,1.0,4,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Scotch,0,0.0,insufficient_n_A,False,,1.0,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+6,mean_diagonal_noise,Stout/Porter,0,0.2788961038961039,pass,True,0.7232613407553292,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Strong ale,0,0.24664502164502164,pass,True,0.9153618521430379,0.9956709956709957,6,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Tripel,0,0.195021645021645,pass,True,0.8358840823543979,0.961038961038961,9,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,West Flanders ale,0,0.34686147186147187,pass,True,0.7797856427781761,1.0,3,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+6,mean_diagonal_noise,Wheat,0,0.2937229437229437,pass,True,0.86379851117805,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Amber,0,0.0,pass,True,0.7180538376209291,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Blond,0,0.0,pass,True,0.8276588094464598,1.0,11,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.47131795714212965,1.0,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Brown,0,0.0,pass,True,0.6422231093317949,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+7,per_style_copula_gate,Christmas,0,0.0,pass,True,0.6329628917967081,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.7018681239958684,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+7,per_style_copula_gate,Flanders old brown,0,0.0,pass,True,0.4555754863106845,1.0,2,1.0,0.0,18,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.46577787944450916,0.9956709956709957,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.7365477060615374,1.0,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6386316076807405,1.0,3,1.0,0.0,18,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Lambic,0,0.0,pass,True,0.6815307619122872,1.0,4,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.6405000475872131,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.7838587621904887,1.0,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Saison,0,0.0,pass,True,0.6443636704594302,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Scotch,0,0.0,pass,True,0.481778486454988,1.0,2,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,1.221254477837554,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.7218962216268676,1.0,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Tripel,0,0.0,pass,True,1.1597241458487673,1.0,9,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.4821839319313019,1.0,2,1.0,0.0,17,True,estimated_on_active_columns,final_native_after_all_repairs
+7,per_style_copula_gate,Wheat,0,0.0,pass,True,0.705344250548146,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Amber,0,0.0,pass,True,0.7426707784834248,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Blond,0,0.0,pass,True,0.851552237386709,1.0,11,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.5171231687476037,1.0,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Brown,0,0.0,pass,True,0.6808383783531684,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+7,independent_marginal,Christmas,0,0.0,pass,True,0.6720369528868954,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Dubbel,0,0.0,pass,True,0.7186147060483447,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+7,independent_marginal,Flanders old brown,0,0.0,pass,True,0.4853902817132457,1.0,2,1.0,0.0,18,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Fruitbeer,0,0.0,pass,True,0.501824095432736,0.9956709956709957,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Hoppy,0,0.0,pass,True,0.759092591762844,1.0,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Kriek,0,0.0,pass,True,0.6554353749424815,1.0,3,1.0,0.0,18,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Lambic,0,0.0,pass,True,0.6981914345008513,1.0,4,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.6697861537529234,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Pils/Lager,0,0.0,pass,True,0.7995163454650277,1.0,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Saison,0,0.0,pass,True,0.6652355570883421,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Scotch,0,0.0,pass,True,0.5054830065185839,1.0,2,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Stout/Porter,0,0.0,pass,True,1.2171408301934277,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Strong ale,0,0.0,pass,True,0.7389759577619518,1.0,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Tripel,0,0.0,pass,True,1.118930663574654,1.0,9,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,West Flanders ale,0,0.0,pass,True,0.5188610757092641,1.0,2,1.0,0.0,17,True,estimated_on_active_columns,final_native_after_all_repairs
+7,independent_marginal,Wheat,0,0.0,pass,True,0.7230853991315418,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Amber,0,0.28885281385281386,pass,True,0.844843252482804,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Blond,0,0.17932900432900434,pass,True,1.001205227579159,0.9090909090909091,11,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Brett/cofermented,0,0.4327922077922078,pass,True,0.5981042866900046,1.0,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Brown,0,0.282034632034632,pass,True,0.7548254616080862,1.0,4,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+7,mean_diagonal_noise,Christmas,0,0.3386363636363636,pass,True,0.8122352148511841,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Dubbel,0,0.2902597402597403,pass,True,0.8347981023766341,1.0,4,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+7,mean_diagonal_noise,Flanders old brown,0,0.43874458874458877,pass,True,0.5363233424576637,1.0,2,1.0,0.0,18,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Fruitbeer,0,0.46244588744588744,pass,True,0.5848143310486695,0.9956709956709957,2,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Hoppy,0,0.2291125541125541,pass,True,0.8681952665408411,0.9913419913419913,6,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Kriek,0,0.3312770562770563,pass,True,0.8206570032507239,1.0,3,1.0,0.0,18,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Lambic,0,0.2811688311688312,pass,True,0.8321998593660449,1.0,4,1.0,0.0,10,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Low/No alcohol,0,0.3495670995670996,pass,True,0.7687599804309295,1.0,3,1.0,0.0,8,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Pils/Lager,0,0.3433982683982684,pass,True,1.030588171851372,1.0,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Saison,0,0.3512987012987013,pass,True,0.7911247550000116,1.0,3,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Scotch,0,0.4478354978354978,pass,True,0.5784009203323007,1.0,2,1.0,0.0,16,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Stout/Porter,0,0.3098484848484849,pass,True,1.8876195086386407,1.0,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Strong ale,0,0.23647186147186147,pass,True,0.9059800242889928,0.987012987012987,6,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Tripel,0,0.23246753246753246,pass,True,1.4783755528176556,0.9307359307359307,9,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,West Flanders ale,0,0.44556277056277055,pass,True,0.5941437485311687,1.0,2,1.0,0.0,17,True,estimated_on_active_columns,final_native_after_all_repairs
+7,mean_diagonal_noise,Wheat,0,0.2885281385281385,pass,True,0.9041152959835198,1.0,4,1.0,0.0,2,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Amber,0,0.0,pass,True,0.729039282700202,0.9956709956709957,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Blond,0,0.0,pass,True,0.922278629441378,0.9956709956709957,10,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Brett/cofermented,0,0.0,pass,True,0.4835457893978243,1.0,2,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Brown,0,0.0,pass,True,0.5929506332938953,0.9956709956709957,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+8,per_style_copula_gate,Christmas,0,0.0,pass,True,0.5673945642773466,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Dubbel,0,0.0,pass,True,0.6517348451567928,0.9956709956709957,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Faro,0,0.0,insufficient_n_A,False,,0.9696969696969697,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+8,per_style_copula_gate,Flanders old brown,0,0.0,pass,True,0.48546066575037755,0.9956709956709957,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Fruitbeer,0,0.0,pass,True,0.617953576212113,0.9956709956709957,3,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Hoppy,0,0.0,pass,True,0.7044428641782567,1.0,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Kriek,0,0.0,pass,True,0.6350491973595913,0.9956709956709957,3,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Lambic,0,0.0,pass,True,0.5753350463036984,0.9956709956709957,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Low/No alcohol,0,0.0,pass,True,0.4934219642719657,0.9956709956709957,2,1.0,0.0,21,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Pils/Lager,0,0.0,pass,True,0.6936504777427549,0.9956709956709957,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Saison,0,0.0,pass,True,0.6618960049193284,1.0,3,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Scotch,0,0.0,pass,True,0.46809012586257476,0.9956709956709957,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Stout/Porter,0,0.0,pass,True,0.7343950451955364,1.0,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Strong ale,0,0.0,pass,True,0.7591260146873703,0.9956709956709957,6,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Tripel,0,0.0,pass,True,0.8190102938683096,0.9956709956709957,10,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,West Flanders ale,0,0.0,pass,True,0.45861286139775914,0.9956709956709957,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+8,per_style_copula_gate,Wheat,0,0.0,pass,True,0.676746969166174,0.9956709956709957,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Amber,0,0.0,pass,True,0.7616128986142029,0.9956709956709957,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Blond,0,0.0,pass,True,1.0082278840819017,0.9956709956709957,10,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Brett/cofermented,0,0.0,pass,True,0.5054278638314179,1.0,2,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Brown,0,0.0,pass,True,0.6487038261780795,0.9956709956709957,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+8,independent_marginal,Christmas,0,0.0,pass,True,0.5943277075335314,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Dubbel,0,0.0,pass,True,0.6707011602084196,0.9956709956709957,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Faro,0,0.0,insufficient_n_A,False,,0.9696969696969697,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+8,independent_marginal,Flanders old brown,0,0.0,pass,True,0.4875746478578028,0.9956709956709957,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Fruitbeer,0,0.0,pass,True,0.6477049762567173,0.9956709956709957,3,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Hoppy,0,0.0,pass,True,0.7191476866439462,1.0,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Kriek,0,0.0,pass,True,0.6390290738484723,0.9956709956709957,3,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Lambic,0,0.0,pass,True,0.5938695765331977,0.9956709956709957,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Low/No alcohol,0,0.0,pass,True,0.5097681264001834,0.9956709956709957,2,1.0,0.0,21,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Pils/Lager,0,0.0,pass,True,0.7247701145105239,0.9956709956709957,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Saison,0,0.0,pass,True,0.7304657416464273,1.0,3,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Scotch,0,0.0,pass,True,0.4883084246375791,0.9956709956709957,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Stout/Porter,0,0.0,pass,True,0.7350005690646038,1.0,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Strong ale,0,0.0,pass,True,0.7682588850934822,0.9956709956709957,6,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Tripel,0,0.0,pass,True,0.8424862218775533,0.9956709956709957,10,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,West Flanders ale,0,0.0,pass,True,0.4800159612317003,0.9956709956709957,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+8,independent_marginal,Wheat,0,0.0,pass,True,0.6960993422687938,0.9956709956709957,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Amber,0,0.2987012987012987,pass,True,0.9645086764266384,0.9956709956709957,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Blond,0,0.21255411255411255,pass,True,1.2557257229424732,0.9307359307359307,10,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Brett/cofermented,0,0.46374458874458874,pass,True,0.5865549889919028,1.0,2,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Brown,0,0.28225108225108225,pass,True,0.7436231506392366,0.9956709956709957,4,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Brut,0,0.0,insufficient_n_A,False,,0.9956709956709957,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+8,mean_diagonal_noise,Christmas,0,0.3463203463203463,pass,True,0.7738591461234107,1.0,3,1.0,0.0,6,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Dubbel,0,0.34664502164502164,pass,True,0.7955993744127813,0.9956709956709957,3,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Faro,0,0.0,insufficient_n_A,False,,0.9696969696969697,1,1.0,0.0,231,True,insufficient_n_A,final_native_after_all_repairs
+8,mean_diagonal_noise,Flanders old brown,0,0.45324675324675323,pass,True,0.5531481933947376,0.9956709956709957,2,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Fruitbeer,0,0.34264069264069263,pass,True,0.6961718365372631,0.9956709956709957,3,1.0,0.0,12,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Hoppy,0,0.23160173160173161,pass,True,0.9623918991540261,1.0,6,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Kriek,0,0.3476190476190476,pass,True,0.7732915315248565,0.9956709956709957,3,1.0,0.0,9,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Lambic,0,0.3351731601731602,pass,True,0.7198868334394811,0.9956709956709957,3,1.0,0.0,13,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Low/No alcohol,0,0.43982683982683984,pass,True,0.57778031240265,0.9956709956709957,2,1.0,0.0,21,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Pils/Lager,0,0.2898268398268398,pass,True,0.7685601423513344,0.9956709956709957,4,1.0,0.0,5,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Saison,0,0.34653679653679653,pass,True,0.8864565320745197,1.0,3,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Scotch,0,0.42413419913419914,pass,True,0.5547327573882435,0.9956709956709957,2,1.0,0.0,24,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Stout/Porter,0,0.258982683982684,pass,True,0.9103657408954262,1.0,5,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Strong ale,0,0.24145021645021644,pass,True,1.0192288015523705,0.9783549783549783,6,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Tripel,0,0.1765151515151515,pass,True,0.9608186188786721,0.9523809523809523,10,1.0,0.0,1,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,West Flanders ale,0,0.4427489177489177,pass,True,0.5497035506525969,0.9956709956709957,2,1.0,0.0,19,True,estimated_on_active_columns,final_native_after_all_repairs
+8,mean_diagonal_noise,Wheat,0,0.2869047619047619,pass,True,0.7761700618422489,0.9956709956709957,4,1.0,0.0,7,True,estimated_on_active_columns,final_native_after_all_repairs

@@ -1,0 +1,26 @@
+{
+  "total": 327,
+  "events": [
+    {
+      "category": "RuntimeWarning",
+      "message": "divide by zero encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/scipy/linalg/_basic.py",
+      "line": 1542,
+      "count": 109
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "overflow encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/scipy/linalg/_basic.py",
+      "line": 1542,
+      "count": 109
+    },
+    {
+      "category": "RuntimeWarning",
+      "message": "invalid value encountered in matmul",
+      "filename": "/Users/b612-lp/Library/Python/3.9/lib/python/site-packages/scipy/linalg/_basic.py",
+      "line": 1542,
+      "count": 109
+    }
+  ]
+}

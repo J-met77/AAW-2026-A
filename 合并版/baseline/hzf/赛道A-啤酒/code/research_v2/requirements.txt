@@ -1,0 +1,8 @@
+# Native Python 3.9 numerical/data/audit environment actually used in v2.
+-r ../requirements-model.txt
+threadpoolctl==3.7.0
+lxml==6.1.3
+# Extra public-source PDF text audit (not needed by the model estimators).
+pypdf==6.21.1
+# DOCX rendering uses DSH bundled python-docx 1.2.0 separately.
+# PDF rendering uses Pandoc 3.8.3 and Typst 0.15.0; see build_report.py options.

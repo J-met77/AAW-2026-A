@@ -1,0 +1,52 @@
+dataset,R_name,Category_Paper,Category,CleanName_Paper,CleanName_PaperLong,CleanName_PanelFeedback,DataType,source_excel_row
+Trained panel,A_esters_all,Aroma,Yeast,Esters - overall,Esters aroma,Esters aroma - overall,numeric,2
+Trained panel,A_esters_ethac,Aroma,Yeast,Esters - nail polish,Esters aroma - nail polish,Esters aroma - nail polish,categorical,3
+Trained panel,A_esters_flower,Aroma,Yeast,Esters - floral,Esters aroma - floral,Esters aroma - floral,categorical,4
+Trained panel,A_esters_fruity,Aroma,Yeast,Esters - fruity,Esters aroma - fruity,Esters aroma - fruity,categorical,5
+Trained panel,A_esters_isoaa,Aroma,Yeast,Esters - banana,Esters aroma - banana,Esters aroma - banana,categorical,6
+Trained panel,A_hops_all,Aroma,Hops,Hops - overall,Hops aroma,Hops aroma - overall,numeric,7
+Trained panel,A_hops_citrus,Aroma,Hops,Hops - citrus,Hops aroma - citrus,Hops aroma - citrus,categorical,8
+Trained panel,A_hops_noble,Aroma,Hops,Hops - grassy,Hops aroma - grassy,Hops aroma - grassy,categorical,9
+Trained panel,A_hops_tropical,Aroma,Hops,Hops - tropical fruit,Hops aroma - tropical fruit,Hops aroma - tropical fruit,categorical,10
+Trained panel,A_hops_woody,Aroma,Hops,Hops - woody,Hops aroma - woody,Hops aroma - woody,categorical,11
+Trained panel,A_malt_all,Aroma,Malt,Malt - overall,Malt aroma,Malt aroma - overall,numeric,12
+Trained panel,A_malt_bread,Aroma,Malt,Malt - bread,Malt aroma - bread,Malt aroma - bread,categorical,13
+Trained panel,A_malt_burn,Aroma,Malt,Malt - smoked,Malt aroma - smoked,Malt aroma - smoked,categorical,14
+Trained panel,A_malt_cara,Aroma,Malt,Malt - caramel,Malt aroma - caramel,Malt aroma - caramel,categorical,15
+Trained panel,A_malt_grain,Aroma,Malt,Malt - grain,Malt aroma - grain,Malt aroma - grain,categorical,16
+Trained panel,F_esters_all,Taste,Yeast,Esters - overall,Esters taste,Esters taste - overall,numeric,17
+Trained panel,F_esters_ethac,Taste,Yeast,Esters - nail polish,Esters taste - nail polish,Esters taste - nail polish,categorical,18
+Trained panel,F_esters_flower,Taste,Yeast,Esters - floral,Esters taste - floral,Esters taste - floral,categorical,19
+Trained panel,F_esters_fruity,Taste,Yeast,Esters - fruity,Esters taste - fruity,Esters taste - fruity,categorical,20
+Trained panel,F_esters_isoaa,Taste,Yeast,Esters - banana,Esters taste - banana,Esters taste - banana,categorical,21
+Trained panel,F_hops_all,Taste,Hops,Hops - overall,Hops taste,Hops taste - overall,numeric,22
+Trained panel,F_hops_citrus,Taste,Hops,Hops - citrus,Hops taste - citrus,Hops taste - citrus,categorical,23
+Trained panel,F_hops_noble,Taste,Hops,Hops - grassy,Hops taste - grassy,Hops taste - grassy,categorical,24
+Trained panel,F_hops_tropical,Taste,Hops,Hops - tropical fruit,Hops taste - tropical fruit,Hops taste - tropical fruit,categorical,25
+Trained panel,F_hops_woody,Taste,Hops,Hops - woody,Hops taste - woody,Hops taste - woody,categorical,26
+Trained panel,F_malt_all,Taste,Malt,Malt - overall,Malt taste,Malt taste - overall,numeric,27
+Trained panel,F_malt_bread,Taste,Malt,Malt - bread,Malt taste - bread,Malt taste - bread,categorical,28
+Trained panel,F_malt_burn,Taste,Malt,Malt - smoked,Malt taste - smoked,Malt taste - smoked,categorical,29
+Trained panel,F_malt_cara,Taste,Malt,Malt - caramel,Malt taste - caramel,Malt taste - caramel,categorical,30
+Trained panel,F_malt_grain,Taste,Malt,Malt - grain,Malt taste - grain,Malt taste - grain,categorical,31
+Trained panel,X4vg,Taste,Others,4-vinyl guaiacol,4-vinyl guaiacol,4-vinyl guaiacol,numeric,32
+Trained panel,acetic,Taste,Wild flora,Acetic acid,Acetic acid,Acetic acid,numeric,33
+Trained panel,acidity,Taste,Others,Acidity,Acidity,Acidity,numeric,34
+Trained panel,aftertaste,Palate,,Aftertaste,Aftertaste,Aftertaste,numeric,35
+Trained panel,alcohol,Palate,Yeast,Alcohol,Alcohol,Alcohol,numeric,36
+Trained panel,barnyard,Taste,Wild flora,Barnyard,Barnyard,Barnyard,numeric,37
+Trained panel,bitternes,Taste,Others,Bitterness,Bitterness,Bitterness,numeric,38
+Trained panel,body,Palate,,Body,Body fullness,Body,numeric,39
+Trained panel,clove,Taste,Others,Clove,Clove,Clove,numeric,40
+Trained panel,co2,Palate,Yeast,Carbonation,Carbonation,Carbonation,numeric,41
+Trained panel,coriander,Taste,Others,Coriander,Coriander,Coriander,numeric,42
+Trained panel,diacetyl,Taste,Others,Diacetyl,Diacetyl,Diacetyl,numeric,43
+Trained panel,dms,Taste,Others,Dimethyl sulfide,Dimethyl sulfide,Dimethyl sulfide,numeric,44
+Trained panel,lactic,Taste,Wild flora,Lactic acid,Lactic acid,Lactic acid,numeric,45
+Trained panel,metallic,Taste,Others,Metallic,Metallic,Metallic,numeric,46
+Trained panel,orange,Taste,Others,Orange,Hops taste - citrus,Orange,numeric,47
+Trained panel,overall,Overall,,Overall appreciation,Overall appreciation,"Overall appreciation_x000D_
+(Trained panel)",numeric,48
+Trained panel,stale_hops,Taste,Others,Stale hops,Stale hops,Stale hops,numeric,49
+Trained panel,sweetness,Taste,Others,Sweetness,Sweetness,Sweetness,numeric,50
+Trained panel,t2n,Taste,Others,Trans-2-nonenal,Aging aroma - cardboard,Trans-2-nonenal,numeric,51

@@ -1,0 +1,152 @@
+[
+  {
+    "fold": 1,
+    "model": "Mean",
+    "best_params": {},
+    "inner_neg_standardized_mse": -1.1068992083862115
+  },
+  {
+    "fold": 1,
+    "model": "Ridge",
+    "best_params": {
+      "reg__regressor__alpha": 1000.0
+    },
+    "inner_neg_standardized_mse": -1.0772750209562123
+  },
+  {
+    "fold": 1,
+    "model": "PLS",
+    "best_params": {
+      "reg__regressor__n_components": 2
+    },
+    "inner_neg_standardized_mse": -1.0080863508718068
+  },
+  {
+    "fold": 1,
+    "model": "ExtraTrees",
+    "best_params": {
+      "reg__regressor__min_samples_leaf": 3
+    },
+    "inner_neg_standardized_mse": -0.8796289737147386
+  },
+  {
+    "fold": 2,
+    "model": "Mean",
+    "best_params": {},
+    "inner_neg_standardized_mse": -1.0869236827303097
+  },
+  {
+    "fold": 2,
+    "model": "Ridge",
+    "best_params": {
+      "reg__regressor__alpha": 1000.0
+    },
+    "inner_neg_standardized_mse": -1.529452756938431
+  },
+  {
+    "fold": 2,
+    "model": "PLS",
+    "best_params": {
+      "reg__regressor__n_components": 2
+    },
+    "inner_neg_standardized_mse": -1.1565841188671657
+  },
+  {
+    "fold": 2,
+    "model": "ExtraTrees",
+    "best_params": {
+      "reg__regressor__min_samples_leaf": 3
+    },
+    "inner_neg_standardized_mse": -0.8608463597769928
+  },
+  {
+    "fold": 3,
+    "model": "Mean",
+    "best_params": {},
+    "inner_neg_standardized_mse": -1.1456456868909484
+  },
+  {
+    "fold": 3,
+    "model": "Ridge",
+    "best_params": {
+      "reg__regressor__alpha": 1000.0
+    },
+    "inner_neg_standardized_mse": -4.399911795285703
+  },
+  {
+    "fold": 3,
+    "model": "PLS",
+    "best_params": {
+      "reg__regressor__n_components": 2
+    },
+    "inner_neg_standardized_mse": -1.2392620816660116
+  },
+  {
+    "fold": 3,
+    "model": "ExtraTrees",
+    "best_params": {
+      "reg__regressor__min_samples_leaf": 3
+    },
+    "inner_neg_standardized_mse": -0.8853488786850928
+  },
+  {
+    "fold": 4,
+    "model": "Mean",
+    "best_params": {},
+    "inner_neg_standardized_mse": -1.07459541336817
+  },
+  {
+    "fold": 4,
+    "model": "Ridge",
+    "best_params": {
+      "reg__regressor__alpha": 1000.0
+    },
+    "inner_neg_standardized_mse": -3.3723716641499872
+  },
+  {
+    "fold": 4,
+    "model": "PLS",
+    "best_params": {
+      "reg__regressor__n_components": 2
+    },
+    "inner_neg_standardized_mse": -1.0459135144992746
+  },
+  {
+    "fold": 4,
+    "model": "ExtraTrees",
+    "best_params": {
+      "reg__regressor__min_samples_leaf": 3
+    },
+    "inner_neg_standardized_mse": -0.8259822546051968
+  },
+  {
+    "fold": 5,
+    "model": "Mean",
+    "best_params": {},
+    "inner_neg_standardized_mse": -1.0885933760391167
+  },
+  {
+    "fold": 5,
+    "model": "Ridge",
+    "best_params": {
+      "reg__regressor__alpha": 1000.0
+    },
+    "inner_neg_standardized_mse": -1.3822547342334526
+  },
+  {
+    "fold": 5,
+    "model": "PLS",
+    "best_params": {
+      "reg__regressor__n_components": 2
+    },
+    "inner_neg_standardized_mse": -1.2168298866677947
+  },
+  {
+    "fold": 5,
+    "model": "ExtraTrees",
+    "best_params": {
+      "reg__regressor__min_samples_leaf": 3
+    },
+    "inner_neg_standardized_mse": -0.8609407774328798
+  }
+]

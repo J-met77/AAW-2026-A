@@ -1,0 +1,232 @@
+﻿column_index,feature,network_name,metadata_name,feature_type,origin,unit,calibrated,threshold_median,row_fingerprint_max_error
+0,acetaldehyde,Acetaldehyde,Acetaldehyde,individual_compound,Yeast,mg/L,yes,50.0,5.551115123125783e-16
+1,CS2,Carbon disulfide,Carbon disulfide,individual_compound,Yeast,ug/L,yes,50.0,4.996003610813204e-16
+2,DES,Diethyl sulfide,Diethyl sulfide,individual_compound,Yeast,ug/L,yes,1.2,5.273559366969494e-16
+3,DMS,Dimethyl sulfide,Dimethyl sulfide,individual_compound,Malt,ug/L,yes,19.0,4.996003610813204e-16
+4,ethyl_2.methyl_butyrate,Ethyl 2-methylbutyrate,Ethyl 2-methylbutyrate,individual_compound,Others,mg/L,yes_gcms,0.027,5.551115123125783e-16
+5,ethyl_acetate,Ethyl acetate,Ethyl acetate,individual_compound,Yeast,mg/L,yes,23.0,5.551115123125783e-16
+6,ethyl_decanoate,Ethyl decanoate,Ethyl decanoate,individual_compound,Yeast,mg/L,"yes_gcms, yes",1.035,5.551115123125783e-16
+7,ethyl_hexanoate,Ethyl hexanoate,Ethyl hexanoate,individual_compound,Yeast,mg/L,"yes_gcms,yes",0.225,5.273559366969494e-16
+8,ethyl_isovalerate,Ethyl 3-methylbutyrate,Ethyl 3-methylbutyrate,individual_compound,Others,mg/L,"yes_gcms,yes",0.1,5.273559366969494e-16
+9,ethyl_octanoate,Ethyl octanoate,Ethyl octanoate,individual_compound,Yeast,mg/L,"yes_gcms, yes",0.75,5.551115123125783e-16
+10,ethyl_propionate,Ethyl propionate,Ethyl propionate,individual_compound,Yeast,mg/L,"yes_gcms, yes",10.0,5.273559366969494e-16
+11,H2S,Hydrogen sulfide,Hydrogen sulfide,individual_compound,Yeast,ug/L,yes,3.5,5.551115123125783e-16
+12,isoamyl_alcohol,Isoamyl alcohol,Isoamyl alcohol,individual_compound,Yeast,mg/L,"yes_gcms,yes",45.0,4.996003610813204e-16
+13,isobutanol,Isobutanol,Isobutanol,individual_compound,Yeast,mg/L,"yes_gcms,yes",100.0,5.273559366969494e-16
+14,isobutyl_acetate,Isobutyl acetate,Isobutyl acetate,individual_compound,Yeast,mg/L,"yes_gcms,yes",1.0,5.551115123125783e-16
+15,isopentyl_acetate,Isoamyl acetate,Isoamyl acetate,individual_compound,Yeast,mg/L,"yes_gcms,yes",0.6,5.551115123125783e-16
+16,MeSH,Methanethiol,Methanethiol,individual_compound,Yeast,ug/L,yes,,5.273559366969494e-16
+17,octyl_acetate,Octyl acetate,Octyl acetate,individual_compound,Yeast,mg/L,"yes_gcms,yes",0.5,5.551115123125783e-16
+18,phenethyl_acetate,Phenethyl acetate,Phenethyl acetate,individual_compound,Yeast,mg/L,"yes_gcms,yes",1.29,5.273559366969494e-16
+19,phenethyl_alcohol,Phenethyl alcohol,Phenethyl alcohol,individual_compound,Yeast,mg/L,"yes_gcms, yes",32.5,5.134781488891349e-16
+20,X4VG,4-vinylguaiacol,4-vinylguaiacol,individual_compound,Yeast,mg/L,yes_gcms,0.2,4.996003610813204e-16
+21,SO2.mg.L.,Sulfur dioxide,Sulfur dioxide,individual_compound,Yeast,mg/L,yes,11.0,5.134781488891349e-16
+22,acetic_acid.g.L.,Acetic acid,Acetic acid,individual_compound,Wild flora,g/L,yes,0.145,5.551115123125783e-16
+23,ammonia.mg.L.,Ammonia,Ammonia,individual_compound,Malt,mg/L,yes,2.6,4.996003610813204e-16
+24,color.EBC.,Color,Color,physicochemical_or_pool,Malt,EBC,yes,,6.661338147750939e-16
+25,betaglucan.mg.L.,Betaglucan,Betaglucan,physicochemical_or_pool,Malt,mg/L,yes,,5.551115123125783e-16
+26,lactic_acid.mg.L.,Lactic acid,Lactic acid,individual_compound,Wild flora,mg/L,yes,400.0,5.551115123125783e-16
+27,glycerol,Glycerol,Glycerol,individual_compound,Yeast,g/L,yes,2.0,5.273559366969494e-16
+28,iron,Iron,Iron,physicochemical_or_pool,Others,mg/L,yes,0.1,5.273559366969494e-16
+29,pH,pH,pH,physicochemical_or_pool,Others,pH,yes,,4.996003610813204e-16
+30,protein.g.L.,Protein,Protein,physicochemical_or_pool,Others,g/L,yes,0.846,5.551115123125783e-16
+31,bitterness,Iso-alpha acids,Iso-alpha acids,physicochemical_or_pool,Hops,IBU,yes,5.0,5.551115123125783e-16
+32,GFS,Sugars,Sugars,physicochemical_or_pool,Malt,g/L,yes,2.9,5.273559366969494e-16
+33,ethanol..v.v.,Ethanol,Ethanol,individual_compound,Yeast,v/v,yes,1.737199,5.551115123125783e-16
+34,CO2.PSI.,Carbon dioxide,Carbon dioxide,individual_compound,Others,PSI,yes,,5.551115123125783e-16
+35,unfermentables,Unfermentables,Unfermentables,physicochemical_or_pool,Malt,,yes,,5.273559366969494e-16
+36,kcalperc,Caloric value,Caloric value,aggregate,Others,kcal%,yes,,4.996003610813204e-16
+37,X1.propanol,1-propanol,1-propanol,individual_compound,Yeast,,,,5.551115123125783e-16
+38,X2.3.butanedione,Diacetyl,Diacetyl,individual_compound,Yeast,mg/L,yes_gcms,0.09,4.996003610813204e-16
+39,X3.methylbutanal,3-methylbutanal,3-methylbutanal,individual_compound,Malt,A.U.,,,4.996003610813204e-16
+40,propylene.glycol,Propylene glycol,Propylene glycol,individual_compound,Others,,,,5.273559366969494e-16
+41,propyl.acetate,N-propyl acetate,N-propyl acetate,individual_compound,Yeast,,,,5.551115123125783e-16
+42,n.pentanol,N-pentanol,N-pentanol,individual_compound,Yeast,,,,5.273559366969494e-16
+43,X2.methyl.1.butanol,2-methyl-1-butanol,2-methyl-1-butanol,individual_compound,Yeast,,,,5.273559366969494e-16
+44,isopentyl.formate,Isopentyl formate,Isopentyl formate,individual_compound,Yeast,,,,5.551115123125783e-16
+45,ethyl.isobutyrate,Ethyl isobutyrate,Ethyl isobutyrate,individual_compound,Yeast,mg/L,yes_gcms,2.6,5.551115123125783e-16
+46,X3.methyl.2.butenal,3-methyl-2-butenal,3-methyl-2-butenal,analytical_internal_standard,Internal standard solution,,,,5.551115123125783e-16
+47,X2.methyltetrahydrofuran.3.one,2-methyltetrahydrofuran-3-one,2-methyltetrahydrofuran-3-one,individual_compound,Malt,mg/L,yes_gcms,,4.996003610813204e-16
+48,ethyl.butyrate,Ethyl butyrate,Ethyl butyrate,individual_compound,Yeast,mg/L,yes_gcms,0.45,5.551115123125783e-16
+49,butyl.acetate,Butyl acetate,Butyl acetate,individual_compound,Yeast,,,,5.828670879282072e-16
+50,methylpyrazine,Methylpyrazine,Methylpyrazine,individual_compound,Malt,mg/L,yes_gcms,1.0,6.661338147750939e-16
+51,furfural,Furfural,Furfural,individual_compound,Malt,mg/L,yes_gcms,37.5,4.996003610813204e-16
+52,ethyl.lactate,Ethyl lactate,Ethyl lactate,individual_compound,Others,,,,4.996003610813204e-16
+53,X3Z.hexenol,Cis-3-hexenol,Cis-3-hexenol,individual_compound,Hops,mg/L,yes_gcms,,5.273559366969494e-16
+54,n.hexanol,N-hexanol,N-hexanol,individual_compound,Yeast,mg/L,yes_gcms,,5.134781488891349e-16
+55,styrene,Styrene,Styrene,individual_compound,Yeast,mg/L,yes_gcms,,4.85722573273506e-16
+56,X2.furanmethanol,Furfuryl alcohol,Furfuryl alcohol,individual_compound,Others,,,,5.273559366969494e-16
+57,X3.methyl.2.hexanol,3-methyl-2-hexanol,3-methyl-2-hexanol,individual_compound,Yeast,,,,5.551115123125783e-16
+58,X3.furanmethanol,3-furanmethanol,3-furanmethanol,individual_compound,Malt,,,,5.551115123125783e-16
+59,X2.acetylfuran,2-acetylfuran,2-acetylfuran,individual_compound,Malt,,,,6.661338147750939e-16
+60,X2.6.dimethyl.pyrazine,"2,6-dimethylpyrazine","2,6-dimethylpyrazine",individual_compound,Malt,A.U.,,,5.551115123125783e-16
+61,amyl.acetate,Amyl acetate,Amyl acetate,individual_compound,Yeast,mg/L,yes_gcms,,5.273559366969494e-16
+62,ethyl.tiglate,Ethyl tiglate,Ethyl tiglate,individual_compound,Yeast,,,,5.551115123125783e-16
+63,benzaldehyde,Benzaldehyde,Benzaldehyde,individual_compound,Yeast,mg/L,yes_gcms,,5.273559366969494e-16
+64,X5.methylfurfural,5-methylfurfural,5-methylfurfural,individual_compound,Malt,mg/L,yes_gcms,,4.996003610813204e-16
+65,n.heptanol,N-heptanol,N-heptanol,individual_compound,Yeast,,,,5.551115123125783e-16
+66,X1.octen.3.ol,1-octen-3-ol,1-octen-3-ol,individual_compound,Yeast,,,,6.106226635438361e-16
+67,X3.methylthio.propanol,Methionol,Methionol,individual_compound,Others,,,,4.996003610813204e-16
+68,isomaltol,Isomaltol,Isomaltol,individual_compound,Malt,,,,5.551115123125783e-16
+69,X6.methyl.5.hepten.2.one,Methyl heptenone,Methyl heptenone,individual_compound,Yeast,,,,4.996003610813204e-16
+70,X2.pentyl.furan,2-pentyl furan,2-pentyl furan,individual_compound,Malt,,,,5.273559366969494e-16
+71,ethyl.hex..3E..enoate,Ethyl 3-hexanoate,Ethyl 3-hexanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+72,alpha.phellandrene,α-phellandrene,Î±-phellandrene,individual_compound,Hops,A.U.,,,4.996003610813204e-16
+73,dehydroxy.cis.linalool.oxide,Dehydroxy-cis-linalool oxide,Dehydroxy-cis-linalool oxide,individual_compound,Hops,,,,5.273559366969494e-16
+74,hexyl.acetate,Hexyl acetate,Hexyl acetate,individual_compound,Yeast,mg/L,yes_gcms,,5.273559366969494e-16
+75,isopentyl.butanoate,Isopentyl butanoate,Isopentyl butanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+76,X2.ethyl.1.hexanol,2-ethyl-1-hexanol,2-ethyl-1-hexanol,individual_compound,Yeast,,,,5.551115123125783e-16
+77,beta.phellandrene,Beta-phellandrene,Beta-phellandrene,individual_compound,Hops,,,,4.996003610813204e-16
+78,limonene,Limonene,Limonene,individual_compound,Hops,,,,4.996003610813204e-16
+79,eucalyptol,Eucalyptol,Eucalyptol,individual_compound,Hops,,,,4.996003610813204e-16
+80,benzyl.alcohol,Benzyl alcohol,Benzyl alcohol,individual_compound,Hops,mg/L,yes_gcms,,5.551115123125783e-16
+81,ethyl.hex..2E..enoate,Ethyl 2-hexenoate,Ethyl 2-hexenoate,individual_compound,Yeast,,,,5.551115123125783e-16
+82,phenylacetaldehyde,Phenylacetaldehyde,Phenylacetaldehyde,individual_compound,Others,mg/L,yes_gcms,,4.996003610813204e-16
+83,X.E..beta.ocimene,E-β-ocimene,E-Î²-ocimene,individual_compound,Hops,mg/L,yes_gcms,,5.551115123125783e-16
+84,prenyl.isobutyrate,Prenyl isobutyrate,Prenyl isobutyrate,individual_compound,Yeast,,,,5.551115123125783e-16
+85,ethyl.furoate,Ethyl furoate,Ethyl furoate,individual_compound,Malt,,,,5.551115123125783e-16
+86,ortho.cresol,O-cresol,O-cresol,individual_compound,Yeast,,,,6.661338147750939e-16
+87,ethyl.5.methylhexanoate,Ethyl 5-methylhexanoate,Ethyl 5-methylhexanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+88,X2.acetylpyrrole,2-acetylpyrrole,2-acetylpyrrole,individual_compound,Malt,A.U.,,,5.551115123125783e-16
+89,isoamyl.lactate,Isoamyl lactate,Isoamyl lactate,individual_compound,Wild flora,,,,5.551115123125783e-16
+90,n.octanol,N-octanol,N-octanol,individual_compound,Yeast,,,,4.996003610813204e-16
+91,cis.linalool.oxide,Cis-linalool oxide,Cis-linalool oxide,individual_compound,Hops,,,,4.996003610813204e-16
+92,meta.cymenene,Meta-cymenene,Meta-cymenene,individual_compound,Hops,,,,4.996003610813204e-16
+93,terpinolene,Terpinolene,Terpinolene,individual_compound,Spices,,,,5.551115123125783e-16
+94,linalool,Linalool,Linalool,individual_compound,Hops,mg/L,yes_gcms,0.0045,5.551115123125783e-16
+95,nonan.2.ol,2-nonanol,2-nonanol,individual_compound,Hops,,,,5.551115123125783e-16
+96,n.nonanal,N-nonanal,N-nonanal,individual_compound,Yeast,,,,5.273559366969494e-16
+97,X2.methyl.benzofuran,2-methyl-benzofuran,2-methyl-benzofuran,individual_compound,Malt,,,,5.551115123125783e-16
+98,heptyl.acetate,Heptyl acetate,Heptyl acetate,individual_compound,Yeast,,,,5.551115123125783e-16
+99,X4.methyl.1.pentanol,4-methyl-1-pentanol,4-methyl-1-pentanol,individual_compound,Yeast,,,,5.551115123125783e-16
+100,neo.allo.ocimene,Neo-allo-ocimene,Neo-allo-ocimene,individual_compound,Hops,,,,5.273559366969494e-16
+101,x.methyl.1.octanol,X-methyl-1-octanol,X-methyl-1-octanol,individual_compound,Yeast,,,,5.551115123125783e-16
+102,trans.dihydro.beta.terpineol,Trans-dihydro-β-terpineol,Trans-dihydro-Î²-terpineol,individual_compound,Spices,,,,5.551115123125783e-16
+103,cis.beta.terpineol,Cis-β-terpineol,Cis-Î²-terpineol,individual_compound,Hops,,,,5.273559366969494e-16
+104,y.methyl.1.octanol,Y-methyl-1-octanol,Y-methyl-1-octanol,individual_compound,Yeast,,,,5.551115123125783e-16
+105,camphor,Camphor,Camphor,individual_compound,Spices,,,,4.996003610813204e-16
+106,isobutyl.hexanoate,Isobutyl hexanoate,Isobutyl hexanoate,individual_compound,Yeast,,,,6.106226635438361e-16
+107,nerol.oxide,Nerol oxide,Nerol oxide,individual_compound,Hops,,,,5.551115123125783e-16
+108,X.E..2.nonenal,E-2-nonenal,E-2-nonenal,individual_compound,Others,mg/L,yes_gcms,,5.551115123125783e-16
+109,cis.dihydro.beta.terpineol,Cis-dihydro-β-terpineol,Cis-dihydro-Î²-terpineol,individual_compound,Hops,,,,5.551115123125783e-16
+110,X4.ethyl.phenol,4-ethyl-phenol,4-ethyl-phenol,individual_compound,Wild flora,A.U.,,,5.551115123125783e-16
+111,isoborneol,Isoborneol,Isoborneol,individual_compound,Others,,,,5.551115123125783e-16
+112,ethyl.benzoate,Ethyl benzoate,Ethyl benzoate,individual_compound,Yeast,,,,5.551115123125783e-16
+113,n.nonanol,N-nonanol,N-nonanol,individual_compound,Yeast,,,,5.551115123125783e-16
+114,terpinen.4.ol,Terpinen-4-ol,Terpinen-4-ol,individual_compound,Spices,,,,5.551115123125783e-16
+115,diethyl.succinate,Diethyl succinate,Diethyl succinate,individual_compound,Yeast,mg/L,yes_gcms,,5.551115123125783e-16
+116,vinyl.caprylate,Vinyl caprylate,Vinyl caprylate,individual_compound,Yeast,,,,4.996003610813204e-16
+117,X1.alpha.terpineol,Alpha-terpineol,Alpha-terpineol,individual_compound,Hops,mg/L,yes_gcms,1.5,4.996003610813204e-16
+118,ethyl..E..linalool,Ethyl linalool,Ethyl linalool,individual_compound,Hops,,,,5.551115123125783e-16
+119,ethyl.nicotinate,Ethyl nicotinate,Ethyl nicotinate,individual_compound,Others,mg/L,yes_gcms,6.0,5.134781488891349e-16
+120,citronellol,Citronellol,Citronellol,individual_compound,Hops,mg/L,yes_gcms,0.0245,4.996003610813204e-16
+121,nerol,Nerol,Nerol,individual_compound,Hops,,,,5.551115123125783e-16
+122,hydroxy.methyl.furfural,5-hydroxymethylfurfural,5-hydroxymethylfurfural,individual_compound,Malt,,,,4.996003610813204e-16
+123,E.ocimenone,Ocimenone,Ocimenone,individual_compound,Hops,,,,5.551115123125783e-16
+124,cumin.aldehyde,Cumin aldehyde,Cumin aldehyde,individual_compound,Spices,,,,5.551115123125783e-16
+125,ethyl.phenylacetate,Ethyl phenylacetate,Ethyl phenylacetate,individual_compound,Yeast,,,,5.551115123125783e-16
+126,isopentyl.hexanoate,Isopentyl hexanoate,Isopentyl hexanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+127,geraniol,Geraniol,Geraniol,individual_compound,Hops,mg/L,yes_gcms,0.023,5.551115123125783e-16
+128,beta.cyclohomocitral,β-cyclohomocitral,Î²-cyclohomocitral,individual_compound,Hops,,,,6.661338147750939e-16
+129,E.cinnamaldehyde,Cinnamaldehyde,Cinnamaldehyde,individual_compound,Spices,,,,5.551115123125783e-16
+130,n.decanol,N-decanol,N-decanol,individual_compound,Yeast,,,,6.661338147750939e-16
+131,neryl.formate,Neryl formate,Neryl formate,individual_compound,Hops,,,,5.551115123125783e-16
+132,X4.ethyl.guaiacol,4-ethyl-guaiacol,4-ethyl-guaiacol,individual_compound,Wild flora,A.U.,,,4.996003610813204e-16
+133,X2.undecanone,2-undecanone,2-undecanone,individual_compound,Hops,A.U.,,,5.134781488891349e-16
+134,trans.dihydro.alpha.terpinyl.acetate,Trans-dihydro-α-terpinyl acetate,Trans-dihydro-Î±-terpinyl acetate,individual_compound,Hops,,,,5.551115123125783e-16
+135,terpinen.4.ol.acetate,Terpinen-4-ol acetate,Terpinen-4-ol acetate,individual_compound,Hops,,,,6.661338147750939e-16
+136,X2.undecanol,2-undecanol,2-undecanol,individual_compound,Hops,,,,6.661338147750939e-16
+137,delta.terpinyl.acetate,Terpiryl acetate,Terpiryl acetate,individual_compound,Hops,,,,5.551115123125783e-16
+138,X.E.E..2.4.decadienal,"E,E-2,4-decadienal","E,E-2,4-decadienal",individual_compound,Others,mg/L,yes_gcms,,5.273559366969494e-16
+139,methyl.geranate,Methyl geranate,Methyl geranate,individual_compound,Hops,,,,5.551115123125783e-16
+140,car.3.en.2.one,Car-3-en-2-one,Car-3-en-2-one,individual_compound,Hops,,,,5.273559366969494e-16
+141,dimethoxy..E..citral,Dimethoxy-E-citral,Dimethoxy-E-citral,individual_compound,Hops,,,,5.273559366969494e-16
+142,X2.butyloctanoate,2-butyl octanoate,2-butyl octanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+143,X4.methoxysalicylaldehyde,4-methoxysalicylaldehyde,4-methoxysalicylaldehyde,individual_compound,Spices,,,,4.996003610813204e-16
+144,ethyl.hydrocinnamate,Ethyl hydrocinnamate,Ethyl hydrocinnamate,individual_compound,Spices,,,,5.551115123125783e-16
+145,eugenol,Eugenol,Eugenol,individual_compound,Spices,mg/L,yes_gcms,,5.551115123125783e-16
+146,gamma.nonalactone,Gamma-nonalactone,Gamma-nonalactone,individual_compound,Yeast,mg/L,yes_gcms,,5.273559366969494e-16
+147,methyl.para.anisate,Methyl para-anisate,Methyl para-anisate,individual_compound,Spices,,,,5.551115123125783e-16
+148,X.E..beta.damascenone,E-β-damascenone,E-Î²-damascenone,individual_compound,Hops,mg/L,yes_gcms,,5.273559366969494e-16
+149,ethyl..9..decenoate,Ethyl 9-decenoate,Ethyl 9-decenoate,individual_compound,Yeast,,,,5.551115123125783e-16
+150,vanillin,Vanillin,Vanillin,individual_compound,Others,,,,5.134781488891349e-16
+151,geosmin,Geosmin,Geosmin,individual_compound,Wild flora,,,,5.551115123125783e-16
+152,dodecanal,Dodecanal,Dodecanal,individual_compound,Spices,,,,5.551115123125783e-16
+153,X4.8.alpha.epoxy.caryophyllane,"4,8-α-epoxy-caryophyllane","4,8-Î±-epoxy-caryophyllane",individual_compound,Hops,,,,4.996003610813204e-16
+154,E.caryophyllene,Caryophyllene,Caryophyllene,individual_compound,Hops,mg/L,yes_gcms,0.23,4.996003610813204e-16
+155,X.E..alpha.ionone,E-α-ionone,E-Î±-ionone,individual_compound,Hops,,,,5.551115123125783e-16
+156,perillyl.acetate,Perillyl acetate,Perillyl acetate,individual_compound,Spices,,,,5.273559366969494e-16
+157,beta.humulene,β-humulene,Î²-humulene,individual_compound,Hops,,,,4.996003610813204e-16
+158,X2.phenyl.ethyl.butyrate,2-phenyl ethyl butyrate,2-phenyl ethyl butyrate,individual_compound,Yeast,,,,5.551115123125783e-16
+159,X.Z..beta.farnesene,Z-β-farnesene,Z-Î²-farnesene,individual_compound,Hops,,,,5.551115123125783e-16
+160,pentyl.octanoate,Pentyl octanoate,Pentyl octanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+161,X.E..beta.farnesene,E-β-farnesene,E-Î²-farnesene,individual_compound,Hops,,,,5.551115123125783e-16
+162,X2.methylbutyl.octanoate,2-methylbutyl octanoate,2-methylbutyl octanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+163,alpha.humulene,Alpha-humulene,Alpha-humulene,individual_compound,Hops,mg/L,yes_gcms,0.625,5.134781488891349e-16
+164,neryl.propanoate,Neryl propanoate,Neryl propanoate,individual_compound,Hops,,,,5.551115123125783e-16
+165,X9.epi..E..caryophyllene,9-epi-E-caryophyllene,9-epi-E-caryophyllene,individual_compound,Hops,,,,5.551115123125783e-16
+166,ethyl..E..cinnamate,Ethyl cinnamate,Ethyl cinnamate,individual_compound,Others,,,,5.551115123125783e-16
+167,linalool.isovalerate,Linalool isovalerate,Linalool isovalerate,individual_compound,Hops,,,,5.551115123125783e-16
+168,alpha.terpinyl.isobutanoate,α-terpinyl isobutanoate,Î±-terpinyl isobutanoate,individual_compound,Hops,,,,4.996003610813204e-16
+169,n.dodecanol,N-dodecanol,N-dodecanol,individual_compound,Yeast,,,,5.551115123125783e-16
+170,germacrene.D,Germacrene D,Germacrene D,individual_compound,Hops,,,,5.551115123125783e-16
+171,X.E..beta.ionone,E-β-ionone,E-Î²-ionone,individual_compound,Hops,,,,5.551115123125783e-16
+172,valencene,Valencene,Valencene,individual_compound,Spices,,,,4.996003610813204e-16
+173,neryl.isobutanoate,Neryl isobutanoate,Neryl isobutanoate,individual_compound,Hops,,,,5.551115123125783e-16
+174,E.methyl.isoeugenol,Methyl isoeugenol,Methyl isoeugenol,individual_compound,Spices,,,,4.996003610813204e-16
+175,X.Z..dihydro.apofarnesal,Z-dihydro-apofarnesal,Z-dihydro-apofarnesal,individual_compound,Hops,,,,5.551115123125783e-16
+176,butylated.hydroxytoluene,Butylated hydroxytoluene,Butylated hydroxytoluene,individual_compound,Others,,,,4.996003610813204e-16
+177,X.E..dihydro.apofarnesal,E-dihydro-apofarnesal,E-dihydro-apofarnesal,individual_compound,Hops,,,,5.273559366969494e-16
+178,Z.nerolidol,Z-nerolidol,Z-nerolidol,individual_compound,Hops,mg/L,yes_gcms,25.0,5.551115123125783e-16
+179,X.E..ortho.methoxy.cinnamaldehyde,E-ortho-methoxy cinnamaldehyde,E-ortho-methoxy cinnamaldehyde,individual_compound,Spices,,,,5.828670879282072e-16
+180,alpha.calacorene,α-calacorene,Î±-calacorene,individual_compound,Hops,,,,5.551115123125783e-16
+181,E.nerolidol,E-nerolidol,E-nerolidol,individual_compound,Hops,,,,4.996003610813204e-16
+182,dihydroisocaryophyllene.epoxide,Tobacarol,Tobacarol,individual_compound,Hops,,,,5.273559366969494e-16
+183,caryophyllene.alcohol,Caryophyllene alcohol,Caryophyllene alcohol,individual_compound,Hops,,,,5.551115123125783e-16
+184,neryl.isovalerate,Neryl isovalerate,Neryl isovalerate,individual_compound,Hops,,,,5.551115123125783e-16
+185,spathulenol,Spathulenol,Spathulenol,individual_compound,Spices,,,,4.996003610813204e-16
+186,caryophyllene.oxide,Caryophyllene oxide,Caryophyllene oxide,individual_compound,Hops,,,,5.551115123125783e-16
+187,humulene.epoxide.II,Humulene epoxide II,Humulene epoxide II,individual_compound,Hops,,,,6.106226635438361e-16
+188,alloaromadendrene.epoxide,Allo-aromadendrene epoxide,Allo-aromadendrene epoxide,individual_compound,Hops,,,,6.661338147750939e-16
+189,X1.10.di.epi.cubenol,Epicubenol,Epicubenol,individual_compound,Hops,,,,5.551115123125783e-16
+190,isopropyl.laurate,Isopropyl laurate,Isopropyl laurate,individual_compound,Yeast,,,,5.551115123125783e-16
+191,caryophylla.4.12..8.13..dien.5.alpha.ol,"Caryophylla-4,8-dien-5-ol","Caryophylla-4,8-dien-5-ol",individual_compound,Hops,,,,5.551115123125783e-16
+192,gamma.eudesmol,Gamma-eudesmol,Gamma-eudesmol,individual_compound,Spices,,,,4.996003610813204e-16
+193,alpha.muurolol,α-muurolol,Î±-muurolol,individual_compound,Hops,A.U.,,,6.661338147750939e-16
+194,X1.2.dihydro.8.hydroxy..2E..linalool,"1,2-dihydro-8-hydroxy-2E-linalool","1,2-dihydro-8-hydroxy-2E-linalool",individual_compound,Hops,,,,5.551115123125783e-16
+195,tau.cadinol,Tau-cadinol,Tau-cadinol,individual_compound,Hops,,,,4.996003610813204e-16
+196,selin.11.en.4.alpha.ol,Kongol,Kongol,individual_compound,Hops,,,,6.106226635438361e-16
+197,alpha.eudesmol,α-eudesmol,Î±-eudesmol,individual_compound,Spices,,,,5.551115123125783e-16
+198,X14.hydroxy.9.epi..E..caryophyllene,14-hydroxy-9-epi-(E)-caryophyllene,14-hydroxy-9-epi-(E)-caryophyllene,individual_compound,Hops,,,,5.551115123125783e-16
+199,tau.muurolol,Tau-muurolol,Tau-muurolol,individual_compound,Hops,,,,5.551115123125783e-16
+200,n.tetradecanol,N-tetradecanol,N-tetradecanol,individual_compound,Yeast,,,,4.996003610813204e-16
+201,foeniculin,Eoeniculin,Eoeniculin,individual_compound,Spices,,,,4.579669976578771e-16
+202,cadalene,Cadalene,Cadalene,individual_compound,Hops,,,,5.551115123125783e-16
+203,X2.3.dihydro.farnesol,"2,3-dihydro-farnesol","2,3-dihydro-farnesol",individual_compound,Hops,,,,5.551115123125783e-16
+204,X2E.6Z.farnesal,"E,Z-farnesal","E,Z-farnesal",individual_compound,Hops,,,,5.551115123125783e-16
+205,caryophyllene.acetate,Caryophyllene acetate,Caryophyllene acetate,individual_compound,Hops,,,,5.551115123125783e-16
+206,X14.hydroxy.alpha.humulene,14-hydroxy-α-humulene,14-hydroxy-Î±-humulene,individual_compound,Hops,,,,5.551115123125783e-16
+207,X2Z.6E.farnesal,"Z,E-farnesal","Z,E-farnesal",individual_compound,Hops,,,,5.551115123125783e-16
+208,X2Z.6Z.farnesol,"Z,Z-farnesol","Z,Z-farnesol",individual_compound,Hops,,,,5.273559366969494e-16
+209,X2Z.6E.farnesol,"Z,E-farnesol","Z,E-farnesol",individual_compound,Hops,,,,5.551115123125783e-16
+210,ambroxide,Ambroxide,Ambroxide,individual_compound,Spices,,,,5.551115123125783e-16
+211,benzyl.benzoate,Benzyl benzoate,Benzyl benzoate,individual_compound,Others,,,,4.996003610813204e-16
+212,X2E.6E.methyl.farnesoate,"2E,6E-methyl farnesoate","2E,6E-methyl farnesoate",individual_compound,Hops,,,,5.551115123125783e-16
+213,ethyl.tetradecanoate,Ethyl tetradecanoate,Ethyl tetradecanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+214,X2.ethylhexylsalicylate,2-ethylhexyl acrylate,2-ethylhexyl acrylate,individual_compound,Others,,,,4.996003610813204e-16
+215,isopropyl.tetradecanoate,Isopropyl tetradecanoate,Isopropyl tetradecanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+216,ethyl.pentadecanoate,Ethyl pentadecanoate,Ethyl pentadecanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+217,methyl.hexadecanoate,Methyl hexadecanoate,Methyl hexadecanoate,individual_compound,Yeast,,,,5.273559366969494e-16
+218,Z.Z.geranyl.linalool,"Z,Z-geranyl linalool","Z,Z-geranyl linalool",individual_compound,Hops,,,,5.551115123125783e-16
+219,ethyl.hexadecanoate,Ethyl hexadecanoate,Ethyl hexadecanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+220,manool.oxide,Manool oxide,Manool oxide,individual_compound,Spices,,,,5.551115123125783e-16
+221,X13.epi.manool.oxide,13-epi manool oxide,13-epi manool oxide,individual_compound,Spices,,,,5.551115123125783e-16
+222,isopropyl.hexadecanoate,Isopropyl hexadecanoate,Isopropyl hexadecanoate,individual_compound,Yeast,,,,5.551115123125783e-16
+223,manool,Manool,Manool,individual_compound,Spices,,,,5.551115123125783e-16
+224,ethyl.octadecanoate,Ethyl octadecanoate,Ethyl octadecanoate,individual_compound,Yeast,,,,5.273559366969494e-16
+225,ethyl.pentanoate,Ethyl pentanoate,Ethyl pentanoate,individual_compound,Yeast,,,,5.273559366969494e-16
+226,X2.ethyl.3.methylpyrazine,2-ethyl-3-methylpyrazine,2-ethyl-3-methylpyrazine,individual_compound,Malt,A.U.,,,5.551115123125783e-16
+227,esters_sum,Total ester compounds,Total ester compounds,aggregate,,,,,5.551115123125783e-16
+228,aroma_hops_sum,Total hop aroma compounds,Total hop aroma compounds,aggregate,,,,,5.551115123125783e-16
+229,acids_sum,Total acids,Total acids,aggregate,,,,,5.551115123125783e-16
+230,sulfur_sum,Total sulfur compounds,Total sulfur compounds,aggregate,,,,,5.551115123125783e-16

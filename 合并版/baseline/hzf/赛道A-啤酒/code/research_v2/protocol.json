@@ -1,0 +1,125 @@
+{
+  "protocol_id": "beer-research-v2-20261023-r1",
+  "status": "frozen_before_v2_model_execution",
+  "scope": "Exploratory reanalysis of the same 250 beers after seeing v1. Local protocol freeze is not a registered confirmatory study or new external validation.",
+  "stage_one_gate": "output/research_v2/evidence/checks.json; score_identification_gate.json; q1_log_ratio_gate.csv; aggregate_formula_gate.csv; Lead task-9 acceptance",
+  "seed": 20261023,
+  "python": "/usr/bin/python3 (3.9)",
+  "threads": 1,
+  "sample_key": "beer",
+  "q1_forbidden_predictors": ["beer", "beer_id", "tasting_category_fine"],
+  "label_scale": "Original-author processed sensory response: per-taster SD scaling and mean-centering then panel aggregation; not an identifiable inverse of beer-level z-scores.",
+  "original_0_6_recovered": false,
+  "raw_score_output_policy": "NA; any seven-bin output is an explicitly assumed relative proxy only",
+  "private_data_policy": "Official attachments stay local and read-only; no public upload, no organizer contact or submission by this run.",
+  "entrypoints": {
+    "evidence": "evidence_audit.py",
+    "q1": "q1_research.py",
+    "q2": "q2_research.py",
+    "q3": "q3_research.py",
+    "audit": "audit_verify.py"
+  },
+  "q1": {
+    "outer_splits": "Exact beer membership from legacy output/q1/cv_folds.csv; five folds, seed 20261023; no new favorable split",
+    "inner_cv": {"folds": 3, "shuffle": true, "seed_rule": "20261023 + outer_fold_1_based"},
+    "selection_metric": "Negative mean squared residual standardized by INNER TRAINING target population SD (ddof=0), averaged equally across all 50 targets and three validation folds; same criterion as v1",
+    "primary_report_metric": "Mean of five fold macro-NRMSE values: per-target outer-test RMSE divided by that OUTER TRAINING target population SD (ddof=0); equal target and fold weights",
+    "secondary_metrics": ["pooled OOF RMSE", "pooled OOF MAE", "macro R2", "macro Spearman", "legacy pooled macro-NRMSE using full-Y SD for reporting only", "paired same-fold differences against legacy OOF and Mean"],
+    "preprocessing": "Every imputer, missing indicator, X scaler, Y scaler, feature engineering and tuning fit within relevant training/proper training only; median+missing indicators; no full-sample correlation matrices or official GBM/SHAP used",
+    "candidates": [
+      {"id": "Mean", "type": "training_mean"},
+      {"id": "JointET", "type": "native_50_output_forest", "leaf_grid": [3, 8]},
+      {"id": "GroupedET", "type": "independent_A15_F15_other20_forests_with_one_shared_leaf_setting", "leaf_grid": [3, 8]},
+      {"id": "IndividualET", "type": "50_independent_forests", "leaf_grid": [3]},
+      {"id": "ChemET", "type": "JointET_plus_three_predefined_log_differences", "leaf_grid": [3, 8]},
+      {"id": "NoAggregateET", "type": "JointET_without_four_sum_features", "leaf_grid": [3, 8]}
+    ],
+    "forest": {"n_estimators": 120, "max_features": 0.7, "random_state": 20261023, "n_jobs": 1},
+    "tie_tolerance": 1e-12,
+    "tie_order": ["Mean", "JointET", "NoAggregateET", "ChemET", "GroupedET", "IndividualET"],
+    "leaf_tie_preference": 8,
+    "drop_aggregates": ["esters_sum", "aroma_hops_sum", "acids_sum", "sulfur_sum"],
+    "chemistry_pairs": [["ethyl_hexanoate", "ethyl_octanoate"], ["ethyl_acetate", "isopentyl_acetate"], ["isoamyl_alcohol", "isobutanol"]],
+    "chemistry_gate": "All three pairs passed calibrated log10 and same mg/L metadata checks before freeze. Differences equal log10 concentration ratios on positive calibrated pairs; zeros use positive substitutions. No extra interaction features. If a gate is later invalidated, stop/amend, not replace with a favorable pair.",
+    "report_groups": {
+      "Aroma": "all 15 A_ targets",
+      "Flavour": "all 15 F_ targets",
+      "taste_mouthfeel": ["acidity", "bitternes", "sweetness", "alcohol", "aftertaste", "body", "co2", "overall"],
+      "style_spice": ["X4vg", "orange", "coriander", "clove"],
+      "potential_defect": ["diacetyl", "dms", "metallic", "stale_hops", "t2n", "lactic", "acetic", "barnyard"]
+    },
+    "intervals": {
+      "alpha": 0.1, "proper_n": 160, "calibration_n": 40,
+      "split_rule": "Shuffle outer training indices with RandomState(20261023+1000+fold); first 160 proper, last 40 calibration",
+      "selection": "Repeat frozen inner selection on proper only; calibration labels cannot tune or refit point predictor",
+      "quantile": "For each target absolute calibration residual, k=ceil((n_cal+1)*0.9), kth order statistic; if k>n_cal output infinity, not clipped rank",
+      "evaluation": "Outer-test marginal coverage and width per target and report group; not joint 50-dimensional coverage, no automatic missingness/OOD guarantee",
+      "deployment": "Independent full-250 point model and five persisted proper160/cal40 calibrators. Interval API defaults to calibrator 1 and uses that calibrator's own point center; never attach its q to the full-data point predictor. Save all role memberships, calibration predictions/residuals/q."
+    },
+    "missingness": {
+      "rates": [0.05, 0.10, 0.20], "seeds": [20261024, 20261025, 20261026],
+      "mechanisms": ["MCAR", "MAR"],
+      "seed_rule": "base_seed + 100*outer_fold + 10000*(mechanism_index_0_based*3 + rate_index_0_based)",
+      "application": "Additional masking of originally observed OUTER TEST cells only, no retraining or model reselection; original NAs stay NA; report actual masked counts",
+      "MAR": "Always-observed ethanol..v.v. anchor protected from masking; threshold=outer-training median, high:low masking probability 3:1; probabilities calibrated to requested rate using outer-training high fraction, not test Y"
+    },
+    "ood": "Training median and IQR/1.349 with documented zero-scale fallback; flag any abs robust-z>5 OR distance to training nearest neighbor exceeds 95th percentile of training leave-one-out NN distances in training standardized space. Report full OOF and flag-stratified error; never delete flagged beers.",
+    "style_extrapolation": "Additional fixed GroupKFold(5), grouping by fine style; JointET leaf3 without outer-result tuning. All preprocessing fold-local; diagnostic only, no manufacturer/batch claim."
+  },
+  "q2": {
+    "candidate_set": "Same 217 individual compounds as legacy feature_mapping.csv; explicit exclusion of five calculated attributes, eight physicochemical/pool indicators and one internal standard; wide candidate result only sensitivity",
+    "primary_methods": ["absolute style-adjusted rank correlation", "style-adjusted rank ridge alpha=25"],
+    "consensus": "Mean rank of the two methods across ALL 217 candidates; lowest three, deterministic original-column tie break; both signed effects retained",
+    "confounding": "Rank/median preprocessing and within-style residualization rebuilt per resample; adjustment is conditional association, never a causal effect",
+    "bootstrap": {"primary_B": 200, "primary": "style-stratified pairs preserving each observed style count", "sensitivity_B": 200, "sensitivity": "ordinary pairs", "seed": 20261023, "refit": "imputation, ranks, residualization, ridge, full-candidate ranking and correlation groups on every resample; save all selections"},
+    "collinear_groups": {"method": "complete-link clustering using distance 1-abs(Spearman rho)", "primary_abs_rho": 0.70, "sensitivity_abs_rho": [0.60, 0.80], "interpretation": "Any-member selection frequency describes replacement-set stability, biased by group size, not a group causal effect or confidence interval", "matching": "Rebuild groups each bootstrap and record overlap/Jaccard matching to fixed reference groups, including uncertainty"},
+    "nonlinear_crosscheck": {"cv": "same legacy five outer folds", "n_estimators": 64, "min_samples_leaf": 3, "max_features": 0.7, "permutation_repeats": 1, "permutation": "Within held-out style; each individual and all members of each reference group permuted together; preserve negative impacts", "interpretation": "OOF predictive dependence on same samples, not new independent empirical validation"},
+    "required_outputs": ["150 primary Top3 rows for all 50 targets", "all 217x50 candidate evidence", "complete bootstrap selection logs and frequencies", "group membership and group matching uncertainty", "method agreement", "marginal-to-adjusted sign reversals", "chemical-prior counterexamples with source URLs", "wide candidate sensitivity", "negative permutation impacts"]
+  },
+  "q3": {
+    "splits": "Reuse exact legacy output/q3/split_membership.csv: nine A_generator/B_recognizer/C_real_holdout splits; every beer in C three times; same 250 beers, not nine independent datasets",
+    "configs": ["main", "no_mean_shrink", "strong_shrink", "diagonal", "low_temperature", "full_temperature", "style_bootstrap", "shared_residual_bootstrap", "factor_gaussian_rank8", "gaussian_copula"],
+    "legacy_configs": "Exact six legacy kappa/covariance/temperature settings, retained as controls",
+    "new_configs": {
+      "style_bootstrap": "Within-style empirical bootstrap; explicit memorization positive control, not improvement",
+      "shared_residual_bootstrap": "Shrunk class mean kappa2 plus pooled empirical within-style residual bootstrap",
+      "factor_gaussian_rank8": "Shrunk class mean kappa2, rank8 residual PCA plus diagonal remaining variance; rank capped by A available rank; temperature0.65",
+      "gaussian_copula": "A-only pooled empirical ranks to normal scores, shrunk class mean kappa2 and shared covariance, temperature0.65; A-only empirical marginal inverse"
+    },
+    "fitting": "All generator imputation, transform scales, quantiles, PCA, covariance and bounds on A only. Independent evaluator transform and Logistic(C=.03,balanced,max_iter=2000) on B only. C cannot choose any config/alpha/rho/threshold.",
+    "eval_profiles_per_style": 40,
+    "primary_styles": ["Tripel", "Kriek", "Lambic"],
+    "primary_metric": "Three-style macro mean matched-sample biased empirical energy distance, in B-standardized Euclidean/sqrt(231) space; take n_A_style generated samples without replacement in 20 fixed Monte Carlo draws and compare to same C_style, alongside A_style vs C_style equal-size baseline",
+    "secondary_metrics": ["all-40 energy distance", "all22 style macro metrics", "independent B style recognition vs real C", "diversity ratio with NA for C n<2", "within-style residual correlation MAE", "matched-n coverage vs training", "G-to-A and C-to-A nearest distances", "numeric exact-copy rate at tolerance1e-8", "near-copy rate", "clipping and finite/support checks"],
+    "near_copy_definition": "Distance in B-standardized Euclidean/sqrt(231); threshold=0.1*median_C nearest_distance(C,all_A), used for reporting only. Degenerate zero/invalid threshold -> NA. Exact-copy absence and near-copy diagnostic are not privacy/no-memory guarantees.",
+    "summary_uncertainty": "Mean and sample SD over repeated shared-beer splits and paired differences only, not independent-split confidence intervals; Monte Carlo draws are not new samples",
+    "final_profiles_per_config_per_target_style": 200,
+    "aggregate_features": ["kcalperc", "esters_sum", "aroma_hops_sum", "acids_sum", "sulfur_sum"],
+    "aggregate_policy": "Stage-one formula gate false for all five; no invented hard equality or fitted coefficients called physics. Add A-only Ridge alpha10 empirical aggregate prediction residual diagnostics, using A-inner3fold descriptive90% residual band. No global-data fitted composition projection.",
+    "migration": {
+      "source": "Pils/Lager", "target": "Tripel",
+      "alpha": [0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00, 1.25],
+      "rho": [0, 0.5, 1],
+      "candidate_count_per_source": 64,
+      "unprojected": "u=(1-alpha)*z+alpha*(mu_T+rho*(z-mu_S)); alpha0 is one exact native source including its original NAs",
+      "constraints": "Legacy nine chemically protected coordinates; original-unit nonincrease per source. Monotone transforms, Gaussian conditional projection then documented support repair. Save pre/post repair, unknown baseline/threshold and support conflict. Not a global constrained-QP optimality claim.",
+      "objectives_minimize": ["dT=norm(v-mu_T)/sqrt(p)", "dChange=norm(v-z)/sqrt(p)", "dID=norm(P*((v-mu_T)-(z-mu_S)))/sqrt(p), P=I-eeT, e=(mu_T-mu_S)/norm(mu_T-mu_S); if zero direction P=I"],
+      "pareto": "Per source, feasible candidates only, componentwise nondominance tolerance1e-10; keep duplicate status/tie identifiers and all rejected candidates with reasons",
+      "representative": "From nonincreasing, finite candidates with dChange<=.5 and dID<=.5, minimize dT; ties by dChange,dID,alpha,rho; must strictly improve dT over source or fall back to exact original source including NAs. Budget0.5 is a statistical change budget, not a physical/safety bound.",
+      "budget_sensitivity": [0.25, 0.5, 1.0],
+      "external_scoring": "B classification/probability/distance after selection only; never feed B/C scores into selection/Pareto. C source chemistry can be transformed, but C outcomes cannot choose configuration.",
+      "missing_defect_policy": "Two source Diacetyl NAs remain unknown in audit; positive-transfer concentration zero is only a nonnegative-bound assumption, never observed nonincrease. No change preserves source NAs exactly.",
+      "threshold_policy": "Report mean and median sensory reference thresholds separately; unknown trans-2-nonenal threshold and stale-hops chemical map stay null; thresholds are not food safety limits.",
+      "sensory_proxy": "v1 Q1 deployment model may supply diagnostic processed-response profiles only; not used for main selection and not a real sensory guarantee. No new proxy-filter selection branch in this round."
+    },
+    "storage": "Preserve all candidate/objective/rejection/defect logs; final6000 profiles compressed csv.gz/npz; evaluation generated samples can be replayed by seed+config+hash with sufficient retained verification samples. Target new artifacts<50MB."
+  },
+  "reproducibility": {
+    "baseline": "Hash all198 legacy tracked code/output/paper files plus original eight official attachments; exclude v2 and preserve existing user modifications/untracked legacy files",
+    "manifests": "Each line saves protocol SHA256, actual source SHA256, full splits/roles/order, seeds, input hashes, package versions and command",
+    "replay": "Lead reruns all v2 entrypoints, compares scientific CSV/NPZ tables semantically with rtol1e-9/atol1e-11 and verifies preserved files before/after; file format compression timestamps not scientific changes",
+    "audit": "Independent author read/code review plus executable recomputation; never reduce checks to force pass"
+  },
+  "not_completed_by_computation": ["Organizer confirmation of scorecards/absolute scale/sample mapping", "Raw per-taster scoring and normalization parameters", "New external producer/batch samples", "Blinded sensory, controlled additions and brewing feasibility experiments", "Verified hard composition formulas and analytical LOD/LOQ for unresolved fields"],
+  "change_control": "Do not silently edit this frozen JSON. A genuine implementation error may be fixed without changing scientific specifications and logged; a research-choice change requires a new numbered protocol and preserved amendment/old outputs."
+}

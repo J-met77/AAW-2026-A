@@ -1,0 +1,99 @@
+﻿fold,style,held_out_n,can_shuffle,singleton_unperturbable_n
+1,Amber,3,True,0
+1,Blond,6,True,0
+1,Brett/cofermented,1,False,1
+1,Brown,1,False,1
+1,Brut,1,False,1
+1,Christmas,4,True,0
+1,Dubbel,1,False,1
+1,Fruitbeer,4,True,0
+1,Hoppy,3,True,0
+1,Kriek,3,True,0
+1,Lambic,2,True,0
+1,Pils/Lager,3,True,0
+1,Saison,2,True,0
+1,Stout/Porter,2,True,0
+1,Strong ale,4,True,0
+1,Tripel,4,True,0
+1,West Flanders ale,2,True,0
+1,Wheat,4,True,0
+2,Amber,4,True,0
+2,Blond,5,True,0
+2,Brett/cofermented,1,False,1
+2,Brown,4,True,0
+2,Brut,1,False,1
+2,Christmas,1,False,1
+2,Dubbel,2,True,0
+2,Faro,1,False,1
+2,Fruitbeer,1,False,1
+2,Hoppy,3,True,0
+2,Kriek,1,False,1
+2,Lambic,2,True,0
+2,Low/No alcohol,2,True,0
+2,Pils/Lager,4,True,0
+2,Saison,2,True,0
+2,Scotch,1,False,1
+2,Stout/Porter,4,True,0
+2,Strong ale,3,True,0
+2,Tripel,4,True,0
+2,West Flanders ale,2,True,0
+2,Wheat,2,True,0
+3,Amber,1,False,1
+3,Blond,6,True,0
+3,Brett/cofermented,1,False,1
+3,Brown,3,True,0
+3,Brut,1,False,1
+3,Christmas,2,True,0
+3,Dubbel,2,True,0
+3,Faro,1,False,1
+3,Flanders old brown,3,True,0
+3,Hoppy,2,True,0
+3,Lambic,1,False,1
+3,Low/No alcohol,3,True,0
+3,Pils/Lager,1,False,1
+3,Saison,1,False,1
+3,Scotch,2,True,0
+3,Stout/Porter,2,True,0
+3,Strong ale,7,True,0
+3,Tripel,8,True,0
+3,Wheat,3,True,0
+4,Amber,1,False,1
+4,Blond,10,True,0
+4,Brett/cofermented,1,False,1
+4,Brown,2,True,0
+4,Christmas,1,False,1
+4,Dubbel,1,False,1
+4,Faro,1,False,1
+4,Flanders old brown,1,False,1
+4,Fruitbeer,3,True,0
+4,Hoppy,3,True,0
+4,Kriek,3,True,0
+4,Lambic,2,True,0
+4,Low/No alcohol,2,True,0
+4,Pils/Lager,3,True,0
+4,Saison,3,True,0
+4,Scotch,1,False,1
+4,Stout/Porter,3,True,0
+4,Strong ale,1,False,1
+4,Tripel,6,True,0
+4,West Flanders ale,1,False,1
+4,Wheat,1,False,1
+5,Amber,3,True,0
+5,Blond,4,True,0
+5,Brett/cofermented,2,True,0
+5,Brown,2,True,0
+5,Brut,1,False,1
+5,Christmas,1,False,1
+5,Dubbel,4,True,0
+5,Flanders old brown,1,False,1
+5,Hoppy,6,True,0
+5,Kriek,3,True,0
+5,Lambic,4,True,0
+5,Low/No alcohol,1,False,1
+5,Saison,2,True,0
+5,Scotch,1,False,1
+5,Stout/Porter,2,True,0
+5,Strong ale,3,True,0
+5,Tripel,6,True,0
+5,West Flanders ale,2,True,0
+5,Wheat,2,True,0

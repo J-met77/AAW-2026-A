@@ -1,0 +1,107 @@
+[
+  {
+    "category": "RuntimeWarning",
+    "message": "divide by zero encountered in matmul",
+    "filename": "_linear_loss.py",
+    "lineno": 203,
+    "count": 486
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "overflow encountered in matmul",
+    "filename": "_linear_loss.py",
+    "lineno": 203,
+    "count": 486
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "invalid value encountered in matmul",
+    "filename": "_linear_loss.py",
+    "lineno": 203,
+    "count": 486
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "divide by zero encountered in matmul",
+    "filename": "_linear_loss.py",
+    "lineno": 336,
+    "count": 486
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "overflow encountered in matmul",
+    "filename": "_linear_loss.py",
+    "lineno": 336,
+    "count": 486
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "invalid value encountered in matmul",
+    "filename": "_linear_loss.py",
+    "lineno": 336,
+    "count": 486
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "divide by zero encountered in matmul",
+    "filename": "_ridge.py",
+    "lineno": 292,
+    "count": 180
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "overflow encountered in matmul",
+    "filename": "_ridge.py",
+    "lineno": 292,
+    "count": 180
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "invalid value encountered in matmul",
+    "filename": "_ridge.py",
+    "lineno": 292,
+    "count": 180
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "divide by zero encountered in matmul",
+    "filename": "_ridge.py",
+    "lineno": 296,
+    "count": 180
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "overflow encountered in matmul",
+    "filename": "_ridge.py",
+    "lineno": 296,
+    "count": 180
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "invalid value encountered in matmul",
+    "filename": "_ridge.py",
+    "lineno": 296,
+    "count": 180
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "divide by zero encountered in matmul",
+    "filename": "_basic.py",
+    "lineno": 1542,
+    "count": 99
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "overflow encountered in matmul",
+    "filename": "_basic.py",
+    "lineno": 1542,
+    "count": 99
+  },
+  {
+    "category": "RuntimeWarning",
+    "message": "invalid value encountered in matmul",
+    "filename": "_basic.py",
+    "lineno": 1542,
+    "count": 99
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "oof_metrics_independently_recomputed": true,
+  "all_primary_oof_predictions_finite": true,
+  "api_matches_saved_final_predictions": true,
+  "api_missing_column_rejected": true,
+  "summary_all50_column_mapping_correct": true,
+  "summary12_ids_exactly_1_through_12": true,
+  "raw_0_6_unknowns_preserved": true,
+  "ridge_svd_vs_default_max_abs_difference": 2.984279490192421e-13,
+  "ridge_svd_rmse": 1.2284977141863704,
+  "n_chemical_columns": 231,
+  "n_targets": 50
+}

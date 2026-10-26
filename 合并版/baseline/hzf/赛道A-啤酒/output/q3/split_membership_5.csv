@@ -1,0 +1,251 @@
+split,repeat,rotation,role,beer,style
+5,1,2,A_generator,86,Low/No alcohol
+5,1,2,A_generator,247,Fruitbeer
+5,1,2,A_generator,48,Dubbel
+5,1,2,A_generator,124,Pils/Lager
+5,1,2,A_generator,50,Fruitbeer
+5,1,2,A_generator,227,Fruitbeer
+5,1,2,A_generator,161,Flanders old brown
+5,1,2,A_generator,223,Low/No alcohol
+5,1,2,A_generator,211,Lambic
+5,1,2,A_generator,190,Flanders old brown
+5,1,2,A_generator,197,Wheat
+5,1,2,A_generator,183,Saison
+5,1,2,A_generator,46,Blond
+5,1,2,A_generator,250,Faro
+5,1,2,A_generator,54,Kriek
+5,1,2,A_generator,209,Pils/Lager
+5,1,2,A_generator,11,Amber
+5,1,2,A_generator,84,West Flanders ale
+5,1,2,A_generator,172,Wheat
+5,1,2,A_generator,122,Brett/cofermented
+5,1,2,A_generator,194,Dubbel
+5,1,2,A_generator,43,Amber
+5,1,2,A_generator,62,Blond
+5,1,2,A_generator,61,Stout/Porter
+5,1,2,A_generator,70,Blond
+5,1,2,A_generator,82,Kriek
+5,1,2,A_generator,110,Blond
+5,1,2,A_generator,112,Brown
+5,1,2,A_generator,129,Brown
+5,1,2,A_generator,246,Blond
+5,1,2,A_generator,97,Hoppy
+5,1,2,A_generator,201,Stout/Porter
+5,1,2,A_generator,14,Brett/cofermented
+5,1,2,A_generator,119,Pils/Lager
+5,1,2,A_generator,90,Pils/Lager
+5,1,2,A_generator,92,Amber
+5,1,2,A_generator,205,Brut
+5,1,2,A_generator,49,Blond
+5,1,2,A_generator,193,Blond
+5,1,2,A_generator,39,Hoppy
+5,1,2,A_generator,29,Saison
+5,1,2,A_generator,80,Hoppy
+5,1,2,A_generator,98,Brown
+5,1,2,A_generator,27,Hoppy
+5,1,2,A_generator,13,Christmas
+5,1,2,A_generator,174,Dubbel
+5,1,2,A_generator,79,Hoppy
+5,1,2,A_generator,118,West Flanders ale
+5,1,2,A_generator,152,Wheat
+5,1,2,A_generator,145,Saison
+5,1,2,A_generator,234,Blond
+5,1,2,A_generator,147,Tripel
+5,1,2,A_generator,104,Strong ale
+5,1,2,A_generator,127,Blond
+5,1,2,A_generator,191,Tripel
+5,1,2,A_generator,51,Strong ale
+5,1,2,A_generator,144,Lambic
+5,1,2,A_generator,153,Kriek
+5,1,2,A_generator,146,Scotch
+5,1,2,A_generator,30,Blond
+5,1,2,A_generator,126,Amber
+5,1,2,A_generator,162,Lambic
+5,1,2,A_generator,52,Stout/Porter
+5,1,2,A_generator,204,Tripel
+5,1,2,A_generator,208,Wheat
+5,1,2,A_generator,214,Christmas
+5,1,2,A_generator,225,Strong ale
+5,1,2,A_generator,57,Tripel
+5,1,2,A_generator,143,Hoppy
+5,1,2,A_generator,133,Strong ale
+5,1,2,A_generator,17,Tripel
+5,1,2,A_generator,217,Tripel
+5,1,2,A_generator,163,Tripel
+5,1,2,A_generator,67,Stout/Porter
+5,1,2,A_generator,189,Tripel
+5,1,2,A_generator,233,Scotch
+5,1,2,A_generator,95,Christmas
+5,1,2,A_generator,25,Brown
+5,1,2,A_generator,85,Tripel
+5,1,2,A_generator,103,Stout/Porter
+5,1,2,A_generator,196,Strong ale
+5,1,2,A_generator,4,Strong ale
+5,1,2,A_generator,157,Tripel
+5,1,2,B_recognizer,2,Low/No alcohol
+5,1,2,B_recognizer,83,Low/No alcohol
+5,1,2,B_recognizer,165,Fruitbeer
+5,1,2,B_recognizer,207,Fruitbeer
+5,1,2,B_recognizer,141,Low/No alcohol
+5,1,2,B_recognizer,88,Kriek
+5,1,2,B_recognizer,81,Pils/Lager
+5,1,2,B_recognizer,202,Stout/Porter
+5,1,2,B_recognizer,64,Blond
+5,1,2,B_recognizer,230,Pils/Lager
+5,1,2,B_recognizer,44,Wheat
+5,1,2,B_recognizer,195,Wheat
+5,1,2,B_recognizer,166,Saison
+5,1,2,B_recognizer,216,Scotch
+5,1,2,B_recognizer,139,Pils/Lager
+5,1,2,B_recognizer,213,Hoppy
+5,1,2,B_recognizer,224,Wheat
+5,1,2,B_recognizer,5,Blond
+5,1,2,B_recognizer,58,Saison
+5,1,2,B_recognizer,56,Saison
+5,1,2,B_recognizer,74,Faro
+5,1,2,B_recognizer,188,Stout/Porter
+5,1,2,B_recognizer,160,Wheat
+5,1,2,B_recognizer,55,Hoppy
+5,1,2,B_recognizer,26,West Flanders ale
+5,1,2,B_recognizer,232,Kriek
+5,1,2,B_recognizer,156,Kriek
+5,1,2,B_recognizer,113,Blond
+5,1,2,B_recognizer,176,West Flanders ale
+5,1,2,B_recognizer,105,Strong ale
+5,1,2,B_recognizer,167,Flanders old brown
+5,1,2,B_recognizer,59,Blond
+5,1,2,B_recognizer,135,Tripel
+5,1,2,B_recognizer,178,West Flanders ale
+5,1,2,B_recognizer,219,Hoppy
+5,1,2,B_recognizer,42,Lambic
+5,1,2,B_recognizer,72,Hoppy
+5,1,2,B_recognizer,220,Kriek
+5,1,2,B_recognizer,37,Strong ale
+5,1,2,B_recognizer,177,Fruitbeer
+5,1,2,B_recognizer,106,Christmas
+5,1,2,B_recognizer,238,Blond
+5,1,2,B_recognizer,107,Dubbel
+5,1,2,B_recognizer,53,Brown
+5,1,2,B_recognizer,69,Tripel
+5,1,2,B_recognizer,23,Tripel
+5,1,2,B_recognizer,132,Saison
+5,1,2,B_recognizer,115,Lambic
+5,1,2,B_recognizer,222,Brett/cofermented
+5,1,2,B_recognizer,18,Lambic
+5,1,2,B_recognizer,221,Dubbel
+5,1,2,B_recognizer,32,Amber
+5,1,2,B_recognizer,19,Amber
+5,1,2,B_recognizer,78,Brown
+5,1,2,B_recognizer,66,Tripel
+5,1,2,B_recognizer,249,Blond
+5,1,2,B_recognizer,245,Tripel
+5,1,2,B_recognizer,28,Pils/Lager
+5,1,2,B_recognizer,41,Lambic
+5,1,2,B_recognizer,36,Brown
+5,1,2,B_recognizer,123,Stout/Porter
+5,1,2,B_recognizer,130,Brut
+5,1,2,B_recognizer,9,Hoppy
+5,1,2,B_recognizer,34,Tripel
+5,1,2,B_recognizer,108,Brown
+5,1,2,B_recognizer,187,Dubbel
+5,1,2,B_recognizer,154,Tripel
+5,1,2,B_recognizer,38,Christmas
+5,1,2,B_recognizer,35,Blond
+5,1,2,B_recognizer,215,Blond
+5,1,2,B_recognizer,235,Strong ale
+5,1,2,B_recognizer,181,Christmas
+5,1,2,B_recognizer,182,Stout/Porter
+5,1,2,B_recognizer,248,Blond
+5,1,2,B_recognizer,73,Blond
+5,1,2,B_recognizer,91,Strong ale
+5,1,2,B_recognizer,1,Brut
+5,1,2,B_recognizer,140,Tripel
+5,1,2,B_recognizer,210,Amber
+5,1,2,B_recognizer,63,Amber
+5,1,2,B_recognizer,203,Brett/cofermented
+5,1,2,B_recognizer,239,Tripel
+5,1,2,B_recognizer,175,Strong ale
+5,1,2,B_recognizer,99,Strong ale
+5,1,2,C_real_holdout,10,Low/No alcohol
+5,1,2,C_real_holdout,40,Low/No alcohol
+5,1,2,C_real_holdout,155,Low/No alcohol
+5,1,2,C_real_holdout,179,Flanders old brown
+5,1,2,C_real_holdout,33,Fruitbeer
+5,1,2,C_real_holdout,77,Blond
+5,1,2,C_real_holdout,22,Wheat
+5,1,2,C_real_holdout,218,Pils/Lager
+5,1,2,C_real_holdout,96,Pils/Lager
+5,1,2,C_real_holdout,142,Wheat
+5,1,2,C_real_holdout,137,Amber
+5,1,2,C_real_holdout,236,Brett/cofermented
+5,1,2,C_real_holdout,228,Tripel
+5,1,2,C_real_holdout,185,Pils/Lager
+5,1,2,C_real_holdout,200,West Flanders ale
+5,1,2,C_real_holdout,116,Lambic
+5,1,2,C_real_holdout,111,Dubbel
+5,1,2,C_real_holdout,158,Amber
+5,1,2,C_real_holdout,20,Saison
+5,1,2,C_real_holdout,169,Hoppy
+5,1,2,C_real_holdout,100,Dubbel
+5,1,2,C_real_holdout,7,Saison
+5,1,2,C_real_holdout,151,Faro
+5,1,2,C_real_holdout,138,Kriek
+5,1,2,C_real_holdout,241,Kriek
+5,1,2,C_real_holdout,128,Amber
+5,1,2,C_real_holdout,244,West Flanders ale
+5,1,2,C_real_holdout,231,Stout/Porter
+5,1,2,C_real_holdout,186,Strong ale
+5,1,2,C_real_holdout,109,Brown
+5,1,2,C_real_holdout,87,Stout/Porter
+5,1,2,C_real_holdout,173,Stout/Porter
+5,1,2,C_real_holdout,159,Flanders old brown
+5,1,2,C_real_holdout,93,Tripel
+5,1,2,C_real_holdout,76,Blond
+5,1,2,C_real_holdout,206,Brown
+5,1,2,C_real_holdout,24,Kriek
+5,1,2,C_real_holdout,136,Blond
+5,1,2,C_real_holdout,180,Christmas
+5,1,2,C_real_holdout,243,Wheat
+5,1,2,C_real_holdout,134,Strong ale
+5,1,2,C_real_holdout,240,Tripel
+5,1,2,C_real_holdout,12,Lambic
+5,1,2,C_real_holdout,150,Brett/cofermented
+5,1,2,C_real_holdout,226,Strong ale
+5,1,2,C_real_holdout,16,Dubbel
+5,1,2,C_real_holdout,47,Tripel
+5,1,2,C_real_holdout,164,Blond
+5,1,2,C_real_holdout,149,Blond
+5,1,2,C_real_holdout,120,Hoppy
+5,1,2,C_real_holdout,184,Fruitbeer
+5,1,2,C_real_holdout,125,Blond
+5,1,2,C_real_holdout,6,Amber
+5,1,2,C_real_holdout,212,Stout/Porter
+5,1,2,C_real_holdout,101,Blond
+5,1,2,C_real_holdout,237,Brown
+5,1,2,C_real_holdout,60,Christmas
+5,1,2,C_real_holdout,168,Scotch
+5,1,2,C_real_holdout,8,Hoppy
+5,1,2,C_real_holdout,31,Hoppy
+5,1,2,C_real_holdout,94,Blond
+5,1,2,C_real_holdout,131,Scotch
+5,1,2,C_real_holdout,75,Lambic
+5,1,2,C_real_holdout,45,Tripel
+5,1,2,C_real_holdout,121,Blond
+5,1,2,C_real_holdout,242,Saison
+5,1,2,C_real_holdout,170,Strong ale
+5,1,2,C_real_holdout,89,Brown
+5,1,2,C_real_holdout,114,Hoppy
+5,1,2,C_real_holdout,229,Wheat
+5,1,2,C_real_holdout,148,Strong ale
+5,1,2,C_real_holdout,65,Hoppy
+5,1,2,C_real_holdout,198,Dubbel
+5,1,2,C_real_holdout,68,Tripel
+5,1,2,C_real_holdout,15,Tripel
+5,1,2,C_real_holdout,71,Blond
+5,1,2,C_real_holdout,102,Christmas
+5,1,2,C_real_holdout,199,Tripel
+5,1,2,C_real_holdout,3,Blond
+5,1,2,C_real_holdout,21,Lambic
+5,1,2,C_real_holdout,192,Brut
+5,1,2,C_real_holdout,117,Strong ale
+5,1,2,C_real_holdout,171,Tripel

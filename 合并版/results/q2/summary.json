@@ -1,0 +1,35 @@
+{
+  "status": "validated_frozen_evidence_export_no_training",
+  "n_candidates": 217,
+  "n_targets": 50,
+  "top3_rows": 150,
+  "bootstrap_saved_rows_replayed": 180000,
+  "mean_frequency": 0.32986666666666664,
+  "median_frequency": 0.255,
+  "frequency_ge_0_5": 28,
+  "groups": {
+    "0.6": {
+      "n_groups": 159,
+      "multimember": 35
+    },
+    "0.7": {
+      "n_groups": 182,
+      "multimember": 26
+    },
+    "0.8": {
+      "n_groups": 200,
+      "multimember": 12
+    }
+  },
+  "chemical_prior_rows": 27,
+  "chemical_priors_not_top3": 18,
+  "top3_without_exact_pair_source": 141,
+  "top3_external_descriptor_sources": 7,
+  "top3_proxy_or_unverified": 124,
+  "top3_family_origin_only": 17,
+  "all_sign_reversals": 2723,
+  "top3_sign_reversals": 5,
+  "main_pool": "217 individual compounds only; no quota or rank fusion with 231 mixed nodes",
+  "group_boundary": "full-X descriptive complete-link sets; any-member frequency has group-size advantage; not causal intervals",
+  "historical_receipts_do_not_validate_new_merged_models": true
+}

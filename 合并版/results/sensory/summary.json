@@ -1,0 +1,44 @@
+{
+  "deployment_spec": {
+    "candidate": "IndividualET",
+    "leaf": 3,
+    "score": -0.8223298300591759
+  },
+  "refit_fitted_prediction_max_abs_error": 4.440892098500626e-16,
+  "generated_rows": 2400,
+  "generated_configs": [
+    "main",
+    "per_style_copula_gate",
+    "independent_marginal",
+    "mean_diagonal_noise"
+  ],
+  "generated_images_are_model_projections_not_tasting": true,
+  "proxy_screen_sources": 11,
+  "nonzero_migrations": 5,
+  "exact_source_fallbacks": 6,
+  "unknown_chemical_source_pairs": 2,
+  "five_proxy_checks_pass_by_construction": true,
+  "real_sensory_nonworsening_established": false,
+  "historical_heldout_evaluation_unchanged": true,
+  "elapsed_seconds": 13.246442794799805,
+  "input_sha256": {
+    "inputs/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "inputs/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/protocol.json": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/q1_models.py": "1c04149b7965becbf83cceb22c57b40f5b5e0249445085bad1396e1c3555ccd1",
+    "baseline/hzf/赛道A-啤酒/output/research_v2/q1/run_summary.json": "321b30ca8a3793a529dff239552bfa19b279eb16dac68fce4fa94741755ee533",
+    "baseline/hzf/赛道A-啤酒/output/research_v2/q1/predictions_fitted_processed.csv": "24fd352c755ff4897c0d0cde1441b68e35e2fc9d801ed1df9e551e232bc992f6",
+    "baseline/hzf/赛道A-啤酒/output/research_v2/q3/final_generated_profiles.npz": "fd7ea91a838cb673c47ced74f1d41e8474f12b53b73ab01faa0a1a3a2c43dd52",
+    "baseline/hzf/赛道A-啤酒/output/research_v2/q3/final_generated_index.csv": "91fa99ecc35b8b4095074258e5ba5da528988f7d97ffc7a4dbc253a530bfa42b",
+    "baseline/hzf/赛道A-啤酒/output/research_v2/q3/migration_profiles.npz": "ccef519700dea92a52faed3b8617e9f679501b5b2bfa679304f5aa123c8c3e8a",
+    "baseline/hzf/赛道A-啤酒/output/research_v2/q3/migration_candidates.csv.gz": "1606159926f923ed8803f2ff4b04df8a9a1634c6378e627ae2d3278aa5872864",
+    "baseline/hzf/赛道A-啤酒/output/research_v2/evidence/protected_defect_units_thresholds.csv": "5ec3495a9e3a510ed918e54521e00df40cfb9edfd9e4933742d1b832866c5532",
+    "results/q3/final_generated_profiles.npz": "46ed3b6cfd20bca94e750fe9eabb98aacfbb0d356670c41b47fd6d4f690651fa",
+    "results/q3/final_generated_index.csv": "ccd6455319f3e2408e330aee57084367d6a2f3deede0fec0edd582d24fd1897f",
+    "results/q1/full_anchor.json": "06eabcc2c9d315bb585cd6ba31548455c98cd2604a50bf6b60227d282ec8a6af"
+  },
+  "source_sha256": {
+    "project_sensory.py": "bdbfe196ac3ed99dcaa67687e77c6b07f647a7b39be3c5ea00336604973f4fda",
+    "q1_anchor.py": "03dfc61f814ee08bb4f0d9a995b7db54b2400604109a4988d65a6b979b1af59e"
+  }
+}

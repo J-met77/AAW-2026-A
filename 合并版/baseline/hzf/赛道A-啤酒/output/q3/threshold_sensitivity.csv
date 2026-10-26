@@ -1,0 +1,7 @@
+convention,factor,observed_pairs,source_exceedances,transfer_exceedances,excess_nonworsening_rate
+threshold_mean,0.5,75,28,27,1.0
+threshold_mean,1.0,75,15,15,1.0
+threshold_mean,2.0,75,8,8,1.0
+threshold_median,0.5,75,33,28,1.0
+threshold_median,1.0,75,17,17,1.0
+threshold_median,2.0,75,11,11,1.0

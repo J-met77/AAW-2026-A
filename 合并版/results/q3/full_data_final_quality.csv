@@ -1,0 +1,10 @@
+config,style,gate_status,gate_pass,nn_ratio_A,ks_pass_fraction_A,gate_n_A,finite_coordinate_fraction,support_violation_fraction,constant_columns,constant_columns_fixed,covariance_status,gate_evaluated_on,lambda_used,attempts,clipping
+per_style_copula_gate,Tripel,pass,True,1.0893504674331365,1.0,28,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs,0.5,1,0.0
+per_style_copula_gate,Kriek,pass,True,0.8078137115341804,1.0,10,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs,0.7,1,0.0
+per_style_copula_gate,Lambic,pass,True,0.7906480927234101,1.0,11,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs,0.7,1,0.0
+independent_marginal,Tripel,pass,True,1.2049079268047707,1.0,28,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs,1.0,1,0.0
+independent_marginal,Kriek,pass,True,0.8298169529830801,1.0,10,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs,1.0,1,0.0
+independent_marginal,Lambic,pass,True,0.8251491941703697,1.0,11,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs,1.0,1,0.0
+mean_diagonal_noise,Tripel,fail,False,1.386462828026763,0.4588744588744589,28,1.0,0.0,0,True,estimated_on_active_columns,final_native_after_all_repairs,,1,0.16787878787878788
+mean_diagonal_noise,Kriek,pass,True,0.9396668053997552,0.8787878787878788,10,1.0,0.0,3,True,estimated_on_active_columns,final_native_after_all_repairs,,1,0.19075757575757576
+mean_diagonal_noise,Lambic,pass,True,0.9622351337325314,0.8658008658008658,11,1.0,0.0,4,True,estimated_on_active_columns,final_native_after_all_repairs,,1,0.18536796536796538

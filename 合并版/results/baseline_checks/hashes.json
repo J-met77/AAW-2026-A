@@ -1,0 +1,1826 @@
+{
+  "frozen_manifest_sha256": "718b09b2074b3e3ca3cfe5e954013c21cca7c72cca48a92d93336d992a931dc1",
+  "frozen_file_count": 335,
+  "frozen_assets": [
+    {
+      "path": "docs/研究升级v2-评价协议.md",
+      "sha256": "a61c8882aa577687af41a9214e82bf631fa38009b2fc46fc11d6b7eb2e267e21",
+      "bytes": 8098
+    },
+    {
+      "path": "赛道A-啤酒/code/01_eda.py",
+      "sha256": "741ee440bf8dead534180ed83a83e20c0a0ea1eab8bd61e86ce4ff74a2436ad1",
+      "bytes": 7405
+    },
+    {
+      "path": "赛道A-啤酒/code/check_main_v2.py",
+      "sha256": "026862bea1c25b13e391dfb41f584936e107831401489361fd34f4e187ecea0e",
+      "bytes": 6673
+    },
+    {
+      "path": "赛道A-啤酒/code/package_draft.py",
+      "sha256": "ef9c0eabb682c98de59d0afee8435f4b3c22c9a112a242f100e633cbda422ee2",
+      "bytes": 4383
+    },
+    {
+      "path": "赛道A-啤酒/code/package_submission.py",
+      "sha256": "16ebf988f0e03c99f0af33a966740ec0c3716693d52c6e7656d4c84fa29f911f",
+      "bytes": 4764
+    },
+    {
+      "path": "赛道A-啤酒/code/plot_main_v2.py",
+      "sha256": "cdc8c382091e0a6a88cdb738dba7f3a121340df7bf18bbc50435a60dc6d07934",
+      "bytes": 7664
+    },
+    {
+      "path": "赛道A-啤酒/code/q1_interface.py",
+      "sha256": "fa5b3b2d6263ae745efe46b8a7e7ee8791bdd21063b04be3cb8e11cfc03619fd",
+      "bytes": 2110
+    },
+    {
+      "path": "赛道A-啤酒/code/q1_sensitivity.py",
+      "sha256": "2760058e3f93b90d86c08099612036691c9619c2555acf35960072d8a1f1492a",
+      "bytes": 3980
+    },
+    {
+      "path": "赛道A-啤酒/code/q1_train.py",
+      "sha256": "144a1221c86161addc0fb4b30aab6cf3229d8f201c6e037e91a8b84498dc8dcd",
+      "bytes": 17205
+    },
+    {
+      "path": "赛道A-啤酒/code/q1_validate.py",
+      "sha256": "c1ce70b85dbcc86bab6d12d5a181d8b10a4367c7763361103c40e98cee8e0b07",
+      "bytes": 3612
+    },
+    {
+      "path": "赛道A-啤酒/code/q2_network.py",
+      "sha256": "a9d76e02faa7ff0c49094a85ea241339c76025778912b8a69249a7c39c7eb5a7",
+      "bytes": 32772
+    },
+    {
+      "path": "赛道A-啤酒/code/q2_publication_figures.py",
+      "sha256": "dff2af11f493cb9b409fa2bd3989a3a54ade52b2138fc3b31725f1f76cc26ab9",
+      "bytes": 7053
+    },
+    {
+      "path": "赛道A-啤酒/code/q2_validate.py",
+      "sha256": "bdfa97198eb6ea69247e332c406bfef181c4ef53309290c88969a13179e8f8b3",
+      "bytes": 5611
+    },
+    {
+      "path": "赛道A-啤酒/code/q3_model.py",
+      "sha256": "8852555861e400815b399a41535bc0f1d4694e5fa2da1156971e2001a7017117",
+      "bytes": 26304
+    },
+    {
+      "path": "赛道A-啤酒/code/q3_publication_figures.py",
+      "sha256": "f9043898f7bb164d371f1dd8a50d739abecb7aa4bcd631ea1ccb7571d7426a53",
+      "bytes": 4294
+    },
+    {
+      "path": "赛道A-啤酒/code/q3_sensory.py",
+      "sha256": "908e190b03f556300ed4a422873207fc2fe3bc295c4afe995accbd760c85e6dd",
+      "bytes": 8208
+    },
+    {
+      "path": "赛道A-啤酒/code/q3_verify.py",
+      "sha256": "08c9b116f02883c3a1d133dd8f5a086727a88a4133f9f72edd895efda31dbb88",
+      "bytes": 6348
+    },
+    {
+      "path": "赛道A-啤酒/code/render_ai_record.py",
+      "sha256": "2fae4305d4936ae3e913dd39126b514f25b5042f959c7a8836fe2b8ed40979a5",
+      "bytes": 1527
+    },
+    {
+      "path": "赛道A-啤酒/code/render_main_v2.py",
+      "sha256": "25a7f67fa748a2f8c7c6108d2854c624859be824cf0b53614bb787baded373e0",
+      "bytes": 17040
+    },
+    {
+      "path": "赛道A-啤酒/code/render_paper.py",
+      "sha256": "edd9a00e9c7f1324eb4371be89b94611641e7a1bfc2961824a7e40f34f77b0e1",
+      "bytes": 10623
+    },
+    {
+      "path": "赛道A-啤酒/code/requirements-model.txt",
+      "sha256": "86cdc005aeedb9985f18e73a17d29e7f951f01a46a6fa58935fbefe6aad60f6c",
+      "bytes": 152
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/README.md",
+      "sha256": "621cd9cb77f5491b8daded5d1a7ef87383ff14cd35b1952455de413b263a6008",
+      "bytes": 5013
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/audit_common.py",
+      "sha256": "f89a1e903113ce5298fb6a6ab0b5325a23dfc9eb214ab1309a4bf0de1abdeffb",
+      "bytes": 5762
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/audit_evidence.py",
+      "sha256": "c64af8f16c6ec7d2953444b5ff366dc59746b74c1d008bd10d5d43bde8b5e83c",
+      "bytes": 8565
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/audit_q1.py",
+      "sha256": "d44dc28c1d7f6889f95e2f053450dba54ffb724fbc4c4fe9071cb4b92722ee7d",
+      "bytes": 16676
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/audit_q2.py",
+      "sha256": "a3898e7777bfdb95f115549b1d27af23bd4bdb1f4d767b0cc632162c48c4de60",
+      "bytes": 13174
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/audit_q3.py",
+      "sha256": "3403465f2b9b5204323a902dfe44b1d11effcbe50b965eeb7fdda0776ff01c9d",
+      "bytes": 10531
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/audit_q3_checks.py",
+      "sha256": "16324b66633919e8f8b075166fff54a506b52f0afd335e98c010b8b34780c24d",
+      "bytes": 20941
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/audit_q3_summaries.py",
+      "sha256": "3a310e6dc6269dc166291076a16bce1765bb3688b4c704f4a47a601d31f2317b",
+      "bytes": 4266
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/audit_verify.py",
+      "sha256": "bb9edf63f2fd53d4e075ca265380842baa54eba9d9861c8b4c3dfe50ed66418c",
+      "bytes": 8413
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/build_report.py",
+      "sha256": "7669dfac61de6377a092838e327f9957925ce03755746f036e2a113ff836ca48",
+      "bytes": 6933
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/evidence_audit.py",
+      "sha256": "52f18edd26600859f27be9505004a3872536a73ae56d89c3943d8c7de8b9c4a8",
+      "bytes": 25542
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/evidence_extra_audit.py",
+      "sha256": "c5f06e22c7a93f2fe0dc3981652d31f3078fe970079c4bb486c06d0bea59a78f",
+      "bytes": 11801
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/evidence_extra_fetch.py",
+      "sha256": "1291a54b4c209603e2b6f5fe7cea08b98125548dd968e85f25b7c3a0363f6917",
+      "bytes": 6354
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/evidence_fetch.py",
+      "sha256": "5bbc9986b543eb1166f26a883f80e7b98ec28cc999f5aea5c7130e84b528f172",
+      "bytes": 2636
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/protocol.json",
+      "sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+      "bytes": 15421
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/q1_interface_v2.py",
+      "sha256": "3e1f719235e6128a3dbeb303f9be0f365982211aebe43c560ad33396f07420c5",
+      "bytes": 3918
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/q1_models.py",
+      "sha256": "1c04149b7965becbf83cceb22c57b40f5b5e0249445085bad1396e1c3555ccd1",
+      "bytes": 6447
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/q1_research.py",
+      "sha256": "b133ca6cb78531ecf41d389d4fa14fcdb94a45f7641d0226fd378c2d58602d58",
+      "bytes": 36051
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/q1_validate.py",
+      "sha256": "125707a82675e2dc81aaee64710e00b48336fabf26e3c70704ef7e5ea8754828",
+      "bytes": 15923
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/q2_research.py",
+      "sha256": "fba731d0442c90ffd132dd9629a9e75f0c0041b6dd21abf5b1e53c3ba509bfa9",
+      "bytes": 56289
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/q2_validate.py",
+      "sha256": "0408790c7be50d9bc425566bd457f392a04a94c6297b8ba44942b9d8757a9ff3",
+      "bytes": 20191
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+      "sha256": "675987e5710bc20ca11c5323f5b1df4de2338c902184af729252ef6c16e45bfb",
+      "bytes": 27925
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/q3_research.py",
+      "sha256": "d23d5023ebb9bd37d6730f33582875304efffb5d2533280e8ad59571649eec34",
+      "bytes": 57167
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/requirements.txt",
+      "sha256": "d21a8bea360dfe41d87ce7290956aca01cae631f6e27e021d1a3bacb7884f025",
+      "bytes": 370
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/run_all.py",
+      "sha256": "96a427e208303759a1e209fe0c826707deb2a9136a7ef7aea4662ca657b9b44c",
+      "bytes": 8084
+    },
+    {
+      "path": "赛道A-啤酒/code/research_v2/test_integration.py",
+      "sha256": "1d42e8cbfbe498bccb067229f21527998e12886cc7e9fa177c58c13985affa10",
+      "bytes": 2070
+    },
+    {
+      "path": "赛道A-啤酒/code/run_all.py",
+      "sha256": "260bd6ffce6ba2aee0041824cee503dfd7491a51eb5562c145497b30f0eaaa43",
+      "bytes": 2082
+    },
+    {
+      "path": "赛道A-啤酒/code/verify_outputs.py",
+      "sha256": "04f0708a467584b858a4fcddfc3aeb3c0820fde70fced0ff06af08022cf190aa",
+      "bytes": 8083
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/attachment_evidence.json",
+      "sha256": "5cb66fb0f31fd5d4a79bcbb491e41555aeceb5547df43990b084228e2db7e8d4",
+      "bytes": 52275
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/correlation_checks.json",
+      "sha256": "eda8a85365cf5d223b34a367990b3d527863cd102135beb6bcd8cf1eda98a78e",
+      "bytes": 552
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/inspect_attachments.py",
+      "sha256": "0250c9966e341f99d1f70df24a674412ed2ded492fb487b623d8e6d0e192d9b9",
+      "bytes": 4092
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/q1_independent_checks.json",
+      "sha256": "ed4463132a585bb324341aa8b135192d79fea24680197c68f23596629d776f76",
+      "bytes": 243
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/q2_independent_checks.json",
+      "sha256": "90f29a90de0a77c2dcceb4ef907dd4c0254ced7fab16a0182ba428e106d40dd8",
+      "bytes": 633
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/q3_final_checks.json",
+      "sha256": "9905b3a1876479706d982dff8c429e8e4859e3f8cf543b88fd5c6ec2d90c250d",
+      "bytes": 1428
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/q3_independent_checks.json",
+      "sha256": "051b7f25482220aebf37bf8824c1abd2d12c052340fdb76aa891ae965966febd",
+      "bytes": 1766
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/q3_secondary_checks.json",
+      "sha256": "ed2ee2ebf64c8b6883fd7a74052066a0633c9408c1b7d0a7042dec24b152f630",
+      "bytes": 170
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/q3_split_final_checks.json",
+      "sha256": "c533408ad582dd3f83575f01de677ef0fb0df85aae0a57d27009268579399d85",
+      "bytes": 203
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/report.md",
+      "sha256": "a9350f51cce48b2eccf856b3cab586c883d2fd87e65a87b0aba1e5ccfd890940",
+      "bytes": 14308
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/sensory_names.csv",
+      "sha256": "6b558953e647d3d498eee445bb0b400f726513a37318b257704ab5db3c7e1234",
+      "bytes": 9071
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/threshold_reference.csv",
+      "sha256": "00dd982e72e39a31b101e0e61bbc4b01216e8b3b9821c57f82577e923aca8771",
+      "bytes": 22343
+    },
+    {
+      "path": "赛道A-啤酒/output/audit/transform_evidence.csv",
+      "sha256": "0cd4f50d034f741bfb632a867ed40b698b895ef4aac20b28314357449215e1f3",
+      "bytes": 6476
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/audit.json",
+      "sha256": "5f7fe336ce345ba63ff75272a492fe43154d27505420a1d6f2e1e0913c4e1c54",
+      "bytes": 2110
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/chemical_scale_audit.csv",
+      "sha256": "909858b67117c17eaa7055bbb4d67d696a52e707fe27cf32bcaab50e741ebfba",
+      "bytes": 3621
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/cv_folds.csv",
+      "sha256": "d9cc055983d3055aa3928cf00dae9409128df7bddd121eab6da21cf5c600e36f",
+      "bytes": 1408
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/examples12_holdout_standardized.csv",
+      "sha256": "decc5918c92282341d44cb01e635a8d9d8f750473287e82dfecd2cff6ae1d83d",
+      "bytes": 13108
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/fold_metrics.csv",
+      "sha256": "1118b9e57ec2478b6e1d54193ddea1a869d4999a6f3213b24470d817870bd531",
+      "bytes": 2228
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/interface.md",
+      "sha256": "f37238a3cf40f5b16f771dafa8b52746fa5fd09c01950c323432fda5a9ed3233",
+      "bytes": 4711
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/metrics.csv",
+      "sha256": "48c09603d3c5c590d48bf17cb97e801c4e4015227d729b33fb4262911d257200",
+      "bytes": 883
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/oof_ExtraTrees.csv",
+      "sha256": "0b765cbd02695bad0eb148eb2079b50ac27a3e57c8be7d6415b1e11f38597507",
+      "bytes": 261708
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/oof_Mean.csv",
+      "sha256": "7948c11b931f67f3a5c39548b7d4f991fa8b7cf400ca646034ea192e4bcea054",
+      "bytes": 263498
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/oof_NestedSelector.csv",
+      "sha256": "0b765cbd02695bad0eb148eb2079b50ac27a3e57c8be7d6415b1e11f38597507",
+      "bytes": 261708
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/oof_PLS.csv",
+      "sha256": "1f21777e404cdba1c78f18bf4dada754244abf1ac6823d7e6292fd705882e4ca",
+      "bytes": 262013
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/oof_Ridge.csv",
+      "sha256": "9fa45ede8568fe85a4dd0d200705c2be29d2b334420ac9d4724ede3ff441350c",
+      "bytes": 261918
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/per_target_metrics.csv",
+      "sha256": "37ce8ad47338af15a7cd1e341c22a327b1ac9fe299c638440ea6352ad7882d94",
+      "bytes": 29174
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/predictions_fitted_standardized.csv",
+      "sha256": "e8584c1612fc5d330f958492d52676705ab657a188a19124cae13ff87051dedf",
+      "bytes": 259714
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/predictions_oof_proxy_0_6.csv",
+      "sha256": "390745aadc6645c9857b6361a45252a2bb95e897ce340f16d34034373dc23ad2",
+      "bytes": 31948
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/predictions_oof_proxy_minmax_NOT_RAW.csv",
+      "sha256": "cea4f32edbecb82049c7409ad120814296e0175ddd9d6674753aa60ad63c9c5a",
+      "bytes": 26455
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/predictions_oof_standardized.csv",
+      "sha256": "0b765cbd02695bad0eb148eb2079b50ac27a3e57c8be7d6415b1e11f38597507",
+      "bytes": 261708
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/proxy_anchor_sensitivity.csv",
+      "sha256": "9296c493f2a33a363e2eb1e8e6d05dc521526aeacacfc9159c46b0dcddff69bb",
+      "bytes": 3909
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/report.md",
+      "sha256": "37c59864c8ee4b39f97c7f92ad0a7a2f8d83bb340fbae851bfa69f3eaef12833",
+      "bytes": 17663
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/ridge_outlier_diagnostic.csv",
+      "sha256": "960857785e1bf82f3783531082c8372a2672f4bc48148ba7ad1e5a97b39406c2",
+      "bytes": 10963
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/run_summary.json",
+      "sha256": "b2d91763b8afcb1d2d1a95b09d1a41c6ea536cc6e117db8426c8d5b5b2ebb6bd",
+      "bytes": 6987
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/sensitivity.csv",
+      "sha256": "261637891d2df049e35d7d1a60275acc5b08cc04e2a8b06fcf11dfccd52c5f21",
+      "bytes": 630
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/summary_proxy_0_6_all250.csv",
+      "sha256": "06551057d279b898c707ea03b03c39f7d74c1ab0fad7e2c26aa764382340db8c",
+      "bytes": 44961
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/summary_proxy_0_6_examples12.csv",
+      "sha256": "4a4d9e3a7cd294ade986823b29472d24112b148830b14cc0f1d5eb1ea43e8186",
+      "bytes": 2684
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/summary_raw_0_6_unidentifiable_all250.csv",
+      "sha256": "64108c9445141ed3fcbad97e6031305112201ad4ac41c17310c8572f9464e3e1",
+      "bytes": 35961
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/summary_raw_0_6_unidentifiable_examples12.csv",
+      "sha256": "811e1b9d7365214c62a5a434013a672cfcd10859a8650ef53a8b80dd4ab53247",
+      "bytes": 2252
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/summary_standardized_all250.csv",
+      "sha256": "44ef599f6b837cab8cbda5b8cfa07c4b832a33c2971f6d7e8ff97efa86b111fc",
+      "bytes": 270471
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/summary_standardized_examples12.csv",
+      "sha256": "ef81ae2dea3bc499ad744380c56b1608231f3309cb294f9218c4016d71cb9a27",
+      "bytes": 13549
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/supplemental_sensitivity.csv",
+      "sha256": "9337e4ac56915d008c516a7b86b517e22f9e1f10c675a3d5c3f24fe571ef36fc",
+      "bytes": 623
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/supplemental_summary.json",
+      "sha256": "9699dbe6ec79f271ed2b3ce28de0cc081a1b975b6065ef2e5ca31a3b2919800e",
+      "bytes": 240
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/target_distribution.csv",
+      "sha256": "f5364426d71774335aaaa369f1d0e30350169c2e0dc80ef13c14f227eb210ccf",
+      "bytes": 3987
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/target_mapping.csv",
+      "sha256": "1a0e66b2c8df00751beb1c969d78b96ac3e33262ccad8c6b9552a643eab9c5e4",
+      "bytes": 2614
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/tuning.json",
+      "sha256": "cb50dc4088e5f6866f936adca243d0114f7d5b3a940667f21a3965e3cb815815",
+      "bytes": 3153
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/uncertainty_descriptive.csv",
+      "sha256": "08ce3033840857e9b619d29bc00799a77f34ba2ff3f094897a446ad856e5c818",
+      "bytes": 5147
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/unobserved_card_targets.csv",
+      "sha256": "32cbd02917953421c62fa2edf331a2b9d4a17178b77dfcfc1c69908c69b757d2",
+      "bytes": 108
+    },
+    {
+      "path": "赛道A-啤酒/output/q1/validation.json",
+      "sha256": "cb52cc69a5a4832d24d535653eeabf2e8546ca45767090bd450308d6f568da7d",
+      "bytes": 470
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/aggregate_inclusion_sensitivity.csv",
+      "sha256": "e4a6da5962c2b19b28ec618c861ff8beffc299d72879c5f9fb67d4fe3981a8d8",
+      "bytes": 5612
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/all_compound_target_evidence.csv",
+      "sha256": "46eb946e9fdb3c0a8e6d1ed0a6f88692874febc906222f44672609fedacd4432",
+      "bytes": 4260806
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/bootstrap_jaccard.csv",
+      "sha256": "135748d63d49c58407fb14fc4777259ab4ea5a49461a3f70d540d774d9b9208a",
+      "bytes": 306196
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/bootstrap_top3_selections.csv",
+      "sha256": "10d3cf43e4b92fae52379701ebb33a1b2ddcd20004ffecaf8dc169ef46eb7e43",
+      "bytes": 4988328
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/feature_mapping.csv",
+      "sha256": "a31104ff4fa2caf64675f785f10378a35ed10f0f94e9032ac48cb6f623fe2f3b",
+      "bytes": 25068
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/mechanistic_candidate_audit.csv",
+      "sha256": "082de3fe014b755e8d2d90b3e216dcc628497e1723d1e76b96ca1174fa0a89c8",
+      "bytes": 5723
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/method_jaccard.csv",
+      "sha256": "c30a525bbe0c121a8049e7e3b21a81d3ab6b60edab4d58ae0016c49e7dff796b",
+      "bytes": 2787
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/model_parameter_sensitivity.csv",
+      "sha256": "d05f1bfbf7deb94fed425e612dd5337acd74caa77bf6dd6c2cc85ac9b1525d4e",
+      "bytes": 27378
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/network_edges_all_parameters.csv",
+      "sha256": "de46fb11179aadbf4c2d40e6f3c2670e962649e95b93fc7aa7d3dc3eb1c837e7",
+      "bytes": 14713
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/network_edges_compounds.csv",
+      "sha256": "1965f34507f5760c0c5d7a455e5bc34a331aaab1ec24e064ef46d0a44814fe68",
+      "bytes": 6755
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/network_nodes.csv",
+      "sha256": "54570d41eee98438cf8827ec30e3569e9a63c0843265b422d084e1a1a7918812",
+      "bytes": 12019
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/network_threshold_sensitivity.csv",
+      "sha256": "0cfa83b5146a6c5470b94e6f997543482cb6faebef9405b047723fd1dd85a858",
+      "bytes": 110
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/report.md",
+      "sha256": "30c960fcd715c58978057291218895d432a067e437a5aba7f865ef6facd9409d",
+      "bytes": 11595
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/run_manifest.json",
+      "sha256": "0c6ee431f8cf7fa4aa9abdf5db63bd57f81bf94a69e62c172a28e7641af0ad73",
+      "bytes": 2249
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/sensory_metadata.csv",
+      "sha256": "040b373da6c7c300734e6e209c8363110e8feafca3ef46ecf8fd5f33b4cc4d5d",
+      "bytes": 4885
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/top3_all_50_dimensions.csv",
+      "sha256": "c03965134a0248b8c9ad80da89d171d7d7146b5e98ea8efffc7ace3f49b01c80",
+      "bytes": 60211
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/top3_collinearity.csv",
+      "sha256": "cf0cae4ea941d9c6a4ccbde10eafd17b3575687af52828db5d3edcd7c8075d23",
+      "bytes": 9850
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/top3_including_pools.csv",
+      "sha256": "1441fbc22100098499ab02024334e884b9c4624a6ff7cbf5ad3d553b5f22ea2b",
+      "bytes": 7168
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/top3_style_adjustment.csv",
+      "sha256": "25264fc423c74178dd99eec30fa6612c6ec427cb13bb04b7c1d99e906c83bb15",
+      "bytes": 11134
+    },
+    {
+      "path": "赛道A-啤酒/output/q2/validation.json",
+      "sha256": "15d30eb1fdaf3cacd6853b177311568453e5dd9ecce5e768085fdf12583d134a",
+      "bytes": 582
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/ablation_summary.csv",
+      "sha256": "144f065f3a70c2b891d43ed881c85ff16aefaea6fd6ac2b01398b2d2afed34c9",
+      "bytes": 6868
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/conditional_gaussian_parameters.npz",
+      "sha256": "6ad689a3cf1b7d0a78e4502ade313d71abecde5e1c3de21d5a08c56a3856a448",
+      "bytes": 444321
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/evaluation_by_style.csv",
+      "sha256": "7693dce24189eca6b57b7b9f5ada823bca9bcb5da65cbf21573a665282ee11ed",
+      "bytes": 240327
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/evaluation_splits.csv",
+      "sha256": "82606cd7ff552168e26cf2a2174e19cab5ec8d566c904ad42b1f7e9b8ec56eac",
+      "bytes": 20265
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/generated_calibrated_units.csv",
+      "sha256": "0c5400bf5d0fe9ca4df18b91a6805db0a5a41dc3f01376b59176efcebde35922",
+      "bytes": 840805
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/generated_native_summary.csv",
+      "sha256": "1770779e5f531928a04604b4a140607ed9a97114e2a8347812841a5c7acdcc67",
+      "bytes": 106269
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/generated_physical_summary.csv",
+      "sha256": "7da012f30bf63a970448337888843e977cdacb8539b178088143a49f054852aa",
+      "bytes": 33582
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/generated_profiles.csv",
+      "sha256": "80738c928d92b9a0f94dfce8695eca94eb1240fb2ec63ca24749dfd36c8a2e1c",
+      "bytes": 2601129
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/generated_sensory_standardized.csv",
+      "sha256": "1ab9fa6bf156af3678accc1f96ef89879f90a8ded928422dbe6681eff2e7a10c",
+      "bytes": 623573
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/generated_sensory_summary.csv",
+      "sha256": "fcbd96972c318a79efb5746f0c206b43023526be70909b126db93079c21356b9",
+      "bytes": 14936
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/metrics_split_std.csv",
+      "sha256": "8702ea6b007d188f465a035d925936f7e8814efe3b23fdf36595f88a67088908",
+      "bytes": 3312
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/metrics_summary.csv",
+      "sha256": "345bea6737cb74eb7381beccb1395cb8acf310a315206760ee3077287c9ee654",
+      "bytes": 3215
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/metrics_summary.json",
+      "sha256": "7103e5029e19e324cb94989a68b00117a525916e8aea2f4b151b8e631241b749",
+      "bytes": 5074
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/real_holdout_predictions.csv",
+      "sha256": "da0647b7dd485b740df0f8e4ca3861c2e1d5a502953ac2f3bfcf808d2861f65e",
+      "bytes": 16951
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/report.md",
+      "sha256": "7b00ca36d4cacc1bc0e7bc1ffbc46e80887598f1c32b0a6b1d802f03c7cafcc9",
+      "bytes": 22568
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/run_metadata.json",
+      "sha256": "77c431749ee7fcf338542821c596ad85687fa2510ca6253e20b41d269ef07b9b",
+      "bytes": 1338
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/scale_threshold_audit.csv",
+      "sha256": "4b65cf67eae5b15511c09ff1874f1113b637a1a02349edce003eee625f66e4b3",
+      "bytes": 17255
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/secondary_surrogate_safe_audit.csv",
+      "sha256": "44c3a5995a3d1d206a8d55e82b1d0fc5839820449bd207c91f5c0d8baef00a85",
+      "bytes": 1614
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/secondary_surrogate_safe_sensory.csv",
+      "sha256": "f72a699230650e46c5089004f5cfec42cc2c0cc7b47c75c67bdd676366b7ddbd",
+      "bytes": 11907
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/secondary_surrogate_safe_transfers.csv",
+      "sha256": "b559133a7d80b83cda6724a00750d04e74b1f8a1276ce3638a79891eb79b33d5",
+      "bytes": 44084
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/sensory_interface_metadata.json",
+      "sha256": "5ea482b9c26a3da5a7385a4010b66bbfecf07d73407b87fdeef1a9b6f6451c74",
+      "bytes": 497
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/source_sensory_standardized.csv",
+      "sha256": "f6c8f506a8a3305dbea03eab0b3cd44d060375ceb23dae030587c18cde324e9c",
+      "bytes": 11797
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership.csv",
+      "sha256": "68c7b39ed594fea1e1bd8d288203061e8149272f19937969cc8fb8b2b4db66b6",
+      "bytes": 70952
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_0.csv",
+      "sha256": "2ede31e0037c307257f587cd513483c5d5c601527ae14260b78017d9dbe91408",
+      "bytes": 7916
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_1.csv",
+      "sha256": "65883b31de874781173ae7d1416a26cce8bae31f4135ee19e9890c1246ef0f65",
+      "bytes": 7919
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_2.csv",
+      "sha256": "bf637dca23c0f0a2f0759750224023f3f8e7ba76a6c55b143206d334be7d1a55",
+      "bytes": 7917
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_3.csv",
+      "sha256": "b113d0d76ff47423cd9def5c7ab52511be07be63eec8737db04d2ad838fa94e0",
+      "bytes": 7916
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_4.csv",
+      "sha256": "441eea00d02a98519bf3777df0d42207bf2dfb7b58208b5091991c1176ed7c17",
+      "bytes": 7919
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_5.csv",
+      "sha256": "4ac9e142e240c6cfc1f81fb23cf415d9c4c57710bc401e893d5521a2fff93ff3",
+      "bytes": 7917
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_6.csv",
+      "sha256": "2f8b80e8706f66cb8cfc913a201d58a53c4a98dd864fe0bbe52144c3e4731b04",
+      "bytes": 7916
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_7.csv",
+      "sha256": "9b00e8a2c5f7e1fdb7d8d88e9cd0e5cbc744c37c7d942d9c2c21035270195dbe",
+      "bytes": 7919
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/split_membership_8.csv",
+      "sha256": "e4b2c045a9cdfc25f6e08ac69058e6456503126666eebc04e3848a0c63ffb3c7",
+      "bytes": 7917
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/style_counts.csv",
+      "sha256": "09514cd13ae7e45f737964247ac0cb1a856da75423c6d59931c3f3a0fc85c076",
+      "bytes": 287
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/target_styles_summary.csv",
+      "sha256": "5b3e201aafb27b4c4fb15082c02fcf5692634684784125dc9fd97788727452a2",
+      "bytes": 1120
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/threshold_sensitivity.csv",
+      "sha256": "7201c48fb18064b612ff4c0eda4e7e662e9c2830a4d4940067bf111ab14e4482",
+      "bytes": 294
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/transfer_defect_audit.csv",
+      "sha256": "d7827dd56a0915b3b9b29aef4561f3a5c2965bd3092c2e52f0623453c078e6fe",
+      "bytes": 10142
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/transfer_distances.csv",
+      "sha256": "aed42fb4ca0ad2c069c7a945fc83fb31b84a41189c63521acc0637ccc34b5e0e",
+      "bytes": 735
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/transfer_sensory_changes.csv",
+      "sha256": "c91ec41c53b90fa3dff2a508ef5a01f0931834bb1a44e8095060e2b6be931027",
+      "bytes": 5936
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/transfer_strength_sensitivity.csv",
+      "sha256": "f04a7f438ebd36a95da42e68f46a314ec2853d4d816118fbba1367f5bc3e1b12",
+      "bytes": 441
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/transferred_calibrated_units.csv",
+      "sha256": "a6847b1b0bd2790b7dbaa220dcb91d4c6c137d2d09049a5d6717afe55d0360e1",
+      "bytes": 16451
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/transferred_profiles.csv",
+      "sha256": "9e67f7d15946f0bece03487603fa10da4e72024789271e244edb203496a6baca",
+      "bytes": 51347
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/transferred_sensory_standardized.csv",
+      "sha256": "68226fd6d110d591fe7321df5918d0e0839500d23c22daf06a28737a55989d28",
+      "bytes": 12257
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/unconstrained_transfers.csv",
+      "sha256": "47b480ba2e0e5c3470847a40084f9d5a4e078547488891fa478e9fae4c0aa7a9",
+      "bytes": 51316
+    },
+    {
+      "path": "赛道A-啤酒/output/q3/verification.json",
+      "sha256": "3c9a6f850a9a2234bd937260936e8665b5e5401bb5726290193a4cf515ccadd9",
+      "bytes": 637
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/checks.json",
+      "sha256": "33e7a2757526c4ca6ebc3b654861ce7119b53179dfa98a873323738e327bc71c",
+      "bytes": 416342
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/code_review.md",
+      "sha256": "dcb522355cc0729e33358554972eadc42f104e70fe69344ed947ee2fbded7b2a",
+      "bytes": 3848
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/evidence_checks.json",
+      "sha256": "322be052200cb91ab0e0240df46c9410595cd69a06f9148befa3d0e71a851289",
+      "bytes": 14500
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/integrity_checks.json",
+      "sha256": "5f17d6b7855b717c7722f5a32a949c57add4329d0b1e2e458cd3767401da75b5",
+      "bytes": 1257
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/q1_checks.json",
+      "sha256": "b6c3f87e2c5a168ca00d30455ea51fa2a6216859f3d7ccea9a3cb642aed508c5",
+      "bytes": 85827
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/q2_checks.json",
+      "sha256": "ae2acd9bfa0cf9ed884d7fc21ed065def18042078ef35eb93b92703fb55fe0ed",
+      "bytes": 35366
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/q3_checks.json",
+      "sha256": "1b765b77495a77b4cb091b4454f731b17fcec9183f1906d8d75b66c7aded1598",
+      "bytes": 206343
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/q3_numeric_products.json",
+      "sha256": "00d968c79d2425ac9fc2de84fb9837239583c3b37fae37073e7a199b2f2ce98c",
+      "bytes": 14593
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/q3_same_source_comparison.json",
+      "sha256": "45aafb0f66dbc778507d163ec021eae7b518fced79e887e399a5aafb15ccb97e",
+      "bytes": 2980
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/q3_solver_events.json",
+      "sha256": "3a06b387a421847cc7bcb8d169cb579965222717c6e78ba5d0767ec0708588fb",
+      "bytes": 816
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/report.md",
+      "sha256": "92a61bea260f90eb92befeb59fd1e444f0a4ecf4467ed0fedb43435047e8a285",
+      "bytes": 22802
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/audit/run_manifest.json",
+      "sha256": "a7ba27b93a50bc876398c08b92769cb326184d7ce9f1fbe1c35b9569e1b3db80",
+      "bytes": 7760
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/baseline_manifest.json",
+      "sha256": "f55285639b575c6d03e747be3a3968208ea5ff7d6bc71878dcf38971b57d1f70",
+      "bytes": 26690
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/aggregate_formula_gate.csv",
+      "sha256": "3c0975c8bb850515d9bc79eddb15aba27d2a5fe6cc0045482b65d9d33bb7238a",
+      "bytes": 2255
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/anomaly_review_queue.csv",
+      "sha256": "06e30f1a33d554a649b498f701e61136db0cdbc0c66c2feec4313a0fd6bbdbc9",
+      "bytes": 512736
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/article_sections.json",
+      "sha256": "a0cfef708d71d9b50bfcfaad193aa09bbde4df13164c3a2e0b03841c5eb12b05",
+      "bytes": 131215
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/calibration_disagreements.csv",
+      "sha256": "1f86fda941a9df38a3bdfe34138d4a3eede68c07d646768dcaeace17844f9982",
+      "bytes": 20309
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/calibration_public_alignment.json",
+      "sha256": "09c666b21489475e6805e479a53a01021a52953f9120a3121198033ba3ba424c",
+      "bytes": 126
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/checks.json",
+      "sha256": "ddff7b53be1d890fc98b7f648446664873d6deb20dc41d481c3288d5f83b2abf",
+      "bytes": 554
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/chemical_dictionary_231.csv",
+      "sha256": "03b5fbf3be98e02be399ca64ca24b24446cb0a69e6a1dcdb1a74474a11a2ee75",
+      "bytes": 147396
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/identifier_disagreements.csv",
+      "sha256": "7f63725a6324eba248538ed491ffeffb10e4bece54e692dccf3f885f6a6ef496",
+      "bytes": 36894
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/missingness_231.csv",
+      "sha256": "9d4751eb6d511858101eb321082d99d234dbe93987274e5635d8499146d11aa6",
+      "bytes": 5331
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/protected_defect_units_thresholds.csv",
+      "sha256": "5ec3495a9e3a510ed918e54521e00df40cfb9edfd9e4933742d1b832866c5532",
+      "bytes": 2951
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/public_attachment_alignment.csv",
+      "sha256": "2e8fc04eb8eacdedad5c8c256c632e15babef2d6025ff94eec256c9faf1660cc",
+      "bytes": 872
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/public_raw_anchor_search.json",
+      "sha256": "d5f4baf28aca393e770c71125018a7997cc4ad121d246b50355fbec903ae2fe2",
+      "bytes": 711
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/public_workbook_inventory.csv",
+      "sha256": "4304b53c1eaaf64b71cade35807413adbbbd8d09f385e3fb0e5bdca48ae8f26d",
+      "bytes": 25106
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/q1_log_ratio_gate.csv",
+      "sha256": "6e1447df4f31bdf192bea7a5a6aa7f4cdec8966ce3b4584999454b4f6143a749",
+      "bytes": 1211
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/replay_checks.json",
+      "sha256": "c1029090a0cb4e8c88d6b42f2c477b23ae30a77337d3eb64123bf6f7870d0d3b",
+      "bytes": 899
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/report.md",
+      "sha256": "b2445785efd6f57a1214fe28dbd38648657e5da07e78703c76ae04d4c358ba30",
+      "bytes": 13229
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/run_manifest.json",
+      "sha256": "49b4221cc463389fb4a415eed68c4e09c59e714eda301ee39a310795c3e350e3",
+      "bytes": 32939
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/sample_alignment_250.csv",
+      "sha256": "ec46ae4792d93820a2d97f13dfd112e95b5a94b8f82c6e9c56a06ccd40516be6",
+      "bytes": 22885
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/sample_alignment_summary.csv",
+      "sha256": "87c3c520d92fd524c83fd97e058d184506ed80577d7cfbcd9f0c2ab9c4e346a8",
+      "bytes": 229
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/score_identification_gate.json",
+      "sha256": "8129fdaa8353dc92d0162062b70a0ce6caf9c1d9e704850de0137497ea88deeb",
+      "bytes": 1663
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/scoring_card_checks.csv",
+      "sha256": "7ee7e5cb025d15b4529e75549f0a0eae3430b5a081b35e45b3cbd669a0fad545",
+      "bytes": 1120
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/scoring_card_references.csv",
+      "sha256": "d551c5715f84bd1dfc2697e4b6f257635f48f0421a7ad58d3a2c8a64221937ef",
+      "bytes": 19018
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/sensory_dictionary_50.csv",
+      "sha256": "3e0213651031787dc03e0678e4755d4e2bc7436576489e42079f737aef6c1466",
+      "bytes": 5041
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/source_ledger.json",
+      "sha256": "1673ce4abd44a28979b6adadb8bcdebf68efd4b76127682e0c5fbe1d0da6d83a",
+      "bytes": 9542
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/style_counts.csv",
+      "sha256": "4be75f86a34ed6c0d97239aef9709e87d08c007f22d6da67f6bfa408ec487b39",
+      "bytes": 291
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/target_distribution_50.csv",
+      "sha256": "98eec6d2a335124fb322be916780bc9e09bb07d1767aa12795deee2d1fac0708",
+      "bytes": 3888
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/evidence/transform_evidence_70.csv",
+      "sha256": "4263d4002247a9726f92dce6c029e14329aeac41fb5e16900c30175a9160eef4",
+      "bytes": 12725
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/calibration_quantiles.csv",
+      "sha256": "d352c7f0218bd9ca5ad520f1bc432ebe3fe7c9d7eb8e1e6c2286a876fb64eaa0",
+      "bytes": 10536
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/calibration_residuals.csv",
+      "sha256": "239f9e7bccb4459ff940aa53698247013a13f63bd5e58a7d1de7bab3b276fdea",
+      "bytes": 717511
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/cv_folds.csv",
+      "sha256": "d9cc055983d3055aa3928cf00dae9409128df7bddd121eab6da21cf5c600e36f",
+      "bytes": 1408
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/fold_metrics.csv",
+      "sha256": "aac7ddba480ca58ee3137e6c89bc3a37d28d57a0ebb23d5bc61b3cc9811b8d12",
+      "bytes": 5115
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/group_fold_metrics.csv",
+      "sha256": "ae815fb68d8dcf4c247dc180e40767e4595dc3c1811e39259349242debb4f3c2",
+      "bytes": 27815
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/group_metrics.csv",
+      "sha256": "0d6d070a1de0e3fe9cea56838acff2cd531fc0e8a217145d3d209d4ffed7f4a2",
+      "bytes": 1966
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/interface.md",
+      "sha256": "a00758520f1f2f63fd0cf290fc77c1d393c3ccdb2cf62d181fd24cc8777185a1",
+      "bytes": 3323
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/interpretation.md",
+      "sha256": "f60bdee095f1e7f76fb171b45f58aa49a46c87e1d6da9d699bf33ed647330385",
+      "bytes": 3740
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/interval_fold_target.csv",
+      "sha256": "ffa10b5fb3e0ec9a64310d2473138af24095fabcdb70b798723866a20631f525",
+      "bytes": 9188
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/interval_group.csv",
+      "sha256": "f0be2e1b23b9e38d9e4d251243599494d7010403137c239a7624889107fda046",
+      "bytes": 305
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/interval_per_target.csv",
+      "sha256": "e8a916c3e105379287cfe7ada08324a2ed9396acd6a36370c799d76a1f1d220d",
+      "bytes": 1806
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/metrics.csv",
+      "sha256": "bd4d413cfe2bbe525ac310a5995c4688d4a6f2bb1460c69781d77cc41530395d",
+      "bytes": 1241
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/missingness.npz",
+      "sha256": "abc2ec027ce272827f731c7ae2ec71e753c40cb245b262767b393df1e8367b66",
+      "bytes": 1829038
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/missingness_fold.csv",
+      "sha256": "6b15792b58755d729caa00a1671ac59ec39ecd4ad350690b86bc9d8ce22fdea2",
+      "bytes": 19621
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/missingness_seed.csv",
+      "sha256": "e7cb9b76349ad253cfabfb97801e61beecdf9061cb068df86a594f781429667a",
+      "bytes": 694
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/missingness_summary.csv",
+      "sha256": "1e6bd57f24765e9f51acf14e9fbc356d7032b0de1ea3cf5dfb11d79f35dde774",
+      "bytes": 346
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/ood_diagnostics.csv",
+      "sha256": "8656a24686ee02ccffeeed4f75d4f0b5e24a2981803db6105454346876c23ed5",
+      "bytes": 26224
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/ood_reference.csv",
+      "sha256": "fe08691dec57ef8394c3ad467f8e5e78d4c8ac2b860522d555a0f90cdf3cdb72",
+      "bytes": 101242
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/ood_stratified_metrics.csv",
+      "sha256": "2b7c304fc39d7b0a31621d6b8c511dc5e0b12daa185fbd893718f871a63371c9",
+      "bytes": 164
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_ChemET.csv",
+      "sha256": "1f5348a75ccd139bab398fa3ae31ecce3c4970d670d1f0dbb280bd35c5956c0d",
+      "bytes": 261717
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_GroupedET.csv",
+      "sha256": "8bcf2b857449544c15b0ddd63f1270a97083c9332c684a13e9d4fd6b3f196cbe",
+      "bytes": 261825
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_IndividualET.csv",
+      "sha256": "80aa5f1ca04173976a1bac364682d15cffe776fc78dac228ec3b8c6b20f76acd",
+      "bytes": 260556
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_JointET.csv",
+      "sha256": "0b765cbd02695bad0eb148eb2079b50ac27a3e57c8be7d6415b1e11f38597507",
+      "bytes": 261708
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_LegacyExtraTrees.csv",
+      "sha256": "6099059572fff7bd84b1e8b4a352b1fd55af92e613f0bb5e82f5fa329b977465",
+      "bytes": 248648
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_LegacyNestedSelector.csv",
+      "sha256": "6099059572fff7bd84b1e8b4a352b1fd55af92e613f0bb5e82f5fa329b977465",
+      "bytes": 248648
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_Mean.csv",
+      "sha256": "7948c11b931f67f3a5c39548b7d4f991fa8b7cf400ca646034ea192e4bcea054",
+      "bytes": 263498
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_NestedSelector.csv",
+      "sha256": "1f3e9fe22438268ec04020e240340d64b86699e17c05b4f503a8982378c48ba7",
+      "bytes": 261154
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/oof_NoAggregateET.csv",
+      "sha256": "6254cb24ec95fbbcb04090dda255f1c89c21f1bda8b7ea9aa060eda9ad467f2e",
+      "bytes": 261877
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/original_raw_0_6_UNIDENTIFIABLE.csv",
+      "sha256": "0b1043860ebbd07800d4cd1c6b18c53cfb43ae09aac20c0c9f9263b1894606cb",
+      "bytes": 19448
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/paired_fold_differences.csv",
+      "sha256": "84768311a5da8c62c3c19a4b9c08cdc7c073249cb2cadc7d1e4cb90be71e2cfe",
+      "bytes": 4870
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/per_target_fold_metrics.csv",
+      "sha256": "3b2b98ff54202368cf2734c7eff68f6ed901faf85951c696c3eb70281a0d278c",
+      "bytes": 185616
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/per_target_metrics.csv",
+      "sha256": "b71d717db4a71f0b5f90ea7aac060e9f5364050e32047830e4f5e47051dd8718",
+      "bytes": 54120
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/predictions.npz",
+      "sha256": "225ff0917f8e62770ee671ae005f83b885d115a9565ff9a71ef73481ab780928",
+      "bytes": 1242948
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/predictions_fitted_processed.csv",
+      "sha256": "24fd352c755ff4897c0d0cde1441b68e35e2fc9d801ed1df9e551e232bc992f6",
+      "bytes": 257780
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/report.md",
+      "sha256": "8fa742fc9eb9afa53bd6243982e38999a6b38a54236dc613ea2358a86544c5a1",
+      "bytes": 6036
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/role_membership.csv",
+      "sha256": "09f4568f90b1d802affc49498ff5422b5d4ae4fe5a479101641b0be89e2d8a97",
+      "bytes": 370141
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/run_manifest.json",
+      "sha256": "975ee1100abc442168f76fef819e898775eccc30c9189a4c131003ee80d6af25",
+      "bytes": 6267
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/run_summary.json",
+      "sha256": "321b30ca8a3793a529dff239552bfa19b279eb16dac68fce4fa94741755ee533",
+      "bytes": 7104
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/selection.csv",
+      "sha256": "1c6700579794b2572a586997025521e6037d5da44fb0208b19ca445b6d197e1f",
+      "bytes": 3820
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/style_extrapolation_fold.csv",
+      "sha256": "f1bd1599954cc7226750096cbc10609a8f147c821d76d9de6b2b3b5ea25bae99",
+      "bytes": 599
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/style_extrapolation_membership.csv",
+      "sha256": "fd9944cd9842110063bd42ff8949846df7067f0310abf59813ab54a38a9dac15",
+      "bytes": 3562
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/style_extrapolation_summary.json",
+      "sha256": "2dd52723b440f0bbe23e93a9305b8fdddfa1923d605c2a60d6b6572cb88f5f57",
+      "bytes": 222
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/target_groups.csv",
+      "sha256": "a6ea7c670210e2e557eb78c94f48a4e2fabc0f33d6abc4c0b60327ccffffb7a6",
+      "bytes": 1246
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/tuning.csv",
+      "sha256": "4512d249e310998e0630b6e0f6d844532a17fc4d14cd368c123d5fc76a38cf13",
+      "bytes": 19944
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q1/validation.json",
+      "sha256": "8f79c3a118b906c957fe26564473d2f3aa356b2caf088796ae4c63d943bd9f17",
+      "bytes": 1331
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/all_compound_target_evidence.csv",
+      "sha256": "6b74e24a11795e0e9c2c4e960d8208f7750321a1d5f28f175ca13dc61c79d6a9",
+      "bytes": 4751738
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/all_group_target_evidence.csv",
+      "sha256": "2b3d28d5ef35e5b34b663152fe5a5e9d77fd5b60b6c9a10d1c83e4513aeb578e",
+      "bytes": 3957014
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/all_marginal_adjusted_sign_reversals.csv",
+      "sha256": "2d35a50e0a23807335a3979bf30e54c3970d11799a33f2f8c8bb00c597b376ac",
+      "bytes": 1185333
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/bootstrap_arrays.npz",
+      "sha256": "b10221ee0ba22ae1a7a854e1a2e11fd3e7793aa29c1963f63cc46116f377a2e2",
+      "bytes": 485634
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/bootstrap_degeneracy.csv",
+      "sha256": "921d17d83ccf9d800e5b8ffee5faefd5b0d3dac5474cf406652cf7e05f322945",
+      "bytes": 10648
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/bootstrap_group_matches.csv.gz",
+      "sha256": "6aa0e7c5d7fef7a7c451a05185970e1dd8be93a72baa50900c7cf5249bb91fb3",
+      "bytes": 989066
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/bootstrap_jaccard.csv",
+      "sha256": "db718ec4cb32cfcaab28cb2564176b088949933f7d51a3dfd7fa6c7b128fac74",
+      "bytes": 772279
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/bootstrap_top3_selections.csv.gz",
+      "sha256": "8fa2e3a6ecb47ecb202fcff756aed9a51f481739d6984df894c23726b0807b7b",
+      "bytes": 1011574
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/chemical_prior_audit_and_counterexamples.csv",
+      "sha256": "1c809ecf3350e51b296eb47cd9f31a11e67da4afd4a73186e9b795b9a7413ae5",
+      "bytes": 18052
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/chemical_source_ledger.json",
+      "sha256": "367fa85f437b94d0d78486345c193f08a3057f60ab3bdcb2a9725e8012abae8a",
+      "bytes": 8670
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/feature_mapping.csv",
+      "sha256": "5c698c0c6d6be9e51b8e996153a936f6dc08846ed1ad6e8b4187f8d8e9707c44",
+      "bytes": 25068
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/group_matching_uncertainty.csv",
+      "sha256": "a59e302ead92057876495ea7feea74c27c01ededa8918a0a78a04afb53c6c824",
+      "bytes": 84332
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/method_agreement.csv",
+      "sha256": "71dccb00b897d4583cbe57e583f778d85235e34bb8b0fee5f10e4a8d0f8063f1",
+      "bytes": 2787
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/nonlinear_arrays.npz",
+      "sha256": "a3d0954415819062dd3719968d5b2756d126b5c2774b3f33d9e045e198a33cfd",
+      "bytes": 802080
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/nonlinear_fold_losses.csv",
+      "sha256": "67fc903dc1bfe2b50d943b4e5dc8900f8e07d752c7b5972872de79d921ccc295",
+      "bytes": 19357
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/nonlinear_group_fold_importance.csv.gz",
+      "sha256": "ac2d5cf1f9cb47906841bde539c7b80930e0a69fb2c6f281dc1d977e0d4ecef0",
+      "bytes": 597273
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/nonlinear_individual_fold_importance.csv.gz",
+      "sha256": "12539a132ee5343fe9162afce632ab820b6e34d705c436340f3f9a4dc869434f",
+      "bytes": 753468
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/nonlinear_oof_predictions.csv",
+      "sha256": "112ff7bee684fba93641d25087944ee2a8207eadba5a7898dda63e07eb132dfe",
+      "bytes": 875654
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/nonlinear_train_preprocessing.json",
+      "sha256": "86caa82c587bd28864c24affa88a7a89b54dd9c9275d336fba65569583d21c0a",
+      "bytes": 50106
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/permutation_effective_counts.csv.gz",
+      "sha256": "38a6be8312a5c60e2f69a3455a72704bb9b4214f2071ec06233e572fb16beadb",
+      "bytes": 161290
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/permutation_row_mappings.csv.gz",
+      "sha256": "201260e8af7cf99a698c51b4c98d1b38bc01b8e664146927df7a3df78ee0254e",
+      "bytes": 423314
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/permutation_style_counts.csv",
+      "sha256": "b606aaa712582c5ae38f56729cdb96498209ec092ac32d2438ec2a422f817b3a",
+      "bytes": 2075
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/preservation_checks.json",
+      "sha256": "fe99190c644d4b6c10036511b8f1779c905a2af6ba3a8af02b971539cff0eed3",
+      "bytes": 311
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/reference_group_membership.csv",
+      "sha256": "0f86a2e1576fc0dd74b4abd99353267d9a67b45fb56757c001597b5a4b9ac36a",
+      "bytes": 22664
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/replacement_set_illustrations.csv",
+      "sha256": "b4c59aa5f0f7505f31fa3f163e2e401292d05c9f4654c7914b59442ce865f16d",
+      "bytes": 2082
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/replay_checks.json",
+      "sha256": "ecafe5acf38e692a6e8fb997a4dd32028b320b3a28be102fd5b68bde0ae53c56",
+      "bytes": 4182
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/report.md",
+      "sha256": "24a818a61eda677e7335cd1027042381d1b721371d55fbeb65017b3015764a06",
+      "bytes": 16931
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/run_manifest.json",
+      "sha256": "1e5915ef117c16673630b6d9ae17c54869e41f043c9e40d3663816918dd3e1d4",
+      "bytes": 9051
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/sample_roles.csv",
+      "sha256": "5fd2298032a463ef275c2c324ac04189ebd00cb445c3f47b80b9121e6f8e5678",
+      "bytes": 3587
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/summary.json",
+      "sha256": "24d42dffc6d93f3f169b94b3803cf22c664df793c71512edd48b4ab9f22b2074",
+      "bytes": 1364
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/top3_all_50_dimensions.csv",
+      "sha256": "6a676c9307094b10495362940ed51febcfdcb2d7d970ed7dcda692b757b33c58",
+      "bytes": 67945
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/top3_candidate_groups_all_50.csv",
+      "sha256": "7a410887f134efcabbde1435969248cd63cbaf0a0e139b83bbf6e43071d6fc8f",
+      "bytes": 30476
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/top3_marginal_adjusted_sign_reversals.csv",
+      "sha256": "d2f992d3074832bf970e5dbc37eae166633617dcacae6bff51d26318feed1889",
+      "bytes": 3247
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/unverified_primary_top3_counterexamples.csv",
+      "sha256": "288e056e1414f122ad1a8e0930c6ade20c9c89cb8da92edf991a25c76d4789a1",
+      "bytes": 54901
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/validation.json",
+      "sha256": "e641a4721b1168a94655b690d2f70a4d6b35b5080a2c0df9c87bb522bb78f9ec",
+      "bytes": 1657
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/wide_candidate_sensitivity.csv",
+      "sha256": "7bbeeaaf8f1429bb837469cb1a24c4193f798db8e76f0c06cc928612866a4e43",
+      "bytes": 5956
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q2/wide_candidate_top3.csv",
+      "sha256": "d6db4f117a8ba8b0e42e91bb495315427688ad02cc8d7cf88f56d0fa55fe0ee6",
+      "bytes": 13950
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/aggregate_A_inner_residuals.csv.gz",
+      "sha256": "cf1075012b7d10fb35e8037f3e652f5f8f2da02265aabc4da2e05d61beea10c4",
+      "bytes": 110209
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/aggregate_diagnostics.csv.gz",
+      "sha256": "33b40463396038c41144651e538a6672353006233eda41d951b2ebdd48718d64",
+      "bytes": 250139
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/aggregate_formula_gate.csv",
+      "sha256": "3c0975c8bb850515d9bc79eddb15aba27d2a5fe6cc0045482b65d9d33bb7238a",
+      "bytes": 2255
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/aggregate_inner_membership.csv",
+      "sha256": "2d9c71fba4f043fd85c4006b41c71f6cae2fc2c63ccad0b7242de2583b390804",
+      "bytes": 13947
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/aggregate_summary.csv",
+      "sha256": "c461370f03d82912dba3ac8cf439a8d5eaecd39bfb2799e44974b06126da51f3",
+      "bytes": 4094
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/checks.json",
+      "sha256": "a79781c3faa8f806c68be982c2acf1346469bbe42e8e01dc9ac9ce697f6f2323",
+      "bytes": 1274
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/covariance_crosschecks.csv",
+      "sha256": "af9d5d68c5a09223614f4ea38aa87c9926e035ab610a48faa3bd1314093d9591",
+      "bytes": 677
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/defect_units_thresholds.csv",
+      "sha256": "5ec3495a9e3a510ed918e54521e00df40cfb9edfd9e4933742d1b832866c5532",
+      "bytes": 2951
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/diagnostic_manifest.json",
+      "sha256": "1482a6973391e5e6302ebc5afbad57898cf1c60fd09f7aa4d21b1378ae1c05b5",
+      "bytes": 1198
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/evaluation_by_style.csv",
+      "sha256": "b90b6671e9dc7959e80ac40f908e504cbceb18a0a9457b71494fd28c883edae7",
+      "bytes": 602226
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/evaluation_sample_index.csv",
+      "sha256": "e54e2d50280f50b54fb3c48bfcf4408901ab491a35a2ac2d898f4ece3fda2715",
+      "bytes": 35495
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/evaluation_samples.npz",
+      "sha256": "79ad4dc23d1e3ee38d850e0b9764a6d420e42467ce938bcdc6bca9d7bd0f0320",
+      "bytes": 2228851
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/evaluation_splits.csv",
+      "sha256": "e2b914663356a1e1a96aa972acacf1f3e8b8916f81cf3ef8b5f8b0a2b9d74d1c",
+      "bytes": 16774
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/evaluator_transforms.npz",
+      "sha256": "8c4e92bc84fca75eb34e435f86f5cb8d6af367c35c0ba40e5f599f73bd984231",
+      "bytes": 58313
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/failure_log.json",
+      "sha256": "2b5ae2bf1b992346e5c9658f19f4683c515f4610574ef2d613ff46cc0b5c4a03",
+      "bytes": 649
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/final_generated_index.csv",
+      "sha256": "91fa99ecc35b8b4095074258e5ba5da528988f7d97ffc7a4dbc253a530bfa42b",
+      "bytes": 291223
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/final_generated_profiles.npz",
+      "sha256": "fd7ea91a838cb673c47ced74f1d41e8474f12b53b73ab01faa0a1a3a2c43dd52",
+      "bytes": 9509474
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/generation_blocks.csv",
+      "sha256": "204a91444e59712a698e846666a529e694f91c63059c683538c7547b4e04551e",
+      "bytes": 335698
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/initial_run_receipt.json",
+      "sha256": "e6e257d0b0acf988573e43d436a6f1f9e7c74dce634da5a0145188a904c46c93",
+      "bytes": 6175
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/matched_mc.csv.gz",
+      "sha256": "5da67b0d3be50261bac0a6e0aa7451f3c2c224b78a95f3e4095f87293686bf67",
+      "bytes": 800440
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/matmul_operands.npz",
+      "sha256": "1e412d872e7878666f63a2775f08cb230a4b02b84a8f63ea9006e7024d12fd49",
+      "bytes": 1229462
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/matmul_trigger_operations.csv",
+      "sha256": "ddc5ef158087e7901aea813068470450bcfbb8f723ae39a40fb37d8cab5651f8",
+      "bytes": 799
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/matmul_trigger_operations.json",
+      "sha256": "52fc342f15e0e8132c521bd88d2d16f5c95c6f57e0f0516f352435b80bb0cc96",
+      "bytes": 4987
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/method_decisions.csv",
+      "sha256": "52ed314f807c17db6fb410fb5ba8f6ceac5416de076d79ce3bc7c76ffe2eea37",
+      "bytes": 2802
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_budget_by_split.csv",
+      "sha256": "4174fd32df87970374f972bd39a40e2fd71c68498aa2b801d4e91516d603749b",
+      "bytes": 2093
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_budget_sensitivity.csv",
+      "sha256": "694533ceb6111e66dbfc1afd8010838432f58c0af27a0c0bef29bff5378de2db",
+      "bytes": 11338
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_candidate_decisions.csv.gz",
+      "sha256": "1d09b57b961ce94d7df850929397f4f5cfa9250349b7993c9a895fc13593ff02",
+      "bytes": 17246
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_candidates.csv.gz",
+      "sha256": "1606159926f923ed8803f2ff4b04df8a9a1634c6378e627ae2d3278aa5872864",
+      "bytes": 208867
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_defects.csv.gz",
+      "sha256": "a9f4a9fdd8f2e5cafaace0706dcf568fbf2a1b0c6ab8e6ec7b64d4e3f086bfc7",
+      "bytes": 260859
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_point_comparison_by_split.csv",
+      "sha256": "955cba5a4692d16dffa20aa903d1c270f286540cb33de1cf04f240b87e0a71d3",
+      "bytes": 4535
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_point_comparison_summary.csv",
+      "sha256": "bcc6c88a72a35257a342e6596356aac3880ab9acd2ec7cf7e257097b9a845e16",
+      "bytes": 2148
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_profiles.npz",
+      "sha256": "ccef519700dea92a52faed3b8617e9f679501b5b2bfa679304f5aa123c8c3e8a",
+      "bytes": 14625649
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_selected.csv",
+      "sha256": "9801d44bbe1bb58f22f9311092fa9434b49f03101e7eee5db4d7f599af130faf",
+      "bytes": 16898
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/migration_threshold_summary.csv",
+      "sha256": "a32af099deab68b82db7f68ae51bc95845e538910f5ea59eb7b26aab98d64db8",
+      "bytes": 2942
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/numerical_crosschecks.json",
+      "sha256": "b1ed75b545a6be00f3aa77033821052b360dacca48acfceb5b53f6ee311e17c6",
+      "bytes": 967
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/real_holdout_predictions.csv",
+      "sha256": "186d779ac5ad260f207c383f168c666077809a2d03836b4e8dd0003990e06ab1",
+      "bytes": 16946
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/report.md",
+      "sha256": "72b073e2297c5251f20844257598c61335e7e8a62f90296fa1d883f9c3ca0a3e",
+      "bytes": 10435
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/rerun_stability.json",
+      "sha256": "ec417144859e0677f8a9bdf2a94771e55b4d75f12d9c3dd438c4e6c36dd3a2b0",
+      "bytes": 2474
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/run_manifest.json",
+      "sha256": "4cf2efacb267b3ec5fec591f8cb8821158281d5263045168869e32284deaee81",
+      "bytes": 2588
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/sensory_diagnostics.npz",
+      "sha256": "cfb7bb8b951247bf0aaabde8203a4bda3ba1a55ec531fc05fb31f3b10d539941",
+      "bytes": 2055753
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/sensory_transfer_diagnostics.csv",
+      "sha256": "4df4882a88c5a39f3157588c77e58eb58bcd61b85a713180812b3d1a7dcf7849",
+      "bytes": 48310
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/sensory_transfer_summary.csv",
+      "sha256": "ddb922b82d07e8991bffed55c29f57df65a95edcb67b7d291ce25eb59bd97896",
+      "bytes": 3773
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/solver_nonconvergence.csv",
+      "sha256": "3031e26eeb05c578ab0f9ded839429346a83c15714043e8dfc64909618fe8167",
+      "bytes": 1384
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/solver_receipt.json",
+      "sha256": "fe549871be82cab44a385592f4c892295c733f4694a7ac83b9f6abc83d9ffa5f",
+      "bytes": 372
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/split_membership.csv",
+      "sha256": "68c7b39ed594fea1e1bd8d288203061e8149272f19937969cc8fb8b2b4db66b6",
+      "bytes": 70952
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/summary_metrics.csv",
+      "sha256": "af966aa5c577d0aea9b3e13cca4674b0bfd695304986c6f02e33b130c1a26361",
+      "bytes": 1520
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/target_styles_summary.csv",
+      "sha256": "334bef248a8b8082325a06fbeaa1d992f2190ebbee9901477002d337a0d83591",
+      "bytes": 12558
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/verification_warnings.json",
+      "sha256": "f36442356dc3a4e336776f20e3cb5b4100648e5b4b4a2b5e574c405433faa139",
+      "bytes": 773
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/q3/warnings.json",
+      "sha256": "b584b1d1a951a06167c8693f6169a78eef9e1ca314d13b7997a04a0de1ae3393",
+      "bytes": 5353
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/reproduction_checks.json",
+      "sha256": "018ff3997fc1596abbb5a6f119d735b5a1b1c9348a135cd45f4d2edec91db62e",
+      "bytes": 36569
+    },
+    {
+      "path": "赛道A-啤酒/output/research_v2/verification_checks.json",
+      "sha256": "e9f1f25ac2036ae69947f1a2b6be63416b33585ff907377ca8be19e5d96896b2",
+      "bytes": 3320
+    }
+  ],
+  "export_script_sha256": "7a0fa23d60a97fb4474ba1a937adcc846f17a277d91a12f26986b32c24e8bf2e",
+  "export_test_sha256": "a222f7c167cf78dfae215edb572d564ef7f94a91a486d40c37b740f1e7063833",
+  "snapshot_export_mode": "immutable_git_objects",
+  "npz_crc_verified_count": 11,
+  "official_inputs": [
+    {
+      "name": "1.csv",
+      "sha256": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+      "bytes": 700705
+    },
+    {
+      "name": "2.csv",
+      "sha256": "415709ac10f2f730d31f249bd6ac108250bdfbfd62e0055f4d8db9b41ec9cc4c",
+      "bytes": 1000771
+    },
+    {
+      "name": "3.xlsx",
+      "sha256": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+      "bytes": 163364
+    },
+    {
+      "name": "4.csv",
+      "sha256": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+      "bytes": 162887
+    },
+    {
+      "name": "5.csv",
+      "sha256": "c512eed108de6f98e0c6ed66497ed2319745d30ca7f6f4acac4f175a4bdcde9a",
+      "bytes": 48044
+    },
+    {
+      "name": "6.csv",
+      "sha256": "a55004fb0390299a5c8089f0c37d3bfc006e7049963c84d7d9652affabe614ae",
+      "bytes": 42937
+    },
+    {
+      "name": "7.csv",
+      "sha256": "2083138df46640e20b46f7e76ec32cf9b380fd34e019269afd819edeb546ff5e",
+      "bytes": 588816
+    },
+    {
+      "name": "8.xlsx",
+      "sha256": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+      "bytes": 1740092
+    }
+  ],
+  "scope": "byte integrity and saved evidence recomputation; no retraining",
+  "exports": [
+    {
+      "path": "q2/all_compound_target_evidence.csv",
+      "sha256": "6b74e24a11795e0e9c2c4e960d8208f7750321a1d5f28f175ca13dc61c79d6a9"
+    },
+    {
+      "path": "q2/all_group_target_evidence.csv",
+      "sha256": "2b3d28d5ef35e5b34b663152fe5a5e9d77fd5b60b6c9a10d1c83e4513aeb578e"
+    },
+    {
+      "path": "q2/all_sign_reversals.csv",
+      "sha256": "2d35a50e0a23807335a3979bf30e54c3970d11799a33f2f8c8bb00c597b376ac"
+    },
+    {
+      "path": "q2/bootstrap_top3_selections.csv.gz",
+      "sha256": "8fa2e3a6ecb47ecb202fcff756aed9a51f481739d6984df894c23726b0807b7b"
+    },
+    {
+      "path": "q2/chemical_evidence.csv",
+      "sha256": "2039e4bec24efc93cddc30e3070903a5361090ead74c4e04d773f8cd68b29aae"
+    },
+    {
+      "path": "q2/chemical_priors_and_counterexamples.csv",
+      "sha256": "1c809ecf3350e51b296eb47cd9f31a11e67da4afd4a73186e9b795b9a7413ae5"
+    },
+    {
+      "path": "q2/chemical_source_ledger.json",
+      "sha256": "367fa85f437b94d0d78486345c193f08a3057f60ab3bdcb2a9725e8012abae8a"
+    },
+    {
+      "path": "q2/feature_mapping.csv",
+      "sha256": "5c698c0c6d6be9e51b8e996153a936f6dc08846ed1ad6e8b4187f8d8e9707c44"
+    },
+    {
+      "path": "q2/group_matching_uncertainty.csv",
+      "sha256": "a59e302ead92057876495ea7feea74c27c01ededa8918a0a78a04afb53c6c824"
+    },
+    {
+      "path": "q2/groups.csv",
+      "sha256": "0f86a2e1576fc0dd74b4abd99353267d9a67b45fb56757c001597b5a4b9ac36a"
+    },
+    {
+      "path": "q2/mixed_pool_sensitivity.csv",
+      "sha256": "7bbeeaaf8f1429bb837469cb1a24c4193f798db8e76f0c06cc928612866a4e43"
+    },
+    {
+      "path": "q2/report.md",
+      "sha256": "7ff2f041f5ac0cdb8aaea8fa26a897d00cd59440c002bfb931825d8b1022b451"
+    },
+    {
+      "path": "q2/summary.json",
+      "sha256": "d0cda2d0057b863fd9c3ae4c57644889fc8fb70ffcffe0d6d3541d9029584be0"
+    },
+    {
+      "path": "q2/top3.csv",
+      "sha256": "6a676c9307094b10495362940ed51febcfdcb2d7d970ed7dcda692b757b33c58"
+    },
+    {
+      "path": "q2/top3_candidate_groups.csv",
+      "sha256": "7a410887f134efcabbde1435969248cd63cbaf0a0e139b83bbf6e43071d6fc8f"
+    },
+    {
+      "path": "q2/unverified_primary_top3.csv",
+      "sha256": "288e056e1414f122ad1a8e0930c6ade20c9c89cb8da92edf991a25c76d4789a1"
+    },
+    {
+      "path": "baseline_checks/claim_redlines.json",
+      "sha256": "dd3bcd9318f5355c275320ed37a64115334df754473c84f2c074f2cd0fc33e17"
+    },
+    {
+      "path": "baseline_checks/configuration_summary.csv",
+      "sha256": "75384ff6e434cd3860d14cd7504d0404acc52a30b50f5d9f22be1b9bd8f55239"
+    },
+    {
+      "path": "baseline_checks/evaluation_by_style.csv",
+      "sha256": "b90b6671e9dc7959e80ac40f908e504cbceb18a0a9457b71494fd28c883edae7"
+    },
+    {
+      "path": "baseline_checks/evaluation_splits.csv",
+      "sha256": "e2b914663356a1e1a96aa972acacf1f3e8b8916f81cf3ef8b5f8b0a2b9d74d1c"
+    },
+    {
+      "path": "baseline_checks/report.md",
+      "sha256": "c686fe525609fb680ec380ba3d243f8a7d35fe02e57eb3d425f41410fefc1eb7"
+    },
+    {
+      "path": "baseline_checks/selected_defect_certificates.csv",
+      "sha256": "85427ccd70589f2ccf4a74b3af63ad75c2c3efa38305e690eed977c86f609aaf"
+    },
+    {
+      "path": "baseline_checks/summary.json",
+      "sha256": "c306d1f7681acab109bc24edcbe8e3a62fe26b97d0efea775308e9c19c1b6d05"
+    },
+    {
+      "path": "baseline_checks/wins_by_stratum.csv",
+      "sha256": "90d6840b2699916ad6f6c3a51dc058bf647a80d9ea9649289e89fdff63a5f011"
+    }
+  ]
+}

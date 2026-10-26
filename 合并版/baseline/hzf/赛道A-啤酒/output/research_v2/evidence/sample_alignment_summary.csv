@@ -1,0 +1,4 @@
+table,rows,beer_unique,same_beer_set,same_beer_order,style_mismatches,beer_id_mismatches_against_1,beer_id_unique
+4.csv,250,True,True,True,0,213,96
+7.csv,250,True,True,True,0,213,96
+8.xlsx / calibrated,250,True,True,True,0,0,250

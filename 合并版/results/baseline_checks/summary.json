@@ -1,0 +1,14 @@
+{
+  "primary_wins": 0,
+  "primary_cells": 90,
+  "style_wins": 415,
+  "style_cells": 1980,
+  "strict_comparison": "matched_ED < same_split_same_style_baseline_ED",
+  "target_style_wins": {
+    "Tripel": 0,
+    "Kriek": 7,
+    "Lambic": 0
+  },
+  "sd_interpretation": "descriptive split sensitivity, not independent-population uncertainty",
+  "historical_receipts_do_not_validate_new_merged_models": true
+}
