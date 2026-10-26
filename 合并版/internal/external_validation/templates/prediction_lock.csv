@@ -1,0 +1,1 @@
+prediction_id,specimen_id,target_id,model_version,source_hash,protocol_id,prediction_value,lower,upper,is_ood,prediction_status,threshold_version,prediction_timestamp,lock_sha256
