@@ -1,0 +1,13 @@
+{
+  "python_3_9_compatible_runtime": true,
+  "dictionary_exact_231_unique_fields": true,
+  "50_trained_panel_semantic_targets": true,
+  "all_input_hashes_match_v1_audit": true,
+  "all_37_positive_pair_log10_errors_below_tolerance": true,
+  "all_public_feature_tables_match_to_tolerance": true,
+  "all_local_tables_join_by_unique_beer_and_matching_style": true,
+  "all_12_cards_have_no_score_selection": true,
+  "all_600_cached_card_scores_are_zero_not_raw_truth": true,
+  "q1_ratio_units_verified": true,
+  "protected_files_unchanged_during_run": true
+}

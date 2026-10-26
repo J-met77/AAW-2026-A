@@ -1,0 +1,10 @@
+{
+  "n_nonconverged": 3,
+  "n_selected_nonconverged": 0,
+  "n_pareto_nonconverged": 2,
+  "max_projected_gradient_inf": 1.9099832826441343e-09,
+  "max_upper_violation": 0.0,
+  "all_selected_converged": true,
+  "global_optimum_claim": false,
+  "action": "Retain feasible iterates and their Pareto flags as algorithm outputs, not proven optima; no scientific rule changed."
+}

@@ -1,0 +1,37 @@
+{
+  "unchanged_scientific_fingerprints": {
+    "evaluation_by_style.csv": true,
+    "evaluation_splits.csv": true,
+    "generation_blocks.csv": true,
+    "matched_mc.csv.gz": true,
+    "final_generated_profiles.npz:native": true,
+    "migration_profiles.npz:unprojected": true,
+    "migration_profiles.npz:conditioned": true,
+    "migration_profiles.npz:repaired": true,
+    "evaluation_samples.npz:native": true
+  },
+  "all_unchanged": true,
+  "previous": {
+    "evaluation_by_style.csv": "b90b6671e9dc7959e80ac40f908e504cbceb18a0a9457b71494fd28c883edae7",
+    "evaluation_splits.csv": "e2b914663356a1e1a96aa972acacf1f3e8b8916f81cf3ef8b5f8b0a2b9d74d1c",
+    "generation_blocks.csv": "204a91444e59712a698e846666a529e694f91c63059c683538c7547b4e04551e",
+    "matched_mc.csv.gz": "5da67b0d3be50261bac0a6e0aa7451f3c2c224b78a95f3e4095f87293686bf67",
+    "final_generated_profiles.npz:native": "b59afb0a7d02b93455fd12dc699aa0aca6fa7696b57cdeede8422eb0c75835d3",
+    "migration_profiles.npz:unprojected": "9cd5dc76229ec34f31490726e186477d951b2b486d3dc78d62639ee9c71a22bb",
+    "migration_profiles.npz:conditioned": "3254236e1b382afe5c6bc8770424c83f7e3ecc03349d8625a0fd8b0deb342686",
+    "migration_profiles.npz:repaired": "8e54fd24f8ccacc13c0893e58c20654cee2519aee16740e9e4f172a7e043a791",
+    "evaluation_samples.npz:native": "a26da965638ea05a4f7553f16834737b1943ca5f8ddab370b62a361966f917b1"
+  },
+  "current": {
+    "evaluation_by_style.csv": "b90b6671e9dc7959e80ac40f908e504cbceb18a0a9457b71494fd28c883edae7",
+    "evaluation_splits.csv": "e2b914663356a1e1a96aa972acacf1f3e8b8916f81cf3ef8b5f8b0a2b9d74d1c",
+    "generation_blocks.csv": "204a91444e59712a698e846666a529e694f91c63059c683538c7547b4e04551e",
+    "matched_mc.csv.gz": "5da67b0d3be50261bac0a6e0aa7451f3c2c224b78a95f3e4095f87293686bf67",
+    "final_generated_profiles.npz:native": "b59afb0a7d02b93455fd12dc699aa0aca6fa7696b57cdeede8422eb0c75835d3",
+    "migration_profiles.npz:unprojected": "9cd5dc76229ec34f31490726e186477d951b2b486d3dc78d62639ee9c71a22bb",
+    "migration_profiles.npz:conditioned": "3254236e1b382afe5c6bc8770424c83f7e3ecc03349d8625a0fd8b0deb342686",
+    "migration_profiles.npz:repaired": "8e54fd24f8ccacc13c0893e58c20654cee2519aee16740e9e4f172a7e043a791",
+    "evaluation_samples.npz:native": "a26da965638ea05a4f7553f16834737b1943ca5f8ddab370b62a361966f917b1"
+  },
+  "reason": "Additional numeric/solver/report diagnostics only; no candidate, parameter, split, output-profile or selection change."
+}

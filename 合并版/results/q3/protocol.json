@@ -1,0 +1,28 @@
+{
+  "seed": 20261023,
+  "configs": [
+    "per_style_copula_gate",
+    "independent_marginal",
+    "mean_diagonal_noise"
+  ],
+  "targets": [
+    "Tripel",
+    "Kriek",
+    "Lambic"
+  ],
+  "n_splits": 9,
+  "n_styles": 22,
+  "n_generated": 40,
+  "matched_draws": 20,
+  "sample_matching": "n_A without replacement; original hzf seeds",
+  "main_configuration": "unchanged legacy main; no posthoc winner promotion",
+  "lambda_rule": "0.5 if n_A>=15; 0.7 if n_A>=10; 0.85 otherwise; no tuning",
+  "copula": "per-style A working-space empirical marginal; average ranks; shrink correlation to identity, unit diagonal; constants fixed",
+  "gate": "A-only final-native NN ratio [0.45,2], KS p>=.05 in >=80% columns, finite, style support, constants fixed",
+  "retries": "copula: first A-gate pass of at most 3 same-lambda draws; otherwise retain last failure; controls one draw",
+  "insufficient": "n_A<2 or zero real LOO: NA NN, never pass; n_C<2: NA style correlation",
+  "gate_warning": "heuristic descriptive diagnostic, not chemistry/sensory validity; small-n KS low power; negative controls may pass",
+  "no_repair": "No unknown 4sum/kcal physical identity reconstruction, no unnormalized red MMD",
+  "distinction": "Corrected new method, NOT numeric replication of red B; old shared latent gaussian_copula distinct",
+  "full_data": "new configs only, 200 spectra each target/config, descriptive deployment only; no Q1 prediction yet"
+}

@@ -1,0 +1,197 @@
+{
+  "status": "PASS",
+  "runs": 2,
+  "main_and_validator_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "rtol": 1e-09,
+  "atol": 1e-11,
+  "scientific_tables_compared": 29,
+  "comparisons": [
+    {
+      "file": "all_compound_target_evidence.csv",
+      "rows": 10850,
+      "columns": 40,
+      "passed": true
+    },
+    {
+      "file": "all_group_target_evidence.csv",
+      "rows": 27050,
+      "columns": 22,
+      "passed": true
+    },
+    {
+      "file": "all_marginal_adjusted_sign_reversals.csv",
+      "rows": 2723,
+      "columns": 40,
+      "passed": true
+    },
+    {
+      "file": "bootstrap_arrays.npz",
+      "arrays": 10,
+      "passed": true
+    },
+    {
+      "file": "bootstrap_degeneracy.csv",
+      "rows": 400,
+      "columns": 5,
+      "passed": true
+    },
+    {
+      "file": "bootstrap_group_matches.csv.gz",
+      "rows": 216400,
+      "columns": 14,
+      "passed": true
+    },
+    {
+      "file": "bootstrap_jaccard.csv",
+      "rows": 20000,
+      "columns": 5,
+      "passed": true
+    },
+    {
+      "file": "bootstrap_top3_selections.csv.gz",
+      "rows": 180000,
+      "columns": 6,
+      "passed": true
+    },
+    {
+      "file": "chemical_prior_audit_and_counterexamples.csv",
+      "rows": 27,
+      "columns": 47,
+      "passed": true
+    },
+    {
+      "file": "feature_mapping.csv",
+      "rows": 231,
+      "columns": 10,
+      "passed": true
+    },
+    {
+      "file": "group_matching_uncertainty.csv",
+      "rows": 1082,
+      "columns": 12,
+      "passed": true
+    },
+    {
+      "file": "method_agreement.csv",
+      "rows": 50,
+      "columns": 7,
+      "passed": true
+    },
+    {
+      "file": "nonlinear_arrays.npz",
+      "arrays": 4,
+      "passed": true
+    },
+    {
+      "file": "nonlinear_fold_losses.csv",
+      "rows": 250,
+      "columns": 7,
+      "passed": true
+    },
+    {
+      "file": "nonlinear_group_fold_importance.csv.gz",
+      "rows": 45500,
+      "columns": 4,
+      "passed": true
+    },
+    {
+      "file": "nonlinear_individual_fold_importance.csv.gz",
+      "rows": 54250,
+      "columns": 4,
+      "passed": true
+    },
+    {
+      "file": "nonlinear_oof_predictions.csv",
+      "rows": 12500,
+      "columns": 6,
+      "passed": true
+    },
+    {
+      "file": "permutation_effective_counts.csv.gz",
+      "rows": 39102,
+      "columns": 10,
+      "passed": true
+    },
+    {
+      "file": "permutation_row_mappings.csv.gz",
+      "rows": 99750,
+      "columns": 7,
+      "passed": true
+    },
+    {
+      "file": "permutation_style_counts.csv",
+      "rows": 98,
+      "columns": 5,
+      "passed": true
+    },
+    {
+      "file": "reference_group_membership.csv",
+      "rows": 651,
+      "columns": 5,
+      "passed": true
+    },
+    {
+      "file": "replacement_set_illustrations.csv",
+      "rows": 5,
+      "columns": 23,
+      "passed": true
+    },
+    {
+      "file": "sample_roles.csv",
+      "rows": 250,
+      "columns": 3,
+      "passed": true
+    },
+    {
+      "file": "top3_all_50_dimensions.csv",
+      "rows": 150,
+      "columns": 41,
+      "passed": true
+    },
+    {
+      "file": "top3_candidate_groups_all_50.csv",
+      "rows": 148,
+      "columns": 23,
+      "passed": true
+    },
+    {
+      "file": "top3_marginal_adjusted_sign_reversals.csv",
+      "rows": 5,
+      "columns": 41,
+      "passed": true
+    },
+    {
+      "file": "unverified_primary_top3_counterexamples.csv",
+      "rows": 124,
+      "columns": 41,
+      "passed": true
+    },
+    {
+      "file": "wide_candidate_sensitivity.csv",
+      "rows": 50,
+      "columns": 5,
+      "passed": true
+    },
+    {
+      "file": "wide_candidate_top3.csv",
+      "rows": 150,
+      "columns": 7,
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 70.36677980422974,
+  "preservation": {
+    "status": "PASS",
+    "protected_file_count": 206,
+    "changed_before_run": [],
+    "changed_during_run": [],
+    "baseline_manifest_sha256": "f55285639b575c6d03e747be3a3968208ea5ff7d6bc71878dcf38971b57d1f70",
+    "boundary": "Frozen legacy code/output/paper and official attachments, not another member v2 scope"
+  },
+  "interpretation": "Deterministic same-data computational replay, not independent empirical validation."
+}

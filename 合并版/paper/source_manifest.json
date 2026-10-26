@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-26T12:12:18.560922+00:00",
+  "explicit_source_list": true,
+  "source_list_sha256": "f83a3e795b014d52eba0028cb4d2358a939c6a24c47094a08aa964861c06f081",
+  "source_count": 32,
+  "sources": [
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/q1_interface.py",
+      "bytes": 2110,
+      "sha256": "fa5b3b2d6263ae745efe46b8a7e7ee8791bdd21063b04be3cb8e11cfc03619fd",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/q1_train.py",
+      "bytes": 17205,
+      "sha256": "144a1221c86161addc0fb4b30aab6cf3229d8f201c6e037e91a8b84498dc8dcd",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/q2_network.py",
+      "bytes": 32772,
+      "sha256": "a9d76e02faa7ff0c49094a85ea241339c76025778912b8a69249a7c39c7eb5a7",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/q3_model.py",
+      "bytes": 26304,
+      "sha256": "8852555861e400815b399a41535bc0f1d4694e5fa2da1156971e2001a7017117",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/q3_sensory.py",
+      "bytes": 8208,
+      "sha256": "908e190b03f556300ed4a422873207fc2fe3bc295c4afe995accbd760c85e6dd",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/q3_verify.py",
+      "bytes": 6348,
+      "sha256": "08c9b116f02883c3a1d133dd8f5a086727a88a4133f9f72edd895efda31dbb88",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/requirements-model.txt",
+      "bytes": 152,
+      "sha256": "86cdc005aeedb9985f18e73a17d29e7f951f01a46a6fa58935fbefe6aad60f6c",
+      "kind": "dependency_or_configuration"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/research_v2/protocol.json",
+      "bytes": 15421,
+      "sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+      "kind": "dependency_or_configuration"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/research_v2/q1_interface_v2.py",
+      "bytes": 3918,
+      "sha256": "3e1f719235e6128a3dbeb303f9be0f365982211aebe43c560ad33396f07420c5",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/research_v2/q1_models.py",
+      "bytes": 6447,
+      "sha256": "1c04149b7965becbf83cceb22c57b40f5b5e0249445085bad1396e1c3555ccd1",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/research_v2/q1_research.py",
+      "bytes": 36051,
+      "sha256": "b133ca6cb78531ecf41d389d4fa14fcdb94a45f7641d0226fd378c2d58602d58",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/research_v2/q2_research.py",
+      "bytes": 56289,
+      "sha256": "fba731d0442c90ffd132dd9629a9e75f0c0041b6dd21abf5b1e53c3ba509bfa9",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+      "bytes": 27925,
+      "sha256": "675987e5710bc20ca11c5323f5b1df4de2338c902184af729252ef6c16e45bfb",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/research_v2/q3_research.py",
+      "bytes": 57167,
+      "sha256": "d23d5023ebb9bd37d6730f33582875304efffb5d2533280e8ad59571649eec34",
+      "kind": "python"
+    },
+    {
+      "path": "baseline/hzf/赛道A-啤酒/code/research_v2/requirements.txt",
+      "bytes": 370,
+      "sha256": "d21a8bea360dfe41d87ce7290956aca01cae631f6e27e021d1a3bacb7884f025",
+      "kind": "dependency_or_configuration"
+    },
+    {
+      "path": "code/build_paper.py",
+      "bytes": 18534,
+      "sha256": "9c6765ab310d9654057f1c9af03a091fb8d82c9d9536dc9a108a9635bc43460a",
+      "kind": "python"
+    },
+    {
+      "path": "code/build_submission.py",
+      "bytes": 9466,
+      "sha256": "75db529872b52944a8005461767a2a35601064fbc788ff9384a8f97c332472fd",
+      "kind": "python"
+    },
+    {
+      "path": "code/make_ai_record.py",
+      "bytes": 4573,
+      "sha256": "8b5d74e91df0c292e5de17f4df3a9c18ac49a57d106bc782667b9b0baccacd66",
+      "kind": "python"
+    },
+    {
+      "path": "code/make_tables_figures.py",
+      "bytes": 10462,
+      "sha256": "0a1878b441f7a708220064123b16daf5777e471dd32325517a8edf572889c172",
+      "kind": "python"
+    },
+    {
+      "path": "code/prepare_baseline.py",
+      "bytes": 4829,
+      "sha256": "a65bbbeac098c0b22d043a2a1877694aee5d0caa610365b8d6ed1202223aa475",
+      "kind": "python"
+    },
+    {
+      "path": "code/prepare_inputs.py",
+      "bytes": 1699,
+      "sha256": "68f5558cdf8ef00a2f1686b90539cb861c9b2dd36e8b563d3326e1a06c918152",
+      "kind": "python"
+    },
+    {
+      "path": "code/project_sensory.py",
+      "bytes": 15822,
+      "sha256": "bdbfe196ac3ed99dcaa67687e77c6b07f647a7b39be3c5ea00336604973f4fda",
+      "kind": "python"
+    },
+    {
+      "path": "code/protocol.json",
+      "bytes": 2921,
+      "sha256": "0e604cd7e3dc367248d9156d73dbd89b604cb4599838a7dc0d31d6d3259bba0e",
+      "kind": "dependency_or_configuration"
+    },
+    {
+      "path": "code/q1_anchor.py",
+      "bytes": 27914,
+      "sha256": "03dfc61f814ee08bb4f0d9a995b7db54b2400604109a4988d65a6b979b1af59e",
+      "kind": "python"
+    },
+    {
+      "path": "code/q2_evidence.py",
+      "bytes": 22381,
+      "sha256": "7a0fa23d60a97fb4474ba1a937adcc846f17a277d91a12f26986b32c24e8bf2e",
+      "kind": "python"
+    },
+    {
+      "path": "code/q3_compare.py",
+      "bytes": 47175,
+      "sha256": "e8b5891f5ffebc1e89ea1d26210f2ca6f235de184e998071f83e25a1c21870df",
+      "kind": "python"
+    },
+    {
+      "path": "code/requirements.txt",
+      "bytes": 214,
+      "sha256": "de7b1c8c8efac1e64b4e6a1ea4cce251f436cbb4f5a7f7836ac852ab5b361dd0",
+      "kind": "dependency_or_configuration"
+    },
+    {
+      "path": "code/run_all.py",
+      "bytes": 3887,
+      "sha256": "3f6b50c24265028fbb1db3f70372d25b6e81a66592b902877f7990cac4335134",
+      "kind": "python"
+    },
+    {
+      "path": "code/test_project_sensory.py",
+      "bytes": 4333,
+      "sha256": "cd7a331947c9509d12516ef9c714b88a5ab17879755ca30d8038de1147960abd",
+      "kind": "python"
+    },
+    {
+      "path": "code/test_q1_anchor.py",
+      "bytes": 4711,
+      "sha256": "f26ce2c8fc68216137845242c647210a49bd832d81f0e9dcbdeb0583a7c47a6f",
+      "kind": "python"
+    },
+    {
+      "path": "code/test_q2_evidence.py",
+      "bytes": 6764,
+      "sha256": "a222f7c167cf78dfae215edb572d564ef7f94a91a486d40c37b740f1e7063833",
+      "kind": "python"
+    },
+    {
+      "path": "code/test_q3_compare.py",
+      "bytes": 7296,
+      "sha256": "98d11a3c0447bccec2490e166cde2b8b6a4f5117adfd7115e568b2a7b48dad1c",
+      "kind": "python"
+    }
+  ],
+  "note": "Baseline sources must be supplied explicitly; automatic discovery is restricted to code/.",
+  "paper_inputs": [
+    {
+      "path": "paper/figures/q1_prediction_coverage.pdf",
+      "bytes": 14780,
+      "sha256": "633e4bde325bdf55bd311ec7706731ed9a2ba255dce9d92613813454d2650817"
+    },
+    {
+      "path": "paper/figures/q1_prediction_coverage.png",
+      "bytes": 45012,
+      "sha256": "c22e1e15eb4e920576e99e16344ef78f1d4f328cd2c5ef3d632ddfef38336f8f"
+    },
+    {
+      "path": "paper/figures/q2_network.pdf",
+      "bytes": 14991,
+      "sha256": "00cdec59d4bece67f897d87bc1d45141b0f4676fb5dc57b689b92b8c86cf0b8d"
+    },
+    {
+      "path": "paper/figures/q2_network.png",
+      "bytes": 92408,
+      "sha256": "5d606edd3f8f6859e8e3e991033db814a8069e3d74d793f7f11bed44870f67d4"
+    },
+    {
+      "path": "paper/figures/q3_comparison.pdf",
+      "bytes": 16761,
+      "sha256": "ded02ec29531b8c41a9df27f9f719c3b6e0cf5c399446033965fc8f5aa0cb591"
+    },
+    {
+      "path": "paper/figures/q3_comparison.png",
+      "bytes": 81217,
+      "sha256": "eb5b4457e267e25a6d7a8e271e70d05abc9192e368ff90b06f21f0de76e25cf7"
+    },
+    {
+      "path": "paper/generated_appendix.tex",
+      "bytes": 12008,
+      "sha256": "3fb9ed5bc1b60666c984fb6895c26c10553f86ec0ee0cf6b7aeea75307212043"
+    },
+    {
+      "path": "paper/main.tex",
+      "bytes": 3148,
+      "sha256": "2b468223c795212bd0252c18e1695409e0f09a2dc9fce120b3bb91765fa7d6b8"
+    },
+    {
+      "path": "paper/sections/abstract.tex",
+      "bytes": 1995,
+      "sha256": "0f426e80bd1a5267cdf408a61adc6fb5e3085d97d91892054112a692ac337e21"
+    },
+    {
+      "path": "paper/sections/analysis.tex",
+      "bytes": 2326,
+      "sha256": "c8510c1431bb29f0f10c9f60931bae758c73bafc8b8a7456440740d53353e3de"
+    },
+    {
+      "path": "paper/sections/assumptions.tex",
+      "bytes": 1962,
+      "sha256": "ad225a552a8e8f29206f476df67a6e066b8b77565e9deda0eb94e7253a35cd98"
+    },
+    {
+      "path": "paper/sections/discussion.tex",
+      "bytes": 2023,
+      "sha256": "275fe51b8d9898617d0b4878c67912b931df6f362d204f4d581994f56212920c"
+    },
+    {
+      "path": "paper/sections/problem.tex",
+      "bytes": 1345,
+      "sha256": "6028c58f73ae52bdb06c70b6c42a397099292298dc1e6c5a6b315ac68a5d6403"
+    },
+    {
+      "path": "paper/sections/q1.tex",
+      "bytes": 5044,
+      "sha256": "899de9c43186168a5cb930f46a883c6a29e8432479caa318010cc05d8b7027ad"
+    },
+    {
+      "path": "paper/sections/q2.tex",
+      "bytes": 5338,
+      "sha256": "b989cb079e34f1430e8f7b683f61bd2d0aeb9d8079ecc2e4d1d9e55080682c2a"
+    },
+    {
+      "path": "paper/sections/q3.tex",
+      "bytes": 7560,
+      "sha256": "6c0e3d36c580a1feaf7af7a20a671123091a4e369baabc1abbb90a4bc498841f"
+    },
+    {
+      "path": "paper/sections/references.tex",
+      "bytes": 1531,
+      "sha256": "4e8b6407f8d49503a3513fcc1046ddeaec2f03ce0d445f5d6a6d0730e3668240"
+    },
+    {
+      "path": "paper/sections/validation.tex",
+      "bytes": 2777,
+      "sha256": "6b458dcd3eb90882a743dd488cb68b304dbecc25cb1935353c080b6e14ae5f04"
+    },
+    {
+      "path": "paper/tables/migration_results.tex",
+      "bytes": 706,
+      "sha256": "4a84e50ad6b5e2f2ae27da5b204241a852526cc11f275da5e1a87d3fe6012280"
+    },
+    {
+      "path": "paper/tables/q1_results.tex",
+      "bytes": 792,
+      "sha256": "7e8ca447a20353cf01cf864c24b8c571dd57a692e7978904f454a0eeb19d2baf"
+    },
+    {
+      "path": "paper/tables/q2_full.tex",
+      "bytes": 8798,
+      "sha256": "f56a06abf0b142c9bd79043beac322e1872a53adf539f6b8b66b1f87a9bb7d9e"
+    },
+    {
+      "path": "paper/tables/q3_results.tex",
+      "bytes": 1450,
+      "sha256": "565bee2fd067775d90690591fe1e75176aa45ce838d2a678212df7b00997729a"
+    }
+  ],
+  "team_id": "MCB待填",
+  "build_mode": "full",
+  "pdf_sha256": "3ddc7b3e5791a4c1d500f600d84cb112302a4eb8e7998208ec08e0ade20740b2"
+}

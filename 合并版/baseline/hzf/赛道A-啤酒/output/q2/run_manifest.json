@@ -1,0 +1,76 @@
+{
+  "seed": 20261023,
+  "bootstrap": 200,
+  "n_samples": 250,
+  "n_features": 231,
+  "n_compound_candidates": 217,
+  "n_targets": 50,
+  "pearson_mae": 0.08730394533051206,
+  "pearson_max_error": 1.1234263749065516,
+  "spearman_mae": 1.6021924986637158e-16,
+  "spearman_max_error": 6.661338147750939e-16,
+  "primary_top3_mean_frequency": 0.3751333333333333,
+  "primary_top3_median_frequency": 0.33,
+  "primary_top3_frequency_ge_half": 33,
+  "mean_jaccard": {
+    "spearman_ridge": 0.068,
+    "spearman_graph_ridge": 0.07600000000000001,
+    "ridge_graph_ridge": 0.6759999999999999,
+    "bootstrap_mean_jaccard": 0.26545,
+    "bootstrap_mean_crossmethod_jaccard": 0.28190000000000004
+  },
+  "network": [
+    {
+      "abs_rho_threshold": 0.6,
+      "nodes": 217,
+      "edges": 244,
+      "components": 108,
+      "isolates": 99
+    },
+    {
+      "abs_rho_threshold": 0.7,
+      "nodes": 217,
+      "edges": 97,
+      "components": 164,
+      "isolates": 148
+    },
+    {
+      "abs_rho_threshold": 0.8,
+      "nodes": 217,
+      "edges": 34,
+      "components": 197,
+      "isolates": 187
+    }
+  ],
+  "network_modularity": 0.6794563543968544,
+  "communities": 164,
+  "aggregate_sensitivity_mean_jaccard": 0.508,
+  "bootstrap_edge_mean_frequency": 0.8988144329896908,
+  "within_style_sign_flips": 2,
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1"
+  },
+  "input_sha256": {
+    "1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "2.csv": "415709ac10f2f730d31f249bd6ac108250bdfbfd62e0055f4d8db9b41ec9cc4c",
+    "3.xlsx": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+    "4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a"
+  },
+  "blas_vs_scalar_einsum_max_error": 1.5631940186722204e-13,
+  "missing_X": 60,
+  "excluded_feature_types": {
+    "individual_compound": 217,
+    "physicochemical_or_pool": 8,
+    "aggregate": 5,
+    "analytical_internal_standard": 1
+  },
+  "formula": "argmin_B ||rankz(Y)-rankz(X) B||_F^2 + 25||B||_F^2 + 10 tr(B^T L_signed B)",
+  "files_read_sheets_8": [
+    "Sensory thresholds",
+    "Sensory names"
+  ]
+}

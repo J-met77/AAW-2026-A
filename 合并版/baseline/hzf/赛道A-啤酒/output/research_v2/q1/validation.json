@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": {
+    "protected_v1_official_and_paper_unchanged": 206,
+    "all_250_beer_aligned_exact_v1_folds_and_finite_predictions": true,
+    "all_outer_inner_proper_calibration_roles_exact_and_disjoint": true,
+    "persisted_model_training_statistics_and_forest_specs": true,
+    "all_5_calibrators_residual_quantiles_coverage_and_api_replay": true,
+    "training_only_ood_robust_z_and_loo_nearest_neighbor_recomputed": true,
+    "all_inner_score_means_shared_leaf_and_deterministic_selection_rules": true,
+    "all_candidate_primary_secondary_metrics_recomputed_and_joint_matches_v1": true,
+    "all_90_missingness_masks_seeds_predictions_and_fold_metrics_replayed": true,
+    "style_extrapolation_has_disjoint_fine_styles_all_five_folds": true,
+    "fresh_joblib_loading_full_point_api_error_handling_and_role_separation": true,
+    "raw_0_6_outputs_all_NA": true,
+    "five_report_groups_partition_all_50_targets": true,
+    "source_input_protocol_and_scientific_artifact_hashes_match": true
+  },
+  "n_checks": 14,
+  "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+  "main_primary": 0.8613761132473698,
+  "interval_marginal_coverage": 0.89104,
+  "not_a_claim": "Numerical/role checks do not establish raw-score recovery, external validation or joint/OOD coverage."
+}

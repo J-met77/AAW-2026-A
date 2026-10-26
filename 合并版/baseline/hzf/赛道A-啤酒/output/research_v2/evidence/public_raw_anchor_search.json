@@ -1,0 +1,12 @@
+{
+  "scope": "Every sheet/header/text cell/formula in the downloaded author workbook, selected author data-handling Rmd files, article Methods. Not a universal nonexistence claim.",
+  "date": "2026-10-23",
+  "keyword_hits_excluding_validation_person_metadata": [],
+  "raw_250_panel_file_located": false,
+  "referenced_but_not_in_zenodo_file_list": [
+    "Raw_Sensory_data_Trained_panel.csv",
+    "Mapping_ColumnNames_short.csv"
+  ],
+  "raw_reference_locator": "Sensory data quality control - ANOVA on repeated samples.Rmd:22-26",
+  "validation_results_boundary": "Validation Results 1-3 are separate spiking/validation experiments with 8 named targets, not an identified 250 x 50 original panel-score table."
+}

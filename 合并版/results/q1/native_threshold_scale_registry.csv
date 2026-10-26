@@ -1,0 +1,232 @@
+﻿feature,unit,threshold_mean,threshold_median,calibrated,storage_transform,missing_n,calibration_pairs_positive,identity_MAE_median,log10_MAE_median,ln_MAE_median,zero_calibration_n,calibration_disagreement_n,calibration_max_abs_error,conversion_rule
+acetaldehyde,mg/L,50.0,50.0,True,log10,0,249.0,3.497039108,2.4552448962822377e-10,0.8188467591948395,1.0,0.0,4.963643385202943e-10,10**x; censored positives remain substitutes
+CS2,ug/L,50.0,50.0,True,log10,0,41.0,0.928171493,2.1846946474113335e-10,0.890965839574024,209.0,0.0,4.874339820659657e-10,10**x; censored positives remain substitutes
+DES,ug/L,1.2,1.2,True,log10,0,221.0,0.870714225,2.223660144906603e-10,0.3329986114793273,29.0,0.0,4.952808163594112e-10,10**x; censored positives remain substitutes
+DMS,ug/L,17.25,19.0,True,log10,0,249.0,23.075020698,3.0247782056846967e-10,1.8086645438706184,1.0,0.0,4.983440327066545e-10,10**x; censored positives remain substitutes
+ethyl_2.methyl_butyrate,mg/L,0.027,0.027,True,log10,0,165.0,2.051462713,2.9044144866929855e-10,2.6603903018550916,85.0,0.0,4.902522832139765e-10,10**x; censored positives remain substitutes
+ethyl_acetate,mg/L,24.0,23.0,True,log10,0,250.0,26.2159506,2.67367461503909e-10,1.8780892016889896,0.0,0.0,4.998537139755399e-10,10**x; censored positives remain substitutes
+ethyl_decanoate,mg/L,1.035,1.035,True,log10,0,249.0,1.05808056,2.520397224259341e-10,1.2302011686835848,1.0,0.0,4.994356039844661e-10,10**x; censored positives remain substitutes
+ethyl_hexanoate,mg/L,0.23,0.225,True,log10,0,249.0,0.8683366079999999,2.511064689514342e-10,0.8146344715733728,1.0,0.0,4.94558727304195e-10,10**x; censored positives remain substitutes
+ethyl_isovalerate,mg/L,0.1,0.1,True,log10,0,167.0,2.0595099930000003,2.8090108017408966e-10,2.671094009244043,83.0,0.0,4.969353817330101e-10,10**x; censored positives remain substitutes
+ethyl_octanoate,mg/L,0.7,0.75,True,log10,0,250.0,0.851823902,2.3018208866742995e-10,0.3969683724271673,0.0,0.0,4.972576517214833e-10,10**x; censored positives remain substitutes
+ethyl_propionate,mg/L,10.0,10.0,True,log10,0,240.0,1.223770185,2.798993259389704e-10,1.5025972744915332,10.0,0.0,4.992827262739752e-10,10**x; censored positives remain substitutes
+H2S,ug/L,3.5,3.5,True,log10,0,240.0,7.86156002365,2.5977731077375665e-10,1.2333868420658871,10.0,0.0,4.976091760866551e-10,10**x; censored positives remain substitutes
+isoamyl_alcohol,mg/L,40.015,45.0,True,log10,0,248.0,38.968631078,2.390002640240141e-10,2.0949201483180993,2.0,0.0,4.982010359810829e-10,10**x; censored positives remain substitutes
+isobutanol,mg/L,80.0,100.0,True,log10,0,245.0,10.066241399,2.5917823442966887e-10,1.3622351541951023,5.0,0.0,4.963841560012837e-10,10**x; censored positives remain substitutes
+isobutyl_acetate,mg/L,1.0,1.0,True,log10,0,242.0,1.2076628055,2.5747465270953285e-10,1.4774624241454672,8.0,0.0,4.969351596884053e-10,10**x; censored positives remain substitutes
+isopentyl_acetate,mg/L,0.603333333,0.6,True,log10,0,249.0,1.845155963,2.5209268006420866e-10,0.5604393964504053,1.0,0.0,4.995258096052169e-10,10**x; censored positives remain substitutes
+MeSH,ug/L,,,True,log10,0,250.0,0.933387933,2.3749011091034333e-10,0.1839430237639158,0.0,0.0,2.923104481637716e-09,10**x; censored positives remain substitutes
+octyl_acetate,mg/L,0.5,0.5,True,log10,0,140.0,2.137631343,2.416259414772526e-10,2.7747945662132714,110.0,0.0,4.982538825970551e-10,10**x; censored positives remain substitutes
+phenethyl_acetate,mg/L,1.763333333,1.29,True,log10,0,249.0,0.908320716,2.7817770309468415e-10,0.9205273792298984,1.0,0.0,4.920162055555011e-10,10**x; censored positives remain substitutes
+phenethyl_alcohol,mg/L,35.01,32.5,True,log10,0,250.0,7.7676278955,2.529359499625627e-10,1.2242926999692303,0.0,0.0,4.984674895069928e-10,10**x; censored positives remain substitutes
+X4VG,mg/L,0.206333333,0.2,True,log10,0,82.0,1.0376317555,2.5759988586671057e-10,1.193696149576581,168.0,0.0,4.977669387784545e-10,10**x; censored positives remain substitutes
+SO2.mg.L.,mg/L,15.33333333,11.0,True,log10,0,249.0,1.7382461389999997,2.246562935681595e-10,0.4197180497293773,1.0,0.0,4.982538825970551e-10,10**x; censored positives remain substitutes
+acetic_acid.g.L.,g/L,0.14025,0.145,True,log10,0,248.0,0.955880017,2.31369368108858e-10,1.0024057629318752,2.0,0.0,4.950061471831191e-10,10**x; censored positives remain substitutes
+ammonia.mg.L.,mg/L,2.6,2.6,True,log10,0,244.0,9.007176041000001,2.750599747969318e-10,1.303007077285837,5.0,0.0,4.982538825970551e-10,10**x; censored positives remain substitutes
+color.EBC.,EBC,,,True,log10,0,250.0,16.964336140500002,2.926345832321431e-10,1.6421219507791176,0.0,0.0,4.982538825970551e-10,10**x; censored positives remain substitutes
+betaglucan.mg.L.,mg/L,,,True,log10,0,238.0,112.7682125515,2.642253082996149e-10,2.68337407127827,10.0,0.0,4.976117295996119e-10,10**x; censored positives remain substitutes
+lactic_acid.mg.L.,mg/L,416.6666667,400.0,True,log10,0,250.0,136.358553057,2.6477042780470583e-10,2.789416866143948,0.0,0.0,4.950062582054214e-10,10**x; censored positives remain substitutes
+glycerol,g/L,4.433333333,2.0,True,log10,0,250.0,2.1413860165,2.485727734757859e-10,0.5301072494130012,0.0,0.0,4.995557301157304e-10,10**x; censored positives remain substitutes
+iron,mg/L,0.1,0.1,True,log10,0,247.0,1.135757491,2.8570723564769196e-10,1.331601992381596,3.0,0.0,4.950061471831191e-10,10**x; censored positives remain substitutes
+pH,pH,,,True,log10,0,250.0,3.5162872169999995,1.6726109386411278e-10,0.802669584724298,0.0,0.0,4.999570757391325e-10,10**x; censored positives remain substitutes
+protein.g.L.,g/L,1.023933,0.846,True,log10,0,250.0,6.6249483875,2.8964458609337385e-10,1.139829185326201,0.0,0.0,4.982538825970551e-10,10**x; censored positives remain substitutes
+bitterness,IBU,5.0,5.0,True,log10,0,248.0,16.915281630500004,2.2819196532353203e-10,1.6405647237425067,2.0,0.0,4.993805369224447e-10,10**x; censored positives remain substitutes
+GFS,g/L,2.9,2.9,True,log10,0,244.0,1.22490196,2.9041176408117764e-10,1.199444782200091,6.0,0.0,4.959004318294545e-10,10**x; censored positives remain substitutes
+ethanol..v.v.,v/v,1.757256,1.737199,True,log10,0,249.0,6.337969202,2.600233361960136e-10,1.1222218805454278,1.0,0.0,4.93689755742821e-10,10**x; censored positives remain substitutes
+CO2.PSI.,PSI,,,True,log10,0,211.0,2.102059991,2.3271273796865444e-10,0.5183507228741551,0.0,0.0,4.914992857152356e-10,10**x; censored positives remain substitutes
+unfermentables,,,,True,log10,0,249.0,29.272013669000003,2.7349189579695116e-10,1.9382288136374433,0.0,0.0,4.999116676174252e-10,10**x; censored positives remain substitutes
+kcalperc,kcal%,,,True,log10,0,250.0,54.757341449,2.7339108754631525e-10,2.282286761865088,0.0,0.0,4.996820734959329e-10,10**x; censored positives remain substitutes
+X1.propanol,,,,False,unknown_native,0,,,,,,,,not certified
+X2.3.butanedione,mg/L,0.29925,0.09,True,identity,9,241.0,0.0,1.054698159403099,1.7660384386009456,9.0,3.0,0.31101582,identity in official primary CSV
+X3.methylbutanal,A.U.,,,True,identity,7,242.0,4.999999858590343e-10,1.1124925079832804,2.4221234615609486,7.0,1.0,0.263036793,identity in official primary CSV
+propylene.glycol,,,,False,unknown_native,0,,,,,,,,not certified
+propyl.acetate,,,,False,unknown_native,0,,,,,,,,not certified
+n.pentanol,,,,False,unknown_native,0,,,,,,,,not certified
+X2.methyl.1.butanol,,,,False,unknown_native,0,,,,,,,,not certified
+isopentyl.formate,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.isobutyrate,mg/L,2.6,2.6,True,identity,1,246.0,0.0,1.4137532361832212,3.1998766510167114,1.0,5.0,0.8471806550000001,identity in official primary CSV
+X3.methyl.2.butenal,,,,False,unknown_native,0,,,,,,,,not certified
+X2.methyltetrahydrofuran.3.one,mg/L,,,True,identity,0,250.0,4.999999997368221e-10,1.3942883483674255,3.1471843042124856,0.0,2.0,0.529250773,identity in official primary CSV
+ethyl.butyrate,mg/L,0.45,0.45,True,identity,0,249.0,0.0,1.2350492590556013,2.6894817334662693,0.0,3.0,0.241228969,identity in official primary CSV
+butyl.acetate,,,,False,unknown_native,0,,,,,,,,not certified
+methylpyrazine,mg/L,1.0,1.0,True,identity,12,238.0,4.999999997368221e-10,3.53954167945399,8.149719572072309,12.0,5.0,0.036453885,identity in official primary CSV
+furfural,mg/L,60.0,37.5,True,identity,1,248.0,0.0,2.0820888862304434,4.783191073337429,1.0,3.0,0.006645133,identity in official primary CSV
+ethyl.lactate,,,,False,unknown_native,0,,,,,,,,not certified
+X3Z.hexenol,mg/L,,,True,identity,0,250.0,0.0,1.647115437838771,3.724623532585953,0.0,4.0,2.266279511,identity in official primary CSV
+n.hexanol,mg/L,,,True,identity,0,250.0,0.0,0.8760479984481011,1.5321782987749315,0.0,6.0,8.669754550999999,identity in official primary CSV
+styrene,mg/L,,,True,identity,0,250.0,0.0,1.4399965922483773,3.200024006847394,0.0,1.0,0.027143257,identity in official primary CSV
+X2.furanmethanol,,,,False,unknown_native,0,,,,,,,,not certified
+X3.methyl.2.hexanol,,,,False,unknown_native,0,,,,,,,,not certified
+X3.furanmethanol,,,,False,unknown_native,0,,,,,,,,not certified
+X2.acetylfuran,,,,False,unknown_native,0,,,,,,,,not certified
+X2.6.dimethyl.pyrazine,A.U.,,,False,unknown_native,0,,,,,,,,not certified
+amyl.acetate,mg/L,,,True,identity,27,223.0,4.999999997368221e-10,2.6399789573668353,6.075776129865473,27.0,1.0,0.000336527,identity in official primary CSV
+ethyl.tiglate,,,,False,unknown_native,0,,,,,,,,not certified
+benzaldehyde,mg/L,,,True,identity,0,247.0,0.0,2.272337732835663,5.225206057396292,0.0,1.0,0.310346934,identity in official primary CSV
+X5.methylfurfural,mg/L,,,True,identity,0,249.0,0.0,3.2296905779967875,7.435868770005829,0.0,2.0,0.001063798,identity in official primary CSV
+n.heptanol,,,,False,unknown_native,0,,,,,,,,not certified
+X1.octen.3.ol,,,,False,unknown_native,0,,,,,,,,not certified
+X3.methylthio.propanol,,,,False,unknown_native,0,,,,,,,,not certified
+isomaltol,,,,False,unknown_native,0,,,,,,,,not certified
+X6.methyl.5.hepten.2.one,,,,False,unknown_native,0,,,,,,,,not certified
+X2.pentyl.furan,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.hex..3E..enoate,,,,False,unknown_native,0,,,,,,,,not certified
+alpha.phellandrene,A.U.,,,False,unknown_native,0,,,,,,,,not certified
+dehydroxy.cis.linalool.oxide,,,,False,unknown_native,0,,,,,,,,not certified
+hexyl.acetate,mg/L,,,True,identity,0,250.0,0.0,1.3130301779273896,2.9414525088955177,0.0,4.0,1.084926133,identity in official primary CSV
+isopentyl.butanoate,,,,False,unknown_native,0,,,,,,,,not certified
+X2.ethyl.1.hexanol,,,,False,unknown_native,0,,,,,,,,not certified
+beta.phellandrene,,,,False,unknown_native,0,,,,,,,,not certified
+limonene,,,,False,unknown_native,0,,,,,,,,not certified
+eucalyptol,,,,False,unknown_native,0,,,,,,,,not certified
+benzyl.alcohol,mg/L,,,True,identity,0,246.0,0.0,2.536864352539717,5.837536498789097,0.0,2.0,0.282761925,identity in official primary CSV
+ethyl.hex..2E..enoate,,,,False,unknown_native,0,,,,,,,,not certified
+phenylacetaldehyde,mg/L,,,True,identity,1,248.0,2.499999929295171e-10,1.9745023183938608,4.519734944777653,1.0,1.0,0.0336756749999999,identity in official primary CSV
+X.E..beta.ocimene,mg/L,,,True,identity,0,249.0,4.999999997368221e-10,1.9772612313027331,4.538740495363727,0.0,6.0,0.0152860259999999,identity in official primary CSV
+prenyl.isobutyrate,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.furoate,,,,False,unknown_native,0,,,,,,,,not certified
+ortho.cresol,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.5.methylhexanoate,,,,False,unknown_native,0,,,,,,,,not certified
+X2.acetylpyrrole,A.U.,,,False,unknown_native,0,,,,,,,,not certified
+isoamyl.lactate,,,,False,unknown_native,0,,,,,,,,not certified
+n.octanol,,,,False,unknown_native,0,,,,,,,,not certified
+cis.linalool.oxide,,,,False,unknown_native,0,,,,,,,,not certified
+meta.cymenene,,,,False,unknown_native,0,,,,,,,,not certified
+terpinolene,,,,False,unknown_native,0,,,,,,,,not certified
+linalool,mg/L,0.027285,0.0045,True,identity,0,247.0,0.0,1.0412207764539487,2.0178370101641936,0.0,3.0,33.197290712,identity in official primary CSV
+nonan.2.ol,,,,False,unknown_native,0,,,,,,,,not certified
+n.nonanal,,,,False,unknown_native,0,,,,,,,,not certified
+X2.methyl.benzofuran,,,,False,unknown_native,0,,,,,,,,not certified
+heptyl.acetate,,,,False,unknown_native,0,,,,,,,,not certified
+X4.methyl.1.pentanol,,,,False,unknown_native,0,,,,,,,,not certified
+neo.allo.ocimene,,,,False,unknown_native,0,,,,,,,,not certified
+x.methyl.1.octanol,,,,False,unknown_native,0,,,,,,,,not certified
+trans.dihydro.beta.terpineol,,,,False,unknown_native,0,,,,,,,,not certified
+cis.beta.terpineol,,,,False,unknown_native,0,,,,,,,,not certified
+y.methyl.1.octanol,,,,False,unknown_native,0,,,,,,,,not certified
+camphor,,,,False,unknown_native,0,,,,,,,,not certified
+isobutyl.hexanoate,,,,False,unknown_native,0,,,,,,,,not certified
+nerol.oxide,,,,False,unknown_native,0,,,,,,,,not certified
+X.E..2.nonenal,mg/L,,,True,identity,0,249.0,4.999999997368221e-10,1.9496857330545088,4.436788269963273,0.0,2.0,0.004122478,identity in official primary CSV
+cis.dihydro.beta.terpineol,,,,False,unknown_native,0,,,,,,,,not certified
+X4.ethyl.phenol,A.U.,,,False,unknown_native,0,,,,,,,,not certified
+isoborneol,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.benzoate,,,,False,unknown_native,0,,,,,,,,not certified
+n.nonanol,,,,False,unknown_native,0,,,,,,,,not certified
+terpinen.4.ol,,,,False,unknown_native,0,,,,,,,,not certified
+diethyl.succinate,mg/L,,,True,identity,0,247.0,0.0,1.144632026480758,2.478587312139258,0.0,0.0,5.000000413701855e-10,identity in official primary CSV
+vinyl.caprylate,,,,False,unknown_native,0,,,,,,,,not certified
+X1.alpha.terpineol,mg/L,1.5,1.5,True,identity,0,250.0,0.0,0.9015440072440783,1.4004908301519978,0.0,2.0,0.0310014819999999,identity in official primary CSV
+ethyl..E..linalool,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.nicotinate,mg/L,6.0,6.0,True,identity,2,248.0,4.999999997368221e-10,1.950367143403139,4.475884166811737,2.0,4.0,0.121610001,identity in official primary CSV
+citronellol,mg/L,0.0245,0.0245,True,identity,0,250.0,0.0,0.9768547333975364,1.815995205568892,0.0,2.0,1.690274967,identity in official primary CSV
+nerol,,,,False,unknown_native,0,,,,,,,,not certified
+hydroxy.methyl.furfural,,,,False,unknown_native,0,,,,,,,,not certified
+E.ocimenone,,,,False,unknown_native,0,,,,,,,,not certified
+cumin.aldehyde,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.phenylacetate,,,,False,unknown_native,0,,,,,,,,not certified
+isopentyl.hexanoate,,,,False,unknown_native,0,,,,,,,,not certified
+geraniol,mg/L,0.0315,0.023,True,identity,0,246.0,0.0,1.089283040092363,2.160715315552939,0.0,3.0,1.689047088,identity in official primary CSV
+beta.cyclohomocitral,,,,False,unknown_native,0,,,,,,,,not certified
+E.cinnamaldehyde,,,,False,unknown_native,0,,,,,,,,not certified
+n.decanol,,,,False,unknown_native,0,,,,,,,,not certified
+neryl.formate,,,,False,unknown_native,0,,,,,,,,not certified
+X4.ethyl.guaiacol,A.U.,,,False,unknown_native,0,,,,,,,,not certified
+X2.undecanone,A.U.,,,False,unknown_native,0,,,,,,,,not certified
+trans.dihydro.alpha.terpinyl.acetate,,,,False,unknown_native,0,,,,,,,,not certified
+terpinen.4.ol.acetate,,,,False,unknown_native,0,,,,,,,,not certified
+X2.undecanol,,,,False,unknown_native,0,,,,,,,,not certified
+delta.terpinyl.acetate,,,,False,unknown_native,0,,,,,,,,not certified
+X.E.E..2.4.decadienal,mg/L,,,True,identity,0,249.0,0.0,3.1126162207871135,7.16605686402239,0.0,1.0,0.002205031,identity in official primary CSV
+methyl.geranate,,,,False,unknown_native,0,,,,,,,,not certified
+car.3.en.2.one,,,,False,unknown_native,0,,,,,,,,not certified
+dimethoxy..E..citral,,,,False,unknown_native,0,,,,,,,,not certified
+X2.butyloctanoate,,,,False,unknown_native,0,,,,,,,,not certified
+X4.methoxysalicylaldehyde,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.hydrocinnamate,,,,False,unknown_native,0,,,,,,,,not certified
+eugenol,mg/L,,,True,identity,0,250.0,0.0,2.833523307226289,6.51978385406133,0.0,1.0,0.000584501,identity in official primary CSV
+gamma.nonalactone,mg/L,,,True,identity,0,250.0,4.99999930347883e-10,0.8438237337051072,1.3584176422918857,0.0,2.0,0.596303781,identity in official primary CSV
+methyl.para.anisate,,,,False,unknown_native,0,,,,,,,,not certified
+X.E..beta.damascenone,mg/L,,,True,identity,0,250.0,4.99999930347883e-10,0.8561028566953028,1.211503096203519,0.0,1.0,0.312331864,identity in official primary CSV
+ethyl..9..decenoate,,,,False,unknown_native,0,,,,,,,,not certified
+vanillin,,,,False,unknown_native,0,,,,,,,,not certified
+geosmin,,,,False,unknown_native,0,,,,,,,,not certified
+dodecanal,,,,False,unknown_native,0,,,,,,,,not certified
+X4.8.alpha.epoxy.caryophyllane,,,,False,unknown_native,0,,,,,,,,not certified
+E.caryophyllene,mg/L,0.28,0.23,True,identity,0,250.0,4.999999858590343e-10,3.0549032653283024,6.965497586255065,0.0,1.0,0.002195591,identity in official primary CSV
+X.E..alpha.ionone,,,,False,unknown_native,0,,,,,,,,not certified
+perillyl.acetate,,,,False,unknown_native,0,,,,,,,,not certified
+beta.humulene,,,,False,unknown_native,0,,,,,,,,not certified
+X2.phenyl.ethyl.butyrate,,,,False,unknown_native,0,,,,,,,,not certified
+X.Z..beta.farnesene,,,,False,unknown_native,0,,,,,,,,not certified
+pentyl.octanoate,,,,False,unknown_native,0,,,,,,,,not certified
+X.E..beta.farnesene,,,,False,unknown_native,0,,,,,,,,not certified
+X2.methylbutyl.octanoate,,,,False,unknown_native,0,,,,,,,,not certified
+alpha.humulene,mg/L,0.625,0.625,True,identity,0,250.0,0.0,1.9435131035191724,4.448015431932777,0.0,1.0,0.021560529,identity in official primary CSV
+neryl.propanoate,,,,False,unknown_native,0,,,,,,,,not certified
+X9.epi..E..caryophyllene,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl..E..cinnamate,,,,False,unknown_native,0,,,,,,,,not certified
+linalool.isovalerate,,,,False,unknown_native,0,,,,,,,,not certified
+alpha.terpinyl.isobutanoate,,,,False,unknown_native,0,,,,,,,,not certified
+n.dodecanol,,,,False,unknown_native,0,,,,,,,,not certified
+germacrene.D,,,,False,unknown_native,0,,,,,,,,not certified
+X.E..beta.ionone,,,,False,unknown_native,0,,,,,,,,not certified
+valencene,,,,False,unknown_native,0,,,,,,,,not certified
+neryl.isobutanoate,,,,False,unknown_native,0,,,,,,,,not certified
+E.methyl.isoeugenol,,,,False,unknown_native,0,,,,,,,,not certified
+X.Z..dihydro.apofarnesal,,,,False,unknown_native,0,,,,,,,,not certified
+butylated.hydroxytoluene,,,,False,unknown_native,0,,,,,,,,not certified
+X.E..dihydro.apofarnesal,,,,False,unknown_native,0,,,,,,,,not certified
+Z.nerolidol,mg/L,25.0,25.0,True,identity,0,250.0,0.0,2.013129621676831,4.619509241553035,0.0,2.0,10.00094751,identity in official primary CSV
+X.E..ortho.methoxy.cinnamaldehyde,,,,False,unknown_native,0,,,,,,,,not certified
+alpha.calacorene,,,,False,unknown_native,0,,,,,,,,not certified
+E.nerolidol,,,,False,unknown_native,0,,,,,,,,not certified
+dihydroisocaryophyllene.epoxide,,,,False,unknown_native,0,,,,,,,,not certified
+caryophyllene.alcohol,,,,False,unknown_native,0,,,,,,,,not certified
+neryl.isovalerate,,,,False,unknown_native,0,,,,,,,,not certified
+spathulenol,,,,False,unknown_native,0,,,,,,,,not certified
+caryophyllene.oxide,,,,False,unknown_native,0,,,,,,,,not certified
+humulene.epoxide.II,,,,False,unknown_native,0,,,,,,,,not certified
+alloaromadendrene.epoxide,,,,False,unknown_native,0,,,,,,,,not certified
+X1.10.di.epi.cubenol,,,,False,unknown_native,0,,,,,,,,not certified
+isopropyl.laurate,,,,False,unknown_native,0,,,,,,,,not certified
+caryophylla.4.12..8.13..dien.5.alpha.ol,,,,False,unknown_native,0,,,,,,,,not certified
+gamma.eudesmol,,,,False,unknown_native,0,,,,,,,,not certified
+alpha.muurolol,A.U.,,,False,unknown_native,0,,,,,,,,not certified
+X1.2.dihydro.8.hydroxy..2E..linalool,,,,False,unknown_native,0,,,,,,,,not certified
+tau.cadinol,,,,False,unknown_native,0,,,,,,,,not certified
+selin.11.en.4.alpha.ol,,,,False,unknown_native,0,,,,,,,,not certified
+alpha.eudesmol,,,,False,unknown_native,0,,,,,,,,not certified
+X14.hydroxy.9.epi..E..caryophyllene,,,,False,unknown_native,0,,,,,,,,not certified
+tau.muurolol,,,,False,unknown_native,0,,,,,,,,not certified
+n.tetradecanol,,,,False,unknown_native,0,,,,,,,,not certified
+foeniculin,,,,False,unknown_native,0,,,,,,,,not certified
+cadalene,,,,False,unknown_native,0,,,,,,,,not certified
+X2.3.dihydro.farnesol,,,,False,unknown_native,0,,,,,,,,not certified
+X2E.6Z.farnesal,,,,False,unknown_native,0,,,,,,,,not certified
+caryophyllene.acetate,,,,False,unknown_native,0,,,,,,,,not certified
+X14.hydroxy.alpha.humulene,,,,False,unknown_native,0,,,,,,,,not certified
+X2Z.6E.farnesal,,,,False,unknown_native,0,,,,,,,,not certified
+X2Z.6Z.farnesol,,,,False,unknown_native,0,,,,,,,,not certified
+X2Z.6E.farnesol,,,,False,unknown_native,0,,,,,,,,not certified
+ambroxide,,,,False,unknown_native,0,,,,,,,,not certified
+benzyl.benzoate,,,,False,unknown_native,0,,,,,,,,not certified
+X2E.6E.methyl.farnesoate,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.tetradecanoate,,,,False,unknown_native,0,,,,,,,,not certified
+X2.ethylhexylsalicylate,,,,False,unknown_native,0,,,,,,,,not certified
+isopropyl.tetradecanoate,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.pentadecanoate,,,,False,unknown_native,0,,,,,,,,not certified
+methyl.hexadecanoate,,,,False,unknown_native,0,,,,,,,,not certified
+Z.Z.geranyl.linalool,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.hexadecanoate,,,,False,unknown_native,0,,,,,,,,not certified
+manool.oxide,,,,False,unknown_native,0,,,,,,,,not certified
+X13.epi.manool.oxide,,,,False,unknown_native,0,,,,,,,,not certified
+isopropyl.hexadecanoate,,,,False,unknown_native,0,,,,,,,,not certified
+manool,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.octadecanoate,,,,False,unknown_native,0,,,,,,,,not certified
+ethyl.pentanoate,,,,True,identity,0,250.0,0.0,1.6298505340291956,3.72052610290346,0.0,4.0,0.051936669,identity in official primary CSV
+X2.ethyl.3.methylpyrazine,A.U.,,,True,identity,0,249.0,0.0,2.145826936500456,4.931481348024784,0.0,2.0,0.780044505,identity in official primary CSV
+esters_sum,,,,False,unknown_native,0,,,,,,,,not certified
+aroma_hops_sum,,,,False,unknown_native,13,,,,,,,,not certified
+acids_sum,,,,False,unknown_native,0,,,,,,,,not certified
+sulfur_sum,,,,False,unknown_native,0,,,,,,,,not certified

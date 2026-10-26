@@ -1,0 +1,50 @@
+\subsection{问题二：单分子Top3与共线替代解释}
+\subsubsection{候选域、网络及双证据排序}
+正式候选固定为217个明确单分子，排除五个计算属性、八个理化或混合池指标及一项内标。乙醇和二氧化碳虽常作为酿造参数，仍是明确分子；苦度、总铁和各项总量测量不冒充一个致味化合物。候选域先于排序固定，不从全231字段的混合图代表中事后删掉若干项来声称完成单分子图重建。
+
+采用附件2可用配对的Spearman相关，定义有符号邻接
+\begin{equation}
+A_{jk}=\rho_{jk}\mathbf1(|\rho_{jk}|\ge0.70),\qquad A_{jj}=0.
+\end{equation}
+主图包含217个节点、97条边、164个连通分量和148个孤点，图\ref{fig:q2}仅显示69个连接节点。它是强相关结构摘要，不是完整风味调控网络。
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.95\textwidth]{q2_network.pdf}
+\caption{单分子强相关图的连接部分；分块仅为连通分量的显示布局，不是因果模块或Top3排序依据，148个孤点未画出。}\label{fig:q2}
+\end{figure}阈值0.60与0.80的结果随附件保留；图中心性不直接进入Top3，以免用共线程度代替感官证据。
+
+当次样本内先中位数插补、取平均秩并标准化，再去除风格均值。若$S$为风格哑变量矩阵，令
+\begin{equation}
+M_S=I-S(S^\mathsf TS)^+S^\mathsf T,\qquad
+\widetilde X=M_SR(X),\quad\widetilde Y=M_SR(Y).
+\end{equation}
+第一证据为$\widetilde X_j$与$\widetilde Y_d$的残差相关，第二证据为同时收缩的秩岭回归
+\begin{equation}
+\widehat B=\arg\min_B\{\|\widetilde Y-\widetilde XB\|_F^2+25\|B\|_F^2\}.
+\end{equation}
+两者按绝对量在全217候选内排序，平均名次最小的三项构成$\mathcal T_d$，平局按原列序；同时保留符号。全样本名单是描述性候选，非线性预测依赖另由折外风格内置换诊断，不用训练集置换的重要性替代折外证据。
+
+\subsubsection{重采样稳定性与分组视图}
+主分析做200次风格分层pairs bootstrap，每次重新完成插补、秩化、风格投影、岭拟合及全候选排序；另200次普通pairs作为敏感性。单体入选频率为
+\begin{equation}
+\widehat\pi_{jd}=\frac1{200}\sum_{b=1}^{200}\mathbf1\{j\in\mathcal T_d^{(b)}\}.
+\end{equation}
+不同方法的集合一致性用$J(U,V)=|U\cap V|/|U\cup V|$衡量，但共同数据上的不同方法不是独立复现。
+
+为表达强共线物质的替代性，另对当次插补秩变量以$1-|\rho|$做complete-link分组，主阈值对应182组、其中26个多成员组。完整链接要求组内每对都过阈值，不等同于允许链式连接的164个图连通分量。bootstrap中重建分组并与参考组匹配，组视图服务于候选解释，不能把代表当唯一驱动物质。本文保留这一结构解释而不另设混合池的竞争主榜：改变母池容量就会改变交集概率，不能根据Jaccard变大直接断言稳定性或性能提升。
+
+\subsubsection{完整名单及化学合理性}
+主150个配对的平均入选频率0.329867，中位0.255，仅28/150达到0.5；两种主方法的Top3平均Jaccard为0.098，说明单体名单有明显方法与采样敏感性。表\ref{tab:q2-examples}给出兼具直观与反例的代表，完整50维及其方向、频率、替代组和来源等级见附录与机读表。
+\begin{table}[htbp]\centering\small
+\caption{部分Top3候选及风格分层入选频率}\label{tab:q2-examples}
+\begin{tabular}{lp{9.8cm}}\toprule
+感官维度 & 候选（频率）\\\midrule
+A\_hops\_all & ethyl\_octanoate (0.450)、linalool (0.410)、phenethyl\_acetate (0.385)\\
+alcohol & ethanol..v.v. (0.855)、CO2.PSI. (0.460)、n.octanol (0.185)\\
+co2 & CO2.PSI. (0.970)、ethyl\_octanoate (0.565)、furfural (0.455)\\
+diacetyl & eugenol (0.450)、ethyl\_octanoate (0.545)、ethyl\_decanoate (0.485)\\\bottomrule
+\end{tabular}\end{table}
+
+化学来源只作分层核对\cite{sutea2025}，不按名称手工修改排名。4VG--X4vg、乙醇--alcohol、CO$_2$--co2均为名次1且频率分别0.995、0.855、0.970，可列为优先核验对象。反之，双乙酰本体对diacetyl的共识名次31、频率0，DMS对dms名次79、频率0.02，nonenal对t2n名次185、频率0；已知气味来源未被观测排序恢复，并不否定其化学作用。主150配对中124个为未核实代理、17个只有来源家族层面的语义支持，9个有精确配对来源，其中7项为外部描述综述、2项为同研究背景或检测身份，均未证明直接作用；因此严格缺少精确描述配对来源的共有141个，不能将家族支持当作单分子致味证据。数据可能受覆盖不足、平台、基质、共线代理或噪声影响，现有结果不能区分。
+
+全部10850个配对中2723个由边际到风格调整后反号，主Top3有5个。两酯替代组对diacetyl的任一成员入选频率0.775，高于其最高单体0.545，整组置换影响约0.012212；但F\_hops\_woody三酯组的任一成员频率0.495虽高于最高单体0.365，整组置换影响为$-0.001036$。因此组频率不等于预测依赖，更不等于因果概率。排序的实际用途是给出可检验的加标和重复测量优先级，而不是下达直接增减某物质的配方。
+\InputIfFileExists{tables/q2_top3.tex}{}{}

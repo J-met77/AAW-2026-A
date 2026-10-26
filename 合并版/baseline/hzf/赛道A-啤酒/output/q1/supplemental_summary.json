@@ -1,0 +1,7 @@
+{
+  "ecdf_vs_affine_grade_exact_agreement": 0.10656,
+  "ecdf_vs_affine_grade_mean_abs_difference": 2.18056,
+  "largest_ridge_error_beer": 156,
+  "largest_ridge_error_mse_share": 0.8290975960424704,
+  "all_primary_predictions_finite": true
+}

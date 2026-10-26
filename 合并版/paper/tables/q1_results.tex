@@ -1,0 +1,10 @@
+\begin{table}[htbp]\centering\small
+\caption{部分样例的全量拟合构造等级（非原始评分；完整50维见工作簿）}\label{tab:q1-grades}
+\begin{tabular}{lrrrrr}\toprule
+啤酒 & A\_\allowbreak{}hops\_\allowbreak{}all & F\_\allowbreak{}esters\_\allowbreak{}all & bitternes & X4vg & stale\_\allowbreak{}hops\\\midrule
+Beer1 & 5 & 5 & 4 & 0 & 1\\
+Beer2 & 0 & 4 & 2 & 0 & 2\\
+Beer3 & 2 & 4 & 3 & 0 & 3\\
+Beer4 & 3 & 5 & 3 & 0 & 4\\
+\bottomrule\end{tabular}\end{table}
+新构造层在全250款上采用14维化学锚与36维经验分位回退，只有1维等级恒定；proper映射的整数区间端点中位宽为5级。相对于纯经验分位，化学接入使23.280\%的拟合等级、22.832\%的折外等级发生变化；这反映假设敏感性，不是准确率提升。

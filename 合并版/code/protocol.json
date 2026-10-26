@@ -1,0 +1,35 @@
+{
+  "id": "beer-unified-exploratory-v1-20261026",
+  "source_snapshot": "d4d76f6d5366a0e83d05d9d1abc8dfe36a3d5929",
+  "source_manuscripts": ["B v5", "hzf v3"],
+  "scope": "Exploratory integration on the same already inspected 250 beers; not new independent validation",
+  "q1": {
+    "continuous_model": "frozen hzf v2 nested selector; reuse OOF/proper interval artifacts",
+    "deployment": "fresh replay IndividualET leaf3 using original refit indexing, then assert saved fitted predictions",
+    "anchor_fit_roles": ["full250 descriptively", "outer200 for OOF", "proper160 for its own interval"],
+    "chemical": {"rho_min": 0.1, "slope_positive": true, "min_pairs": 20, "OAV_ref": 10, "score": "clip(1+5*(a+b*yhat)/ln(10),0,6)", "rounding": "floor(score+0.5)", "only_certified_units": true},
+    "fallback": "training mid-distribution ECDF; 6*(less+0.5*equal)/n",
+    "original_raw_0_6_identified": false
+  },
+  "q2": {"primary_pool": "217 individual compounds", "ranking": "frozen style-adjusted rank correlation and rank-ridge mean ranks", "bootstrap": "200 stratified plus 200 ordinary pairs", "merge_mixed_candidate_rankings": false},
+  "q3": {
+    "main_configuration": "main (pre-specified historical shrinkage Gaussian)",
+    "new_configurations": ["per_style_copula_gate", "independent_marginal", "mean_diagonal_noise"],
+    "splits": "same 9 A/B/C roles, members, order as frozen hzf",
+    "evaluation": "40 per style; 20 fixed no-replacement n_A-matched ED draws; target Tripel/Kriek/Lambic equal weight",
+    "copula": "average-rank ties, constants fixed, unit-diagonal shrunk correlation, A empirical quantiles",
+    "lambda": "0.5 if n_A>=15, 0.7 if n_A>=10, else 0.85",
+    "gate_retries": {"per_style_copula_gate": 3, "independent_marginal": 1, "mean_diagonal_noise": 1},
+    "gate_interpretation": "A-only final-state heuristic; insufficient is not passed; unequal retry budget is disclosed; no chemical/tasting guarantee",
+    "select_with_B_or_C": false,
+    "aggregate_physical_formula_verified": false
+  },
+  "migration": {
+    "main": "retain frozen 64-candidate A-only Pareto/fixed0.5 budget result and independent B post-score",
+    "chemical_certificate": "9 protected fields; only observed source values enter pass denominator; source NA remains unknown",
+    "supplementary_proxy_screen": "full-data refitted frozen predictor; require all 5 dms/diacetyl/X4vg/t2n/stale_hops processed predictions nonincreasing, retain original budget and chemical feasible candidates, minimize A-target distance, exact-source fallback allowed",
+    "supplementary_proxy_success_is_by_construction": true,
+    "real_sensory_nonworsening_established": false
+  },
+  "delivery": {"raw_official_inputs_in_package": false, "original_manuscripts_in_package": false, "internal_reviews_in_package": false, "full_actual_source_appendix": true, "main_body_max_pages": 30, "true_team_id_and_signatures_required": true}
+}

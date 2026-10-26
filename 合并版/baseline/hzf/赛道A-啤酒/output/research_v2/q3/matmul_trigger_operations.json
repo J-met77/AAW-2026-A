@@ -1,0 +1,154 @@
+[
+  {
+    "operation": "Logistic_B_C_retained_G_scores_split8",
+    "left_shape": [
+      317,
+      231
+    ],
+    "right_shape": [
+      231,
+      22
+    ],
+    "max_abs_left": 23.59288701319738,
+    "max_abs_right": 0.12434866574708806,
+    "conservative_product_magnitude_bound": 677.6948689001789,
+    "all_inputs_outputs_finite": true,
+    "passed": true,
+    "numpy_vs_einsum_max_abs_error": 7.993605777301127e-15,
+    "dgemm_vs_einsum_max_abs_error": 7.993605777301127e-15,
+    "warning_events": [
+      {
+        "category": "RuntimeWarning",
+        "message": "divide by zero encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "overflow encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "invalid value encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      }
+    ]
+  },
+  {
+    "operation": "LedoitWolf_residual_crossproduct_B_split8",
+    "left_shape": [
+      231,
+      84
+    ],
+    "right_shape": [
+      84,
+      231
+    ],
+    "max_abs_left": 7.957697894706271,
+    "max_abs_right": 7.957697894706271,
+    "conservative_product_magnitude_bound": 5319.29628580666,
+    "all_inputs_outputs_finite": true,
+    "passed": true,
+    "numpy_vs_einsum_max_abs_error": 0.0,
+    "dgemm_vs_einsum_max_abs_error": 0.0,
+    "warning_events": [
+      {
+        "category": "RuntimeWarning",
+        "message": "divide by zero encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "overflow encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "invalid value encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      }
+    ]
+  },
+  {
+    "operation": "LedoitWolf_squared_crossproduct_B_split8",
+    "left_shape": [
+      231,
+      84
+    ],
+    "right_shape": [
+      84,
+      231
+    ],
+    "max_abs_left": 63.32495578341262,
+    "max_abs_right": 63.32495578341262,
+    "conservative_product_magnitude_bound": 336844.20209757774,
+    "all_inputs_outputs_finite": true,
+    "passed": true,
+    "numpy_vs_einsum_max_abs_error": 0.0,
+    "dgemm_vs_einsum_max_abs_error": 0.0,
+    "warning_events": [
+      {
+        "category": "RuntimeWarning",
+        "message": "divide by zero encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "overflow encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "invalid value encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      }
+    ]
+  },
+  {
+    "operation": "Ridge_prediction_last_fullA_sulfur_sum_split8",
+    "left_shape": [
+      83,
+      226
+    ],
+    "right_shape": [
+      226,
+      1
+    ],
+    "max_abs_left": 8.523104408266194,
+    "max_abs_right": 0.2331041095488126,
+    "conservative_product_magnitude_bound": 449.0101699917818,
+    "all_inputs_outputs_finite": true,
+    "passed": true,
+    "numpy_vs_einsum_max_abs_error": 2.6645352591003757e-15,
+    "dgemm_vs_einsum_max_abs_error": 0.0,
+    "warning_events": [
+      {
+        "category": "RuntimeWarning",
+        "message": "divide by zero encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "overflow encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "invalid value encountered in matmul",
+        "filename": "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+        "line": 133
+      }
+    ]
+  }
+]

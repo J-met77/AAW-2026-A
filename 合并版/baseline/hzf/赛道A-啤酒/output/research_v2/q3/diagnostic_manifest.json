@@ -1,0 +1,20 @@
+{
+  "numerical_checks": {
+    "all_passed": true,
+    "n_comparisons": 238,
+    "n_Ridge_fits": 180,
+    "covariance_vs_explicit_max_abs_error": 1.1102230246251565e-16,
+    "cholesky_vs_explicit_max_abs_error": 1.1102230246251565e-15,
+    "logistic_score_vs_explicit_max_abs_error": 1.0658141036401503e-14,
+    "probability_vs_explicit_max_abs_error": 2.1094237467877974e-15,
+    "ridge_coefficient_vs_dual_max_abs_error": 4.2327252813834093e-16,
+    "ridge_prediction_vs_dual_max_abs_error": 1.9539925233402755e-14,
+    "numpy_vs_einsum_product_max_abs_error": 7.993605777301127e-15,
+    "dgemm_vs_einsum_product_max_abs_error": 7.993605777301127e-15,
+    "triggering_product_warning_count": 12,
+    "tolerance": "rtol1e-9/atol1e-11 on numerical arrays, no threshold relaxation",
+    "scope": "A/B covariance, B recognizer B/C/retained G samples, every A-inner/full alpha10 Ridge plus retained representative warned matmul operands with NumPy/einsum/dgemm. Warnings remain recorded. Not an independent author audit."
+  },
+  "source_sha256": "675987e5710bc20ca11c5323f5b1df4de2338c902184af729252ef6c16e45bfb",
+  "scope": "Existing fixed Q3 results reordered; no new candidate or selection tuning"
+}

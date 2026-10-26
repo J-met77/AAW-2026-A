@@ -1,0 +1,536 @@
+{
+  "routes": {
+    "LedoitWolf_XtX": {
+      "calls": 120,
+      "warning_count": 360,
+      "warning_messages": {
+        "divide by zero encountered in matmul": 120,
+        "overflow encountered in matmul": 120,
+        "invalid value encountered in matmul": 120
+      },
+      "max_numpy_einsum_error": 0.0,
+      "max_blas_einsum_error": 0.0,
+      "all_close": true,
+      "max_operand_product_bound": 25598.85861267804,
+      "trigger_examples": [
+        {
+          "left_shape": [
+            231,
+            83
+          ],
+          "right_shape": [
+            83,
+            231
+          ],
+          "max_abs_left": 8.083056378945786,
+          "max_abs_right": 8.083056378945786,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            231,
+            84
+          ],
+          "right_shape": [
+            84,
+            231
+          ],
+          "max_abs_left": 6.862156970318425,
+          "max_abs_right": 6.862156970318425,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            231,
+            84
+          ],
+          "right_shape": [
+            84,
+            231
+          ],
+          "max_abs_left": 6.862156970318425,
+          "max_abs_right": 6.862156970318425,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        }
+      ]
+    },
+    "LedoitWolf_X2tX2": {
+      "calls": 120,
+      "warning_count": 360,
+      "warning_messages": {
+        "divide by zero encountered in matmul": 120,
+        "overflow encountered in matmul": 120,
+        "invalid value encountered in matmul": 120
+      },
+      "max_numpy_einsum_error": 0.0,
+      "max_blas_einsum_error": 0.0,
+      "all_close": true,
+      "max_operand_product_bound": 2621206.2490875227,
+      "trigger_examples": [
+        {
+          "left_shape": [
+            231,
+            83
+          ],
+          "right_shape": [
+            83,
+            231
+          ],
+          "max_abs_left": 65.33580042521616,
+          "max_abs_right": 65.33580042521616,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            231,
+            84
+          ],
+          "right_shape": [
+            84,
+            231
+          ],
+          "max_abs_left": 47.08919828528975,
+          "max_abs_right": 47.08919828528975,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            231,
+            84
+          ],
+          "right_shape": [
+            84,
+            231
+          ],
+          "max_abs_left": 47.08919828528975,
+          "max_abs_right": 47.08919828528975,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        }
+      ]
+    },
+    "Logistic_scores": {
+      "calls": 2033,
+      "warning_count": 6099,
+      "warning_messages": {
+        "divide by zero encountered in matmul": 2033,
+        "overflow encountered in matmul": 2033,
+        "invalid value encountered in matmul": 2033
+      },
+      "max_numpy_einsum_error": 1.0658141036401503e-14,
+      "max_blas_einsum_error": 1.0658141036401503e-14,
+      "all_close": true,
+      "max_operand_product_bound": 1129.9001076353763,
+      "trigger_examples": [
+        {
+          "left_shape": [
+            83,
+            231
+          ],
+          "right_shape": [
+            231,
+            22
+          ],
+          "max_abs_left": 22.256889145701848,
+          "max_abs_right": 0.12600587957984313,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            40,
+            231
+          ],
+          "right_shape": [
+            231,
+            22
+          ],
+          "max_abs_left": 5.966499550626542,
+          "max_abs_right": 0.12600587957984313,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            40,
+            231
+          ],
+          "right_shape": [
+            231,
+            22
+          ],
+          "max_abs_left": 6.089655465996546,
+          "max_abs_right": 0.12600587957984313,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        }
+      ]
+    },
+    "Ridge_prediction": {
+      "calls": 10125,
+      "warning_count": 30375,
+      "warning_messages": {
+        "divide by zero encountered in matmul": 10125,
+        "overflow encountered in matmul": 10125,
+        "invalid value encountered in matmul": 10125
+      },
+      "max_numpy_einsum_error": 3.552713678800501e-15,
+      "max_blas_einsum_error": 7.993605777301127e-15,
+      "all_close": true,
+      "max_operand_product_bound": 1505.3284261528804,
+      "trigger_examples": [
+        {
+          "left_shape": [
+            28,
+            226
+          ],
+          "right_shape": [
+            226,
+            1
+          ],
+          "max_abs_left": 9.58185311086309,
+          "max_abs_right": 0.10526680184780801,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            28,
+            226
+          ],
+          "right_shape": [
+            226,
+            1
+          ],
+          "max_abs_left": 9.58185311086309,
+          "max_abs_right": 0.1063134477384782,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            28,
+            226
+          ],
+          "right_shape": [
+            226,
+            1
+          ],
+          "max_abs_left": 9.58185311086309,
+          "max_abs_right": 0.14958314776591056,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        }
+      ]
+    },
+    "Gaussian_generation": {
+      "calls": 1206,
+      "warning_count": 3618,
+      "warning_messages": {
+        "divide by zero encountered in matmul": 1206,
+        "overflow encountered in matmul": 1206,
+        "invalid value encountered in matmul": 1206
+      },
+      "max_numpy_einsum_error": 4.884981308350689e-15,
+      "max_blas_einsum_error": 4.884981308350689e-15,
+      "all_close": true,
+      "max_operand_product_bound": 969.2456558597991,
+      "trigger_examples": [
+        {
+          "left_shape": [
+            40,
+            231
+          ],
+          "right_shape": [
+            231,
+            231
+          ],
+          "max_abs_left": 4.017511422318294,
+          "max_abs_right": 0.8509893539456291,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            40,
+            231
+          ],
+          "right_shape": [
+            231,
+            231
+          ],
+          "max_abs_left": 3.9926974649381495,
+          "max_abs_right": 0.8509893539456291,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            40,
+            231
+          ],
+          "right_shape": [
+            231,
+            231
+          ],
+          "max_abs_left": 4.419892999984179,
+          "max_abs_right": 0.8509893539456291,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        }
+      ]
+    },
+    "Factor_generation": {
+      "calls": 201,
+      "warning_count": 603,
+      "warning_messages": {
+        "divide by zero encountered in matmul": 201,
+        "overflow encountered in matmul": 201,
+        "invalid value encountered in matmul": 201
+      },
+      "max_numpy_einsum_error": 0.0,
+      "max_blas_einsum_error": 0.0,
+      "all_close": true,
+      "max_operand_product_bound": 33.52355055364405,
+      "trigger_examples": [
+        {
+          "left_shape": [
+            40,
+            8
+          ],
+          "right_shape": [
+            8,
+            231
+          ],
+          "max_abs_left": 3.010312749054417,
+          "max_abs_right": 0.7784892350372359,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            40,
+            8
+          ],
+          "right_shape": [
+            8,
+            231
+          ],
+          "max_abs_left": 3.6726273781607843,
+          "max_abs_right": 0.7784892350372359,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            40,
+            8
+          ],
+          "right_shape": [
+            8,
+            231
+          ],
+          "max_abs_left": 3.267492844226844,
+          "max_abs_right": 0.7784892350372359,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        }
+      ]
+    },
+    "Copula_generation": {
+      "calls": 201,
+      "warning_count": 603,
+      "warning_messages": {
+        "divide by zero encountered in matmul": 201,
+        "overflow encountered in matmul": 201,
+        "invalid value encountered in matmul": 201
+      },
+      "max_numpy_einsum_error": 4.6629367034256575e-15,
+      "max_blas_einsum_error": 4.6629367034256575e-15,
+      "all_close": true,
+      "max_operand_product_bound": 830.4299361296578,
+      "trigger_examples": [
+        {
+          "left_shape": [
+            40,
+            231
+          ],
+          "right_shape": [
+            231,
+            231
+          ],
+          "max_abs_left": 4.017511422318294,
+          "max_abs_right": 0.7265363261916528,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            40,
+            231
+          ],
+          "right_shape": [
+            231,
+            231
+          ],
+          "max_abs_left": 3.9926974649381495,
+          "max_abs_right": 0.7265363261916528,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            40,
+            231
+          ],
+          "right_shape": [
+            231,
+            231
+          ],
+          "max_abs_left": 4.419892999984179,
+          "max_abs_right": 0.7265363261916528,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        }
+      ]
+    },
+    "Migration_conditional_adjustment": {
+      "calls": 44,
+      "warning_count": 132,
+      "warning_messages": {
+        "divide by zero encountered in matmul": 44,
+        "overflow encountered in matmul": 44,
+        "invalid value encountered in matmul": 44
+      },
+      "max_numpy_einsum_error": 0.0,
+      "max_blas_einsum_error": 0.0,
+      "all_close": true,
+      "max_operand_product_bound": 17.523650773626706,
+      "trigger_examples": [
+        {
+          "left_shape": [
+            231,
+            9
+          ],
+          "right_shape": [
+            9,
+            9
+          ],
+          "max_abs_left": 0.6239280584796588,
+          "max_abs_right": 2.1422819401628823,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            231,
+            9
+          ],
+          "right_shape": [
+            9,
+            9
+          ],
+          "max_abs_left": 0.6239280584796588,
+          "max_abs_right": 2.1422819401628823,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        },
+        {
+          "left_shape": [
+            231,
+            9
+          ],
+          "right_shape": [
+            9,
+            9
+          ],
+          "max_abs_left": 0.6239280584796588,
+          "max_abs_right": 2.1422819401628823,
+          "messages": [
+            "divide by zero encountered in matmul",
+            "overflow encountered in matmul",
+            "invalid value encountered in matmul"
+          ]
+        }
+      ]
+    }
+  },
+  "covariance_error": 2.220446049250313e-16,
+  "shrinkage_error": 1.1102230246251565e-16,
+  "ridge_coefficient_error": 4.440892098500626e-16,
+  "ridge_prediction_error": 3.552713678800501e-15
+}

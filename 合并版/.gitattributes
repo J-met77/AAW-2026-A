@@ -1,0 +1,6 @@
+# Fingerprints bind exact scientific source/result bytes across checkouts.
+# Do not normalize CRLF or infer text conversions for frozen assets.
+* -text
+# CSV writers legitimately emit CRLF; retain diff whitespace checks without
+# misclassifying the carriage return itself as trailing whitespace.
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

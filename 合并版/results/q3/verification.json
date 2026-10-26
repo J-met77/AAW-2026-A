@@ -1,0 +1,21 @@
+{
+  "inputs_match": true,
+  "script_matches": true,
+  "outputs_match": true,
+  "new_style_rows": true,
+  "all_legacy_replays_match": true,
+  "insufficient_never_pass": true,
+  "all_gates_final": true,
+  "all_n_match_A": true,
+  "saved_new_spectrum_hashes_match": true,
+  "saved_spectra_ED_recomputed": true,
+  "saved_spectra_copy_recomputed": true,
+  "matched_sampling_without_replacement": true,
+  "final_gates_independently_recomputed": true,
+  "full_deployment_finite_separate": true,
+  "independent_recompute": {
+    "matched_draws": 11880,
+    "max_absolute_ED_error": 4.440892098500626e-16,
+    "max_absolute_copy_error": 0.0
+  }
+}

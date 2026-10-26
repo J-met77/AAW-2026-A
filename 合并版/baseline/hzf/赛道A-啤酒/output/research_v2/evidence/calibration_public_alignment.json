@@ -1,0 +1,6 @@
+{
+  "same_columns": true,
+  "same_numeric_missing_mask": true,
+  "max_abs_difference": 0.0,
+  "new_external_dataset": false
+}

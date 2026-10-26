@@ -1,0 +1,128 @@
+{
+  "seed": 20261023,
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "sklearn": "1.6.1",
+  "csv_shapes": {
+    "1": [
+      250,
+      234
+    ],
+    "2": [
+      231,
+      232
+    ],
+    "4": [
+      250,
+      53
+    ],
+    "5": [
+      50,
+      51
+    ],
+    "6": [
+      44,
+      51
+    ],
+    "7": [
+      250,
+      189
+    ]
+  },
+  "xlsx8_sheets": {
+    "Sensory thresholds": [
+      261,
+      11
+    ],
+    "Sensory names": [
+      101,
+      8
+    ],
+    "GBM importance MDI": [
+      231,
+      2
+    ],
+    "GBM SHAP Values": [
+      500,
+      236
+    ],
+    "Calibrated chemical dataset": [
+      250,
+      73
+    ],
+    "Beer Prices": [
+      250,
+      11
+    ],
+    "Sheet2": [
+      0,
+      0
+    ]
+  },
+  "workbook3_sheets": [
+    "beer_1",
+    "beer_2",
+    "beer_3",
+    "beer_4",
+    "beer_5",
+    "beer_6",
+    "beer_7",
+    "beer_8",
+    "beer_9",
+    "beer_10",
+    "beer_11",
+    "beer_12",
+    "summary"
+  ],
+  "card_actual_marks": {
+    "beer_1": [],
+    "beer_2": [],
+    "beer_3": [],
+    "beer_4": [],
+    "beer_5": [],
+    "beer_6": [],
+    "beer_7": [],
+    "beer_8": [],
+    "beer_9": [],
+    "beer_10": [],
+    "beer_11": [],
+    "beer_12": []
+  },
+  "sample_key": "beer",
+  "all_ids_unique": true,
+  "rowwise_beer_alignment": true,
+  "beer_id_duplicate_counts": {
+    "1": 0,
+    "4": 154,
+    "7": 154
+  },
+  "chemical_duplicate_rows": 0,
+  "target_duplicate_rows": 0,
+  "label_missing": 0,
+  "chemical_missing": 73,
+  "chemical_missing_by_column": {
+    "X2.3.butanedione": 9,
+    "X3.methylbutanal": 7,
+    "ethyl.isobutyrate": 1,
+    "methylpyrazine": 12,
+    "furfural": 1,
+    "amyl.acetate": 27,
+    "phenylacetaldehyde": 1,
+    "ethyl.nicotinate": 2,
+    "aroma_hops_sum": 13
+  },
+  "forum_all_missing": [
+    "palate_acetaldehyde",
+    "palate_acetate",
+    "palate_dentist"
+  ],
+  "panel_target_mean_range": [
+    -0.04931181586799999,
+    0.062832603384
+  ],
+  "panel_target_sd_range": [
+    0.36891922621873247,
+    0.8567445559242817
+  ],
+  "raw_scale_identifiable": false,
+  "no_external_models_used": true
+}

@@ -1,0 +1,29 @@
+{
+  "marginal_coverage": 0.89104,
+  "nominal_coverage": 0.9,
+  "coverage_meets_nominal": false,
+  "below_nominal_targets": 29,
+  "protected_chemical_endpoints": 9,
+  "full_fit_sources": 11,
+  "source_endpoint_pairs": 99,
+  "observed_pairs": 97,
+  "unknown_original_diacetyl_pairs": 2,
+  "threshold_counts": {
+    "mean": {
+      "comparable_pairs": 75,
+      "source_above": 15,
+      "output_above": 15
+    },
+    "median": {
+      "comparable_pairs": 75,
+      "source_above": 17,
+      "output_above": 17
+    }
+  },
+  "required_wording": [
+    "实测边际覆盖89.104%，接近但低于名义90%；不称平均达标",
+    "11源×9项化学物质=99配对，不写9轮",
+    "目标中心更近不等于真实风格转换；不增不等于安全或缺陷消除"
+  ],
+  "scope": "frozen baseline claims only, not fresh merged model coverage or feasibility"
+}

@@ -1,0 +1,4 @@
+﻿abs_rho_threshold,nodes,edges,components,isolates
+0.6,217,244,108,99
+0.7,217,97,164,148
+0.8,217,34,197,187

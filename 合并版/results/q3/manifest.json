@@ -1,0 +1,108 @@
+{
+  "protocol": {
+    "seed": 20261023,
+    "configs": [
+      "per_style_copula_gate",
+      "independent_marginal",
+      "mean_diagonal_noise"
+    ],
+    "targets": [
+      "Tripel",
+      "Kriek",
+      "Lambic"
+    ],
+    "n_splits": 9,
+    "n_styles": 22,
+    "n_generated": 40,
+    "matched_draws": 20,
+    "sample_matching": "n_A without replacement; original hzf seeds",
+    "main_configuration": "unchanged legacy main; no posthoc winner promotion",
+    "lambda_rule": "0.5 if n_A>=15; 0.7 if n_A>=10; 0.85 otherwise; no tuning",
+    "copula": "per-style A working-space empirical marginal; average ranks; shrink correlation to identity, unit diagonal; constants fixed",
+    "gate": "A-only final-native NN ratio [0.45,2], KS p>=.05 in >=80% columns, finite, style support, constants fixed",
+    "retries": "copula: first A-gate pass of at most 3 same-lambda draws; otherwise retain last failure; controls one draw",
+    "insufficient": "n_A<2 or zero real LOO: NA NN, never pass; n_C<2: NA style correlation",
+    "gate_warning": "heuristic descriptive diagnostic, not chemistry/sensory validity; small-n KS low power; negative controls may pass",
+    "no_repair": "No unknown 4sum/kcal physical identity reconstruction, no unnormalized red MMD",
+    "distinction": "Corrected new method, NOT numeric replication of red B; old shared latent gaussian_copula distinct",
+    "full_data": "new configs only, 200 spectra each target/config, descriptive deployment only; no Q1 prediction yet"
+  },
+  "complete_nine_splits": true,
+  "split_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "input_sha256": {
+    "data": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "audit": "4b65cf67eae5b15511c09ff1874f1113b637a1a02349edce003eee625f66e4b3",
+    "membership": "68c7b39ed594fea1e1bd8d288203061e8149272f19937969cc8fb8b2b4db66b6",
+    "old_style": "b90b6671e9dc7959e80ac40f908e504cbceb18a0a9457b71494fd28c883edae7",
+    "old_splits": "e2b914663356a1e1a96aa972acacf1f3e8b8916f81cf3ef8b5f8b0a2b9d74d1c",
+    "old_blocks": "204a91444e59712a698e846666a529e694f91c63059c683538c7547b4e04551e",
+    "old_real": "186d779ac5ad260f207c383f168c666077809a2d03836b4e8dd0003990e06ab1",
+    "source": "d23d5023ebb9bd37d6730f33582875304efffb5d2533280e8ad59571649eec34"
+  },
+  "input_locations": {
+    "data": "/Users/b612-lp/Documents/mathorcup/2026初赛/题目/初赛赛题/赛道A/附件/1.csv",
+    "audit": "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/baseline/hzf/赛道A-啤酒/output/q3/scale_threshold_audit.csv",
+    "membership": "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/baseline/hzf/赛道A-啤酒/output/q3/split_membership.csv",
+    "old_style": "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/baseline/hzf/赛道A-啤酒/output/research_v2/q3/evaluation_by_style.csv",
+    "old_splits": "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/baseline/hzf/赛道A-啤酒/output/research_v2/q3/evaluation_splits.csv",
+    "old_blocks": "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/baseline/hzf/赛道A-啤酒/output/research_v2/q3/generation_blocks.csv",
+    "old_real": "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/baseline/hzf/赛道A-啤酒/output/research_v2/q3/real_holdout_predictions.csv",
+    "source": "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/baseline/hzf/赛道A-啤酒/code/research_v2/q3_research.py"
+  },
+  "script_sha256": "e8b5891f5ffebc1e89ea1d26210f2ca6f235de184e998071f83e25a1c21870df",
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "sklearn": "1.6.1"
+  },
+  "elapsed_seconds": 89.45261406898499,
+  "single_thread": true,
+  "warning_count": 4293,
+  "numerical_crosschecks": "All frozen real C and all legacy generated recognition reproduce exactly; explicit einsum prediction and finite checks",
+  "counts": {
+    "new_style": 594,
+    "new_splits": 27,
+    "combined_style": 2574,
+    "combined_splits": 117,
+    "matched_mc": 11880,
+    "final_quality": 2574,
+    "legacy_replayed": 1980,
+    "full_data_profiles": 1800
+  },
+  "q1_interface": "not connected; chemical spectra only",
+  "baseline_unchanged": true,
+  "output_sha256": {
+    "evaluation_by_style.csv": "e6a7d0ac3a5dd64653a47e373b82f49e64cad5f5a33bea986e1fb309114df3fb",
+    "evaluation_spectra.npz": "5a98e97d3c5d762f180d8b858e95ded7173eb1bbca09f65495a5fc878419c100",
+    "evaluation_spectrum_index.csv": "7ae350a930656010a4095bcd5157360fe1226e4fca58016931bf5142db2acaad",
+    "evaluation_splits.csv": "72a9c217914d67deae77ad59c4cfba17dbbf1690333ddb814aba4d4a5277d0ef",
+    "final_aggregate_diagnostics.csv.gz": "ef8345b82edc4ef55cb57ca131cf0a3de28fccc94b6f9638ff8d54d8ce34ad05",
+    "final_generated_index.csv": "ccd6455319f3e2408e330aee57084367d6a2f3deede0fec0edd582d24fd1897f",
+    "final_generated_profiles.npz": "46ed3b6cfd20bca94e750fe9eabb98aacfbb0d356670c41b47fd6d4f690651fa",
+    "final_quality_by_style.csv": "af5ffdcea972062ba11f0a2ec71c1a1d845186f0ebabefc6b5b0e3418650a10f",
+    "full_data_final_quality.csv": "763a9373e5e0d50a6220d2ac122cafa60f13a063f96710111b87842c39b78ec2",
+    "full_data_gate_attempts.csv": "dc5082b5d12127702c3f781862aff5dd43bed15998dd568c3e7f4dc5e01c0566",
+    "gate_attempts.csv": "149cb5f9147d98d5bd7f53760c114f4a56beb7b0ad4bc430504b1ed7230486cf",
+    "generation_blocks.csv": "e9af5346c6f265ccd1be749afeea28607231dee35c10dc399cd94f4775c7ae51",
+    "legacy_replay_checks.csv": "3af87a0286fa07c6b4d62a69c0c4167e9105cf8ede0295b8cce8aed0f7b0423a",
+    "matched_mc.csv.gz": "12e913f207c05d745017371db21a12e7cf594e2197d8b4727bf3a7118a1648bb",
+    "new_evaluation_by_style.csv": "4763423e6c2652f70f343e7f2745376eabb54acdb7c7d668c8b361dfbe85ef3e",
+    "new_evaluation_splits.csv": "0d3ba3df3be89fcde0312ba150e87690c09086fbcd6df461bc453fd90daf7d62",
+    "protocol.json": "0b53533b0bc640ba7589571fde2e5af1228326cfdfb9102a37268fe990179a4a",
+    "summary_metrics.csv": "9f5a20950426d124bd5cf12663b95ef5cb66b62f4e40b9c1a1c82664513d49ab",
+    "target_styles_summary.csv": "925d4fa09e00a03fb9a92f8863eae229bbf0a677f2408d00483ab1dc42dcd760",
+    "warnings.json": "019576ef40fa7d4927c266217e3778a158bcb889eddff12fe70dfeb8cd0d2152"
+  }
+}

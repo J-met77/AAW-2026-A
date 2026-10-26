@@ -1,0 +1,19 @@
+{
+  "sources": [
+    "baseline/hzf/赛道A-啤酒/code/research_v2/q1_models.py",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/q1_research.py",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/q1_interface_v2.py",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/q2_research.py",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/q3_research.py",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/q3_diagnostics.py",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/protocol.json",
+    "baseline/hzf/赛道A-啤酒/code/research_v2/requirements.txt",
+    "baseline/hzf/赛道A-啤酒/code/q1_train.py",
+    "baseline/hzf/赛道A-啤酒/code/q1_interface.py",
+    "baseline/hzf/赛道A-啤酒/code/q3_sensory.py",
+    "baseline/hzf/赛道A-啤酒/code/q3_verify.py",
+    "baseline/hzf/赛道A-啤酒/code/q2_network.py",
+    "baseline/hzf/赛道A-啤酒/code/q3_model.py",
+    "baseline/hzf/赛道A-啤酒/code/requirements-model.txt"
+  ]
+}
