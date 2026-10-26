@@ -1,0 +1,100 @@
+{
+  "checks": {
+    "migration": {
+      "choice_cases": 17,
+      "exact_fallbacks": 17,
+      "nonzero_cases": 0,
+      "passed": true,
+      "sensory_causal_verification": false
+    },
+    "q1": {
+      "calibration_quantiles_recomputed_from_saved_cal_predictions": true,
+      "constructed_cells": 25000,
+      "interval_cells": 12500,
+      "marginal_cell_coverage": 0.90912,
+      "mean_interval_width": 1.6011535729644812,
+      "ood_acceptance_rate": 0.976,
+      "ood_and_grade_parameters_independently_bound_to_proper": true,
+      "oof_cells": 125000,
+      "passed": true,
+      "per_model": {
+        "AsinhJointET_leaf3": {
+          "pooled_oof_macro_r2": 0.22966864023365535,
+          "pooled_oof_rmse": 0.4861142096712439,
+          "primary_macro_nrmse": 0.8674188180996047
+        },
+        "AsinhRidge_a10": {
+          "pooled_oof_macro_r2": -0.3866876871367335,
+          "pooled_oof_rmse": 0.6460804440014893,
+          "primary_macro_nrmse": 1.161321547171663
+        },
+        "AsinhRidge_a100": {
+          "pooled_oof_macro_r2": 0.15600629767214333,
+          "pooled_oof_rmse": 0.5054521587966762,
+          "primary_macro_nrmse": 0.907514359200442
+        },
+        "AsinhRidge_a1000": {
+          "pooled_oof_macro_r2": 0.2153220079211185,
+          "pooled_oof_rmse": 0.4928729834200154,
+          "primary_macro_nrmse": 0.8773978748172055
+        },
+        "IndividualET_leaf3": {
+          "pooled_oof_macro_r2": 0.24136905245339463,
+          "pooled_oof_rmse": 0.4791454313420619,
+          "primary_macro_nrmse": 0.8594345753659118
+        },
+        "JointET_leaf3": {
+          "pooled_oof_macro_r2": 0.2276568627103557,
+          "pooled_oof_rmse": 0.48625884214169346,
+          "primary_macro_nrmse": 0.8681277189520967
+        },
+        "Mean": {
+          "pooled_oof_macro_r2": -0.007439431519578834,
+          "pooled_oof_rmse": 0.5793956043971152,
+          "primary_macro_nrmse": 1.001589882653435
+        },
+        "Selector": {
+          "pooled_oof_macro_r2": 0.23243910487740116,
+          "pooled_oof_rmse": 0.4830273627037346,
+          "primary_macro_nrmse": 0.8649167623703183
+        },
+        "StyleMean": {
+          "pooled_oof_macro_r2": 0.15978696423189045,
+          "pooled_oof_rmse": 0.5102344119147735,
+          "primary_macro_nrmse": 0.9081656164300271
+        },
+        "WinsorRidge_a1000": {
+          "pooled_oof_macro_r2": 0.20455458149039768,
+          "pooled_oof_rmse": 0.4969398153347085,
+          "primary_macro_nrmse": 0.8838649056180264
+        }
+      }
+    },
+    "q2": {
+      "bh_discoveries": 250,
+      "full_null_statistics_recomputed": 2712489150,
+      "null_stream_sha256": "3ef0cc6bf67b8922a52ca0b2bc06eace4fd628faf475afe10588057061638756",
+      "passed": true,
+      "per_model_macro_nrmse": {
+        "Full217": 1.0589072589847544,
+        "Full217MinusGroups": 1.063837937390965,
+        "SelectedTop3": 0.9026037142431341,
+        "StyleMean": 0.9081656164300271,
+        "Top3GroupUnion": 0.9028902719076812
+      },
+      "priority_top3_count": 24
+    },
+    "q3": {
+      "gate_not_authenticity_certificate": true,
+      "geometric_cases_replayed": 2396,
+      "matched_energy_distances_recomputed": 787,
+      "passed": true,
+      "sample_rows": 7263
+    }
+  },
+  "correction": "Round-trip parser and score-bound exact gate decisions after independent raw-geometry tolerance check. No model, threshold or budget change.",
+  "original_manifest_sha256": "23dd4bf10416dbdba7836879bc36ce07eff71eefec1f5961fb7e3da1ecb2cfc5",
+  "original_manifest_still_failed": true,
+  "retrained": false,
+  "status": "pass"
+}

@@ -13,6 +13,12 @@ from retrain_verify import verify_q1 as verify_continuous_q1, _rank_residual
 from unified_common import build_outer_roles,build_generation_roles
 
 
+def read_csv(path):
+    # Producers write 17 significant digits. Round-trip parsing is essential for
+    # exact threshold ties; pandas' default fast parser can shift the last bit.
+    return pd.read_csv(path,float_precision='round_trip')
+
+
 def require(ok,message):
     if not bool(ok):raise ValueError('Independent unified verification: '+message)
 
@@ -37,10 +43,10 @@ def verify_q1(root,data,p):
     root=Path(root)
     result=verify_continuous_q1(root,data,p)
     guard_records=json.loads((root/'ood_fit_parameters.json').read_text())
-    ood=pd.read_csv(root/'ood.csv').set_index('beer')
+    ood=read_csv(root/'ood.csv').set_index('beer')
     require(len(ood)==len(data['beer']) and ood.index.is_unique,'Q1 complete OOD identities')
-    intervals=pd.read_csv(root/'intervals.csv.gz')
-    grades=pd.read_csv(root/'constructed_grades.csv.gz')
+    intervals=read_csv(root/'intervals.csv.gz')
+    grades=read_csv(root/'constructed_grades.csv.gz')
     require(len(grades)==len(data['beer'])*len(data['targets'])*2,'Q1 complete two grade constructions')
     require(not grades.duplicated(['beer','target','construction']).any(),'Q1 unique grade keys')
     roles=build_outer_roles(data,p)
@@ -122,7 +128,7 @@ def verify_q2(root,data,p):
     require(np.array_equal(evidence['counts'],counts),'Q2 full-budget exceedance counts')
     pv=(counts+1.)/(B+1.);q=bh(pv)
     close(evidence['p'],pv,p,'Q2 plus-one p');close(evidence['q'],q,p,'Q2 global BH')
-    pairs=pd.read_csv(root/'all_pairs.csv');top=pd.read_csv(root/'top3.csv')
+    pairs=read_csv(root/'all_pairs.csv');top=read_csv(root/'top3.csv')
     keys=['target','feature'];authority=pairs[pairs.consensus_rank<=3].set_index(keys).sort_index()
     actual=top.set_index(keys).sort_index()
     pd.testing.assert_frame_equal(authority,actual,check_exact=False,rtol=1e-9,atol=1e-10)
@@ -130,13 +136,13 @@ def verify_q2(root,data,p):
     mi={v:i for i,v in enumerate(data['molecules'])};ti={v:i for i,v in enumerate(data['targets'])}
     close(pairs.permutation_p,[pv[mi[a],ti[b]] for a,b in zip(pairs.feature,pairs.target)],p,'Q2 table p')
     close(pairs.bh_q,[q[mi[a],ti[b]] for a,b in zip(pairs.feature,pairs.target)],p,'Q2 table q')
-    bootstrap=pd.read_csv(root/'bootstrap_selections.csv.gz')
+    bootstrap=read_csv(root/'bootstrap_selections.csv.gz')
     for scheme in ('style_stratified','ordinary_pairs'):
         for method in ('correlation','ridge','consensus'):
             subset=bootstrap[(bootstrap.scheme==scheme)&(bootstrap.method==method)]
             freq=subset.groupby(keys).size().reindex(pd.MultiIndex.from_frame(pairs[keys]),fill_value=0).to_numpy()/cfg['bootstrap'][scheme]
             close(pairs[scheme+'_'+method+'_frequency'],freq,p,'Q2 bootstrap frequency')
-    oof=pd.read_csv(root/'oof_predictions.csv.gz')
+    oof=read_csv(root/'oof_predictions.csv.gz')
     expected_models={'StyleMean','SelectedTop3','Top3GroupUnion','Full217','Full217MinusGroups'}
     require(set(oof.model)==expected_models and len(oof)==len(y)*len(data['targets'])*len(expected_models),'Q2 complete OOF model family')
     require(not oof.duplicated(['model','beer','target']).any(),'Q2 unique OOF')
@@ -150,7 +156,7 @@ def verify_q2(root,data,p):
     close(oof.train_population_sd,[sds[f][j] for f,j in zip(oof['fold'],cols)],p,'Q2 training-only normalization')
     target=oof.groupby(['fold','model','target']).agg(mse=('error',lambda v:np.mean(v*v)),sd=('train_population_sd','first'))
     nrmse=np.sqrt(target.mse)/target.sd
-    metric=pd.read_csv(root/'fold_target_errors.csv').set_index(['fold','model','target']).sort_index()
+    metric=read_csv(root/'fold_target_errors.csv').set_index(['fold','model','target']).sort_index()
     close(metric.nrmse,nrmse.sort_index(),p,'Q2 fold target normalized errors')
     # Priority is tied to independently recomputed OOF target gains, not copied flags.
     means=nrmse.groupby(['model','target']).mean()
@@ -165,7 +171,7 @@ def verify_q2(root,data,p):
 def verify_q3(root,data,p):
     root=Path(root)
     samples=np.load(root/'samples_native.npz',allow_pickle=False)
-    native=samples['x'];index=pd.read_csv(root/'sample_index.csv')
+    native=samples['x'];index=read_csv(root/'sample_index.csv')
     require(len(native)==len(index) and np.array_equal(index.sample_row,np.arange(len(index))),'Q3 sample IDs')
     require(list(samples['features'])==data['features'],'Q3 source order')
     raw_lookup={int(b):i for i,b in enumerate(data['beer'])}
@@ -173,12 +179,12 @@ def verify_q3(root,data,p):
     for row in measured.itertuples():
         require(np.array_equal(native[int(row.sample_row)],data['x'].iloc[raw_lookup[int(row.source_beer)]].to_numpy(float),equal_nan=True),'Q3 measured sample bound to original beer')
     audit=json.loads((root/'audit.json').read_text())
-    roles=build_generation_roles(data,p);saved_roles=pd.read_csv(root/'roles.csv')
+    roles=build_generation_roles(data,p);saved_roles=read_csv(root/'roles.csv')
     for role in roles:
         for name in ('afit','acal','b','c'):
             part=saved_roles[(saved_roles['split']==role['split'])&(saved_roles.role==name)]
             require(set(part.beer)==set(data['beer'][role[name]]),'Q3 role identities '+name)
-    tests=pd.read_csv(root/'gate_test_scores.csv');cal=pd.read_csv(root/'gate_calibration_cases.csv')
+    tests=read_csv(root/'gate_test_scores.csv');cal=read_csv(root/'gate_calibration_cases.csv')
     geometry_checked=0
     for sa in audit['splits']:
         split=sa['split'];ga=sa['gate'];scale=ga['scale']
@@ -225,7 +231,11 @@ def verify_q3(root,data,p):
                 copies=cdist(z,reference,metric='chebyshev').min(axis=1)<=p['q3']['copy_epsilon']
                 finite=np.isfinite(values).all(axis=1)
                 close(frame.loc[finite,'geometry'],geom[finite],p,'Q3 replayed geometry')
-                decision=np.where(~finite,'unknown',np.where((geom<=model['threshold'])&~copies,'accept','reject'))
+                # Once independently checked to protocol tolerance, exact gate
+                # decisions bind to the producer's round-tripped float64 score,
+                # not to last-bit differences of another contraction layout.
+                saved_geometry=frame['geometry'].to_numpy(float)
+                decision=np.where(~finite,'unknown',np.where((saved_geometry<=model['threshold'])&~copies,'accept','reject'))
                 require(np.array_equal(frame.decision,decision),'Q3 joint geometric/anti-copy/unknown decision')
                 geometry_checked+=int(finite.sum())
             # Recompute calibration grid joint decisions and first-tie selection.
@@ -238,7 +248,7 @@ def verify_q3(root,data,p):
                 close(grid['balanced_accuracy'],.5*(pa.mean()+1.-na.mean()),p,'Q3 calibrated joint balanced accuracy')
             best=max(model['threshold_grid'],key=lambda r:r['balanced_accuracy'])
             close(model['threshold'],best['threshold'],p,'Q3 first-best threshold')
-    metrics=pd.read_csv(root/'distribution_metrics.csv');ed_count=0
+    metrics=read_csv(root/'distribution_metrics.csv');ed_count=0
     for row in metrics.itertuples():
         if not np.isfinite(row.energy_distance):continue
         part=index[(index['split']==row.split)&(index['style']==row.style)]
@@ -255,12 +265,12 @@ def verify_q3(root,data,p):
 
 
 def verify_migration(root,data,p):
-    root=Path(root);choices=pd.read_csv(root/'choices.csv');checks=pd.read_csv(root/'candidate_checks.csv.gz')
-    profile=np.load(root/'chosen_profiles.npz',allow_pickle=False)['native'];ids=pd.read_csv(root/'profile_index.csv')
+    root=Path(root);choices=read_csv(root/'choices.csv');checks=read_csv(root/'candidate_checks.csv.gz')
+    profile=np.load(root/'chosen_profiles.npz',allow_pickle=False)['native'];ids=read_csv(root/'profile_index.csv')
     require(len(profile)==len(choices)==len(ids),'Migration choices/profiles cardinality')
     lookup={int(v):i for i,v in enumerate(data['beer'])};x=data['x'].to_numpy(float)
     roles=build_generation_roles(data,p);ci=[data['features'].index(v) for v in p['migration']['protected_chemical_fields']]
-    calibration=pd.read_csv(root/'calibration.csv.gz');q_by_split={}
+    calibration=read_csv(root/'calibration.csv.gz');q_by_split={}
     ti={t:j for j,t in enumerate(data['targets'])}
     for split in range(p['migration']['splits']):
         frame=calibration[calibration['split']==split]

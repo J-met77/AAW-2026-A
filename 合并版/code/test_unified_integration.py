@@ -11,6 +11,16 @@ from unified_verify import verify_outputs
 
 
 class CompleteIntegrationTests(unittest.TestCase):
+    def test_csv_reader_preserves_exact_threshold_ties(self):
+        from unified_verify import read_csv
+        value=1.0000000000000107
+        with tempfile.TemporaryDirectory(dir=BASE) as tmp:
+            path=Path(tmp)/'threshold.csv'
+            save_csv(path,pd.DataFrame({'geometry':[value],'threshold':[value]}))
+            frame=read_csv(path)
+            self.assertEqual(float(frame.geometry.iloc[0]),value)
+            self.assertTrue((frame.geometry<=frame.threshold).all())
+
     def test_synthetic_four_stage_chain_and_corruption_rejected(self):
         import unified_q1,unified_q2,unified_q3,unified_migration
         p=copy.deepcopy(load_protocol())

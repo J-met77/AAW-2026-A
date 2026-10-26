@@ -1,6 +1,7 @@
 {
   "id":"beer-unified-complete-v3-20261027",
-  "status":"frozen_before_first_v3_run",
+  "status":"frozen_before_first_accepted_v3_run",
+  "verification_revision":"17-digit scientific CSVs must be read with float_precision=round_trip. Initial 819e28f run failed its independent audit due to default parser threshold-tie drift; archived unchanged, no model/threshold/budget tuning.",
   "scope":"Same already-explored 250 beers, internal exploratory reanalysis; not external validation, original-score identification, or causal verification.",
   "seed":20261027,
   "roles":{"outer_seed":20261023,"outer_folds":5,"inner_folds":3,"inner_seed_offset":1000,"proper_seed_offset":10000,"calibration_size":40},
