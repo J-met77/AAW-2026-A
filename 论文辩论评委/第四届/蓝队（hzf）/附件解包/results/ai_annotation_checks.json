@@ -1,0 +1,90 @@
+{
+  "metadata_only": true,
+  "programs": [
+    {
+      "file": "code/package_draft.py",
+      "ast_unchanged": true,
+      "sha256": "bb7b1f376ee426c9bbe2c44f431b63b2d70134f896d9f9ea369ce4c16620ecb9"
+    },
+    {
+      "file": "code/q1_interface.py",
+      "ast_unchanged": true,
+      "sha256": "fa5b3b2d6263ae745efe46b8a7e7ee8791bdd21063b04be3cb8e11cfc03619fd"
+    },
+    {
+      "file": "code/q1_sensitivity.py",
+      "ast_unchanged": true,
+      "sha256": "2760058e3f93b90d86c08099612036691c9619c2555acf35960072d8a1f1492a"
+    },
+    {
+      "file": "code/q1_train.py",
+      "ast_unchanged": true,
+      "sha256": "144a1221c86161addc0fb4b30aab6cf3229d8f201c6e037e91a8b84498dc8dcd"
+    },
+    {
+      "file": "code/q1_validate.py",
+      "ast_unchanged": true,
+      "sha256": "c1ce70b85dbcc86bab6d12d5a181d8b10a4367c7763361103c40e98cee8e0b07"
+    },
+    {
+      "file": "code/q2_network.py",
+      "ast_unchanged": true,
+      "sha256": "a9d76e02faa7ff0c49094a85ea241339c76025778912b8a69249a7c39c7eb5a7"
+    },
+    {
+      "file": "code/q2_publication_figures.py",
+      "ast_unchanged": true,
+      "sha256": "dff2af11f493cb9b409fa2bd3989a3a54ade52b2138fc3b31725f1f76cc26ab9"
+    },
+    {
+      "file": "code/q2_validate.py",
+      "ast_unchanged": true,
+      "sha256": "bdfa97198eb6ea69247e332c406bfef181c4ef53309290c88969a13179e8f8b3"
+    },
+    {
+      "file": "code/q3_model.py",
+      "ast_unchanged": true,
+      "sha256": "8852555861e400815b399a41535bc0f1d4694e5fa2da1156971e2001a7017117"
+    },
+    {
+      "file": "code/q3_publication_figures.py",
+      "ast_unchanged": true,
+      "sha256": "f9043898f7bb164d371f1dd8a50d739abecb7aa4bcd631ea1ccb7571d7426a53"
+    },
+    {
+      "file": "code/q3_sensory.py",
+      "ast_unchanged": true,
+      "sha256": "908e190b03f556300ed4a422873207fc2fe3bc295c4afe995accbd760c85e6dd"
+    },
+    {
+      "file": "code/q3_verify.py",
+      "ast_unchanged": true,
+      "sha256": "08c9b116f02883c3a1d133dd8f5a086727a88a4133f9f72edd895efda31dbb88"
+    },
+    {
+      "file": "code/render_ai_record.py",
+      "ast_unchanged": true,
+      "sha256": "2fae4305d4936ae3e913dd39126b514f25b5042f959c7a8836fe2b8ed40979a5"
+    },
+    {
+      "file": "code/render_paper.py",
+      "ast_unchanged": true,
+      "sha256": "edd9a00e9c7f1324eb4371be89b94611641e7a1bfc2961824a7e40f34f77b0e1"
+    },
+    {
+      "file": "code/run_all.py",
+      "ast_unchanged": true,
+      "sha256": "260bd6ffce6ba2aee0041824cee503dfd7491a51eb5562c145497b30f0eaaa43"
+    },
+    {
+      "file": "code/verify_outputs.py",
+      "ast_unchanged": true,
+      "sha256": "04f0708a467584b858a4fcddfc3aeb3c0820fde70fced0ff06af08022cf190aa"
+    },
+    {
+      "file": "output/audit/inspect_attachments.py",
+      "ast_unchanged": true,
+      "sha256": "0250c9966e341f99d1f70df24a674412ed2ded492fb487b623d8e6d0e192d9b9"
+    }
+  ]
+}

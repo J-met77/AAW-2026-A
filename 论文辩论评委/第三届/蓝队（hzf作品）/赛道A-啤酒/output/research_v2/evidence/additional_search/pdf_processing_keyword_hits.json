@@ -1,0 +1,74 @@
+[
+  {
+    "file": "41467_2024_46346_MOESM11_ESM.pdf",
+    "page": 2,
+    "term": "taster",
+    "context": "eBeer reviews (70% male and 30% female for the entire RateBeer dataset), for which no sex \ninformation was available for individual reviews. Grouping tasters based on sex and incorporating a sex identifier might \ntherefore lead to improved models, although we do not expect that this would affect our general conclusions.\nReporting on race, ethnicity, or \nother socially relevant \ngroupings\nNo groupings were made based on race, ethnicity or any social gro",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM11_ESM.pdf",
+    "date": "2026-10-23"
+  },
+  {
+    "file": "41467_2024_46346_MOESM1_ESM.pdf",
+    "page": 4,
+    "term": "scale",
+    "context": "asts and bacteria (yellow), \nmiscellaneous (black)). Compounds that are log-normal distributed (Shapiro-Wilk test p < 0.05) are represented on a log \nscale. Grey-shaded areas represent values below median reported taste thresholds. \n",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM1_ESM.pdf",
+    "date": "2026-10-23"
+  },
+  {
+    "file": "41467_2024_46346_MOESM1_ESM.pdf",
+    "page": 10,
+    "term": "Caloric",
+    "context": "ny \nbutylated \nhydroxytoluene  \nPhenol  Additive  GC-MS  \n  \n9-epi-E-caryophyllene  Terpenoid  Hops  GC-MS  \n  \ncadalene  Terpenoid  Hops  GC-MS  \n  \nCaloric value  Miscellaneous  Malt, Yeast  GC-MS  \n  \ncamphor  Terpenoid  Spices  GC-MS  herbal, spicy, \nwoody  \nPerfumersWorld \ncar-3-en-2-one  Terpenoid  Hops  GC-MS  \n  \ncarbon dioxide  Acid  Yeast  Pressure \nmeasurement  \nsour  ASBC Beer flavor database \ncarbon disulfide  Sulfur compound  Yeast  GC-FPD",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM1_ESM.pdf",
+    "date": "2026-10-23"
+  },
+  {
+    "file": "41467_2024_46346_MOESM1_ESM.pdf",
+    "page": 22,
+    "term": "scale",
+    "context": "tyles, strong ale and low/no \nalcohol respectively. Please note that our RateBeer scores are negative on average, because each reviewers scores were \nscaled to all the beers rated by that reviewer. This includes many beers outside of this dataset, which can result in a negative \nscore when averaging over the beers that are included in the study.  \n \nBeer style Average RateBeer appreciation \nLow/No alcohol -2.65 \nPils/Lager -1.68 \nFruitbeer -0.70 \nFaro",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM1_ESM.pdf",
+    "date": "2026-10-23"
+  },
+  {
+    "file": "41467_2024_46346_MOESM1_ESM.pdf",
+    "page": 27,
+    "term": "Formula",
+    "context": ".3 RMassBank 3.4.0 Stravs, M. A., Schymanski, E. L., Singer, H. & Hollender, J. Automatic \nRecalibration and Processing of Tandem Mass Spectra using \nFormula Annotation. J. Mass Spectrom. 48, 188 (2013).67 \nR 4.1.3 rvg 0.2.5 Gohel, D. rvg: R Graphics Devices for Vector Graphics Output. \n(2016).68 \nR 4.1.3 signal 0.7.7 Ligges, U. signal: Signal Processing. (2006).69 \nR 4.1.3 snow 0.4.4 Tierney, L. snow: Simple Network of Workstations. (2003).70 \nR 4.1.3 ",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM1_ESM.pdf",
+    "date": "2026-10-23"
+  },
+  {
+    "file": "41467_2024_46346_MOESM1_ESM.pdf",
+    "page": 32,
+    "term": "Formula",
+    "context": "for R. (2007). \n67. Stravs, M. A., Schymanski, E. L., Singer, H. & Hollender, J. Automatic Recalibration and Processing of Tandem Mass \nSpectra using Formula Annotation. J. Mass Spectrom. 48, 188 (2013). \n68. Gohel, D. rvg: R Graphics Devices for Vector Graphics Output. (2016). \n69. Ligges, U. signal: Signal Processing. (2006). \n70. Tierney, L. snow: Simple Network of Workstations. (2003). \n71. Hlavac, M. stargazer: Well-Formatted Regression and Summary",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM1_ESM.pdf",
+    "date": "2026-10-23"
+  },
+  {
+    "file": "41467_2024_46346_MOESM2_ESM.pdf",
+    "page": 7,
+    "term": "caloric",
+    "context": " also identify parameters that have \nnot received as much attention  as predictors of aroma or appreciation (e.g. protein, methanethiol, \nisobutanol, caloric value). Moreover, we also show that some other parameters that are often considered \nas being very spec ific for only a limited set of beers (e.g. lactic acid) may in fact be interesting and \nimportant across all beers . Lastly, a unique feature of our study is that it investigates the influence an",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM2_ESM.pdf",
+    "date": "2026-10-23"
+  },
+  {
+    "file": "41467_2024_46346_MOESM2_ESM.pdf",
+    "page": 17,
+    "term": "scale",
+    "context": "yles, strong \nale and low/no alcohol respectively. Please note that our RateBeer  scores are negative on average, because each \nreviewers scores were scaled to all the beers rated by that reviewer. This includes many beers outside of this dataset, \nwhich can result in a negative score when averaging over the beers that are included in the study. \nBeer style Average RateBeer appreciation \nLow/No alcohol -2.65 \nPils/Lager -1.68 \nFruitbeer -0.70 \nFaro -0",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM2_ESM.pdf",
+    "date": "2026-10-23"
+  },
+  {
+    "file": "41467_2024_46346_MOESM2_ESM.pdf",
+    "page": 21,
+    "term": "taster",
+    "context": " full, the line now reads (lines 227-228):  \n“… and can further contribute to (among others, appreciation) differences between the two categories of \ntasters.” \nIf the reviewer instead meant that we need to write out the “others” in full, please let us know and we \nwill make the required changes. \n \n249-250 This sentence is misleading. In all disciplines linear relationships are used when appropriate, and \nnon linear relationships are also used when ap",
+    "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM2_ESM.pdf",
+    "date": "2026-10-23"
+  }
+]

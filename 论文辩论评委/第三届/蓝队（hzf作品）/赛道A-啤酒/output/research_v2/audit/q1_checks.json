@@ -1,0 +1,4227 @@
+{
+  "section": "q1",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "manifest_protocol_hash",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "manifest_input_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_source_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_code_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_additional_source_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_artifact_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_scientific_artifact_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "legacy_exact_outer_membership",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "artifact_true_Y_and_order",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "artifact_beer_order",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "artifact_target_order",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_frozen_candidates_and_controls_present",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "report_groups_partition50",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer1/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer1/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          8
+        ],
+        "expected_shape": [
+          8
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 4.263256414560601e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 2.3283064365386963e-10,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer1/saved_model_OOF_replay",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/winner_candidate_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/training_mean_baseline",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 8.500145032286355e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          160
+        ],
+        "expected_shape": [
+          160
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator1/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          8
+        ],
+        "expected_shape": [
+          8
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 1.4210854715202004e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 1.4551915228366852e-10,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator1/calibration_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40
+        ],
+        "expected_shape": [
+          40
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/three_roles_disjoint",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator1/calibration_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/calibration_residuals",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/finite_sample_order37",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/interval_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/interval_lower",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator1/interval_upper",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/OOD_train_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer1/OOD_train_robust_scale",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer2/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          8
+        ],
+        "expected_shape": [
+          8
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 2.842170943040401e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 5.820766091346741e-11,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer2/saved_model_OOF_replay",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/winner_candidate_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/training_mean_baseline",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 2.1423834928313568e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          160
+        ],
+        "expected_shape": [
+          160
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator2/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          7
+        ],
+        "expected_shape": [
+          7
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          238
+        ],
+        "expected_shape": [
+          238
+        ],
+        "max_abs_error": 1.1368683772161603e-13,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          238
+        ],
+        "expected_shape": [
+          238
+        ],
+        "max_abs_error": 4.656612873077393e-10,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator2/calibration_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40
+        ],
+        "expected_shape": [
+          40
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/three_roles_disjoint",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator2/calibration_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/calibration_residuals",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/finite_sample_order37",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/interval_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/interval_lower",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator2/interval_upper",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/OOD_train_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer2/OOD_train_robust_scale",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer3/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          240
+        ],
+        "expected_shape": [
+          240
+        ],
+        "max_abs_error": 1.4210854715202004e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          240
+        ],
+        "expected_shape": [
+          240
+        ],
+        "max_abs_error": 4.618527782440651e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer3/saved_model_OOF_replay",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/winner_candidate_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/training_mean_baseline",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 9.71445146547012e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          160
+        ],
+        "expected_shape": [
+          160
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator3/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          240
+        ],
+        "expected_shape": [
+          240
+        ],
+        "max_abs_error": 4.263256414560601e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          240
+        ],
+        "expected_shape": [
+          240
+        ],
+        "max_abs_error": 1.1641532182693481e-10,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator3/calibration_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40
+        ],
+        "expected_shape": [
+          40
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/three_roles_disjoint",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator3/calibration_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/calibration_residuals",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/finite_sample_order37",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/interval_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/interval_lower",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator3/interval_upper",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/OOD_train_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer3/OOD_train_robust_scale",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer4/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          8
+        ],
+        "expected_shape": [
+          8
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 1.4210854715202004e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 8.149072527885437e-10,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer4/saved_model_OOF_replay",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/winner_candidate_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/training_mean_baseline",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 1.249000902703301e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          160
+        ],
+        "expected_shape": [
+          160
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator4/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          8
+        ],
+        "expected_shape": [
+          8
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 2.842170943040401e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          239
+        ],
+        "expected_shape": [
+          239
+        ],
+        "max_abs_error": 2.3283064365386963e-10,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator4/calibration_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40
+        ],
+        "expected_shape": [
+          40
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/three_roles_disjoint",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator4/calibration_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/calibration_residuals",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/finite_sample_order37",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/interval_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/interval_lower",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator4/interval_upper",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/OOD_train_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer4/OOD_train_robust_scale",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer5/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          240
+        ],
+        "expected_shape": [
+          240
+        ],
+        "max_abs_error": 2.1316282072803006e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          240
+        ],
+        "expected_shape": [
+          240
+        ],
+        "max_abs_error": 3.4924596548080444e-10,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "outer5/saved_model_OOF_replay",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/winner_candidate_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/training_mean_baseline",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 1.7911019889460533e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          160
+        ],
+        "expected_shape": [
+          160
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator5/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          7
+        ],
+        "expected_shape": [
+          7
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          241
+        ],
+        "expected_shape": [
+          241
+        ],
+        "max_abs_error": 1.2434497875801753e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          241
+        ],
+        "expected_shape": [
+          241
+        ],
+        "max_abs_error": 2.9103830456733704e-11,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator5/calibration_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40
+        ],
+        "expected_shape": [
+          40
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/three_roles_disjoint",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "calibrator5/calibration_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/calibration_residuals",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          40,
+          50
+        ],
+        "expected_shape": [
+          40,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/finite_sample_order37",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/interval_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/interval_lower",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "calibrator5/interval_upper",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50,
+          50
+        ],
+        "expected_shape": [
+          50,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/OOD_train_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "outer5/OOD_train_robust_scale",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_outer_training_Y_SD",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          5,
+          50
+        ],
+        "expected_shape": [
+          5,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "style1/no_style_overlap",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "style2/no_style_overlap",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "style3/no_style_overlap",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "style4/no_style_overlap",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "style5/no_style_overlap",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "all_outer_inner_proper_cal_deployment_style_roles_keys",
+      "status": "passed",
+      "details": {
+        "actual": 10150,
+        "expected": 10150
+      }
+    },
+    {
+      "check": "all_outer_inner_proper_cal_deployment_style_roles/row_index",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10150
+        ],
+        "expected_shape": [
+          10150
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_outer_inner_proper_cal_deployment_style_roles/beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10150
+        ],
+        "expected_shape": [
+          10150
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "inner_complete/main/1/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/1/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/1/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/2/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/2/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/3/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/3/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/4/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/4/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/main/5/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/calibration/5/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/Mean/0",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/JointET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/JointET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/GroupedET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/GroupedET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/IndividualET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/ChemET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/ChemET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/NoAggregateET/3",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_complete/deployment/0/NoAggregateET/8",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_tuning_exact_row_count",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "inner_selection_recomputed_keys",
+      "status": "passed",
+      "details": {
+        "actual": 66,
+        "expected": 66
+      }
+    },
+    {
+      "check": "inner_selection_recomputed/leaf",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          66
+        ],
+        "expected_shape": [
+          66
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "inner_selection_recomputed/score",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          66
+        ],
+        "expected_shape": [
+          66
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "inner_selection_recomputed/selected",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          66
+        ],
+        "expected_shape": [
+          66
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/Mean",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 9.8879238130678e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/JointET",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/GroupedET",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/IndividualET",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/ChemET",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/NoAggregateET",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 4.440892098500626e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/NestedSelector",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/LegacyExtraTrees",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "legacy_unchanged_OOF/LegacyExtraTrees",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_CSV/LegacyNestedSelector",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "legacy_unchanged_OOF/LegacyNestedSelector",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_pooled_primary_metrics_keys",
+      "status": "passed",
+      "details": {
+        "actual": 9,
+        "expected": 9
+      }
+    },
+    {
+      "check": "all_pooled_primary_metrics/primary_fold_macro_nrmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_pooled_primary_metrics/rmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 1.1102230246251565e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_pooled_primary_metrics/mae",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 1.1102230246251565e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_pooled_primary_metrics/macro_r2",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 1.3877787807814457e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_pooled_primary_metrics/macro_spearman",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 6.938893903907228e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_pooled_primary_metrics/legacy_pooled_macro_nrmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 3.3306690738754696e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_fold_metrics_keys",
+      "status": "passed",
+      "details": {
+        "actual": 45,
+        "expected": 45
+      }
+    },
+    {
+      "check": "all_fold_metrics/rmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          45
+        ],
+        "expected_shape": [
+          45
+        ],
+        "max_abs_error": 5.551115123125783e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_fold_metrics/mae",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          45
+        ],
+        "expected_shape": [
+          45
+        ],
+        "max_abs_error": 5.551115123125783e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_fold_metrics/macro_r2",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          45
+        ],
+        "expected_shape": [
+          45
+        ],
+        "max_abs_error": 9.71445146547012e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_fold_metrics/macro_spearman",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          45
+        ],
+        "expected_shape": [
+          45
+        ],
+        "max_abs_error": 5.551115123125783e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_fold_metrics/macro_nrmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          45
+        ],
+        "expected_shape": [
+          45
+        ],
+        "max_abs_error": 1.1102230246251565e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_target_fold_metrics_keys",
+      "status": "passed",
+      "details": {
+        "actual": 2250,
+        "expected": 2250
+      }
+    },
+    {
+      "check": "all_target_fold_metrics/train_sd",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2250
+        ],
+        "expected_shape": [
+          2250
+        ],
+        "max_abs_error": 5.551115123125783e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_target_fold_metrics/rmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2250
+        ],
+        "expected_shape": [
+          2250
+        ],
+        "max_abs_error": 1.1102230246251565e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_target_fold_metrics/nrmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2250
+        ],
+        "expected_shape": [
+          2250
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_group_fold_metrics_keys",
+      "status": "passed",
+      "details": {
+        "actual": 225,
+        "expected": 225
+      }
+    },
+    {
+      "check": "all_group_fold_metrics/macro_nrmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          225
+        ],
+        "expected_shape": [
+          225
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_group_fold_metrics/rmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          225
+        ],
+        "expected_shape": [
+          225
+        ],
+        "max_abs_error": 5.551115123125783e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_group_fold_metrics/mae",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          225
+        ],
+        "expected_shape": [
+          225
+        ],
+        "max_abs_error": 8.326672684688674e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_group_fold_metrics/macro_r2",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          225
+        ],
+        "expected_shape": [
+          225
+        ],
+        "max_abs_error": 9.71445146547012e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_calibration_residuals_keys",
+      "status": "passed",
+      "details": {
+        "actual": 10000,
+        "expected": 10000
+      }
+    },
+    {
+      "check": "all_calibration_residuals/prediction",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10000
+        ],
+        "expected_shape": [
+          10000
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_calibration_residuals/observed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10000
+        ],
+        "expected_shape": [
+          10000
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_calibration_residuals/abs_residual",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10000
+        ],
+        "expected_shape": [
+          10000
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_calibration_residuals/cal_position",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10000
+        ],
+        "expected_shape": [
+          10000
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_calibration_order_statistics_keys",
+      "status": "passed",
+      "details": {
+        "actual": 250,
+        "expected": 250
+      }
+    },
+    {
+      "check": "all_calibration_order_statistics/q",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_calibration_order_statistics/order_k",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_calibration_order_statistics/n_cal",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_calibration_order_statistics/alpha",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "marginal_coverage_width_keys",
+      "status": "passed",
+      "details": {
+        "actual": 50,
+        "expected": 50
+      }
+    },
+    {
+      "check": "marginal_coverage_width/coverage",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "marginal_coverage_width/mean_width",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics_keys",
+      "status": "passed",
+      "details": {
+        "actual": 250,
+        "expected": 250
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics/robust_max_abs_z",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 3.552713678800501e-15,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics/robust_z_exceed_count",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics/nn_distance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 3.552713678800501e-15,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics/nn_threshold",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics/robust_flag",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics/nn_flag",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics/ood_flag",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "OOF_OOD_diagnostics/missing_count",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all90_missingness_specs",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          90,
+          5
+        ],
+        "expected_shape": [
+          90,
+          5
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all90_exact_test_only_masks_MCAR_MAR",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "all90_masked_predictions_model_replay",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "all90_missingness_metrics_keys",
+      "status": "passed",
+      "details": {
+        "actual": 90,
+        "expected": 90
+      }
+    },
+    {
+      "check": "all90_missingness_metrics/derived_seed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          90
+        ],
+        "expected_shape": [
+          90
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all90_missingness_metrics/masked_cells",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          90
+        ],
+        "expected_shape": [
+          90
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all90_missingness_metrics/macro_nrmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          90
+        ],
+        "expected_shape": [
+          90
+        ],
+        "max_abs_error": 1.1102230246251565e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all90_missingness_metrics/rmse",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          90
+        ],
+        "expected_shape": [
+          90
+        ],
+        "max_abs_error": 5.551115123125783e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all90_missingness_metrics/mae",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          90
+        ],
+        "expected_shape": [
+          90
+        ],
+        "max_abs_error": 5.551115123125783e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/training_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/protocol_and_features",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "deployment/predictor_set",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/train_only_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/train_only_indicator_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          9
+        ],
+        "expected_shape": [
+          9
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/train_only_X_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          240
+        ],
+        "expected_shape": [
+          240
+        ],
+        "max_abs_error": 5.684341886080802e-14,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/train_only_X_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          240
+        ],
+        "expected_shape": [
+          240
+        ],
+        "max_abs_error": 8.149072527885437e-10,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/train_only_Y_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/train_only_Y_variance",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "deployment/frozen_forest_settings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "deployment_saved_prediction_replay",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 4.440892098500626e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "raw0_6_all_NA_not_fabricated",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "API_interval_own_proper_center",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          3,
+          50
+        ],
+        "expected_shape": [
+          3,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "API_interval_own_q",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          3,
+          50
+        ],
+        "expected_shape": [
+          3,
+          50
+        ],
+        "max_abs_error": 1.1102230246251565e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "API_index_and_default_calibrator1",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "API_rejects_missing_column",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "API_rejects_infinite",
+      "status": "passed",
+      "details": null
+    }
+  ],
+  "check_count": 383,
+  "independent_numbers": {
+    "primary_selector_nrmse": 0.8613761132473698,
+    "marginal_coverage": 0.89104,
+    "mean_interval_width": 1.457738416667308,
+    "n_ood": 245,
+    "calibration_order_k": 37,
+    "independent_scope": "All saved predictions, training-state statistics, roles, tuning arithmetic, 90 masks and APIs; not a second full 330-fit model-selection experiment."
+  }
+}

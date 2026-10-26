@@ -1,0 +1,9 @@
+{
+  "nodes": 217,
+  "edges": 1484,
+  "n_comm": 45,
+  "n_reps": 113,
+  "top1_change": 37,
+  "top3_jaccard_median": 0.2,
+  "dims_with_nonmol_top1": 27
+}

@@ -1,0 +1,751 @@
+split,beer,true_style,prediction
+0,86,Low/No alcohol,Low/No alcohol
+0,165,Fruitbeer,Fruitbeer
+0,124,Pils/Lager,Pils/Lager
+0,77,Blond,Blond
+0,64,Blond,Wheat
+0,218,Pils/Lager,Pils/Lager
+0,161,Flanders old brown,West Flanders ale
+0,195,Wheat,Blond
+0,142,Wheat,Wheat
+0,137,Amber,Blond
+0,236,Brett/cofermented,Brett/cofermented
+0,223,Low/No alcohol,Low/No alcohol
+0,228,Tripel,Dubbel
+0,166,Saison,Hoppy
+0,216,Scotch,Amber
+0,116,Lambic,Lambic
+0,139,Pils/Lager,Pils/Lager
+0,250,Faro,Lambic
+0,158,Amber,Christmas
+0,56,Saison,Blond
+0,84,West Flanders ale,Hoppy
+0,172,Wheat,Wheat
+0,100,Dubbel,Dubbel
+0,55,Hoppy,Hoppy
+0,61,Stout/Porter,Stout/Porter
+0,138,Kriek,Kriek
+0,70,Blond,Brown
+0,176,West Flanders ale,Lambic
+0,105,Strong ale,Hoppy
+0,82,Kriek,Kriek
+0,128,Amber,Saison
+0,110,Blond,Blond
+0,231,Stout/Porter,Dubbel
+0,219,Hoppy,Hoppy
+0,129,Brown,Amber
+0,186,Strong ale,Hoppy
+0,109,Brown,Hoppy
+0,97,Hoppy,Tripel
+0,173,Stout/Porter,Stout/Porter
+0,177,Fruitbeer,Christmas
+0,106,Christmas,Blond
+0,159,Flanders old brown,West Flanders ale
+0,90,Pils/Lager,Pils/Lager
+0,93,Tripel,Hoppy
+0,24,Kriek,Kriek
+0,49,Blond,Brown
+0,150,Brett/cofermented,Amber
+0,23,Tripel,Blond
+0,221,Dubbel,Christmas
+0,32,Amber,Christmas
+0,174,Dubbel,Stout/Porter
+0,184,Fruitbeer,Fruitbeer
+0,145,Saison,Hoppy
+0,125,Blond,Blond
+0,66,Tripel,Blond
+0,104,Strong ale,Wheat
+0,60,Christmas,Tripel
+0,146,Scotch,Amber
+0,36,Brown,Stout/Porter
+0,123,Stout/Porter,Tripel
+0,130,Brut,Christmas
+0,8,Hoppy,Tripel
+0,9,Hoppy,Christmas
+0,75,Lambic,Lambic
+0,154,Tripel,Blond
+0,214,Christmas,Amber
+0,35,Blond,Blond
+0,215,Blond,Blond
+0,235,Strong ale,Amber
+0,225,Strong ale,Tripel
+0,57,Tripel,Tripel
+0,17,Tripel,Tripel
+0,229,Wheat,Saison
+0,248,Blond,Blond
+0,65,Hoppy,Saison
+0,15,Tripel,Tripel
+0,71,Blond,Amber
+0,199,Tripel,Tripel
+0,25,Brown,Dubbel
+0,21,Lambic,Lambic
+0,117,Strong ale,Stout/Porter
+0,103,Stout/Porter,Strong ale
+0,157,Tripel,Strong ale
+1,83,Low/No alcohol,Low/No alcohol
+1,40,Low/No alcohol,Pils/Lager
+1,247,Fruitbeer,Fruitbeer
+1,141,Low/No alcohol,Scotch
+1,50,Fruitbeer,Fruitbeer
+1,227,Fruitbeer,Fruitbeer
+1,81,Pils/Lager,Pils/Lager
+1,202,Stout/Porter,Stout/Porter
+1,230,Pils/Lager,Pils/Lager
+1,44,Wheat,Wheat
+1,211,Lambic,West Flanders ale
+1,190,Flanders old brown,West Flanders ale
+1,197,Wheat,Wheat
+1,46,Blond,Pils/Lager
+1,54,Kriek,Kriek
+1,58,Saison,Saison
+1,74,Faro,Flanders old brown
+1,20,Saison,Saison
+1,194,Dubbel,Strong ale
+1,43,Amber,Saison
+1,62,Blond,Blond
+1,26,West Flanders ale,West Flanders ale
+1,156,Kriek,West Flanders ale
+1,113,Blond,Blond
+1,241,Kriek,Kriek
+1,178,West Flanders ale,Lambic
+1,42,Lambic,Lambic
+1,87,Stout/Porter,Dubbel
+1,220,Kriek,Kriek
+1,14,Brett/cofermented,Dubbel
+1,37,Strong ale,Tripel
+1,119,Pils/Lager,Pils/Lager
+1,92,Amber,Stout/Porter
+1,76,Blond,Dubbel
+1,205,Brut,Strong ale
+1,53,Brown,Dubbel
+1,136,Blond,Blond
+1,69,Tripel,Strong ale
+1,180,Christmas,Blond
+1,243,Wheat,Wheat
+1,39,Hoppy,Saison
+1,12,Lambic,West Flanders ale
+1,132,Saison,Hoppy
+1,16,Dubbel,Dubbel
+1,164,Blond,Blond
+1,149,Blond,Blond
+1,120,Hoppy,Hoppy
+1,98,Brown,Pils/Lager
+1,27,Hoppy,Hoppy
+1,13,Christmas,Blond
+1,118,West Flanders ale,Strong ale
+1,6,Amber,Amber
+1,212,Stout/Porter,Stout/Porter
+1,234,Blond,Tripel
+1,147,Tripel,Tripel
+1,237,Brown,Brown
+1,28,Pils/Lager,Tripel
+1,30,Blond,Blond
+1,162,Lambic,Lambic
+1,31,Hoppy,Hoppy
+1,204,Tripel,Wheat
+1,131,Scotch,Scotch
+1,34,Tripel,Hoppy
+1,187,Dubbel,Brown
+1,121,Blond,Blond
+1,242,Saison,Amber
+1,208,Wheat,Wheat
+1,38,Christmas,Strong ale
+1,170,Strong ale,Tripel
+1,89,Brown,Strong ale
+1,143,Hoppy,Hoppy
+1,133,Strong ale,Tripel
+1,148,Strong ale,Brown
+1,91,Strong ale,Brown
+1,217,Tripel,Blond
+1,68,Tripel,Saison
+1,67,Stout/Porter,Hoppy
+1,189,Tripel,Tripel
+1,63,Amber,Tripel
+1,203,Brett/cofermented,Lambic
+1,85,Tripel,Tripel
+1,192,Brut,Tripel
+1,171,Tripel,Christmas
+1,99,Strong ale,Strong ale
+2,10,Low/No alcohol,Low/No alcohol
+2,2,Low/No alcohol,Low/No alcohol
+2,48,Dubbel,Brown
+2,207,Fruitbeer,Fruitbeer
+2,155,Low/No alcohol,Low/No alcohol
+2,179,Flanders old brown,Brown
+2,33,Fruitbeer,Fruitbeer
+2,88,Kriek,Kriek
+2,22,Wheat,Wheat
+2,96,Pils/Lager,Blond
+2,185,Pils/Lager,Pils/Lager
+2,200,West Flanders ale,West Flanders ale
+2,183,Saison,Saison
+2,111,Dubbel,Saison
+2,213,Hoppy,Saison
+2,224,Wheat,Blond
+2,5,Blond,Tripel
+2,209,Pils/Lager,Pils/Lager
+2,11,Amber,Pils/Lager
+2,188,Stout/Porter,Blond
+2,122,Brett/cofermented,Hoppy
+2,169,Hoppy,Saison
+2,160,Wheat,Wheat
+2,7,Saison,Hoppy
+2,232,Kriek,Kriek
+2,151,Faro,Lambic
+2,167,Flanders old brown,Flanders old brown
+2,59,Blond,Blond
+2,135,Tripel,Hoppy
+2,244,West Flanders ale,Brown
+2,112,Brown,Strong ale
+2,72,Hoppy,Tripel
+2,246,Blond,Tripel
+2,201,Stout/Porter,Brown
+2,238,Blond,Blond
+2,107,Dubbel,Strong ale
+2,206,Brown,Brown
+2,134,Strong ale,Christmas
+2,193,Blond,Brown
+2,240,Tripel,Tripel
+2,226,Strong ale,Amber
+2,29,Saison,Blond
+2,47,Tripel,Blond
+2,115,Lambic,Wheat
+2,80,Hoppy,Hoppy
+2,222,Brett/cofermented,Brett/cofermented
+2,18,Lambic,Lambic
+2,79,Hoppy,Stout/Porter
+2,152,Wheat,Wheat
+2,19,Amber,Stout/Porter
+2,78,Brown,Strong ale
+2,249,Blond,Saison
+2,101,Blond,Blond
+2,127,Blond,Blond
+2,245,Tripel,Tripel
+2,191,Tripel,Tripel
+2,51,Strong ale,Strong ale
+2,144,Lambic,Lambic
+2,41,Lambic,Lambic
+2,153,Kriek,Kriek
+2,168,Scotch,Christmas
+2,126,Amber,Scotch
+2,52,Stout/Porter,Stout/Porter
+2,94,Blond,Blond
+2,108,Brown,Tripel
+2,45,Tripel,Strong ale
+2,114,Hoppy,Hoppy
+2,181,Christmas,Stout/Porter
+2,182,Stout/Porter,Brown
+2,73,Blond,Tripel
+2,198,Dubbel,Stout/Porter
+2,163,Tripel,Amber
+2,1,Brut,Strong ale
+2,102,Christmas,Dubbel
+2,140,Tripel,Tripel
+2,210,Amber,Tripel
+2,233,Scotch,Dubbel
+2,95,Christmas,Strong ale
+2,3,Blond,Blond
+2,239,Tripel,Blond
+2,175,Strong ale,Brown
+2,196,Strong ale,Strong ale
+2,4,Strong ale,Strong ale
+3,86,Low/No alcohol,Low/No alcohol
+3,247,Fruitbeer,Fruitbeer
+3,48,Dubbel,Tripel
+3,124,Pils/Lager,Pils/Lager
+3,50,Fruitbeer,Fruitbeer
+3,227,Fruitbeer,Lambic
+3,161,Flanders old brown,West Flanders ale
+3,223,Low/No alcohol,Low/No alcohol
+3,211,Lambic,Lambic
+3,190,Flanders old brown,Strong ale
+3,197,Wheat,Wheat
+3,183,Saison,Saison
+3,46,Blond,Blond
+3,250,Faro,Lambic
+3,54,Kriek,Kriek
+3,209,Pils/Lager,Pils/Lager
+3,11,Amber,Tripel
+3,84,West Flanders ale,Lambic
+3,172,Wheat,Blond
+3,122,Brett/cofermented,Brett/cofermented
+3,194,Dubbel,Brown
+3,43,Amber,Dubbel
+3,62,Blond,Blond
+3,61,Stout/Porter,Amber
+3,70,Blond,Blond
+3,82,Kriek,Kriek
+3,110,Blond,Blond
+3,112,Brown,Tripel
+3,129,Brown,Blond
+3,246,Blond,Brown
+3,97,Hoppy,Tripel
+3,201,Stout/Porter,Brown
+3,14,Brett/cofermented,Dubbel
+3,119,Pils/Lager,Saison
+3,90,Pils/Lager,Pils/Lager
+3,92,Amber,Saison
+3,205,Brut,Brown
+3,49,Blond,Blond
+3,193,Blond,Tripel
+3,39,Hoppy,Saison
+3,29,Saison,Hoppy
+3,80,Hoppy,Hoppy
+3,98,Brown,West Flanders ale
+3,27,Hoppy,Hoppy
+3,13,Christmas,West Flanders ale
+3,174,Dubbel,Dubbel
+3,79,Hoppy,Stout/Porter
+3,118,West Flanders ale,Flanders old brown
+3,152,Wheat,Saison
+3,145,Saison,Saison
+3,234,Blond,Brut
+3,147,Tripel,Wheat
+3,104,Strong ale,Brown
+3,127,Blond,Blond
+3,191,Tripel,Tripel
+3,51,Strong ale,Strong ale
+3,144,Lambic,Lambic
+3,153,Kriek,Kriek
+3,146,Scotch,Scotch
+3,30,Blond,Blond
+3,126,Amber,Scotch
+3,162,Lambic,Lambic
+3,52,Stout/Porter,Stout/Porter
+3,204,Tripel,Wheat
+3,208,Wheat,Wheat
+3,214,Christmas,Christmas
+3,225,Strong ale,Tripel
+3,57,Tripel,Wheat
+3,143,Hoppy,Hoppy
+3,133,Strong ale,Tripel
+3,17,Tripel,Tripel
+3,217,Tripel,Tripel
+3,163,Tripel,Tripel
+3,67,Stout/Porter,Dubbel
+3,189,Tripel,Tripel
+3,233,Scotch,Dubbel
+3,95,Christmas,Christmas
+3,25,Brown,Dubbel
+3,85,Tripel,Tripel
+3,103,Stout/Porter,Scotch
+3,196,Strong ale,Strong ale
+3,4,Strong ale,Tripel
+3,157,Tripel,Brut
+4,2,Low/No alcohol,Low/No alcohol
+4,83,Low/No alcohol,Low/No alcohol
+4,165,Fruitbeer,Fruitbeer
+4,207,Fruitbeer,Fruitbeer
+4,141,Low/No alcohol,Blond
+4,88,Kriek,Kriek
+4,81,Pils/Lager,Pils/Lager
+4,202,Stout/Porter,Hoppy
+4,64,Blond,Wheat
+4,230,Pils/Lager,Pils/Lager
+4,44,Wheat,Wheat
+4,195,Wheat,Saison
+4,166,Saison,Hoppy
+4,216,Scotch,Amber
+4,139,Pils/Lager,Pils/Lager
+4,213,Hoppy,Saison
+4,224,Wheat,Wheat
+4,5,Blond,Stout/Porter
+4,58,Saison,Hoppy
+4,56,Saison,Saison
+4,74,Faro,Lambic
+4,188,Stout/Porter,Dubbel
+4,160,Wheat,Tripel
+4,55,Hoppy,Hoppy
+4,26,West Flanders ale,Flanders old brown
+4,232,Kriek,Kriek
+4,156,Kriek,West Flanders ale
+4,113,Blond,Blond
+4,176,West Flanders ale,Lambic
+4,105,Strong ale,Hoppy
+4,167,Flanders old brown,Flanders old brown
+4,59,Blond,Hoppy
+4,135,Tripel,Hoppy
+4,178,West Flanders ale,West Flanders ale
+4,219,Hoppy,Hoppy
+4,42,Lambic,Lambic
+4,72,Hoppy,Blond
+4,220,Kriek,Kriek
+4,37,Strong ale,Strong ale
+4,177,Fruitbeer,Fruitbeer
+4,106,Christmas,Blond
+4,238,Blond,Saison
+4,107,Dubbel,Strong ale
+4,53,Brown,Dubbel
+4,69,Tripel,Strong ale
+4,23,Tripel,Blond
+4,132,Saison,Hoppy
+4,115,Lambic,Lambic
+4,222,Brett/cofermented,Saison
+4,18,Lambic,Lambic
+4,221,Dubbel,Amber
+4,32,Amber,Tripel
+4,19,Amber,Stout/Porter
+4,78,Brown,Strong ale
+4,66,Tripel,Strong ale
+4,249,Blond,Saison
+4,245,Tripel,Tripel
+4,28,Pils/Lager,Amber
+4,41,Lambic,Lambic
+4,36,Brown,Stout/Porter
+4,123,Stout/Porter,Strong ale
+4,130,Brut,Stout/Porter
+4,9,Hoppy,Stout/Porter
+4,34,Tripel,Stout/Porter
+4,108,Brown,Tripel
+4,187,Dubbel,Dubbel
+4,154,Tripel,Saison
+4,38,Christmas,Tripel
+4,35,Blond,Blond
+4,215,Blond,Hoppy
+4,235,Strong ale,Tripel
+4,181,Christmas,Stout/Porter
+4,182,Stout/Porter,Scotch
+4,248,Blond,Blond
+4,73,Blond,Wheat
+4,91,Strong ale,Strong ale
+4,1,Brut,Brut
+4,140,Tripel,Tripel
+4,210,Amber,Tripel
+4,63,Amber,Tripel
+4,203,Brett/cofermented,Strong ale
+4,239,Tripel,Blond
+4,175,Strong ale,Brown
+4,99,Strong ale,Strong ale
+5,10,Low/No alcohol,Low/No alcohol
+5,40,Low/No alcohol,Pils/Lager
+5,155,Low/No alcohol,Low/No alcohol
+5,179,Flanders old brown,Kriek
+5,33,Fruitbeer,Fruitbeer
+5,77,Blond,Pils/Lager
+5,22,Wheat,Wheat
+5,218,Pils/Lager,Pils/Lager
+5,96,Pils/Lager,Pils/Lager
+5,142,Wheat,Wheat
+5,137,Amber,Blond
+5,236,Brett/cofermented,Saison
+5,228,Tripel,Tripel
+5,185,Pils/Lager,Pils/Lager
+5,200,West Flanders ale,West Flanders ale
+5,116,Lambic,West Flanders ale
+5,111,Dubbel,Dubbel
+5,158,Amber,Amber
+5,20,Saison,Saison
+5,169,Hoppy,Hoppy
+5,100,Dubbel,Stout/Porter
+5,7,Saison,Wheat
+5,151,Faro,Fruitbeer
+5,138,Kriek,Lambic
+5,241,Kriek,Lambic
+5,128,Amber,Amber
+5,244,West Flanders ale,Strong ale
+5,231,Stout/Porter,Stout/Porter
+5,186,Strong ale,Strong ale
+5,109,Brown,Strong ale
+5,87,Stout/Porter,Dubbel
+5,173,Stout/Porter,Stout/Porter
+5,159,Flanders old brown,Strong ale
+5,93,Tripel,Strong ale
+5,76,Blond,Tripel
+5,206,Brown,Brown
+5,24,Kriek,Kriek
+5,136,Blond,Tripel
+5,180,Christmas,Stout/Porter
+5,243,Wheat,Wheat
+5,134,Strong ale,Pils/Lager
+5,240,Tripel,Brown
+5,12,Lambic,Faro
+5,150,Brett/cofermented,Scotch
+5,226,Strong ale,Flanders old brown
+5,16,Dubbel,Dubbel
+5,47,Tripel,Tripel
+5,164,Blond,Blond
+5,149,Blond,Blond
+5,120,Hoppy,Saison
+5,184,Fruitbeer,Fruitbeer
+5,125,Blond,Blond
+5,6,Amber,Amber
+5,212,Stout/Porter,Stout/Porter
+5,101,Blond,Scotch
+5,237,Brown,Strong ale
+5,60,Christmas,Stout/Porter
+5,168,Scotch,Scotch
+5,8,Hoppy,Tripel
+5,31,Hoppy,Saison
+5,94,Blond,Blond
+5,131,Scotch,Stout/Porter
+5,75,Lambic,Lambic
+5,45,Tripel,Tripel
+5,121,Blond,Blond
+5,242,Saison,Dubbel
+5,170,Strong ale,Tripel
+5,89,Brown,Blond
+5,114,Hoppy,Blond
+5,229,Wheat,Blond
+5,148,Strong ale,Brown
+5,65,Hoppy,Saison
+5,198,Dubbel,Blond
+5,68,Tripel,Blond
+5,15,Tripel,Tripel
+5,71,Blond,Pils/Lager
+5,102,Christmas,Amber
+5,199,Tripel,Pils/Lager
+5,3,Blond,Tripel
+5,21,Lambic,Lambic
+5,192,Brut,Scotch
+5,117,Strong ale,Strong ale
+5,171,Tripel,Blond
+6,165,Fruitbeer,Fruitbeer
+6,124,Pils/Lager,Blond
+6,207,Fruitbeer,Fruitbeer
+6,155,Low/No alcohol,Pils/Lager
+6,179,Flanders old brown,Christmas
+6,77,Blond,Blond
+6,81,Pils/Lager,Pils/Lager
+6,202,Stout/Porter,Christmas
+6,64,Blond,Wheat
+6,142,Wheat,Wheat
+6,236,Brett/cofermented,Hoppy
+6,223,Low/No alcohol,Low/No alcohol
+6,211,Lambic,Lambic
+6,197,Wheat,Wheat
+6,185,Pils/Lager,Pils/Lager
+6,116,Lambic,West Flanders ale
+6,139,Pils/Lager,Pils/Lager
+6,213,Hoppy,Blond
+6,58,Saison,Hoppy
+6,56,Saison,Saison
+6,172,Wheat,Wheat
+6,188,Stout/Porter,Blond
+6,194,Dubbel,Wheat
+6,160,Wheat,Wheat
+6,43,Amber,Blond
+6,100,Dubbel,Stout/Porter
+6,26,West Flanders ale,West Flanders ale
+6,151,Faro,Fruitbeer
+6,156,Kriek,Fruitbeer
+6,70,Blond,Blond
+6,82,Kriek,Kriek
+6,244,West Flanders ale,Strong ale
+6,72,Hoppy,Strong ale
+6,109,Brown,Saison
+6,220,Kriek,Kriek
+6,106,Christmas,Blond
+6,159,Flanders old brown,Dubbel
+6,206,Brown,Christmas
+6,49,Blond,Blond
+6,39,Hoppy,Hoppy
+6,164,Blond,Blond
+6,222,Brett/cofermented,Saison
+6,18,Lambic,Lambic
+6,174,Dubbel,Stout/Porter
+6,184,Fruitbeer,Fruitbeer
+6,19,Amber,Christmas
+6,125,Blond,Hoppy
+6,234,Blond,Tripel
+6,249,Blond,Saison
+6,237,Brown,Christmas
+6,146,Scotch,Scotch
+6,126,Amber,Scotch
+6,123,Stout/Porter,Christmas
+6,130,Brut,Tripel
+6,8,Hoppy,Tripel
+6,52,Stout/Porter,Strong ale
+6,204,Tripel,Wheat
+6,131,Scotch,Dubbel
+6,108,Brown,Strong ale
+6,45,Tripel,Tripel
+6,154,Tripel,Blond
+6,121,Blond,Blond
+6,242,Saison,Amber
+6,170,Strong ale,Tripel
+6,214,Christmas,Christmas
+6,235,Strong ale,Strong ale
+6,114,Hoppy,Hoppy
+6,181,Christmas,Tripel
+6,57,Tripel,Wheat
+6,133,Strong ale,Blond
+6,17,Tripel,Tripel
+6,148,Strong ale,Tripel
+6,65,Hoppy,Saison
+6,73,Blond,Tripel
+6,91,Strong ale,Christmas
+6,217,Tripel,Blond
+6,68,Tripel,Strong ale
+6,140,Tripel,Wheat
+6,67,Stout/Porter,Dubbel
+6,210,Amber,Blond
+6,189,Tripel,Wheat
+6,171,Tripel,Hoppy
+6,99,Strong ale,Strong ale
+7,86,Low/No alcohol,Low/No alcohol
+7,83,Low/No alcohol,Low/No alcohol
+7,247,Fruitbeer,Fruitbeer
+7,48,Dubbel,Dubbel
+7,141,Low/No alcohol,Low/No alcohol
+7,33,Fruitbeer,Fruitbeer
+7,227,Fruitbeer,Fruitbeer
+7,88,Kriek,Kriek
+7,22,Wheat,Wheat
+7,230,Pils/Lager,Pils/Lager
+7,44,Wheat,Wheat
+7,161,Flanders old brown,Flanders old brown
+7,195,Wheat,Blond
+7,228,Tripel,Blond
+7,166,Saison,Hoppy
+7,200,West Flanders ale,West Flanders ale
+7,46,Blond,Pils/Lager
+7,250,Faro,Lambic
+7,158,Amber,Amber
+7,5,Blond,Christmas
+7,209,Pils/Lager,Pils/Lager
+7,11,Amber,Tripel
+7,84,West Flanders ale,Lambic
+7,122,Brett/cofermented,Brett/cofermented
+7,7,Saison,Hoppy
+7,62,Blond,Pils/Lager
+7,55,Hoppy,Hoppy
+7,232,Kriek,Kriek
+7,61,Stout/Porter,Stout/Porter
+7,138,Kriek,Kriek
+7,59,Blond,Stout/Porter
+7,110,Blond,Blond
+7,219,Hoppy,Hoppy
+7,97,Hoppy,Blond
+7,87,Stout/Porter,Dubbel
+7,201,Stout/Porter,West Flanders ale
+7,14,Brett/cofermented,Brett/cofermented
+7,37,Strong ale,Brown
+7,119,Pils/Lager,Pils/Lager
+7,93,Tripel,Hoppy
+7,76,Blond,Blond
+7,205,Brut,Strong ale
+7,53,Brown,Dubbel
+7,69,Tripel,Blond
+7,240,Tripel,Brown
+7,12,Lambic,Lambic
+7,29,Saison,Brett/cofermented
+7,47,Tripel,Dubbel
+7,120,Hoppy,Stout/Porter
+7,221,Dubbel,Strong ale
+7,118,West Flanders ale,Flanders old brown
+7,145,Saison,Brett/cofermented
+7,6,Amber,Saison
+7,212,Stout/Porter,Stout/Porter
+7,78,Brown,Strong ale
+7,104,Strong ale,Brown
+7,101,Blond,Blond
+7,245,Tripel,Tripel
+7,191,Tripel,Tripel
+7,51,Strong ale,Christmas
+7,144,Lambic,Lambic
+7,28,Pils/Lager,Saison
+7,41,Lambic,Lambic
+7,153,Kriek,Kriek
+7,168,Scotch,Amber
+7,162,Lambic,Lambic
+7,9,Hoppy,Christmas
+7,187,Dubbel,Dubbel
+7,208,Wheat,Wheat
+7,38,Christmas,Strong ale
+7,215,Blond,Tripel
+7,89,Brown,Stout/Porter
+7,225,Strong ale,Tripel
+7,248,Blond,Blond
+7,15,Tripel,Blond
+7,1,Brut,Strong ale
+7,102,Christmas,Brown
+7,63,Amber,Tripel
+7,95,Christmas,Christmas
+7,25,Brown,Dubbel
+7,85,Tripel,Tripel
+7,3,Blond,Blond
+7,175,Strong ale,Dubbel
+7,196,Strong ale,Strong ale
+8,10,Low/No alcohol,Low/No alcohol
+8,2,Low/No alcohol,Low/No alcohol
+8,40,Low/No alcohol,Pils/Lager
+8,50,Fruitbeer,Fruitbeer
+8,218,Pils/Lager,Pils/Lager
+8,96,Pils/Lager,Blond
+8,137,Amber,Blond
+8,190,Flanders old brown,Pils/Lager
+8,216,Scotch,Strong ale
+8,183,Saison,Pils/Lager
+8,111,Dubbel,Brett/cofermented
+8,224,Wheat,Blond
+8,54,Kriek,Kriek
+8,74,Faro,Lambic
+8,20,Saison,Saison
+8,169,Hoppy,Hoppy
+8,113,Blond,Blond
+8,176,West Flanders ale,Lambic
+8,105,Strong ale,Saison
+8,167,Flanders old brown,West Flanders ale
+8,135,Tripel,Strong ale
+8,241,Kriek,Kriek
+8,128,Amber,Amber
+8,178,West Flanders ale,West Flanders ale
+8,231,Stout/Porter,Stout/Porter
+8,112,Brown,Strong ale
+8,129,Brown,Amber
+8,42,Lambic,Lambic
+8,186,Strong ale,Brown
+8,246,Blond,Strong ale
+8,173,Stout/Porter,Brown
+8,177,Fruitbeer,Fruitbeer
+8,90,Pils/Lager,Pils/Lager
+8,92,Amber,Saison
+8,238,Blond,Wheat
+8,107,Dubbel,Strong ale
+8,24,Kriek,Kriek
+8,136,Blond,Blond
+8,180,Christmas,Strong ale
+8,243,Wheat,Wheat
+8,134,Strong ale,Tripel
+8,193,Blond,Tripel
+8,150,Brett/cofermented,Hoppy
+8,23,Tripel,Blond
+8,226,Strong ale,Tripel
+8,132,Saison,Hoppy
+8,16,Dubbel,Amber
+8,115,Lambic,Lambic
+8,149,Blond,Blond
+8,80,Hoppy,Hoppy
+8,98,Brown,Tripel
+8,32,Amber,Amber
+8,27,Hoppy,Hoppy
+8,13,Christmas,Blond
+8,79,Hoppy,Hoppy
+8,152,Wheat,Wheat
+8,147,Tripel,Tripel
+8,66,Tripel,Tripel
+8,127,Blond,Blond
+8,60,Christmas,Strong ale
+8,30,Blond,Blond
+8,36,Brown,Dubbel
+8,31,Hoppy,Saison
+8,94,Blond,Brown
+8,75,Lambic,Lambic
+8,34,Tripel,Brown
+8,35,Blond,Blond
+8,143,Hoppy,Hoppy
+8,182,Stout/Porter,Brown
+8,229,Wheat,Saison
+8,198,Dubbel,Brown
+8,163,Tripel,Amber
+8,71,Blond,Amber
+8,233,Scotch,Strong ale
+8,199,Tripel,Amber
+8,203,Brett/cofermented,Brut
+8,21,Lambic,Lambic
+8,192,Brut,Scotch
+8,239,Tripel,Blond
+8,117,Strong ale,Strong ale
+8,103,Stout/Porter,Scotch
+8,4,Strong ale,Brown
+8,157,Tripel,Scotch

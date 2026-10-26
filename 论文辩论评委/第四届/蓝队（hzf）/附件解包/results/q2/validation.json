@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "n_dimensions": 50,
+  "top3_pairs": 150,
+  "n_candidates": 217,
+  "bootstrap": 200,
+  "bootstrap_selection_rows": 120000,
+  "evidence_rows": 10850,
+  "checked_replay_bootstraps": 3,
+  "normal_equation_max_residual": 2.984279490192421e-13,
+  "checks": [
+    "coverage",
+    "compound_only",
+    "all_bootstrap_frequencies_recounted",
+    "rank_consensus_recovered",
+    "full_sample_jaccards_recomputed",
+    "first_3_bootstraps_exactly_replayed",
+    "finite_effects",
+    "signed_laplacian_PSD",
+    "independent_normal_equation",
+    "network_edges"
+  ]
+}

@@ -1,0 +1,232 @@
+﻿name_2csv,col_1csv,match_type,match_type_终版,复核结论,证据,复核方法
+Acetaldehyde,acetaldehyde,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Carbon disulfide,CS2,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Diethyl sulfide,DES,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Dimethyl sulfide,DMS,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl acetate,ethyl_acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl decanoate,ethyl_decanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl hexanoate,ethyl_hexanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl 3-methylbutyrate,ethyl_isovalerate,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl octanoate,ethyl_octanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl propionate,ethyl_propionate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Hydrogen sulfide,H2S,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isoamyl alcohol,isoamyl_alcohol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isobutanol,isobutanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isobutyl acetate,isobutyl_acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isoamyl acetate,isopentyl_acetate,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Methanethiol,MeSH,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Octyl acetate,octyl_acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Phenethyl acetate,phenethyl_acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Phenethyl alcohol,phenethyl_alcohol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.13e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+4-vinylguaiacol,X4VG,manual,manual,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Sulfur dioxide,SO2.mg.L.,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.13e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Acetic acid,acetic_acid.g.L.,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ammonia,ammonia.mg.L.,manual,manual,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Color,color.EBC.,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Betaglucan,betaglucan.mg.L.,manual,manual,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Lactic acid,lactic_acid.mg.L.,manual,manual,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Glycerol,glycerol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Iron,iron,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+pH,pH,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Protein,protein.g.L.,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Iso-alpha acids,bitterness,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Sugars,GFS,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethanol,ethanol..v.v.,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Carbon dioxide,CO2.PSI.,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Unfermentables,unfermentables,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Caloric value,kcalperc,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+1-propanol,X1.propanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Diacetyl,X2.3.butanedione,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+3-methylbutanal,X3.methylbutanal,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Propylene glycol,propylene.glycol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-propyl acetate,propyl.acetate,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-pentanol,n.pentanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-methyl-1-butanol,X2.methyl.1.butanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isopentyl formate,isopentyl.formate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl isobutyrate,ethyl.isobutyrate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+3-methyl-2-butenal,X3.methyl.2.butenal,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-methyltetrahydrofuran-3-one,X2.methyltetrahydrofuran.3.one,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl butyrate,ethyl.butyrate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Butyl acetate,butyl.acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.83e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Methylpyrazine,methylpyrazine,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Furfural,furfural,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl lactate,ethyl.lactate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Cis-3-hexenol,X3Z.hexenol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-hexanol,n.hexanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.13e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Styrene,styrene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=4.86e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Furfuryl alcohol,X2.furanmethanol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+3-methyl-2-hexanol,X3.methyl.2.hexanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+3-furanmethanol,X3.furanmethanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-acetylfuran,X2.acetylfuran,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"2,6-dimethylpyrazine",X2.6.dimethyl.pyrazine,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Amyl acetate,amyl.acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl tiglate,ethyl.tiglate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Benzaldehyde,benzaldehyde,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+5-methylfurfural,X5.methylfurfural,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-heptanol,n.heptanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+1-octen-3-ol,X1.octen.3.ol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.11e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Methionol,X3.methylthio.propanol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isomaltol,isomaltol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Methyl heptenone,X6.methyl.5.hepten.2.one,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-pentyl furan,X2.pentyl.furan,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl 3-hexanoate,ethyl.hex..3E..enoate,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+α-phellandrene,alpha.phellandrene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Dehydroxy-cis-linalool oxide,dehydroxy.cis.linalool.oxide,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Hexyl acetate,hexyl.acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isopentyl butanoate,isopentyl.butanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-ethyl-1-hexanol,X2.ethyl.1.hexanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Beta-phellandrene,beta.phellandrene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Limonene,limonene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Eucalyptol,eucalyptol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Benzyl alcohol,benzyl.alcohol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl 2-hexenoate,ethyl.hex..2E..enoate,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Phenylacetaldehyde,phenylacetaldehyde,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-β-ocimene,X.E..beta.ocimene,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.55e-16；231列全扫描最优=本列(dev=5.83e-16)，次优列=beta.phellandrene(dev=0.477)，差距≈0倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Prenyl isobutyrate,prenyl.isobutyrate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl furoate,ethyl.furoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+O-cresol,ortho.cresol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl 5-methylhexanoate,ethyl.5.methylhexanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-acetylpyrrole,X2.acetylpyrrole,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isoamyl lactate,isoamyl.lactate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-octanol,n.octanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Cis-linalool oxide,cis.linalool.oxide,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Meta-cymenene,meta.cymenene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Terpinolene,terpinolene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Linalool,linalool,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-nonanol,nonan.2.ol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-nonanal,n.nonanal,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-methyl-benzofuran,X2.methyl.benzofuran,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Heptyl acetate,heptyl.acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+4-methyl-1-pentanol,X4.methyl.1.pentanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Neo-allo-ocimene,neo.allo.ocimene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+X-methyl-1-octanol,x.methyl.1.octanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Trans-dihydro-β-terpineol,trans.dihydro.beta.terpineol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Cis-β-terpineol,cis.beta.terpineol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Y-methyl-1-octanol,y.methyl.1.octanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Camphor,camphor,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isobutyl hexanoate,isobutyl.hexanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.11e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Nerol oxide,nerol.oxide,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-2-nonenal,X.E..2.nonenal,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Cis-dihydro-β-terpineol,cis.dihydro.beta.terpineol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+4-ethyl-phenol,X4.ethyl.phenol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isoborneol,isoborneol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl benzoate,ethyl.benzoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-nonanol,n.nonanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Terpinen-4-ol,terpinen.4.ol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Diethyl succinate,diethyl.succinate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Vinyl caprylate,vinyl.caprylate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Alpha-terpineol,X1.alpha.terpineol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl linalool,ethyl..E..linalool,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl nicotinate,ethyl.nicotinate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.13e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Citronellol,citronellol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Nerol,nerol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+5-hydroxymethylfurfural,hydroxy.methyl.furfural,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ocimenone,E.ocimenone,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Cumin aldehyde,cumin.aldehyde,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl phenylacetate,ethyl.phenylacetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isopentyl hexanoate,isopentyl.hexanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Geraniol,geraniol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+β-cyclohomocitral,beta.cyclohomocitral,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Cinnamaldehyde,E.cinnamaldehyde,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-decanol,n.decanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Neryl formate,neryl.formate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+4-ethyl-guaiacol,X4.ethyl.guaiacol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-undecanone,X2.undecanone,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.13e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Trans-dihydro-α-terpinyl acetate,trans.dihydro.alpha.terpinyl.acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Terpinen-4-ol acetate,terpinen.4.ol.acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-undecanol,X2.undecanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Terpiryl acetate,delta.terpinyl.acetate,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.27e-16；231列全扫描最优=本列(dev=5.27e-16)，次优列=X.E..2.nonenal(dev=0.406)，差距≈0倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Methyl geranate,methyl.geranate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Car-3-en-2-one,car.3.en.2.one,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Dimethoxy-E-citral,dimethoxy..E..citral,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-butyl octanoate,X2.butyloctanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+4-methoxysalicylaldehyde,X4.methoxysalicylaldehyde,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl hydrocinnamate,ethyl.hydrocinnamate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Eugenol,eugenol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Gamma-nonalactone,gamma.nonalactone,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Methyl para-anisate,methyl.para.anisate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-β-damascenone,X.E..beta.damascenone,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.27e-16；231列全扫描最优=本列(dev=5.00e-16)，次优列=gamma.nonalactone(dev=0.335)，差距≈0倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl 9-decenoate,ethyl..9..decenoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Vanillin,vanillin,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.13e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Geosmin,geosmin,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Dodecanal,dodecanal,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"4,8-α-epoxy-caryophyllane",X4.8.alpha.epoxy.caryophyllane,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Caryophyllene,E.caryophyllene,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-α-ionone,X.E..alpha.ionone,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.55e-16；231列全扫描最优=本列(dev=5.55e-16)，次优列=ethyl.phenylacetate(dev=0.410)，差距≈0倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Perillyl acetate,perillyl.acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+β-humulene,beta.humulene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-phenyl ethyl butyrate,X2.phenyl.ethyl.butyrate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Z-β-farnesene,X.Z..beta.farnesene,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.55e-16；231列全扫描最优=本列(dev=5.55e-16)，次优列=pentyl.octanoate(dev=0.143)，差距≈0倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Pentyl octanoate,pentyl.octanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-β-farnesene,X.E..beta.farnesene,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.55e-16；231列全扫描最优=本列(dev=5.55e-16)，次优列=X2.pentyl.furan(dev=0.458)，差距≈0倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-methylbutyl octanoate,X2.methylbutyl.octanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Alpha-humulene,alpha.humulene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.13e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Neryl propanoate,neryl.propanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+9-epi-E-caryophyllene,X9.epi..E..caryophyllene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl cinnamate,ethyl..E..cinnamate,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Linalool isovalerate,linalool.isovalerate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+α-terpinyl isobutanoate,alpha.terpinyl.isobutanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-dodecanol,n.dodecanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Germacrene D,germacrene.D,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-β-ionone,X.E..beta.ionone,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.55e-16；231列全扫描最优=本列(dev=6.11e-16)，次优列=alpha.calacorene(dev=0.332)，差距≈0倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Valencene,valencene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Neryl isobutanoate,neryl.isobutanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Methyl isoeugenol,E.methyl.isoeugenol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.55e-16；231列全扫描最优=本列(dev=5.83e-16)，次优列=isomaltol(dev=0.570)，差距≈1倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Butylated hydroxytoluene,butylated.hydroxytoluene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.27e-16；231列全扫描最优=本列(dev=5.55e-16)，次优列=neryl.propanoate(dev=0.571)，差距≈1倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Z-nerolidol,Z.nerolidol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,fuzzy_待复核,fuzzy→已确认,确认（全列扫描 argmin=映射列，排他）,重算行max|Δρ|=5.83e-16；231列全扫描最优=本列(dev=5.83e-16)，次优列=ethyl.phenylacetate(dev=0.422)，差距≈0倍,1.csv给定值重算Spearman vs 2.csv行（250样本）
+α-calacorene,alpha.calacorene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+E-nerolidol,E.nerolidol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Tobacarol,dihydroisocaryophyllene.epoxide,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Caryophyllene alcohol,caryophyllene.alcohol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Neryl isovalerate,neryl.isovalerate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Spathulenol,spathulenol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Caryophyllene oxide,caryophyllene.oxide,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Humulene epoxide II,humulene.epoxide.II,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.11e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Allo-aromadendrene epoxide,alloaromadendrene.epoxide,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Epicubenol,X1.10.di.epi.cubenol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isopropyl laurate,isopropyl.laurate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"Caryophylla-4,8-dien-5-ol",caryophylla.4.12..8.13..dien.5.alpha.ol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Gamma-eudesmol,gamma.eudesmol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+α-muurolol,alpha.muurolol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=6.66e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"1,2-dihydro-8-hydroxy-2E-linalool",X1.2.dihydro.8.hydroxy..2E..linalool,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Tau-cadinol,tau.cadinol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Kongol,selin.11.en.4.alpha.ol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=6.11e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+α-eudesmol,alpha.eudesmol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+14-hydroxy-9-epi-(E)-caryophyllene,X14.hydroxy.9.epi..E..caryophyllene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Tau-muurolol,tau.muurolol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+N-tetradecanol,n.tetradecanol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Eoeniculin,foeniculin,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=4.58e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Cadalene,cadalene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"2,3-dihydro-farnesol",X2.3.dihydro.farnesol,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"E,Z-farnesal",X2E.6Z.farnesal,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Caryophyllene acetate,caryophyllene.acetate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+14-hydroxy-α-humulene,X14.hydroxy.alpha.humulene,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"Z,E-farnesal",X2Z.6E.farnesal,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"Z,Z-farnesol",X2Z.6Z.farnesol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"Z,E-farnesol",X2Z.6E.farnesol,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ambroxide,ambroxide,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Benzyl benzoate,benzyl.benzoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"2E,6E-methyl farnesoate",X2E.6E.methyl.farnesoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl tetradecanoate,ethyl.tetradecanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-ethylhexyl acrylate,X2.ethylhexylsalicylate,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.00e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isopropyl tetradecanoate,isopropyl.tetradecanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl pentadecanoate,ethyl.pentadecanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Methyl hexadecanoate,methyl.hexadecanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+"Z,Z-geranyl linalool",Z.Z.geranyl.linalool,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl hexadecanoate,ethyl.hexadecanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Manool oxide,manool.oxide,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+13-epi manool oxide,X13.epi.manool.oxide,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Isopropyl hexadecanoate,isopropyl.hexadecanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Manool,manool,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl octadecanoate,ethyl.octadecanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Ethyl pentanoate,ethyl.pentanoate,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.27e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+2-ethyl-3-methylpyrazine,X2.ethyl.3.methylpyrazine,direct,direct,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Total ester compounds,esters_sum,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Total hop aroma compounds,aroma_hops_sum,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Total acids,acids_sum,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）
+Total sulfur compounds,sulfur_sum,chemrow,chemrow,确认（重算偏差≈0）,重算行max|Δρ|=5.55e-16；对角自相关偏差=0.00e+00,1.csv给定值重算Spearman vs 2.csv行（250样本）

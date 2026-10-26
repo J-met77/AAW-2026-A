@@ -1,0 +1,9 @@
+﻿row,kind,jaccard
+full217,anchor_computed,0.166
+reps119,anchor_from_file,0.238
+rand119_0,random_subset,0.256
+rand119_1,random_subset,0.246
+rand119_2,random_subset,0.212
+rand119_3,random_subset,0.164
+rand119_4,random_subset,0.19
+rand119_mean,mean_of_5,0.214

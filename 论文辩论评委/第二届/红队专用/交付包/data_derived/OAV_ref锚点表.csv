@@ -1,0 +1,3 @@
+维度或化合物,OAV_ref值,区间,倍数依据,出处,DOI_or_link,性质
+通用（全部 OAV 锚定维度）,10,[10,100],OAV≥1=可感知；风味科学惯例 OAV≥10=风味主导贡献者（发酵香气文献中 OAV 10–44 的化合物被列为主导）；感知强度随刺激比对数增长（Fechner 律）支撑阈值之上跨一个数量级=等级表满格的设定,"González Álvarez M (2013) PhD thesis, Universidade de Vigo（OAV 定义与 10–44 主导区间引述）；通用 OAV 方法论惯例",https://investigo.biblioteca.uvigo.es/xmlui/bitstream/handle/11093/120/Gonz%C3%A1lez%C3%A1lvarez_Mariana_TD_2013.pdf,文献惯例+本文工作约定（双重性质 如实披露）
+t2n 专属核查,stale_hops 维不使用 OAV_ref（断链维度）,—,dms/diacetyl/t2n 感官维与同名化合物相关≈0/负（DG-A 断链披露）；t2n 阈值仅用于 Q3 缺陷约束,DG-A §一/§三-D3,—,既定裁定

@@ -1,0 +1,102 @@
+% =============================================================
+% s3_假设与符号.tex —— 三、模型假设与符号说明
+% 体例：符号表 31 行三线表（booktabs），\footnotesize+\tabcolsep=4pt；
+% 记号与全文公式一致，消歧性备注见表内"备注"列。
+% =============================================================
+
+\section{模型假设与符号说明}
+
+\subsection{基本假设}
+基于第二章的数据核验结论，本文采用以下五条工作假设。
+
+\textbf{假设1（样本同一性）}经啤酒编号（beer）核验的记录对应同一研究样本。
+
+\textbf{假设2（处理响应可比性，关键假设）}处理后响应在其原测量定义下具有可比性，
+但不假定可逆或保序于原始平均分。
+
+\textbf{假设3（折间交换性）}随机折测试与训练近似来自同一测量总体，
+交换性只作为区间校准的工作前提。
+
+\textbf{假设4（风格混杂代表性，关键假设）}风格是重要已观测混杂之一，
+但不能代表全部厂家、配方和工艺因素。
+
+\textbf{假设5（条件分布候选）}低复杂度条件分布可以作为统计候选模型，
+其适用性由留出诊断而非模型名称决定。
+
+\subsection{符号说明}
+
+本文统一记号约定：矩阵用大写字母，集合用花体字母，估计量以"$\widehat{\cdot}$"标记。
+为避免歧义，品评员集合记$\mathcal{R}_{id}$，Top3候选集记$\mathcal{T}_d$，生成训练、独立评价与真实留出三角色分别记$\mathcal{A}$、$\mathcal{B}$、$\mathcal{C}$，区间校准子集记$\mathcal{C}_{\mathrm{cal}}$（与留出角色$\mathcal{C}$区分），Cholesky因子$L$与损失$L_{\mathrm{in}}$、$L_{kd}$以下标区分，主要符号及其含义见表\ref{tab:symbols}。
+
+% 符号表：31 行三线表（booktabs）；相关符号合并同行；无分组标题行
+\begin{table}[htbp]
+  \centering
+  \caption{主要符号说明}
+  \label{tab:symbols}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}p{3.9cm}p{6.1cm}p{4.5cm}@{}}
+    \toprule
+    符号 & 含义 & 备注 \\
+    \midrule
+    $i,\;j,\;d,\;k,\;h$ & 样本、化学列、感官目标、外折、内折下标 &
+      $i\le250$，$j\le231$，$d\le50$ \\
+    $X,\;x_{ij},\;c_{ij}$ & 化学特征矩阵、主表存储值与可配对校准值 &
+      $X\in\mathbb{R}^{250\times231}$；部分列为$\log_{10}$存储 \\
+    $\ell_{ab}$ & 对数浓度差$x_a-x_b$ &
+      仅两端已证$\log_{10}$且同单位时可解释 \\
+    $Y,\;y_{id}$ & 处理后面板响应及其分量 &
+      $Y\in\mathbb{R}^{250\times50}$，监督对象 \\
+    $r_{itd},\;\mu_{td},\;\sigma_{td}$ & 品评员原始分与个人处理参数 &
+      未观测，不作已知事实 \\
+    $\mathcal{R}_{id}$ & 样本$i$、目标$d$汇总的品评员集合 &
+      由$\mathcal{T}_{id}$改记（消歧） \\
+    $s_i$ & 样本$i$的风格标签 & 22个细分风格 \\
+    $T_k,\;V_k,\;T_h^{\mathrm{in}},\;V_h^{\mathrm{in}}$ & 外训练、外测试集与内训练、内验证折 &
+      五外折$\times$三内折 \\
+    $s_{T_k,d}$ & 外训练中目标$d$的总体标准差 & 分母取ddof$=$0 \\
+    $\widehat y_{id},\;\widehat y_{id}^{(-k)},\;\widehat f_{d,\mathrm{proper}}$ &
+      对$y_{id}$的模型预测、折外预测与proper子集点模型 & 折外或部署口径随文说明 \\
+    $L_{\mathrm{in}},\;M$ & 内层选择损失与主指标 & 以$s_{T_k,d}$归一化 \\
+    $\mathcal{C}_{\mathrm{cal}}$ & 区间校准子集（40个校准样本下标集） &
+      由$\mathcal{C}$改记（消歧），见4.1节 \\
+    $a_{id},\;q_d,\;I_d(x)$ & 校准绝对残差、次序统计量与预测区间 &
+      $k=\lceil(40+1)\times0.9\rceil=37$ \\
+    $\rho_{jk},\;A_{jk}$ & 秩相关系数与有符号邻接矩阵 & 主阈值0.70 \\
+    $S,\;M_S,\;R(\cdot)$ & 风格哑变量矩阵、均值投影与秩标准化算子 &
+      投影去除风格均值部分 \\
+    $\widetilde X,\;\widetilde Y$ & 风格调整后的化学与响应矩阵 &
+      $\widetilde X=M_SR(X)$ \\
+    $\widehat B$ & 同时收缩（秩岭）回归系数估计 & 固定正则强度$25$ \\
+    $\mathcal{T}_d$ & 目标$d$的Top3候选集合 & 与$\mathcal{R}_{id}$相区分 \\
+    $\widehat\pi_{jd}$ & 候选$j$对目标$d$的入选频率 & 200次分层重采样，$b=1,\ldots,200$ \\
+    $J(U,V)$ & 两候选集的Jaccard一致性 & 刻画Top3重合程度 \\
+    $L_{kd},\;\Delta_{jd}$ & 外折目标损失与折外置换影响 &
+      正值表示依赖被扰信息 \\
+    $\mathcal{A},\;\mathcal{B},\;\mathcal{C}$ & 生成训练、独立评价、真实留出角色 &
+      按风格$s$子集记$\mathcal{A}_s$、$\mathcal{C}_s$；与$A_{jk}$区分（消歧） \\
+    $z,\;z^{*},\;\varepsilon,\;a_j$ & 231维工作坐标、生成样本、标准正态噪声与$\mathcal{A}$内列正值中位数 &
+      工作变换$\log\bigl(1+\max(c,0)/a_j\bigr)$；变换仅在$\mathcal{A}$内拟合 \\
+    $\widetilde\mu_s,\;\kappa,\;t$ & 收缩风格中心、收缩常数与生成温度 &
+      $\kappa=2$，$t=0.65$；$t$与式(1)品评员哑标局部区分 \\
+    $\widehat\Sigma,\;L$ & 收缩协方差及其Cholesky因子 &
+      $LL^{\mathsf T}=\widehat\Sigma$；与损失下标区分 \\
+    $\delta(a,b),\;\widehat{\mathcal E}(G,H)$ & 标准化欧氏距离与能量距离 &
+      定义于$\mathcal{B}$标准化空间 \\
+    $n_{\mathcal{A},s}$ & 风格$s$在$\mathcal{A}$中的样本数 &
+      正文简记$n_s$；样本数匹配评价使用 \\
+    $u(\alpha,\rho),\;\mu_S,\;\mu_T$ & 未约束迁移候选与源、目标风格中心 &
+      $\alpha$迁移强度，$\rho$残差保留 \\
+    $\mathcal{D},\;b_{\mathcal{D}},\;q_{\mathcal{D}},\;\widetilde v$ &
+      缺陷保护集、坐标上界、投影解与协方差调整候选 &
+      $u_{\mathcal{D}}$、$\widehat\Sigma_{\mathcal{D}\mathcal{D}}$、
+      $\widehat\Sigma_{\cdot\mathcal{D}}$为相应分量与子块；
+      DMS、DES、H$_2$S、MeSH为$\mu$g/L，余为mg/L \\
+    $v,\;e,\;P$ & 修复后迁移候选、风格中心差单位向量与正交投影矩阵 &
+      $e=(\mu_T-\mu_S)/\|\mu_T-\mu_S\|$，$P=I-ee^{\mathsf T}$；
+      与残差$e_i$下标区分 \\
+    $d_T,\;d_{\mathrm{change}},\;d_{\mathrm{ID}}$ &
+      目标距离、改动量与个体残差损失 & 逐源Pareto三目标 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

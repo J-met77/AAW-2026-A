@@ -1,0 +1,67 @@
+证据ID,状态,文稿定位,可写结论或预定检验,数值与口径,证据文件,文件内定位,外部来源与日期,结论边界或待补项
+D01,已核对数据,报告2.1；增补2.1,样本特征目标口径,250样本；226测量+5计算属性；50面板响应,[来源台账](<evidence/source_ledger.json>),claims.E01,https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec3；2026-10-23,226非样本数；231非全为直接单分子
+D02,已核对数据,报告2.1；增补2.1,只按唯一beer连接,感官及论坛表各213行ID不符且仅96唯一beer_id,[主键核验](<evidence/sample_alignment_summary.csv>),感官表与论坛表的全部记录,https://zenodo.org/records/10653704；2026-10-23,精度损失为数值形态解释；具体出错环节未知
+D03,已核对数据,报告2.1；增补2.2表1,公开S1/S4/S7为同批数据,逐表250行；最大差8.88e-16／1.11e-16／8.88e-16；缺失掩码一致,[公开附件比对](<evidence/public_attachment_alignment.csv>),feature_max_abs_difference及same_feature_missing_mask,https://zenodo.org/records/10653704；2026-10-23,标识符排除于特征差；不是新外部样本
+D04,已核对来源,报告2.2；增补2.3,先逐品评员缩放中心化再平均且参与不齐,七点量表；非啤酒级单一逆z变换,[来源台账](<evidence/source_ledger.json>),claims.E02,https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec21；2026-10-23,个人标准化范围及ddof未齐；正文公式为示意
+D05,已核对数据,报告2.2；增补2.3,处理后响应可训练而原始0—6保持NA,original_0_6_identified=false,[评分识别门禁](<evidence/score_identification_gate.json>),original_0_6_identified及necessary_missing_information,https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec21；2026-10-23,需逐品评员原分或有效锚与参与映射；ECDF仅代理
+D06,已核对数据,报告2.2；增补2.3,空白卡和缓存0不是评分锚,12卡无选择；600项summary缓存0,[卡片检查](<evidence/scoring_card_checks.csv>),各卡选择及summary缓存,本地只读核验；2026-10-23,子属性依赖大类；非50维独立原始观测
+D07,已核对数据,增补2.3,按语义处理卡片错误公式及别名,barnyard summary指AG76；卡正确位置AG90,[公式引用](<evidence/scoring_card_references.csv>),barnyard及别名对应记录,本地只读核验；2026-10-23,不复制错位；不凭化学浓度补监督目标
+D08,已核对数据,报告2.3；增补2.4,缺失不等于零也不证明MCAR,73／57750≈0.1264%；9列缺失,[缺失表](<evidence/missingness_231.csv>),missing_count,本地只读统计；2026-10-23,插补必须相应训练内拟合
+D09,已核对数据,报告2.3；增补2.4,前37列正校准配对支持log10,最大误差约2.93e-9；门限5e-8,[变换证据](<evidence/transform_evidence_70.csv>),37个log10_calibrated_positive_pairs记录,https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec26；2026-10-23,底数来自数值配对；不能逆还仪器零值
+D10,已核对数据,报告2.3；增补2.4,其余33可配对列并非逐值等同校准表,原生尺度规则下126条正值差异,[校准差异](<evidence/calibration_disagreements.csv>),全部差异记录,本地主表与作者校准表；2026-10-23,固定主表不静默替换；不沿用v1少数差异概述
+D11,已核对数据,报告2.3；增补2.4,三组预定log差具有同单位比值解释,六端点均log10且mg/L,[比值门禁](<evidence/q1_log_ratio_gate.csv>),全部3行,https://zenodo.org/records/10653704；2026-10-23,零替代处仅替代浓度比；不事后追加组合
+D12,已核对数据,报告2.3；增补2.4,五计算属性无已证完整公式,五项formula_verified均false,[公式门禁](<evidence/aggregate_formula_gate.csv>),全部5行,https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec3；2026-10-23,拟合系数不得称已知物理恒等式
+D13,已核对数据,报告2.3,异常队列不作为删点数,3392问题=2432外栅栏+887参考非正／缺失+73主表缺失,[来源报告](<evidence/report.md>),第3及7节；[问题队列](<evidence/anomaly_review_queue.csv>),本地统计；2026-10-23,同一单元可多条问题；不是3392错误值
+D14,已核对数据,增补2.1,风格不均衡限制少数风格估计,22风格；Blond31；Tripel28；Kriek10；Lambic11；Pils/Lager11；Faro3,[风格计数](<evidence/style_counts.csv>),全部22行,https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/；2026-10-23,风格非厂家批次；九轮非九独立总体
+D15,已核对数据,报告3.4；增补6.4表3,缺陷按原单位及双阈值分别核验,DMS ug/L且17.25／19；Diacetyl mg/L且0.29925／0.09；4VG mg/L且0.206333333／0.2,[保护端点](<evidence/protected_defect_units_thresholds.csv>),unit及concentration_rule及双阈值,https://zenodo.org/records/10653704；2026-10-23,感官参考不是LOD／LOQ或安全限值
+D16,已核对数据,报告3.4；增补6.4,缺阈值和缺化学映射保留未知,MeSH和nonenal阈值NA；Stale hops无已证一对一化学映射,[解释门禁](<evidence/score_identification_gate.json>),stale_hops_chemical_nonincrease_verifiable；端点表,https://zenodo.org/records/10653704；2026-10-23,未知不计通过；浓度不增不等于真实感官不增
+D17,已核对来源,报告2.2；增补2.3,公开QC脚本引用原分CSV但有限材料未定位,另次Validation只有8目标而非250×50逐品评员原分,[来源台账](<evidence/source_ledger.json>),claims.E04及E05,https://zenodo.org/records/10653704；2026-10-23,不作所有公开来源均不存在断言
+D18,已核对新增来源,报告2.2；增补2.3,出版社及公开文本代码补查不改变门禁,出版社23sheet；64页可提取PDF文本；9文本代码；2可见版本含受限旧版,[补查报告](<evidence/additional_search/report.md>),第1—5小节及第2节,https://www.nature.com/articles/s41467-024-46346-0；2026-10-23,未访问受限旧版；未穷尽图片OCR；S1/S4/S7校准表差0且卡字节同
+P01,冻结设计,报告3；增补3.2,模型执行前冻结本地协议,beer-research-v2-20261023-r1；SHA256=640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524,[基线清单](<baseline_manifest.json>),protocol_id及protocol_sha256及created_utc,本地冻结；2026-10-23,见过v1的同批探索；非外部预注册
+P02,冻结设计,报告3；增补3.2,保留原输入与历史指纹,198既有文件+8编号附件=206,[基线清单](<baseline_manifest.json>),legacy_file_count及official_inputs及files,本地指纹清单；2026-10-23,清单不等于执行后检查已通过；数据阶段另核数据说明文本
+Q1D01,冻结设计,报告3.1；增补4.1,同规格任务共享与化学对照,六候选；120树；max_features0.7；逐维叶3；其余叶3／8,[协议](<../../code/research_v2/protocol.json>),q1.candidates及forest及tie_order,本地冻结；2026-10-23,只允许训练内选择；不能用外层最小单行替换主结果
+Q1D02,冻结设计,报告3.1；增补4.2,内选MSE与外主NRMSE口径不同,原5外折3内折；外训练SD；折目标等权,[协议](<../../code/research_v2/protocol.json>),q1.selection_metric及primary_report_metric,本地冻结；2026-10-23,旧全Y SD只作旁列
+Q1D03,冻结设计,增补4.3,区间中心与校准器配套,proper160／cal40；名义90%；37阶次统计量,[协议](<../../code/research_v2/protocol.json>),q1.intervals,https://arxiv.org/abs/2107.07511v6；2026-10-23,逐目标边际非同时覆盖；不拼到full250点模型
+Q1D04,冻结设计,增补4.4,MCAR及乙醇锚MAR额外遮蔽外测,5／10／20%；各3seed；MAR高低3:1,[协议](<../../code/research_v2/protocol.json>),q1.missingness,本地冻结；2026-10-23,不重训重选；非全部真实缺失机制
+Q1D05,冻结设计,增补4.4,训练内OOD门限并保留全部样本,robust-z>5或NN训练LOO95%；GroupKFold5风格诊断,[协议](<../../code/research_v2/protocol.json>),q1.ood及style_extrapolation,本地冻结；2026-10-23,启发式不保证支持域；风格外推非外部厂家验证
+Q2D01,冻结设计,增补5.1,217单分子的两种风格调整证据,rank-z后残差Pearson；rank-ridge alpha25；全候选平均名次,[协议](<../../code/research_v2/protocol.json>),q2.candidate_set及primary_methods及consensus,本地冻结；2026-10-23,残差不二次标准化；非因果调整
+Q2D02,冻结设计,增补5.2,每次bootstrap重算完整选择流程,分层pairs200；ordinary pairs200,[协议](<../../code/research_v2/protocol.json>),q2.bootstrap,本地冻结；2026-10-23,频率不是真实重要性的概率
+Q2D03,冻结设计,增补5.2,组重建与成员匹配不确定性,complete-link；1-abs rho；主0.70及0.60／0.80敏感性,[协议](<../../code/research_v2/protocol.json>),q2.collinear_groups,本地冻结；2026-10-23,any-member频率有组大小优势
+Q2D04,冻结设计,增补5.3,性质不同的折外风格内置换,原5折；64树；各置换1次；delta MSE除外训练Y-SD²后折等权,[协议](<../../code/research_v2/protocol.json>),q2.nonlinear_crosscheck,本地冻结；2026-10-23,固定参考组全X描述性；小风格低检验力
+Q3D01,冻结设计,增补6.1,A生成B识别C留出隔离,原九轮成员顺序不变；各自拟合处理,[协议](<../../code/research_v2/protocol.json>),q3.splits及fitting,本地冻结；2026-10-23,C不选配置或参数；共享样本非独立轮次
+Q3D02,冻结设计,增补6.1,十配置含复制阳性对照,旧六+风格bootstrap+共享残差+rank8+copula,[协议](<../../code/research_v2/protocol.json>),q3.configs及new_configs,本地冻结；2026-10-23,复制法原NA保留；不当独立生成成果
+Q3D03,冻结设计,增补6.2,匹配n_A再算三目标能量距离,每风格40谱；无放回20MC；同C且真实A—C同n基线,[协议](<../../code/research_v2/protocol.json>),q3.primary_metric,本地冻结；2026-10-23,20MC不增加真实样本
+Q3D04,冻结设计,增补6.2,距离多样性和复制风险共同报告,近复制门限0.1×median C到all_A最近距离；退化NA,[协议](<../../code/research_v2/protocol.json>),q3.near_copy_definition,本地冻结；2026-10-23,不用于选择；不提供隐私或无记忆保证
+Q3D05,冻结设计,增补6.2,无公式时只作经验组成诊断,A内226非聚合特征；Ridge alpha10；三折描述性90%残差带,[协议](<../../code/research_v2/protocol.json>),q3.aggregate_policy,本地冻结；2026-10-23,非硬恒等式或严格预测区间
+Q3D06,冻结设计,增补6.3,每源三目标Pareto及固定代表,64候选；dT／dChange／dID；容差1e-10,[协议](<../../code/research_v2/protocol.json>),q3.migration.objectives_minimize及pareto,本地冻结；2026-10-23,alpha0原NA精确谱1次；repair后不称全局QP最优
+Q3D07,冻结设计,增补6.3,代表需在双0.5预算内且严格改善否则回退,0.25／0.5／1预算敏感性；B只事后评分,[协议](<../../code/research_v2/protocol.json>),q3.migration.representative及external_scoring,本地冻结；2026-10-23,统计预算非安全界；不把回退计迁移成功
+Q3D08,冻结设计,增补6.4,化学保护与感官代理分开,九项原单位逐源不增；缺源零输出仅非负假设,[协议](<../../code/research_v2/protocol.json>),q3.migration.constraints及missing_defect_policy及sensory_proxy,本地冻结；2026-10-23,未知不计通过；Q1只诊断
+R01,已实跑且独立复核,报告3.1；增补7.1表4,选择器相对同折v1只有小幅改善,主0.861376对0.868128；RMSE0.480869；宏R²0.238311；约0.78%改善,[Q1完整指标](<q1/metrics.csv>),NestedSelector与LegacyExtraTrees及全部六候选,本轮真实运行,非原分误差；非显著稳定优胜
+R02,已实跑且独立复核,报告3.1；增补7.1,外折选择和单折恶化保留,I／G／I／I／G；折4差+0.004194；full250由另内CV选I叶3,[配对差](<q1/paired_fold_differences.csv>),NestedSelector对LegacyExtraTrees；[选择](<q1/selection.csv>),本轮真实运行,Individual单行更低也不替换主选择器；Chem未赢主内选；删sum几乎无益
+R03,已实跑且独立复核,报告3.1；增补7.2表5,覆盖和宽度共同评价且组误差不均,总体89.104%；宽1.457738；84%—94%；29／50低于90%,[区间目标表](<q1/interval_per_target.csv>),coverage及mean_width；[组区间](<q1/interval_group.csv>),本轮真实运行,非每目标或同时90%保证；200点模型与160校准中心不同
+R04,已实跑且独立复核,报告3.1；增补7.2,所有维度R²正不等于都可靠,F_malt_grain0.000511；diacetyl0.003726；F_esters_flower0.007317,[逐维误差](<q1/per_target_metrics.csv>),NestedSelector的50行,本轮真实运行,保留近零属性及barnyard／stale_hops弱预测
+R05,已实跑且独立复核,报告3.1；增补7.2表6,两种人工缺失下误差恶化,MCAR5／10／20为0.864678／0.871136／0.884713；MAR为0.863872／0.869668／0.878167,[缺失汇总](<q1/missingness_summary.csv>),六行均值与seed SD；[实际遮蔽](<q1/missingness_fold.csv>),本轮真实运行,不外推MNAR；未验证缺失下区间覆盖
+R06,已实跑且独立复核,报告3.1；增补7.2,OOD规则近饱和是失败边界,245／250=98%flag；NN18均被z规则包含；未flag5且3折非空,[OOD分层](<q1/ood_stratified_metrics.csv>),n及nonempty_folds；[逐样本](<q1/ood_diagnostics.csv>),本轮真实运行,不当有效拒绝器或概率；分层NRMSE不能按n还原整体
+R07,已实跑且独立复核,报告3.1；增补7.2,风格外推较随机折难,NRMSE0.894281；宏R²0.185512,[风格外推](<q1/style_extrapolation_summary.json>),固定JointET叶3及GroupKFold5,本轮真实运行,是同批风格诊断非新厂家批次外部验证
+R08,已实跑且独立复核,报告3.2；增补7.3,主单体频率和跨方法一致性有限,均频0.329867；中位0.255；28／150≥0.5；ordinary0.3164；Jaccard0.098,[Q2摘要](<q2/summary.json>),primary_top3及mean_method_jaccard；[150Top3](<q2/top3_all_50_dimensions.csv>),本轮真实运行,相对v1均频0.3751不可直接推断改进或退步；方法重采样已变
+R09,已实跑且独立复核,报告3.2；增补7.3表7,全部主方向反转保留,2723／10850全对反转；主5／150；bitternes／Phenethyl acetate 0.0498→−0.2838,[主反转](<q2/top3_marginal_adjusted_sign_reversals.csv>),全部5行；[全反转](<q2/all_marginal_adjusted_sign_reversals.csv>),本轮真实运行,调整风格不等于控制所有混杂或化学作用方向
+R10,已实跑且独立复核,报告3.2；增补7.3,部分共线结构重复但不是组因果效应,0.70组182含26多成员；成员重现0.762885；匹配Jaccard0.889613,[组匹配](<q2/group_matching_uncertainty.csv>),多成员组汇总；[摘要](<q2/summary.json>),本轮真实运行,参考组全X描述性；any-member频率有大小优势
+R11,已实跑且独立复核,增补7.3,单体与组证据不等价,diacetyl两酯组any77.5%对max54.5%且置换0.012212；F_hops_woody三酯组49.5%但置换−0.001036,[全组证据](<q2/all_group_target_evidence.csv>),目标及G70_007／G70_173；[解释](<q2/report.md>),本轮真实运行,不把两酯写成直接产生双乙酰；组频率非效应置信区间
+R12,已实跑且独立复核,报告3.2；增补7.3,置换负结果和低检验力不能隐藏,单列5478／10850负；组4591／9100负；singleton33／250；实值改变0.5655,[Q2摘要](<q2/summary.json>),nonlinear全部字段；[扰动数](<q2/permutation_effective_counts.csv.gz>),本轮真实运行,一次置换及小风格限制；负或零不证明无依赖
+R13,已实跑且独立复核,报告3.2；增补7.4表8,化学先验成功失败并列,27先验18未入；Diacetyl31且0%；DMS79且2%；nonenal185且0%；乳酸lactic197,[先验反例](<q2/chemical_prior_audit_and_counterexamples.csv>),consensus_rank及frequency及delta；[化学来源](<q2/chemical_source_ledger.json>),https://www.mdpi.com/2304-8158/14/24/4287；2026-10-23,描述级先验非本数据独立验证；不硬包装代理机制
+R14,已实跑且独立复核,报告3.3；增补7.5表9,匹配样本数后十配置均差于实谱基线,真实A—C0.565849；main0.645666；rank8最小0.641233,[生成汇总](<q3/summary_metrics.csv>),全部10行及matched_baseline,本轮真实运行,三目标距离与22风格多样性不是同一平均对象；SD非独立置信区间
+R15,已实跑且独立复核,报告3.3；增补7.5,距离多样性结构识别与复制各有代价,低温多样性0.3318；全温0.8651但识别0.3247；复制对照1；共享残差近复制0.010985,[生成汇总](<q3/summary_metrics.csv>),recognition及diversity_ratio及correlation_MAE及exact_copy及near_copy,本轮真实运行,不按C换main；无精确复制不等于无记忆
+R16,已实跑且独立复核,报告3.3；增补7.5,main识别更好也不能证明分布更真实,Tripel生成识别0.5972对C0.3556；匹配ED0.364973对实谱0.290933,[三目标结果](<q3/target_styles_summary.csv>),main的Tripel／Kriek／Lambic,本轮真实运行,样本数匹配主指标不能由全40谱小距离替代
+R17,已实跑且独立复核,增补7.5,裁剪及经验组成诊断只是统计修复,main裁剪0.043924；全温0.102942；无收缩0.088500；五公式仍false,[逐轮生成](<q3/evaluation_splits.csv>),clipping九轮均值；[经验带](<q3/aggregate_diagnostics.csv.gz>),本轮真实运行,带内非组成正确；带外非直接物理错误
+R18,已实跑且独立复核,报告3.4；增补7.6表10,迁移的目标收益需要个体代价,全11源目标0.947945→0.524522；改动0.474300；dID0.364045；回退0,[预算敏感性](<q3/migration_budget_sensitivity.csv>),split=-1按budget0.25／0.5／1；[代表](<q3/migration_selected.csv>),本轮真实运行,全量部署描述非泛化；统计预算非安全界
+R19,已实跑且独立复核,报告3.4；增补7.6表11,新代表更近均值但较旧端点识别差且个体损失大,pooled原／旧／新识别0.030303／0.181818／0.090909；旧dID0.207156→新0.400840,[同源汇总](<q3/migration_point_comparison_summary.csv>),pooled33及equal9两种权重；[逐轮](<q3/migration_point_comparison_by_split.csv>),同33次C源真实对照,33为11酒重复出现；pooled和split均值不混比；不能称新方案更保个体
+R20,已实跑且独立复核,报告3.4；增补7.6,化学已知配对不增与未知分开,97观测配对不增；2源Diacetyl未知；9／11完整源证书,[缺陷证书](<q3/migration_defects.csv.gz>),split=-1且所选candidate；[代表](<q3/migration_selected.csv>),本轮真实运行,Beer119／28缺源；零输出仅非负假设；unknown不计通过
+R21,已实跑且独立复核,报告3.4；增补7.6表12,平均下降仍可有个体感官代理恶化,Stale hops5／11增加；X4vg11／11增加；diacetyl4／11及dms2／11增加,[感官诊断](<q3/sensory_transfer_diagnostics.csv>),全部50维550行；9相关目标的mean／max／不增数,本轮真实运行,Q1 v1已见原酒；诊断不参与选择也不是真实品评
+R22,作者对照并经独立复核,报告3.4；增补7.7,告警保留并以不同算法核对受检数值,首跑41292；后续次数随诊断replay命令变化；238数组对照过；三乘法差≤7.99e-15,[数值收据](<q3/numerical_crosschecks.json>),all_passed及误差；[原收据](<q3/initial_run_receipt.json>)及[位置告警](<q3/warnings.json>)；[独立乘法](<audit/q3_numeric_products.json>),作者真实数值核验,底层根因仍未识别；独立计算审计见A03；非实酒验证
+R23,作者对照并经独立复核,报告3.4；增补7.7,非收敛点作为有限可行算法候选保留,3非收敛；0被选；2 Pareto；最大投影梯度1.91e-9；独立上界残差≤2.22e-16,[求解收据](<q3/solver_receipt.json>),[独立求解复核](<audit/q3_solver_events.json>),作者真实数值核验,不称全局QP最优或repair后的最优性
+R24,已实跑且独立复核,增补7.6,浓度不增没有消除既有超阈,全11源75已知阈值配对；mean15→15；median17→17,[双阈值汇总](<q3/migration_threshold_summary.csv>),full11_descriptive的七个已知阈值端点,本轮真实运行,超阈量按物质原单位核对；不混加ug/L和mg/L
+A01,数据阶段检查,报告1,仅数据阶段事实可重复,11项true；六核心产物字节一致；exit0,[数据复跑](<evidence/replay_checks.json>),checks；[11项检查](<evidence/checks.json>),本地数据阶段记录,不代替模型独立审计或整链复现
+A02,作者自测非独立审计,报告1；增补9,作者各线验证范围分列,Q1作者14项通过；Q2作者复算及29产物语义双跑一致,[Q1作者验证](<q1/validation.json>),n_checks；[Q2作者复跑](<q2/replay_checks.json>),作者真实运行收据,作者自测不替代A03独立审计；Q3数值事件见R22／R23
+A03,独立计算审计通过,报告7.1及7.3；增补9,完整五部分独立重算及隔离核验通过,1112项0失败；8完整性+56溯源+383Q1+118Q2+544Q3+3运行；exit0,[独立审计](<audit/checks.json>),complete_audit及check_count及failure_count；[报告](<audit/report.md>)及[审阅](<audit/code_review.md>),独立audit实际收据,非外部科学／物理验证；Q1非第二次330拟合；未删失败历史
+A04,整链及最终核验通过,报告7.2；增补9,五步完整重训和科学产物旧指纹一致且最终只读核验通过,104／104语义及字节一致；rtol1e-9／atol1e-11；206旧文件+4gate+23源码不变；626.55s；最终verify pass,[整链收据](<reproduction_checks.json>)及[最终核验](<verification_checks.json>),status及scientific_replay及integrity及source_tree_sha256；[当前Q3](<q3/checks.json>)24项且replay=true,Lead实际完整重训及最终核验收据,计算重现非外部验证；独立审计仍1112项0失败；verify-only不重训
+X01,现实待办,报告6；增补8,计算不能替代现实新证据,原分参数；主办方确认；五公式及LOD／LOQ；新厂家批次；盲品加标；酿造,[协议](<../../code/research_v2/protocol.json>),not_completed_by_computation,来源调查及冻结协议,现实工作未完成；原作者干预不算本队验证

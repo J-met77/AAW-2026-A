@@ -1,0 +1,97 @@
+﻿原始名称,桥接目标代码,来源表,桥接路径,匹配方式,桥接表键原值,目标核验,备注
+Malt aroma - overall,A_malt_all,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt aroma - overall,∈4.csv,长名与官方键逐字一致
+Malt aroma - grain,A_malt_grain,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt aroma - grain,∈4.csv,长名与官方键逐字一致
+Malt aroma - bread,A_malt_bread,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt aroma - bread,∈4.csv,长名与官方键逐字一致
+Malt aroma - caramel,A_malt_cara,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt aroma - caramel,∈4.csv,长名与官方键逐字一致
+Malt aroma - smoked,A_malt_burn,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt aroma - smoked,∈4.csv,语义命名变体（burn↔smoked），官方表桥接
+Hops aroma - overall,A_hops_all,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops aroma - overall,∈4.csv,长名与官方键逐字一致
+Hops aroma - citrus,A_hops_citrus,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops aroma - citrus,∈4.csv,长名与官方键逐字一致
+Hops aroma - tropical fruit,A_hops_tropical,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops aroma - tropical fruit,∈4.csv,长名与官方键逐字一致
+Hops aroma - grassy,A_hops_noble,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops aroma - grassy,∈4.csv,语义命名变体（noble↔grassy），官方表桥接
+Hops aroma - woody,A_hops_woody,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops aroma - woody,∈4.csv,长名与官方键逐字一致
+Esters aroma - overall,A_esters_all,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters aroma - overall,∈4.csv,长名与官方键逐字一致
+Esters aroma - nail polish,A_esters_ethac,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters aroma - nail polish,∈4.csv,语义命名变体（ethac↔nail polish），官方表桥接
+Esters aroma - banana,A_esters_isoaa,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters aroma - banana,∈4.csv,语义命名变体（isoaa↔banana），官方表桥接
+Esters aroma - floral,A_esters_flower,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters aroma - floral,∈4.csv,长名与官方键逐字一致
+Esters aroma - fruity,A_esters_fruity,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters aroma - fruity,∈4.csv,长名与官方键逐字一致
+Malt taste - overall,F_malt_all,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt taste - overall,∈4.csv,长名与官方键逐字一致
+Malt taste - grain,F_malt_grain,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt taste - grain,∈4.csv,长名与官方键逐字一致
+Malt taste - bread,F_malt_bread,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt taste - bread,∈4.csv,长名与官方键逐字一致
+Malt taste - caramel,F_malt_cara,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt taste - caramel,∈4.csv,长名与官方键逐字一致
+Malt taste - smoked,F_malt_burn,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Malt taste - smoked,∈4.csv,语义命名变体（burn↔smoked），官方表桥接
+Hops taste - overall,F_hops_all,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops taste - overall,∈4.csv,长名与官方键逐字一致
+Hops taste - citrus,F_hops_citrus,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops taste - citrus,∈4.csv,长名与官方键逐字一致
+Hops taste - tropical fruit,F_hops_tropical,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops taste - tropical fruit,∈4.csv,长名与官方键逐字一致
+Hops taste - grassy,F_hops_noble,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops taste - grassy,∈4.csv,语义命名变体（noble↔grassy），官方表桥接
+Hops taste - woody,F_hops_woody,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Hops taste - woody,∈4.csv,长名与官方键逐字一致
+Esters taste - overall,F_esters_all,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters taste - overall,∈4.csv,长名与官方键逐字一致
+Esters taste - nail polish,F_esters_ethac,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters taste - nail polish,∈4.csv,语义命名变体（ethac↔nail polish），官方表桥接
+Esters taste - banana,F_esters_isoaa,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters taste - banana,∈4.csv,语义命名变体（isoaa↔banana），官方表桥接
+Esters taste - floral,F_esters_flower,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters taste - floral,∈4.csv,长名与官方键逐字一致
+Esters taste - fruity,F_esters_fruity,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Esters taste - fruity,∈4.csv,长名与官方键逐字一致
+Acidity,acidity,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Acidity,∈4.csv,长名与官方键逐字一致
+Bitterness,bitternes,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Bitterness,∈4.csv,长名与官方键逐字一致
+Sweetness,sweetness,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Sweetness,∈4.csv,长名与官方键逐字一致
+4-vinyl guaiacol,X4vg,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,4-vinyl guaiacol,∈4.csv,长名与官方键逐字一致
+Diacetyl,diacetyl,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Diacetyl,∈4.csv,长名与官方键逐字一致
+Dimethyl sulfide,dms,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Dimethyl sulfide,∈4.csv,长名与官方键逐字一致
+Metallic,metallic,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Metallic,∈4.csv,长名与官方键逐字一致
+Stale hops,stale_hops,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Stale hops,∈4.csv,长名与官方键逐字一致
+Trans-2-nonenal,t2n,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Trans-2-nonenal,∈4.csv,长名与官方键逐字一致
+Orange,orange,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Orange,∈4.csv,长名与官方键逐字一致
+Coriander,coriander,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Coriander,∈4.csv,长名与官方键逐字一致
+Clove,clove,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Clove,∈4.csv,长名与官方键逐字一致
+Lactic acid,lactic,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Lactic acid,∈4.csv,长名与官方键逐字一致
+Acetic acid,acetic,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Acetic acid,∈4.csv,长名与官方键逐字一致
+Barnyard,barnyard,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Barnyard,∈4.csv,长名与官方键逐字一致
+Alcohol,alcohol,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Alcohol,∈4.csv,长名与官方键逐字一致
+Carbonation,co2,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Carbonation,∈4.csv,长名与官方键逐字一致
+Aftertaste,aftertaste,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Aftertaste,∈4.csv,长名与官方键逐字一致
+Body,body,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,Body,∈4.csv,长名与官方键逐字一致
+"Overall appreciation
+(Trained panel)",overall,5.csv,5.csv索引长名 → 8.xlsx!Sensory names.CleanName_PanelFeedback → R_name → 4.csv列,规范化匹配,"Overall appreciation_x000D_
+(Trained panel)",∈4.csv,空白/换行差异，规范化匹配
+Ethyl acetate,ethyl_acetate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ethyl acetate,∈1.csv,行名与官方键逐字一致
+Ethyl decanoate,ethyl_decanoate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ethyl decanoate,∈1.csv,行名与官方键逐字一致
+Ethyl hexanoate,ethyl_hexanoate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ethyl hexanoate,∈1.csv,行名与官方键逐字一致
+Ethyl octanoate,ethyl_octanoate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ethyl octanoate,∈1.csv,行名与官方键逐字一致
+Ethyl propionate,ethyl_propionate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ethyl propionate,∈1.csv,行名与官方键逐字一致
+Isobutyl acetate,isobutyl_acetate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Isobutyl acetate,∈1.csv,行名与官方键逐字一致
+Isoamyl acetate,isopentyl_acetate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Isoamyl acetate,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Octyl acetate,octyl_acetate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Octyl acetate,∈1.csv,行名与官方键逐字一致
+Phenethyl acetate,phenethyl_acetate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Phenethyl acetate,∈1.csv,行名与官方键逐字一致
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ethyl 2-methylbutyrate,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Ethyl 3-methylbutyrate,ethyl_isovalerate,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ethyl 3-methylbutyrate,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Ethanol,ethanol..v.v.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ethanol,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Isoamyl alcohol,isoamyl_alcohol,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Isoamyl alcohol,∈1.csv,行名与官方键逐字一致
+Isobutanol,isobutanol,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Isobutanol,∈1.csv,行名与官方键逐字一致
+Phenethyl alcohol,phenethyl_alcohol,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Phenethyl alcohol,∈1.csv,行名与官方键逐字一致
+Glycerol,glycerol,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Glycerol,∈1.csv,行名与官方键逐字一致
+Iso-alpha acids,bitterness,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Iso-alpha acids,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Alpha-humulene,alpha.humulene,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name → field_name_R → 1.csv列,规范化匹配,Alpha-humulene,∈1.csv,行名与官方键逐字一致
+Caryophyllene,E.caryophyllene,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Caryophyllene,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Alpha-terpineol,X1.alpha.terpineol,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name → field_name_R → 1.csv列,规范化匹配,Alpha-terpineol,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Citronellol,citronellol,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Citronellol,∈1.csv,行名与官方键逐字一致
+Geraniol,geraniol,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Geraniol,∈1.csv,行名与官方键逐字一致
+Linalool,linalool,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Linalool,∈1.csv,行名与官方键逐字一致
+Z-nerolidol,Z.nerolidol,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Z-nerolidol,∈1.csv,行名与官方键逐字一致
+Acetic acid,acetic_acid.g.L.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Acetic acid,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Lactic acid,lactic_acid.mg.L.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Lactic acid,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Diacetyl,X2.3.butanedione,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Diacetyl,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+4-vinylguaiacol,X4VG,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,4-vinylguaiacol,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Acetaldehyde,acetaldehyde,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Acetaldehyde,∈1.csv,行名与官方键逐字一致
+Carbon disulfide,CS2,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Carbon disulfide,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Dimethyl sulfide,DMS,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Dimethyl sulfide,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Diethyl sulfide,DES,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Diethyl sulfide,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Hydrogen sulfide,H2S,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Hydrogen sulfide,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Methanethiol,MeSH,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Methanethiol,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Sulfur dioxide,SO2.mg.L.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Sulfur dioxide,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Carbon dioxide,CO2.PSI.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Carbon dioxide,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+pH,pH,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,pH,∈1.csv,行名与官方键逐字一致
+Ammonia,ammonia.mg.L.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Ammonia,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Betaglucan,betaglucan.mg.L.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Betaglucan,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Color,color.EBC.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Color,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Iron,iron,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Iron,∈1.csv,行名与官方键逐字一致
+Protein,protein.g.L.,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Protein,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Sugars,GFS,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Sugars,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接
+Caloric value,kcalperc,6.csv,6.csv行名 → 8.xlsx!Sensory thresholds.chemical_name_short → field_name_R → 1.csv列,规范化匹配,Caloric value,∈1.csv,目标代码与行名非字面对应（同物异名/代码含X前缀或单位后缀），官方表桥接

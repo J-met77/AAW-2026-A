@@ -1,0 +1,17 @@
+{
+  "scope": "Bibliographic metadata only; no new chemical or experimental validation.",
+  "accessed_date_local": "2026-10-24",
+  "source_url": "https://api.crossref.org/works/10.3390/foods14244287",
+  "doi": "10.3390/foods14244287",
+  "title": "Beer Aroma Compounds: Key Odorants, Off-Flavour Compounds and Improvement Proposals",
+  "first_three_authors": ["Șutea, Corina Maria", "Mudura, Elena", "Pop, Carmen Rodica"],
+  "author_count": 10,
+  "container_title": "Foods",
+  "volume": "14",
+  "issue": "24",
+  "article_number": "4287",
+  "published_online": "2025-12-12",
+  "publisher": "MDPI AG",
+  "article_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+  "use": "Complete missing author names and DOI in main-manuscript reference [5]; not a source of new model claims."
+}

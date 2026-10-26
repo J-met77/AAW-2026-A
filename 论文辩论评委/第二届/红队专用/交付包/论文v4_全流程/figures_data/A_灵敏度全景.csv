@@ -1,0 +1,25 @@
+﻿面板,参数,取值,落盘出处文件
+(a),τ=0.3 社区数,35,工作\results\问题2_汇总.json（tau_stats）
+(a),τ=0.3 边数,3476,工作\results\问题2_汇总.json（tau_stats）
+(a),τ=0.4 社区数（主值）,46,工作\results\问题2_汇总.json（tau_stats）
+(a),τ=0.4 边数,1571,工作\results\问题2_汇总.json（tau_stats）
+(a),τ=0.5 社区数,34,工作\results\问题2_汇总.json（tau_stats）
+(a),τ=0.5 边数,628,工作\results\问题2_汇总.json（tau_stats）
+(b),OAV_ref 10→100 化学锚维维度间结构相关,0.782（0.7824496008530608）,工作\results\问题1_验证族.json（D1_OAVref敏感性 键）；工作\results\figures_data\D1_OAVref敏感性.csv（spearman_s10_s100 列〔派生〕交叉核）
+(b),OAV_ref 10→100 逐维 Spearman 中位（排序保持）,0.919（0.9187781045619801）,工作\results\问题1_验证族.json（D1_OAVref敏感性 键）；工作\results\figures_data\D1_OAVref敏感性.csv（spearman_s10_s100 列〔派生〕交叉核）
+(b),OAV_ref 10→100 逐维 Spearman 最小（最差维 coriander）,0.109（0.10932607756185053）,工作\results\问题1_验证族.json（D1_OAVref敏感性 键）；工作\results\figures_data\D1_OAVref敏感性.csv（spearman_s10_s100 列〔派生〕交叉核）
+(c),λ=0.5 档风格数（全过门 4/4）,4〔派生计数〕,工作\results\问题3_质量门覆盖.json（lam_default/passed〔派生计数〕）
+(c),λ=0.7 档风格数（全过门 9/9）,9〔派生计数〕,工作\results\问题3_质量门覆盖.json（lam_default/passed〔派生计数〕）
+(c),λ=0.85 档风格数（全过门 9/9）,9〔派生计数〕,工作\results\问题3_质量门覆盖.json（lam_default/passed〔派生计数〕）
+(c),过门合计（缺省=实用、重试 0、未调档）,22/22,工作\results\问题3_质量门覆盖.json（lam_default/passed〔派生计数〕）
+(d),EN~MDI Top-3 Jaccard 去共线前→后,0.172→0.238,工作\results\问题2_汇总.json（jaccard_pre/post）；工作\results\figures_data\F3_Jaccard.csv 同值
+(d),EN~PERM Top-3 Jaccard 去共线前→后,0.15→0.238,工作\results\问题2_汇总.json（jaccard_pre/post）；工作\results\figures_data\F3_Jaccard.csv 同值
+(d),MDI~PERM Top-3 Jaccard 去共线前→后,0.688→0.682,工作\results\问题2_汇总.json（jaccard_pre/post）；工作\results\figures_data\F3_Jaccard.csv 同值
+(e),t2n 阈值 0.035 严格口径达标,44/44（strict_ok_all=True）,工作\results\问题3_t2n阈值敏感性.csv（strict_ok_all 列）；44=11 款×4 化合物见数字底表 §3.5
+(e),t2n 阈值 0.05 严格口径达标,44/44（strict_ok_all=True）,工作\results\问题3_t2n阈值敏感性.csv（strict_ok_all 列）
+(e),t2n 阈值 0.1 严格口径达标,44/44（strict_ok_all=True）,工作\results\问题3_t2n阈值敏感性.csv（strict_ok_all 列）
+(f),节点数 全口径→纯化合物子图,231→217,工作\results\问题2_汇总.json（n_communities/n_reps/tau_stats[0.4].edges）+ figures_data\F2_网络节点.csv 行数〔派生〕；工作\results\问题2_化合物子图敏感性_汇总.json（nodes）
+(f),边数 全口径→纯化合物子图,1571→1484,工作\results\问题2_汇总.json（n_communities/n_reps/tau_stats[0.4].edges）+ figures_data\F2_网络节点.csv 行数〔派生〕；工作\results\问题2_化合物子图敏感性_汇总.json（edges；F2_网络边.csv 双源）
+(f),社区数 全口径→纯化合物子图,46→45,工作\results\问题2_汇总.json（n_communities/n_reps/tau_stats[0.4].edges）+ figures_data\F2_网络节点.csv 行数〔派生〕；工作\results\问题2_化合物子图敏感性_汇总.json（n_comm）
+(f),代表数 全口径→纯化合物子图,119→113,工作\results\问题2_汇总.json（n_communities/n_reps/tau_stats[0.4].edges）+ figures_data\F2_网络节点.csv 行数〔派生〕；工作\results\问题2_化合物子图敏感性_汇总.json（n_reps）
+(f),Top-1 更替维数 = 口径必然 + 排序敏感,37 = 27 + 10（10=37−27〔派生〕）,工作\results\问题2_化合物子图敏感性_汇总.json（top1_change / dims_with_nonmol_top1）

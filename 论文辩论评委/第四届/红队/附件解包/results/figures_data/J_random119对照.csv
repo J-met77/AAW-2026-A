@@ -1,0 +1,9 @@
+﻿subset,jaccard,kind,note
+subset_0,0.208,random119,"217池随机119列子集（rng=default_rng(seed_of(17)=17042), EN~MDI Top-3 Jaccard 50维均值"
+subset_1,0.194,random119,"217池随机119列子集（rng=default_rng(seed_of(17)=17042), EN~MDI Top-3 Jaccard 50维均值"
+subset_2,0.242,random119,"217池随机119列子集（rng=default_rng(seed_of(17)=17042), EN~MDI Top-3 Jaccard 50维均值"
+subset_3,0.21,random119,"217池随机119列子集（rng=default_rng(seed_of(17)=17042), EN~MDI Top-3 Jaccard 50维均值"
+subset_4,0.212,random119,"217池随机119列子集（rng=default_rng(seed_of(17)=17042), EN~MDI Top-3 Jaccard 50维均值"
+full217,0.166,anchor_computed,217 全池同规格实测基线（本脚本）
+decorrelated119,0.238,anchor_from_file,0.238 出处=工作/results/问题2_方法间Jaccard.csv 去共线后 EN~MDI
+mean_of_5,0.213,mean_of_5,subset_0..4 均值（正式种子）

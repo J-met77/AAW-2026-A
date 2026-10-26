@@ -1,0 +1,191 @@
+{
+  "Q1": {
+    "n_chem_anchor": 25,
+    "n_stat_anchor": 25,
+    "V1_化学vs统计_加权κ_均值": 0.1277121894710963,
+    "V1_可计算维数": 16,
+    "V2_等级翻转率": 0.31629056,
+    "V2b_跳级率_|d|>=2": 0.08556936,
+    "V2c_最大跳级": 6,
+    "V1b_锚定ρ_CI": {
+      "bitternes": [
+        0.5992995349986002,
+        0.749826781210045
+      ],
+      "X4vg": [
+        0.3583562655303086,
+        0.5696992926333986
+      ],
+      "metallic": [
+        0.13000542853025165,
+        0.3590264368808877
+      ],
+      "orange": [
+        0.16555573120087752,
+        0.4036283471331603
+      ],
+      "coriander": [
+        0.07500784435342386,
+        0.3100294684662702
+      ],
+      "clove": [
+        0.21036228056252482,
+        0.4480300288385717
+      ],
+      "lactic": [
+        0.32711479975472413,
+        0.5371933357126718
+      ],
+      "acetic": [
+        0.24807219699026473,
+        0.46178737551960614
+      ],
+      "alcohol": [
+        0.76805238127738,
+        0.8584335874670024
+      ]
+    },
+    "V3_结构相关vs5csv": 0.804715388408634,
+    "V4_状态": "逐单元格复算见 问题2_6csv复算对照.csv（第二复现证明）",
+    "V5_表面效度": {
+      "Tripel": {
+        "A_esters_fruity": 2.0,
+        "F_esters_fruity": 2.0,
+        "acetic": 1.0,
+        "lactic": 0.0,
+        "diacetyl": 0.0,
+        "dms": 2.0,
+        "t2n": 4.0
+      },
+      "Lambic": {
+        "A_esters_fruity": 4.0,
+        "F_esters_fruity": 4.0,
+        "acetic": 3.0,
+        "lactic": 1.0,
+        "diacetyl": 0.0,
+        "dms": 2.0,
+        "t2n": 5.0
+      },
+      "Kriek": {
+        "A_esters_fruity": 6.0,
+        "F_esters_fruity": 6.0,
+        "acetic": 3.0,
+        "lactic": 1.0,
+        "diacetyl": 0.0,
+        "dms": 0.0,
+        "t2n": 4.0
+      },
+      "Pils/Lager": {
+        "A_esters_fruity": 1.0,
+        "F_esters_fruity": 2.0,
+        "acetic": 1.0,
+        "lactic": 0.0,
+        "diacetyl": 0.0,
+        "dms": 3.0,
+        "t2n": 6.0
+      },
+      "Blond": {
+        "A_esters_fruity": 2.0,
+        "F_esters_fruity": 2.0,
+        "acetic": 1.0,
+        "lactic": 0.0,
+        "diacetyl": 0.0,
+        "dms": 3.0,
+        "t2n": 5.0
+      }
+    },
+    "V6_区间中位宽度": 2.0,
+    "V6_宽度≤2占比": 0.57984,
+    "D1_OAVref敏感性": {
+      "平均等级差异率": 0.7652800000000001,
+      "最大单维差异率": 1.0,
+      "差异率中位": 1.0,
+      "化学锚维维度间结构相关_10vs100": 0.7824496008530608,
+      "排序保持_10vs100_逐维Spearman中位": 0.9187781045619801,
+      "排序保持_10vs100_逐维Spearman最小": 0.10932607756185053,
+      "排序保持_最差维": "coriander",
+      "主标定ŝ与ẑ秩相关_最小": 0.10932607756185053,
+      "结论": "OAV_ref 改变绝对水平（切点跨度）；映射单调性不变，但端点 clip 堆积随档距变化，逐维秩相关中位约 0.92、0 分堆积最重维可低至 0.11（并列结构破坏秩对应）；维度间结构相关 0.782"
+    },
+    "D2_V3结构对比_n对": 903,
+    "D3_双轨对照": {
+      "rho_中位": 0.49427427661730816,
+      "rho_化学锚中位": 0.5955976691251298,
+      "rho_统计锚中位": 0.4684024024256245
+    },
+    "D4_断链证据": {
+      "断链维数": 3,
+      "pct_oav_gt1_中位": 45.6,
+      "pct_oav_gt1_最大": 67.2,
+      "背景_全部阈值化合物_pct_oav_gt1_中位": 6.800000000000001
+    }
+  },
+  "Q1_区间验收": "通过(中位宽度≤2)",
+  "Q2": {
+    "tau_stats": {
+      "0.3": {
+        "edges": 3476,
+        "n_comm": 35
+      },
+      "0.4": {
+        "edges": 1571,
+        "n_comm": 46
+      },
+      "0.5": {
+        "edges": 628,
+        "n_comm": 34
+      }
+    },
+    "n_communities": 46,
+    "n_reps": 119,
+    "jaccard_pre": {
+      "EN~MDI": 0.172,
+      "EN~PERM": 0.15,
+      "MDI~PERM": 0.688
+    },
+    "jaccard_post": {
+      "EN~MDI": 0.23799999999999996,
+      "EN~PERM": 0.23800000000000002,
+      "MDI~PERM": 0.6819999999999999
+    },
+    "spearman_repro_max": 0.06741493339629745,
+    "spearman_repro_mean": 0.0006793247985613607,
+    "sixcsv_cells": 2200,
+    "sixcsv_dev_max": 0.02152479666919002,
+    "mdi_overlap_top20": 1,
+    "mdi_rankcorr": 0.43427419354838714,
+    "mdi_note": "官方 MDI name 列为 R 风格名，直接对照（无需映射）",
+    "note": "SHAP 依 M4 砍序砍除（B1）；permutation 为全数据版（B1 技术适配披露）"
+  },
+  "Q2_复现证明": "Spearman 重算偏差≈0",
+  "Q3": {
+    "passed_styles": [
+      "Blond",
+      "Tripel",
+      "Strong ale",
+      "Hoppy",
+      "Stout/Porter",
+      "Amber",
+      "Brown",
+      "Wheat",
+      "Lambic",
+      "Pils/Lager",
+      "Dubbel",
+      "Kriek",
+      "Saison",
+      "Christmas",
+      "Fruitbeer",
+      "Low/No alcohol",
+      "West Flanders ale",
+      "Brett/cofermented",
+      "Flanders old brown",
+      "Scotch",
+      "Brut",
+      "Faro"
+    ],
+    "failed_styles": [],
+    "must_pass_missing": [],
+    "coverage": "22/22"
+  },
+  "Q3_画像区间中位宽度": 1.0
+}

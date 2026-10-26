@@ -1,0 +1,27 @@
+{
+  "coverage_summary": {
+    "Blond": true,
+    "Tripel": true,
+    "Strong ale": true,
+    "Hoppy": true,
+    "Stout/Porter": true,
+    "Amber": true,
+    "Brown": true,
+    "Wheat": true,
+    "Lambic": true,
+    "Pils/Lager": true,
+    "Dubbel": true,
+    "Kriek": true,
+    "Saison": true,
+    "Christmas": true,
+    "Fruitbeer": true,
+    "Low/No alcohol": true,
+    "West Flanders ale": true,
+    "Brett/cofermented": true,
+    "Flanders old brown": true,
+    "Scotch": true,
+    "Brut": true,
+    "Faro": true
+  },
+  "must_fail": []
+}

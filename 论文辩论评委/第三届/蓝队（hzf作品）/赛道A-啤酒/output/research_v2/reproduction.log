@@ -1,0 +1,311 @@
+Frozen protocol and preserved v1/input integrity: {'protocol_sha256': '640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524', 'files_checked': 206, 'official_input_count': 8, 'stage_one_gates_checked': 4, 'baseline_commit': 'ad3cc7ae1434359e6e50e60fa81386ce24f8f739', 'status': 'pass'}
+
+>>> v2 evidence: evidence_audit.py
+{
+  "checks": {
+    "python_3_9_compatible_runtime": true,
+    "dictionary_exact_231_unique_fields": true,
+    "50_trained_panel_semantic_targets": true,
+    "all_input_hashes_match_v1_audit": true,
+    "all_37_positive_pair_log10_errors_below_tolerance": true,
+    "all_public_feature_tables_match_to_tolerance": true,
+    "all_local_tables_join_by_unique_beer_and_matching_style": true,
+    "all_12_cards_have_no_score_selection": true,
+    "all_600_cached_card_scores_are_zero_not_raw_truth": true,
+    "q1_ratio_units_verified": true,
+    "protected_files_unchanged_during_run": true
+  },
+  "summary": {
+    "n": 250,
+    "p": 231,
+    "q": 50,
+    "chemical_missing_cells": 73,
+    "transform_groups": {
+      "verified_log10_positive_pairs": 37,
+      "additional_calibrated_native_with_disagreements": 33,
+      "remaining_native_unresolved": 161
+    },
+    "calibration_pair_disagreements": 126,
+    "anomaly_review_rows": 3392,
+    "checks_all_passed": true
+  },
+  "public_alignment": [
+    {
+      "local": "1.csv",
+      "public_sheet": "Supplementary File S1",
+      "rows": 250,
+      "same_columns": true,
+      "same_beer_order": true,
+      "style_equal": true,
+      "feature_max_abs_difference": 8.881784197001252e-16,
+      "same_feature_missing_mask": true,
+      "beer_id_mismatches": 0,
+      "local_beer_id_unique": 250,
+      "public_beer_id_unique": 250,
+      "is_new_external_dataset": false,
+      "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Files%20and%20Figure%20source%20files.xlsx/content",
+      "retrieval_date": "2026-10-23"
+    },
+    {
+      "local": "4.csv",
+      "public_sheet": "Supplementary File S4",
+      "rows": 250,
+      "same_columns": true,
+      "same_beer_order": true,
+      "style_equal": true,
+      "feature_max_abs_difference": 1.1102230246251565e-16,
+      "same_feature_missing_mask": true,
+      "beer_id_mismatches": 213,
+      "local_beer_id_unique": 96,
+      "public_beer_id_unique": 250,
+      "is_new_external_dataset": false,
+      "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Files%20and%20Figure%20source%20files.xlsx/content",
+      "retrieval_date": "2026-10-23"
+    },
+    {
+      "local": "7.csv",
+      "public_sheet": "Supplementary File S7",
+      "rows": 250,
+      "same_columns": true,
+      "same_beer_order": true,
+      "style_equal": true,
+      "feature_max_abs_difference": 8.881784197001252e-16,
+      "same_feature_missing_mask": true,
+      "beer_id_mismatches": 213,
+      "local_beer_id_unique": 96,
+      "public_beer_id_unique": 250,
+      "is_new_external_dataset": false,
+      "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Files%20and%20Figure%20source%20files.xlsx/content",
+      "retrieval_date": "2026-10-23"
+    }
+  ],
+  "local_alignment": [
+    {
+      "table": "4.csv",
+      "rows": 250,
+      "beer_unique": true,
+      "same_beer_set": true,
+      "same_beer_order": true,
+      "style_mismatches": 0,
+      "beer_id_mismatches_against_1": 213,
+      "beer_id_unique": 96
+    },
+    {
+      "table": "7.csv",
+      "rows": 250,
+      "beer_unique": true,
+      "same_beer_set": true,
+      "same_beer_order": true,
+      "style_mismatches": 0,
+      "beer_id_mismatches_against_1": 213,
+      "beer_id_unique": 96
+    },
+    {
+      "table": "8.xlsx / calibrated",
+      "rows": 250,
+      "beer_unique": true,
+      "same_beer_set": true,
+      "same_beer_order": true,
+      "style_mismatches": 0,
+      "beer_id_mismatches_against_1": 0,
+      "beer_id_unique": 250
+    }
+  ]
+}
+
+>>> v2 q1: q1_research.py
+main 1 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8603161249640899}
+calibration 1 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8462545009582537}
+finished outer fold 1 elapsed 64.41
+main 2 winner {'candidate': 'GroupedET', 'leaf': 3, 'score': -0.8538716275845474}
+calibration 2 winner {'candidate': 'GroupedET', 'leaf': 3, 'score': -0.8871277332092875}
+finished outer fold 2 elapsed 117.43
+main 3 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8731685945792856}
+calibration 3 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8549096103092965}
+finished outer fold 3 elapsed 194.24
+main 4 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8212386384442126}
+calibration 4 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8330434577317133}
+finished outer fold 4 elapsed 320.6
+main 5 winner {'candidate': 'GroupedET', 'leaf': 3, 'score': -0.8598980674501627}
+calibration 5 winner {'candidate': 'ChemET', 'leaf': 3, 'score': -0.9262036725168388}
+finished outer fold 5 elapsed 424.81
+deployment 0 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8223298300591759}
+Q1 DONE {"runtime_seconds": 512.6999580860138, "winners": ["IndividualET", "GroupedET", "IndividualET", "IndividualET", "GroupedET"], "primary": 0.8613761132473698, "coverage": 0.89104}
+
+>>> v2 q2: q2_research.py
+style_stratified bootstrap 25/200
+style_stratified bootstrap 50/200
+style_stratified bootstrap 75/200
+style_stratified bootstrap 100/200
+style_stratified bootstrap 125/200
+style_stratified bootstrap 150/200
+style_stratified bootstrap 175/200
+style_stratified bootstrap 200/200
+ordinary_pairs bootstrap 25/200
+ordinary_pairs bootstrap 50/200
+ordinary_pairs bootstrap 75/200
+ordinary_pairs bootstrap 100/200
+ordinary_pairs bootstrap 125/200
+ordinary_pairs bootstrap 150/200
+ordinary_pairs bootstrap 175/200
+ordinary_pairs bootstrap 200/200
+nonlinear fold 1/5 complete
+nonlinear fold 2/5 complete
+nonlinear fold 3/5 complete
+nonlinear fold 4/5 complete
+nonlinear fold 5/5 complete
+{
+  "n_samples": 250,
+  "n_candidates": 217,
+  "n_targets": 50,
+  "primary_bootstrap": 200,
+  "sensitivity_bootstrap": 200,
+  "primary_top3_mean_frequency": 0.3298666666666667,
+  "primary_top3_median_frequency": 0.255,
+  "primary_top3_frequency_ge_half": 28,
+  "ordinary_top3_mean_frequency": 0.31640000000000007,
+  "mean_method_jaccard": 0.098,
+  "consensus_marginal_jaccard": 0.16599999999999998,
+  "consensus_nonlinear_jaccard": 0.072,
+  "consensus_legacy_jaccard": 0.282,
+  "all_sign_reversals": 2723,
+  "top3_sign_reversals": 5,
+  "top3_adjusted_ridge_disagreements": 0,
+  "groups_060": 159,
+  "groups_070": 182,
+  "groups_080": 200,
+  "multimember_groups_070": 26,
+  "multi_group_exact_membership_mean": 0.7628846153846154,
+  "multi_group_matching_jaccard_mean": 0.8896130952380953,
+  "chemical_priors_not_top3": 18,
+  "chemical_prior_rows": 27,
+  "top3_unverified": 124,
+  "nonlinear": {
+    "forest_pooled_macro_R2": 0.20125128267771863,
+    "mean_pooled_macro_R2": -0.007439431519578856,
+    "forest_pooled_RMSE": 0.49799214715076456,
+    "unperturbable_rows_in_test_folds": 33,
+    "individual_negative_mean_impacts": 5478,
+    "individual_nonpositive_mean_impacts": 5478,
+    "group_negative_mean_impacts": 4591,
+    "assigned_rows_moved_fraction": 0.6066365914786968,
+    "changed_rows_fraction": 0.5655137844611529,
+    "permutation_repeats": 1
+  }
+}
+Elapsed 37.07s
+
+>>> v2 q3: q3_research.py
+Finished split 0
+Finished split 1
+Finished split 2
+Finished split 3
+Finished split 4
+Finished split 5
+Finished split 6
+Finished split 7
+Finished split 8
+Finished all outputs {"elapsed_seconds": 19.926928758621216, "n_final_generated": 6000, "n_migration_candidates": 2816}
+{
+  "checks": {
+    "protocol_hash": true,
+    "baseline_206_unchanged": true,
+    "split_partition_unique": true,
+    "each_beer_C_three": true,
+    "all_ten_configs_and_1980_style_rows": true,
+    "all20_MC_per_block": true,
+    "matched_ED_recomputed": true,
+    "primary_macro_recomputed": true,
+    "final6000_231": true,
+    "nonbootstrap_outputs_finite": true,
+    "all2816_migration_rows_profiles": true,
+    "all64_per_source": true,
+    "all_observed_candidate_defects_nonincrease": true,
+    "unknown_certificate_stays_NA": true,
+    "unknown_positive_outputs_zero": true,
+    "unknown_thresholds_stay_NA": true,
+    "all_objectives_recomputed_from_profiles": true,
+    "all_Pareto_recomputed": true,
+    "all_fixed_budget_choices_recomputed": true,
+    "exact_source_fallback_including_NA": true,
+    "physical_defect_logs_match_profiles": true,
+    "final_unknown_sources_two": true,
+    "final_full_observation_nine": true
+  },
+  "all_passed": true,
+  "n_checks": 23,
+  "max_objective_abs_error": 2.220446049250313e-16,
+  "artifact_bytes_at_check": 33717206,
+  "under50MB_target": true,
+  "replay_requested": false,
+  "boundary": "Computational checks only; no real sensory/physical composition/brewing guarantee."
+}
+
+>>> v2 audit: audit_verify.py
+Independent audit section: integrity
+Independent audit section: evidence
+Independent audit section: q1
+Independent audit section: q2
+Independent Q2 200 fits: style_stratified
+Independent Q2 200 fits: ordinary_pairs
+Independent audit section: q3
+Independent Q3 generated all10 configs, split 0
+Independent Q3 generated all10 configs, split 1
+Independent Q3 generated all10 configs, split 2
+Independent Q3 generated all10 configs, split 3
+Independent Q3 generated all10 configs, split 4
+Independent Q3 generated all10 configs, split 5
+Independent Q3 generated all10 configs, split 6
+Independent Q3 generated all10 configs, split 7
+Independent Q3 generated all10 configs, split 8
+{"status": "passed", "complete_audit": true, "checks": 1112, "failed": 0, "seconds": 44.52963875}
+{
+  "scope": "Offline computation/artifact replay; not new external validation.",
+  "created_utc": "2026-10-23T15:53:18.899000+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "mode": "full_reproduction",
+  "status": "pass",
+  "seconds": 626.552486,
+  "initial_integrity": {
+    "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+    "files_checked": 206,
+    "official_input_count": 8,
+    "stage_one_gates_checked": 4,
+    "baseline_commit": "ad3cc7ae1434359e6e50e60fa81386ce24f8f739",
+    "status": "pass"
+  },
+  "final_integrity": {
+    "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+    "files_checked": 206,
+    "official_input_count": 8,
+    "stage_one_gates_checked": 4,
+    "baseline_commit": "ad3cc7ae1434359e6e50e60fa81386ce24f8f739",
+    "status": "pass"
+  },
+  "source_tree_sha256": {
+    "audit_common.py": "f89a1e903113ce5298fb6a6ab0b5325a23dfc9eb214ab1309a4bf0de1abdeffb",
+    "audit_evidence.py": "c64af8f16c6ec7d2953444b5ff366dc59746b74c1d008bd10d5d43bde8b5e83c",
+    "audit_q1.py": "d44dc28c1d7f6889f95e2f053450dba54ffb724fbc4c4fe9071cb4b92722ee7d",
+    "audit_q2.py": "a3898e7777bfdb95f115549b1d27af23bd4bdb1f4d767b0cc632162c48c4de60",
+    "audit_q3.py": "3403465f2b9b5204323a902dfe44b1d11effcbe50b965eeb7fdda0776ff01c9d",
+    "audit_q3_checks.py": "16324b66633919e8f8b075166fff54a506b52f0afd335e98c010b8b34780c24d",
+    "audit_q3_summaries.py": "3a310e6dc6269dc166291076a16bce1765bb3688b4c704f4a47a601d31f2317b",
+    "audit_verify.py": "bb9edf63f2fd53d4e075ca265380842baa54eba9d9861c8b4c3dfe50ed66418c",
+    "build_report.py": "7669dfac61de6377a092838e327f9957925ce03755746f036e2a113ff836ca48",
+    "evidence_audit.py": "52f18edd26600859f27be9505004a3872536a73ae56d89c3943d8c7de8b9c4a8",
+    "evidence_extra_audit.py": "c5f06e22c7a93f2fe0dc3981652d31f3078fe970079c4bb486c06d0bea59a78f",
+    "evidence_extra_fetch.py": "1291a54b4c209603e2b6f5fe7cea08b98125548dd968e85f25b7c3a0363f6917",
+    "evidence_fetch.py": "5bbc9986b543eb1166f26a883f80e7b98ec28cc999f5aea5c7130e84b528f172",
+    "q1_interface_v2.py": "3e1f719235e6128a3dbeb303f9be0f365982211aebe43c560ad33396f07420c5",
+    "q1_models.py": "1c04149b7965becbf83cceb22c57b40f5b5e0249445085bad1396e1c3555ccd1",
+    "q1_research.py": "b133ca6cb78531ecf41d389d4fa14fcdb94a45f7641d0226fd378c2d58602d58",
+    "q1_validate.py": "125707a82675e2dc81aaee64710e00b48336fabf26e3c70704ef7e5ea8754828",
+    "q2_research.py": "fba731d0442c90ffd132dd9629a9e75f0c0041b6dd21abf5b1e53c3ba509bfa9",
+    "q2_validate.py": "0408790c7be50d9bc425566bd457f392a04a94c6297b8ba44942b9d8757a9ff3",
+    "q3_diagnostics.py": "675987e5710bc20ca11c5323f5b1df4de2338c902184af729252ef6c16e45bfb",
+    "q3_research.py": "d23d5023ebb9bd37d6730f33582875304efffb5d2533280e8ad59571649eec34",
+    "run_all.py": "96a427e208303759a1e209fe0c826707deb2a9136a7ef7aea4662ca657b9b44c",
+    "test_integration.py": "1d42e8cbfbe498bccb067229f21527998e12886cc7e9fa177c58c13985affa10"
+  }
+}
+Scientific replay: pass 104

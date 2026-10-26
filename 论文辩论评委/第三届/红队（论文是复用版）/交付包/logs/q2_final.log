@@ -1,0 +1,460 @@
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+============================== Q2 pipeline v2 ==============================
+[复现] 重算 231×231 Spearman vs 2.csv ...
+  偏差 max=0.067415 mean=0.000679
+[建图] τ=0.4: 节点=231 边=1571 负强对=89
+[Leiden] 社区(≥2)=46 大小=[14, 11, 9, 6, 6, 6, 6, 6] | 代表数=119
+  τ=0.3: 边=3476 社区=35
+  τ=0.5: 边=628 社区=34
+[恢复] 阶段2检查点命中
+[恢复] reps bootstrap 检查点命中
+[恢复] 全特征 bootstrap 检查点命中
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    5.6s
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed:   17.4s finished
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:    6.9s
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed:   30.4s finished
+[重要性] 全数据三法（含 permutation）...
+[Jaccard] 去共线前 {'EN~MDI': 0.172, 'EN~PERM': 0.15, 'MDI~PERM': 0.688} | 去共线后 {'EN~MDI': 0.23799999999999996, 'EN~PERM': 0.23800000000000002, 'MDI~PERM': 0.6819999999999999}
+[6.csv] 复算 2200 格 | 偏差 max=0.02152 mean=0.00020
+[Q2 DONE] {"tau_stats": {"0.3": {"edges": 3476, "n_comm": 35}, "0.4": {"edges": 1571, "n_comm": 46}, "0.5": {"edges": 628, "n_comm": 34}}, "n_communities": 46, "n_reps": 119, "jaccard_pre": {"EN~MDI": 0.172, "EN~PERM": 0.15, "MDI~PERM": 0.688}, "jaccard_post": {"EN~MDI": 0.23799999999999996, "EN~PERM": 0.23800000000000002, "MDI~PERM": 0.6819999999999999}, "spearman_repro_max": 0.06741493339629745, "spearman_repro_mean": 0.0006793247985613607, "sixcsv_cells": 2200, "sixcsv_dev_max": 0.02152479666919002, "mdi_overlap_top20": 1, "mdi_rankcorr": 0.43427419354838714, "mdi_note": "官方 MDI name 列为 R 风格名，直接对照（无需映射）", "note": "SHAP 依 M4 砍序砍除（B1）；permutation 为全数据版（B1 技术适配披露）"}
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\mathorcup正赛\A题解法2.0\工作\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+[子图] 217 单分子节点敏感性 ...
+  子图: 节点 217 边 1484 负强对 63
+  Leiden 社区(≥2)=45 代表数=113
+{"nodes": 217, "edges": 1484, "n_comm": 45, "n_reps": 113, "top1_change": 37, "top3_jaccard_median": 0.2, "dims_with_nonmol_top1": 27}
+            dim      main_top1                          sub_top1
+     A_malt_all     color.EBC.                    X2.acetylfuran
+   A_malt_bread     color.EBC.                     ethyl.tiglate
+    A_malt_cara     color.EBC.                 X4.ethyl.guaiacol
+    A_malt_burn     color.EBC.                    X2.acetylfuran
+     A_hops_all aroma_hops_sum        cis.dihydro.beta.terpineol
+   A_hops_woody           iron X.E..ortho.methoxy.cinnamaldehyde
+     F_malt_all     color.EBC.                 X.E..alpha.ionone
+   F_malt_bread     color.EBC.                     ethyl.tiglate
+    F_malt_cara     color.EBC.                     ethanol..v.v.
+    F_malt_burn     color.EBC.                     ethanol..v.v.
+     F_hops_all     bitterness        cis.dihydro.beta.terpineol
+  F_hops_citrus     color.EBC.        cis.dihydro.beta.terpineol
+   F_hops_noble     bitterness        cis.dihydro.beta.terpineol
+   F_hops_woody     bitterness        cis.dihydro.beta.terpineol
+F_esters_flower       CO2.PSI.                 beta.phellandrene
+      bitternes     bitterness        cis.dihydro.beta.terpineol
+      sweetness            GFS                  pentyl.octanoate
+       diacetyl            GFS                  pentyl.octanoate
+            dms     color.EBC.                         SO2.mg.L.
+       metallic           iron             X.E.E..2.4.decadienal
+            t2n aroma_hops_sum                          linalool
+         orange aroma_hops_sum                ethyl..E..linalool
+      coriander aroma_hops_sum                ethyl..E..linalool
+          clove aroma_hops_sum                          linalool
+       barnyard            GFS X.E..ortho.methoxy.cinnamaldehyde
+            co2       CO2.PSI.                     ethanol..v.v.
+        overall unfermentables                  pentyl.octanoate
+{
+ "Q1": {
+  "n_chem_anchor": 25,
+  "n_stat_anchor": 25,
+  "V1_化学vs统计_加权κ_均值": 0.1277121894710963,
+  "V1_可计算维数": 16,
+  "V2_等级翻转率": 0.31629056,
+  "V2b_跳级率_|d|>=2": 0.08556936,
+  "V2c_最大跳级": 6,
+  "V1b_锚定ρ_CI": {
+   "bitternes": [
+    0.5992995349986002,
+    0.749826781210045
+   ],
+   "X4vg": [
+    0.3583562655303086,
+    0.5696992926333986
+   ],
+   "metallic": [
+    0.13000542853025165,
+    0.3590264368808877
+   ],
+   "orange": [
+    0.16555573120087752,
+    0.4036283471331603
+   ],
+   "coriander": [
+    0.07500784435342386,
+    0.3100294684662702
+   ],
+   "clove": [
+    0.21036228056252482,
+    0.4480300288385717
+   ],
+   "lactic": [
+    0.32711479975472413,
+    0.5371933357126718
+   ],
+   "acetic": [
+    0.24807219699026473,
+    0.46178737551960614
+   ],
+   "alcohol": [
+    0.76805238127738,
+    0.8584335874670024
+   ]
+  },
+  "V3_结构相关vs5csv": 0.804715388408634,
+  "V4_状态": "逐单元格复算见 问题2_6csv复算对照.csv（第二复现证明）",
+  "V5_表面效度": {
+   "Tripel": {
+    "A_esters_fruity": 2.0,
+    "F_esters_fruity": 2.0,
+    "acetic": 1.0,
+    "lactic": 0.0,
+    "diacetyl": 0.0,
+    "dms": 2.0,
+    "t2n": 4.0
+   },
+   "Lambic": {
+    "A_esters_fruity": 4.0,
+    "F_esters_fruity": 4.0,
+    "acetic": 3.0,
+    "lactic": 1.0,
+    "diacetyl": 0.0,
+    "dms": 2.0,
+    "t2n": 5.0
+   },
+   "Kriek": {
+    "A_esters_fruity": 6.0,
+    "F_esters_fruity": 6.0,
+    "acetic": 3.0,
+    "lactic": 1.0,
+    "diacetyl": 0.0,
+    "dms": 0.0,
+    "t2n": 4.0
+   },
+   "Pils/Lager": {
+    "A_esters_fruity": 1.0,
+    "F_esters_fruity": 2.0,
+    "acetic": 1.0,
+    "lactic": 0.0,
+    "diacetyl": 0.0,
+    "dms": 3.0,
+    "t2n": 6.0
+   },
+   "Blond": {
+    "A_esters_fruity": 2.0,
+    "F_esters_fruity": 2.0,
+    "acetic": 1.0,
+    "lactic": 0.0,
+    "diacetyl": 0.0,
+    "dms": 3.0,
+    "t2n": 5.0
+   }
+  },
+  "V6_区间中位宽度": 2.0,
+  "V6_宽度≤2占比": 0.57984,
+  "D1_OAVref敏感性": {
+   "平均等级差异率": 0.7652800000000001,
+   "最大单维差异率": 1.0,
+   "差异率中位": 1.0,
+   "化学锚维维度间结构相关_10vs100": 0.7824496008530608,
+   "排序保持_10vs100_逐维Spearman中位": 0.918778104

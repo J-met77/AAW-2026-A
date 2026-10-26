@@ -1,0 +1,161 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-23T17:24:33.610662+00:00",
+  "scope": "Document rendering/provenance and preservation checks only; no model fitting or new external validation.",
+  "check_count": 27,
+  "failure_count": 0,
+  "checks": [
+    {
+      "check": "preexisting_paper_code_and_research_files_unchanged",
+      "status": "pass",
+      "details": {
+        "count": 312,
+        "changed": []
+      }
+    },
+    {
+      "check": "frozen_206_files_unchanged",
+      "status": "pass",
+      "details": {
+        "count": 206,
+        "changed": []
+      }
+    },
+    {
+      "check": "protocol_unchanged",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "frozen_four_evidence_gates_unchanged",
+      "status": "pass",
+      "details": []
+    },
+    {
+      "check": "existing_scientific_audit_receipt_passed",
+      "status": "pass",
+      "details": "Existing scientific audit receipt; not a new scientific audit."
+    },
+    {
+      "check": "104_scientific_artifacts_still_match_replay",
+      "status": "pass",
+      "details": []
+    },
+    {
+      "check": "v2_scientific_source_tree_unchanged",
+      "status": "pass",
+      "details": {
+        "count": 23,
+        "changed": []
+      }
+    },
+    {
+      "check": "renderer_used_current_source",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "renderer_fingerprint_current",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "all_printed_programs_match_executable_sources",
+      "status": "pass",
+      "details": {
+        "programs": 44,
+        "changed": []
+      }
+    },
+    {
+      "check": "delivered_docx_and_pdfs_match_render_receipt",
+      "status": "pass",
+      "details": []
+    },
+    {
+      "check": "body_with_references_and_short_appendix_within_30_pages",
+      "status": "pass",
+      "details": 14
+    },
+    {
+      "check": "docx_has_native_equations_and_images",
+      "status": "pass",
+      "details": {
+        "math": 82,
+        "images": 6
+      }
+    },
+    {
+      "check": "core_result_present_in_source_and_pdf/Q1_RMSE",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "core_result_present_in_source_and_pdf/Q1_primary",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "core_result_present_in_source_and_pdf/Q1_coverage",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "core_result_present_in_source_and_pdf/Q2_frequency",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "core_result_present_in_source_and_pdf/Q3_real_baseline",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "core_result_present_in_source_and_pdf/Q3_main_distance",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "no_local_identity_in_visible_body",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "no_unrequested_restriction_boilerplate/核心须人工完成",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "no_unrequested_restriction_boilerplate/AI受限",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "docx_crc_and_xml_valid",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "docx_page_number_restart_and_toc",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "docx_metadata_anonymous",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "ai_disclosure_matches_rendered_source",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "workflow_figure_source_current",
+      "status": "pass",
+      "details": null
+    }
+  ],
+  "manuscript_sha256": "1ce0eefa12b67e3b622ff2bbf7ba9cbecc4be7a8a16417264cebc232ba4c63d1",
+  "checker_sha256": "026862bea1c25b13e391dfb41f584936e107831401489361fd34f4e187ecea0e"
+}

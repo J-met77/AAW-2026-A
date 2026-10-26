@@ -1,0 +1,54 @@
+Finished split 0
+Finished split 1
+Finished split 2
+Finished split 3
+Finished split 4
+Finished split 5
+Finished split 6
+Finished split 7
+Finished split 8
+Finished all outputs {"elapsed_seconds": 14.320910930633545, "n_final_generated": 6000, "n_migration_candidates": 2816}
+Replay checked split 0
+Replay checked split 1
+Replay checked split 2
+Replay checked split 3
+Replay checked split 4
+Replay checked split 5
+Replay checked split 6
+Replay checked split 7
+Replay checked split 8
+{
+  "checks": {
+    "protocol_hash": true,
+    "baseline_206_unchanged": true,
+    "split_partition_unique": true,
+    "each_beer_C_three": true,
+    "all_ten_configs_and_1980_style_rows": true,
+    "all20_MC_per_block": true,
+    "matched_ED_recomputed": true,
+    "primary_macro_recomputed": true,
+    "final6000_231": true,
+    "nonbootstrap_outputs_finite": true,
+    "all2816_migration_rows_profiles": true,
+    "all64_per_source": true,
+    "all_observed_candidate_defects_nonincrease": true,
+    "unknown_certificate_stays_NA": true,
+    "unknown_positive_outputs_zero": true,
+    "unknown_thresholds_stay_NA": true,
+    "all_objectives_recomputed_from_profiles": true,
+    "all_Pareto_recomputed": true,
+    "all_fixed_budget_choices_recomputed": true,
+    "exact_source_fallback_including_NA": true,
+    "physical_defect_logs_match_profiles": true,
+    "all79200_profiles_hash_replayed": true,
+    "final_unknown_sources_two": true,
+    "final_full_observation_nine": true
+  },
+  "all_passed": true,
+  "n_checks": 24,
+  "max_objective_abs_error": 2.220446049250313e-16,
+  "artifact_bytes_at_check": 33706717,
+  "under50MB_target": true,
+  "replay_requested": true,
+  "boundary": "Computational checks only; no real sensory/physical composition/brewing guarantee."
+}

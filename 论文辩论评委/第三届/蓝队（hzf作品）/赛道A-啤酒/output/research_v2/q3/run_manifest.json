@@ -1,0 +1,56 @@
+{
+  "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+  "source_sha256": "d23d5023ebb9bd37d6730f33582875304efffb5d2533280e8ad59571649eec34",
+  "source_path": "赛道A-啤酒/code/research_v2/q3_research.py",
+  "input_sha256": {
+    "题目/初赛赛题/赛道A/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛道A-啤酒/output/q3/split_membership.csv": "68c7b39ed594fea1e1bd8d288203061e8149272f19937969cc8fb8b2b4db66b6",
+    "赛道A-啤酒/output/q3/scale_threshold_audit.csv": "4b65cf67eae5b15511c09ff1874f1113b637a1a02349edce003eee625f66e4b3",
+    "赛道A-啤酒/output/research_v2/evidence/aggregate_formula_gate.csv": "3c0975c8bb850515d9bc79eddb15aba27d2a5fe6cc0045482b65d9d33bb7238a",
+    "赛道A-啤酒/output/research_v2/evidence/protected_defect_units_thresholds.csv": "5ec3495a9e3a510ed918e54521e00df40cfb9edfd9e4933742d1b832866c5532",
+    "赛道A-啤酒/output/q1/model.joblib": "4eee16c2c29480100dfd7b34ab9e90414a533b0e1eff63a8ddab3debf7069ef0"
+  },
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.9.4"
+  },
+  "threads": 1,
+  "seed": 20261023,
+  "generated_seed_rule": "SEED+split, reset per config; final SEED; sequential style order",
+  "matched_seed_rule": "SEED+200000+split*1000+np.unique_style_index; 20 draws/config",
+  "aggregate_fold_seed_rule": "SEED+30000+split; KFold3 shuffled",
+  "command": "/usr/bin/python3 赛道A-啤酒/code/research_v2/q3_research.py",
+  "baseline_before": {
+    "file_count": 206,
+    "unchanged": true,
+    "changed": []
+  },
+  "baseline_after": {
+    "file_count": 206,
+    "unchanged": true,
+    "changed": []
+  },
+  "elapsed_seconds": 19.926928758621216,
+  "n_generation_blocks": 1980,
+  "n_evaluation_generated": 79200,
+  "n_final_generated": 6000,
+  "n_migration_candidates": 2816,
+  "n_migration_source_occurrences": 44,
+  "migration_model": "main, fixed before execution; all-data split=-1 descriptive only",
+  "sensory_status": "Q1 v1 all250 deployment projections; diagnostic only, not independent sensory evaluation",
+  "retained_real_boundaries": [
+    "all five aggregate formulas unverified",
+    "stale hops chemical map unknown",
+    "two Pils/Lager Diacetyl baselines unknown",
+    "nonenal/MeSH thresholds unknown",
+    "original0-6 unidentified",
+    "no external validation or brewing experiment"
+  ],
+  "additional_source_sha256": {
+    "q3_diagnostics.py": "675987e5710bc20ca11c5323f5b1df4de2338c902184af729252ef6c16e45bfb"
+  }
+}

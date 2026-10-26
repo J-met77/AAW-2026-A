@@ -1,0 +1,52 @@
+{
+  "section": "integrity",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "protocol_hash_matches_external_freeze",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "baseline_exact_198_plus_8_count",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "baseline_all_206_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "official_input_set",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "frozen_evidence_gate/checks.json",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "frozen_evidence_gate/score_identification_gate.json",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "frozen_evidence_gate/q1_log_ratio_gate.csv",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "frozen_evidence_gate/aggregate_formula_gate.csv",
+      "status": "passed",
+      "details": null
+    }
+  ],
+  "check_count": 8,
+  "independent_numbers": {
+    "baseline_files": 206,
+    "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+    "baseline_manifest_sha256": "f55285639b575c6d03e747be3a3968208ea5ff7d6bc71878dcf38971b57d1f70"
+  }
+}

@@ -1,0 +1,221 @@
+[
+  {
+    "source_id": "C01",
+    "feature": "X2.3.butanedione",
+    "targets": [
+      "diacetyl"
+    ],
+    "locator": "2.4 Buttery",
+    "claim": "Diacetyl (2,3-butanedione) imparts buttery or butterscotch aroma.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C02",
+    "feature": "DMS",
+    "targets": [
+      "dms"
+    ],
+    "locator": "2.7 Cooked Vegetable",
+    "claim": "DMS is described as sweetcorn/cooked vegetable; style and matrix affect perception.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C03",
+    "feature": "X4VG",
+    "targets": [
+      "X4vg",
+      "clove"
+    ],
+    "locator": "2.21 Spicy, Clove",
+    "claim": "4-vinylguaiacol can impart clove/spicy notes; it is style-dependent.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C04",
+    "feature": "eugenol",
+    "targets": [
+      "clove"
+    ],
+    "locator": "2.21 Spicy, Clove",
+    "claim": "Eugenol has clove and other odour descriptors; it is not uniquely clove.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C05",
+    "feature": "X.E..2.nonenal",
+    "targets": [
+      "t2n"
+    ],
+    "locator": "2.16 Oxidised",
+    "claim": "trans-2-nonenal is associated with cardboard/papery beer staling notes.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C06",
+    "feature": "isopentyl_acetate",
+    "targets": [
+      "A_esters_isoaa",
+      "F_esters_isoaa"
+    ],
+    "locator": "2.8 Estery, Fruity",
+    "claim": "Isoamyl acetate has banana/fruity descriptors; interactions and thresholds matter.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C07",
+    "feature": "ethyl_acetate",
+    "targets": [
+      "A_esters_ethac",
+      "F_esters_ethac"
+    ],
+    "locator": "2.19 Solvent-like; 2.6 Cidery",
+    "claim": "Ethyl acetate can have solvent-like character at high concentration and fruity notes at lower concentration.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C08",
+    "feature": "phenethyl_acetate",
+    "targets": [
+      "A_esters_flower",
+      "F_esters_flower"
+    ],
+    "locator": "2.8 Estery, Fruity",
+    "claim": "Phenylethyl acetate imparts rose/floral/fruity notes; it is not the same molecule as ethyl phenylacetate.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C09",
+    "feature": "phenethyl_alcohol",
+    "targets": [
+      "A_esters_flower",
+      "F_esters_flower"
+    ],
+    "locator": "2.2 Alcoholic",
+    "claim": "2-phenylethyl alcohol is described as sweet/rose-like; not an ester.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C10",
+    "feature": "linalool",
+    "targets": [
+      "A_hops_all",
+      "F_hops_all",
+      "A_hops_citrus",
+      "F_hops_citrus"
+    ],
+    "locator": "2.10 Hoppy",
+    "claim": "Linalool is among hop aroma compounds with floral/citrus descriptors.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C11",
+    "feature": "geraniol",
+    "targets": [
+      "A_hops_all",
+      "F_hops_all"
+    ],
+    "locator": "2.10 Hoppy",
+    "claim": "Geraniol is among hop aroma compounds with floral/rose descriptors.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C12",
+    "feature": "lactic_acid.mg.L.",
+    "targets": [
+      "lactic",
+      "acidity"
+    ],
+    "locator": "2.20 Sour Milk, Lactic, Acetic",
+    "claim": "Lactic acid is associated with lactic/sour character; sour styles differ.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C13",
+    "feature": "acetic_acid.g.L.",
+    "targets": [
+      "acetic",
+      "acidity"
+    ],
+    "locator": "2.20 Sour Milk, Lactic, Acetic",
+    "claim": "Acetic acid is associated with acetic/sour character; no universal defect designation.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C14",
+    "feature": "ethanol..v.v.",
+    "targets": [
+      "alcohol"
+    ],
+    "locator": "2.2 Alcoholic",
+    "claim": "Ethanol and higher alcohols contribute alcoholic character.",
+    "source_url": "https://www.mdpi.com/2304-8158/14/24/4287",
+    "accessed": "2026-10-23",
+    "evidence_type": "external_review_not_this_dataset_validation",
+    "boundary": "Descriptor-level plausibility only; no concentration/OAV, sign, causality or unique-attribution claim."
+  },
+  {
+    "source_id": "C15",
+    "feature": "ethanol..v.v.",
+    "targets": [
+      "body"
+    ],
+    "locator": "Results / Tasting panel assessments of specific flavors correlate with chemical composition",
+    "claim": "The original study reports ethanol and glycerol associations with perceived body; this is the SAME dataset, not external replication.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec5",
+    "accessed": "2026-10-23",
+    "evidence_type": "same_dataset_descriptive_context",
+    "boundary": "Not independent confirmation; ethanol need not uniquely explain body."
+  },
+  {
+    "source_id": "C16",
+    "feature": "CO2.PSI.",
+    "targets": [
+      "co2"
+    ],
+    "locator": "Chemical dataset / Sample preparation",
+    "claim": "The original assay measures pressure to calculate CO2; chemical identity matches carbonation but pressure is not sensory intensity.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec14",
+    "accessed": "2026-10-23",
+    "evidence_type": "same_study_assay_identity",
+    "boundary": "Measurement identity, not an independent sensory validation or dose-response estimate."
+  }
+]

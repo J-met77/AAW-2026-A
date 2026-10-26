@@ -1,0 +1,23 @@
+﻿style,n,lam_default,lam_used,nn_ratio,retries,lam_tuned,ks_pass_ratio,passed
+Blond,31,0.5,0.5,1.038,0,False,1.0,True
+Tripel,28,0.5,0.5,0.932,0,False,1.0,True
+Strong ale,18,0.5,0.5,0.83,0,False,1.0,True
+Hoppy,17,0.5,0.5,0.79,0,False,1.0,True
+Stout/Porter,13,0.7,0.7,0.945,0,False,1.0,True
+Amber,12,0.7,0.7,0.871,0,False,1.0,True
+Brown,12,0.7,0.7,0.756,0,False,1.0,True
+Wheat,12,0.7,0.7,0.937,0,False,1.0,True
+Lambic,11,0.7,0.7,0.697,0,False,1.0,True
+Pils/Lager,11,0.7,0.7,0.757,0,False,1.0,True
+Dubbel,10,0.7,0.7,0.858,0,False,1.0,True
+Kriek,10,0.7,0.7,0.764,0,False,1.0,True
+Saison,10,0.7,0.7,0.713,0,False,1.0,True
+Christmas,9,0.85,0.85,0.748,0,False,1.0,True
+Fruitbeer,8,0.85,0.85,0.798,0,False,1.0,True
+Low/No alcohol,8,0.85,0.85,0.859,0,False,1.0,True
+West Flanders ale,7,0.85,0.85,0.7,0,False,1.0,True
+Brett/cofermented,6,0.85,0.85,0.939,0,False,1.0,True
+Flanders old brown,5,0.85,0.85,0.803,0,False,1.0,True
+Scotch,5,0.85,0.85,0.85,0,False,1.0,True
+Brut,4,0.85,0.85,1.178,0,False,1.0,True
+Faro,3,0.85,0.85,0.611,0,False,1.0,True

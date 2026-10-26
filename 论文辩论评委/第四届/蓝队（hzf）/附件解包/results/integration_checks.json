@@ -1,0 +1,129 @@
+{
+  "scope": "artifact arithmetic and replay, not independent experimental validation",
+  "checks_passed": 22,
+  "checks": [
+    {
+      "check": "unique_beer_identity",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "fifty_panel_targets",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "metadata_not_used_as_sensory_features",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "every_beer_has_one_outer_test_fold",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "independent_oof_metric_recomputation",
+      "status": "pass",
+      "details": {
+        "rmse": 0.4862588421416935,
+        "macro_r2": 0.22765686271035565
+      }
+    },
+    {
+      "check": "proxy_grades_are_integers_zero_to_six",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "proxy_thresholds_use_outer_training_labels_only",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "unidentifiable_original_grades_not_fabricated",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "saved_model_prediction_replay",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "q2_every_panel_dimension_has_exactly_three_factors",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "bootstrap_frequencies_rebuilt_from_selection_log",
+      "status": "pass",
+      "details": {
+        "replicates": 200
+      }
+    },
+    {
+      "check": "q2_top_factors_exclude_aggregate_and_pool_parameters",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "three_target_styles_have_two_hundred_profiles_each",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "generated_native_profiles_are_finite",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "eleven_pils_lager_sources_all_transferred_once",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "all_observed_defect_concentrations_nonincreasing",
+      "status": "pass",
+      "details": {
+        "observed_pairs": 97,
+        "unknown_pairs": 2,
+        "not_a_guarantee_for_missing_baselines": true
+      }
+    },
+    {
+      "check": "two_missing_diacetyl_baselines_remain_explicit",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "q3_generator_evaluator_holdout_roles_are_disjoint_in_every_split",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "each_real_beer_is_held_out_three_times",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "secondary_stale_hops_model_proxy_does_not_increase",
+      "status": "pass",
+      "details": {
+        "nonzero_transfers": 7,
+        "fallbacks": 4,
+        "not_independent_sensory_validation": true
+      }
+    },
+    {
+      "check": "secondary_proxy_replayed_from_saved_q1_model",
+      "status": "pass",
+      "details": null
+    },
+    {
+      "check": "secondary_screen_preserves_observed_chemical_constraints",
+      "status": "pass",
+      "details": null
+    }
+  ]
+}

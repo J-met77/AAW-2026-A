@@ -1,0 +1,11 @@
+{
+  "pdf_pages": 6,
+  "nonempty_pages": 6,
+  "source": "output/research_v2/研究升级报告.md",
+  "source_sha256": "226a86425831dca54d42bc496abbbe8a87295e0600fc5e42f66fd4aba43bdd91",
+  "renderer_sha256": "7669dfac61de6377a092838e327f9957925ce03755746f036e2a113ff836ca48",
+  "docx": "output/research_v2/研究升级报告_v2.docx",
+  "pdf": "output/research_v2/研究升级报告_v2.pdf",
+  "official_submission": false,
+  "note": "Research handoff, not the teammate manuscript or a signed/submitted competition paper."
+}

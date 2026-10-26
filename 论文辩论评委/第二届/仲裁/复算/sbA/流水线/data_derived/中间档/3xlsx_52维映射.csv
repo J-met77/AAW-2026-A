@@ -1,0 +1,53 @@
+﻿块,行号,标签原文,归一维度名,行类型,显示格列
+Aroma,7,Malt,A_malt_all,强度,Q
+Aroma,10,"Cereals, flour, grains",A_malt_grain,子项,Q
+Aroma,12,Bread crust,A_malt_bread,子项,Q
+Aroma,14,Caramel,A_malt_cara,子项,Q
+Aroma,16,"Smoked, burnt toast",A_malt_burn,子项,Q
+Aroma,20,Hops,A_hops_all,强度,Q
+Aroma,23,Citrus,A_hops_citrus,子项,Q
+Aroma,25,Tropical fruit,A_hops_tropical,子项,Q
+Aroma,27,"Noble hops (dried herbs, dried grass, hay)",A_hops_noble,子项,Q
+Aroma,29,"Pine, woody, resinous",A_hops_woody,子项,Q
+Aroma,33,Esters,A_esters_all,强度,Q
+Aroma,36,"Ethyl acetate, solvent, nail polish",A_esters_ethac,子项,Q
+Aroma,38,"Banana, pear, candy",A_esters_isoaa,子项,Q
+Aroma,40,"Flowers, roses",A_esters_flower,子项,Q
+Aroma,42,"Sweet, fruity, apples",A_esters_fruity,子项,Q
+Aroma,45,"Acetaldehyde (green apples, peel)",A_acetaldehyde,强度,Q
+Aroma,50,Body,body,强度,Q
+Aroma,54,Bitterness,bitternes,强度,Q
+Aroma,58,Carbonation,co2,强度,Q
+Aroma,62,Aftertaste,aftertaste,强度,Q
+Aroma,68,"DMS (cooked cabbage, corn)",dms,强度,Q
+Aroma,72,Metallic,metallic,强度,Q
+Aroma,76,"4VG (smoky, clove, medicinal, dentist)",X4vg,强度,Q
+Aroma,82,Orange,orange,强度,Q
+Aroma,86,Coriander,coriander,强度,Q
+Aroma,90,Clove/anise,clove,强度,Q
+Aroma,94,Overall,overall,强度,Q
+Flavour,7,Malt,F_malt_all,强度,AG
+Flavour,10,"Cereals, flour, grains",F_malt_grain,子项,AG
+Flavour,12,Bread crust,F_malt_bread,子项,AG
+Flavour,14,Caramel,F_malt_cara,子项,AG
+Flavour,16,"Smoked, burnt toast",F_malt_burn,子项,AG
+Flavour,20,Hops,F_hops_all,强度,AG
+Flavour,23,Citrus,F_hops_citrus,子项,AG
+Flavour,25,Tropical fruit,F_hops_tropical,子项,AG
+Flavour,27,"Noble hops (dried herbs, dried grass, hay)",F_hops_noble,子项,AG
+Flavour,29,"Pine, woody, resinous",F_hops_woody,子项,AG
+Flavour,33,Esters,F_esters_all,强度,AG
+Flavour,36,"Ethyl acetate, solvent, nail polish",F_esters_ethac,子项,AG
+Flavour,38,"Banana, pear, candy",F_esters_isoaa,子项,AG
+Flavour,40,"Flowers, roses",F_esters_flower,子项,AG
+Flavour,42,"Sweet, fruity, apples",F_esters_fruity,子项,AG
+Flavour,45,"Acetaldehyde (green apples, peel)",F_acetaldehyde,强度,AG
+Flavour,50,Alcohol,alcohol,强度,AG
+Flavour,54,Sweetness,sweetness,强度,AG
+Flavour,58,Acidity/sourness,acidity,强度,AG
+Flavour,68,"Trans-2-nonenal (wet cardboard, old attic, papery)",t2n,强度,AG
+Flavour,72,"Diacetyl (buttery, caramel/butterscotch)",diacetyl,强度,AG
+Flavour,76,"Stale hops (cheesy, roquefort)",stale_hops,强度,AG
+Flavour,82,Lactic acid,lactic,强度,AG
+Flavour,86,Acetic acid,acetic,强度,AG
+Flavour,90,Barnyard/horsey,barnyard,强度,AG

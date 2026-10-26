@@ -1,0 +1,34 @@
+{
+  "scope": "Presentation only; no experimental values or scientific outputs changed.",
+  "source_sha256": "cdc8c382091e0a6a88cdb738dba7f3a121340df7bf18bbc50435a60dc6d07934",
+  "files": [
+    "研究路线.png",
+    "研究路线.pdf",
+    "共表达结构.png",
+    "共表达结构.pdf"
+  ],
+  "network": {
+    "input_sha256": {
+      "output/q2/network_nodes.csv": "54570d41eee98438cf8827ec30e3569e9a63c0843265b422d084e1a1a7918812",
+      "output/q2/network_edges_compounds.csv": "1965f34507f5760c0c5d7a455e5bc34a331aaab1ec24e064ef46d0a44814fe68",
+      "output/q2/run_manifest.json": "0c6ee431f8cf7fa4aa9abdf5db63bd57f81bf94a69e62c172a28e7641af0ad73"
+    },
+    "files": [
+      "共表达结构.png",
+      "共表达结构.pdf"
+    ],
+    "nodes": 217,
+    "edges": 97,
+    "node_size": "constant; no historical Top3 or target information used for size",
+    "label_rule": "highest-degree member in each of six largest non-isolated X-only communities; ties weighted degree then field name",
+    "label_features": [
+      "pentyl.octanoate",
+      "alpha.muurolol",
+      "ethanol..v.v.",
+      "X3.methyl.2.hexanol",
+      "X2.methyl.1.butanol",
+      "isopentyl_acetate"
+    ],
+    "layout": "same frozen graph and community layout; presentation only"
+  }
+}

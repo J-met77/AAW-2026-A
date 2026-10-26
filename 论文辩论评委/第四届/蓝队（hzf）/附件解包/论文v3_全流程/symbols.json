@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "producer": "L12 final (2026-10-26), draft by L04 (2026-10-25)",
+    "source": "主稿_v2.md §2.4 记号段 + 三至五章公式核心记号；全量比对 8 章节 .tex（显示公式 18 条 + 行内数学）",
+    "disambiguation_D7": [
+      "品评员集合原稿记 𝒯_id，改记 𝓡_id（仅出现一次，最小侵入）",
+      "Q3 角色原稿记 A/B/C，改花体 𝒜/ℬ/𝒞，与 Q2 邻接矩阵 A_jk 区分",
+      "Cholesky 因子 L 与损失 L_in、L_kd 以下标区分"
+    ],
+    "disambiguation_L12": [
+      "D-L12-1: s4a eq:calib-resid 校准子集 \\mathcal{C}→\\mathcal{C}_{\\mathrm{cal}}（与 Q3 真实留出角色 \\mathcal{C} 同形消歧；校准子集仅两处，Q3 角色三件套 𝒜/ℬ/𝒞 不动；L09 移交问号 Q1 闭环）",
+      "D-L12-2: 删 λ（原 s3 备注引入 λ=25 但正文式(9)用字面 25，一义多符；备注改'固定正则强度25'）",
+      "D-L12-3: 补录正文已用而草表漏录记号：T_h^in、ŷ_id^(-k)、f̂_{d,proper}、C_cal、b、𝒜_s/𝒞_s、a_j、v、e、P（表由 29 行增至 31 行）"
+    ],
+    "retained_letter_reuse": [
+      "t：式(1) 品评员哑标 / 生成温度 t=0.65（不同章、局部定义，s3 已注记）",
+      "k：外折下标 / 次序统计量阶数 k=37（局部定义，主稿原样）",
+      "h：内折下标 / 式(13) Ê(G,H) 求和哑元（局部定义，主稿原样）",
+      "e / e_i：迁移方向单位向量 / 风格内残差（下标区分，s3 已注记）",
+      "a_{id} / a_j：Q1 校准绝对残差 / Q3 列正值中位数（下标体系不同，主稿原样）",
+      "U,V（Jaccard 形参）/ V_k（外测试集）：J(U,V) 为集合形参，局部定义",
+      "G,H / g,h（能量距离形参）：式(13) 局部形参"
+    ],
+    "table_rows": 31,
+    "matches_tex": "chapters/s3_假设与符号.tex tab:symbols（31 行，与 symbols 数组一一对应）"
+  },
+  "symbols": [
+    {"latex": "i, j, d, k, h", "meaning": "样本、化学列、感官目标、外折、内折下标", "unit": "—", "remark": "i≤250, j≤231, d≤50", "section": "全文"},
+    {"latex": "X, x_{ij}, c_{ij}", "meaning": "化学特征矩阵、主表存储值与可配对校准值", "unit": "随列（mg/L、µg/L、pH、log10 存储等混合原生尺度）", "remark": "X∈R^{250×231}；部分列为log10存储", "section": "s2.1.3"},
+    {"latex": "\\ell_{ab}", "meaning": "对数浓度差 x_a − x_b = log10(c_a/c_b)", "unit": "无量纲", "remark": "仅两端已证log10且同单位时可解释", "section": "s2.1.3 eq:logdiff"},
+    {"latex": "Y, y_{id}", "meaning": "处理后面板响应及其分量（监督对象）", "unit": "处理后响应（无量纲量表）", "remark": "Y∈R^{250×50}", "section": "s2.1.2 eq:rating"},
+    {"latex": "r_{itd}, \\mu_{td}, \\sigma_{td}", "meaning": "品评员原始分与个人处理参数", "unit": "原量表（未观测）", "remark": "未观测，不作已知事实", "section": "s2.1.2"},
+    {"latex": "\\mathcal{R}_{id}", "meaning": "样本i、目标d汇总的品评员集合", "unit": "—", "remark": "D-7：由原稿 𝒯_id 改记", "section": "s2.1.2 eq:rating"},
+    {"latex": "s_i", "meaning": "样本i的风格标签", "unit": "—", "remark": "22个细分风格", "section": "全文"},
+    {"latex": "T_k, V_k, T_h^{\\mathrm{in}}, V_h^{\\mathrm{in}}", "meaning": "外训练、外测试集与内训练、内验证折", "unit": "—", "remark": "五外折×三内折", "section": "s4.1"},
+    {"latex": "s_{T_k,d}", "meaning": "外训练中目标d的总体标准差", "unit": "与 y_{id} 同（处理后响应）", "remark": "主指标分母，ddof=0", "section": "s4.1"},
+    {"latex": "\\hat y_{id}, \\hat y_{id}^{(-k)}, \\hat f_{d,\\mathrm{proper}}", "meaning": "对y_id的模型预测、折外预测与proper子集点模型", "unit": "处理后响应", "remark": "折外或部署口径随文说明", "section": "s4.1"},
+    {"latex": "L_{\\mathrm{in}}, M", "meaning": "内层选择损失与主指标", "unit": "无量纲", "remark": "以s_{T_k,d}归一化；L_in/L_kd 与 Cholesky L 下标区分", "section": "s4.1"},
+    {"latex": "\\mathcal{C}_{\\mathrm{cal}}", "meaning": "区间校准子集（40个校准样本下标集）", "unit": "—", "remark": "D-L12-1：由主稿 𝒞 改记，与Q3留出角色区分", "section": "s4.1 eq:calib-resid"},
+    {"latex": "a_{id}, q_d, I_d(x)", "meaning": "校准绝对残差、次序统计量与预测区间", "unit": "处理后响应", "remark": "k=⌈41×0.9⌉=37", "section": "s4.1"},
+    {"latex": "\\rho_{jk}, A_{jk}", "meaning": "秩相关系数与有符号邻接矩阵", "unit": "无量纲", "remark": "主阈值0.70", "section": "s4.2"},
+    {"latex": "S, M_S, R(\\cdot)", "meaning": "风格哑变量矩阵、均值投影矩阵与rank-z标准化算子", "unit": "—（矩阵/算子）", "remark": "M_S=I−S(SᵀS)⁺Sᵀ", "section": "s4.2"},
+    {"latex": "\\widetilde X, \\widetilde Y", "meaning": "风格调整后的化学与响应矩阵", "unit": "无量纲（标准化秩空间）", "remark": "X̃=M_S R(X)", "section": "s4.2"},
+    {"latex": "\\hat B", "meaning": "同时收缩（秩岭）回归系数估计", "unit": "无量纲（标准化空间系数）", "remark": "固定正则强度25（D-L12-2 删λ）", "section": "s4.2"},
+    {"latex": "\\mathcal{T}_d", "meaning": "目标d的Top3候选集合", "unit": "—", "remark": "与 𝓡_id 相区分；第b次重采样记 T_d^(b)", "section": "s4.2"},
+    {"latex": "\\hat\\pi_{jd}", "meaning": "候选j对目标d的入选频率", "unit": "无量纲（0–1）", "remark": "200次分层重采样，b=1,…,200", "section": "s4.2 eq:freq"},
+    {"latex": "J(U,V)", "meaning": "两候选集的Jaccard一致性", "unit": "无量纲（0–1）", "remark": "U,V为集合形参；刻画Top3重合程度", "section": "s4.2"},
+    {"latex": "L_{kd}, \\Delta_{jd}", "meaning": "第k折目标d损失与折外置换影响", "unit": "无量纲（归一化损失）", "remark": "正值表示依赖被扰信息", "section": "s5.3 eq:perm"},
+    {"latex": "\\mathcal{A}, \\mathcal{B}, \\mathcal{C}", "meaning": "生成训练、独立评价、真实留出角色", "unit": "—（样本集合）", "remark": "D-7花体与A_jk区分；按风格s子集记 A_s、C_s", "section": "s4.3"},
+    {"latex": "z, z^{*}, \\varepsilon, a_j", "meaning": "231维工作坐标、生成样本、标准正态噪声与𝒜内列正值中位数", "unit": "无量纲（标准化）；a_j 与该列原生浓度同单位", "remark": "工作变换 log(1+max(c,0)/a_j)；变换仅在𝒜内拟合", "section": "s4.3"},
+    {"latex": "\\widetilde\\mu_s, \\kappa, t", "meaning": "收缩风格中心、收缩常数与生成温度", "unit": "无量纲", "remark": "κ=2，t=0.65；t与式(1)品评员哑标局部区分", "section": "s4.3"},
+    {"latex": "\\hat\\Sigma, L", "meaning": "收缩协方差及其Cholesky因子", "unit": "无量纲（标准化空间协方差）", "remark": "LLᵀ=Σ̂；与损失下标区分（D-7）", "section": "s4.3"},
+    {"latex": "\\delta(a,b), \\hat{\\mathcal E}(G,H)", "meaning": "标准化欧氏距离与能量距离", "unit": "无量纲", "remark": "定义于ℬ标准化空间；G,H为样本集形参", "section": "s4.3 eq:energy"},
+    {"latex": "n_{\\mathcal{A},s}", "meaning": "风格s在𝒜中的样本数", "unit": "个", "remark": "正文简记 n_s；样本数匹配评价使用", "section": "s4.3"},
+    {"latex": "u(\\alpha,\\rho), \\mu_S, \\mu_T", "meaning": "未约束迁移候选与源、目标风格中心", "unit": "无量纲（工作坐标）", "remark": "α迁移强度，ρ残差保留（均无量纲）", "section": "s4.3 eq:transfer"},
+    {"latex": "\\mathcal{D}, b_{\\mathcal{D}}, q_{\\mathcal{D}}, \\widetilde v", "meaning": "缺陷保护集、坐标上界、投影解与协方差调整候选", "unit": "b_𝒟、q_𝒟、ṽ 为无量纲工作坐标；核验单位：DMS/DES/H₂S/MeSH 为 µg/L，余为 mg/L", "remark": "u_𝒟、Σ̂_{𝒟𝒟}、Σ̂_{·𝒟} 为相应分量与子块", "section": "s4.3"},
+    {"latex": "v, e, P", "meaning": "修复后迁移候选、风格中心差单位向量与正交投影矩阵", "unit": "无量纲", "remark": "e=(μ_T−μ_S)/‖μ_T−μ_S‖，P=I−eeᵀ；与残差 e_i 下标区分", "section": "s4.3 eq:distances"},
+    {"latex": "d_T, d_{\\mathrm{change}}, d_{\\mathrm{ID}}", "meaning": "目标距离、改动量与个体残差损失", "unit": "无量纲", "remark": "逐源Pareto三目标（'三目标'一词全文专指此三者，生成评价侧称'三风格'）", "section": "s4.3 eq:distances"}
+  ]
+}

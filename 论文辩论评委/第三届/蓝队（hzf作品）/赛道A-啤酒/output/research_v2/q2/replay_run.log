@@ -1,0 +1,61 @@
+style_stratified bootstrap 25/200
+style_stratified bootstrap 50/200
+style_stratified bootstrap 75/200
+style_stratified bootstrap 100/200
+style_stratified bootstrap 125/200
+style_stratified bootstrap 150/200
+style_stratified bootstrap 175/200
+style_stratified bootstrap 200/200
+ordinary_pairs bootstrap 25/200
+ordinary_pairs bootstrap 50/200
+ordinary_pairs bootstrap 75/200
+ordinary_pairs bootstrap 100/200
+ordinary_pairs bootstrap 125/200
+ordinary_pairs bootstrap 150/200
+ordinary_pairs bootstrap 175/200
+ordinary_pairs bootstrap 200/200
+nonlinear fold 1/5 complete
+nonlinear fold 2/5 complete
+nonlinear fold 3/5 complete
+nonlinear fold 4/5 complete
+nonlinear fold 5/5 complete
+{
+  "n_samples": 250,
+  "n_candidates": 217,
+  "n_targets": 50,
+  "primary_bootstrap": 200,
+  "sensitivity_bootstrap": 200,
+  "primary_top3_mean_frequency": 0.3298666666666667,
+  "primary_top3_median_frequency": 0.255,
+  "primary_top3_frequency_ge_half": 28,
+  "ordinary_top3_mean_frequency": 0.31640000000000007,
+  "mean_method_jaccard": 0.098,
+  "consensus_marginal_jaccard": 0.16599999999999998,
+  "consensus_nonlinear_jaccard": 0.072,
+  "consensus_legacy_jaccard": 0.282,
+  "all_sign_reversals": 2723,
+  "top3_sign_reversals": 5,
+  "top3_adjusted_ridge_disagreements": 0,
+  "groups_060": 159,
+  "groups_070": 182,
+  "groups_080": 200,
+  "multimember_groups_070": 26,
+  "multi_group_exact_membership_mean": 0.7628846153846154,
+  "multi_group_matching_jaccard_mean": 0.8896130952380953,
+  "chemical_priors_not_top3": 18,
+  "chemical_prior_rows": 27,
+  "top3_unverified": 124,
+  "nonlinear": {
+    "forest_pooled_macro_R2": 0.20125128267771863,
+    "mean_pooled_macro_R2": -0.007439431519578856,
+    "forest_pooled_RMSE": 0.49799214715076456,
+    "unperturbable_rows_in_test_folds": 33,
+    "individual_negative_mean_impacts": 5478,
+    "individual_nonpositive_mean_impacts": 5478,
+    "group_negative_mean_impacts": 4591,
+    "assigned_rows_moved_fraction": 0.6066365914786968,
+    "changed_rows_fraction": 0.5655137844611529,
+    "permutation_repeats": 1
+  }
+}
+Elapsed 18.74s

@@ -1,0 +1,34 @@
+[r03] A机读层 shape: (250, 50)
+
+[#8] 逐级总量（论文行: 3524/7102/940/286/148/17/483，和12500）:
+  复算: 3524/7102/940/286/148/17/483  和= 12500
+  alcohol: L0=0 L1=2 L2=24 L3=114 L4=110 L5=0 L6=0
+  bitternes: L0=0 L1=21 L2=59 L3=134 L4=36 L5=0 L6=0
+  3/4级计数>100的格：
+    bitternes: L3=134 L4=36
+    alcohol: L3=114 L4=110
+
+[#3] 主级占比≥0.90的维：
+    clove: 1.0000（主级L0，250/250）
+    orange: 1.0000（主级L0，250/250）
+    dms: 1.0000（主级L1，250/250）
+    coriander: 0.9960（主级L6，249/250）
+    A_esters_flower: 0.9840（主级L1，246/250）
+    F_esters_flower: 0.9480（主级L1，237/250）
+    A_hops_citrus: 0.9360（主级L6，234/250）
+    metallic: 0.9240（主级L1，231/250）
+    A_esters_isoaa: 0.9160（主级L1，229/250）
+    t2n: 0.9080（主级L1，227/250）
+    A_hops_woody: 0.9040（主级L1，226/250）
+
+[#3] A口径复现：V3=0.8251239838058709（落盘0.8251239838058709），保留对=1081，剔除对=144
+    A交付等级常数维：['dms', 'orange', 'clove']
+    144对被删涉及维度：['A_esters_all', 'A_esters_ethac', 'A_esters_flower', 'A_esters_fruity', 'A_esters_isoaa', 'A_hops_all', 'A_hops_citrus', 'A_hops_noble', 'A_hops_tropical', 'A_hops_woody', 'A_malt_all', 'A_malt_bread', 'A_malt_burn', 'A_malt_cara', 'A_malt_grain', 'F_esters_all', 'F_esters_ethac', 'F_esters_flower', 'F_esters_fruity', 'F_esters_isoaa', 'F_hops_all', 'F_hops_citrus', 'F_hops_noble', 'F_hops_tropical', 'F_hops_woody', 'F_malt_all', 'F_malt_bread', 'F_malt_burn', 'F_malt_cara', 'F_malt_grain', 'X4vg', 'acetic', 'acidity', 'aftertaste', 'alcohol', 'barnyard', 'bitternes', 'body', 'clove', 'co2', 'coriander', 'diacetyl', 'dms', 'lactic', 'metallic', 'orange', 'overall', 'stale_hops', 'sweetness', 't2n']（判据：spearman对常数列为NaN→成对剔除，q1_pipeline.py L658-659）
+    主级占比≥0.90剔除→['A_hops_citrus', 'A_hops_woody', 'A_esters_isoaa', 'A_esters_flower', 'F_esters_flower', 'dms', 'metallic', 't2n', 'orange', 'coriander', 'clove']: V3=0.868934 对数=741 维数=39
+    主级占比≥0.95剔除→['A_esters_flower', 'dms', 'orange', 'coriander', 'clove']: V3=0.840066 对数=990 维数=45
+    A表6五退化维剔除→['orange', 'clove', 'dms', 'coriander', 'A_hops_citrus']: V3=0.833291 对数=990 维数=45
+    常数3维剔除(=A口径本身): V3=0.825124 对数=1081 维数=47
+
+[#11] B交付机读层等级常数维（7个）: ['A_malt_bread', 'A_esters_flower', 'X4vg', 'diacetyl', 'metallic', 'orange', 'clove']
+    B论文脚注7维名单: ['A_malt_bread', 'A_esters_flower', 'X4vg', 'diacetyl', 'metallic', 'orange', 'clove']  与实测一致 = True
+    B§4.3.3的4维在其中 = True ；A侧orange/clove在A交付中恒0 = True True ；A侧dms恒1 = True

@@ -1,0 +1,45 @@
+﻿面板,参数,取值,落盘出处文件
+全图,Blond：样本量 n（x 轴标注）,31,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Tripel：样本量 n（x 轴标注）,28,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Strong ale：样本量 n（x 轴标注）,18,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Hoppy：样本量 n（x 轴标注）,17,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Stout/Porter：样本量 n（x 轴标注）,13,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Amber：样本量 n（x 轴标注）,12,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Brown：样本量 n（x 轴标注）,12,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Wheat：样本量 n（x 轴标注）,12,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Blond：copula 生成谱保持值,0.523,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Tripel：copula 生成谱保持值,0.523,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Strong ale：copula 生成谱保持值,0.413,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Hoppy：copula 生成谱保持值,0.474,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Stout/Porter：copula 生成谱保持值,0.275,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Amber：copula 生成谱保持值,0.300,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Brown：copula 生成谱保持值,0.230,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Wheat：copula 生成谱保持值,0.239,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Blond：真实谱对半分裂参照（20 次中位）,0.365,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Tripel：真实谱对半分裂参照（20 次中位）,0.291,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Strong ale：真实谱对半分裂参照（20 次中位）,0.180,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Hoppy：真实谱对半分裂参照（20 次中位）,0.234,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Stout/Porter：真实谱对半分裂参照（20 次中位）,0.195,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Amber：真实谱对半分裂参照（20 次中位）,0.141,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Brown：真实谱对半分裂参照（20 次中位）,0.125,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Wheat：真实谱对半分裂参照（20 次中位）,0.133,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Blond：列独立基线（λ=1）保持值,0.004,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Tripel：列独立基线（λ=1）保持值,-0.002,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Strong ale：列独立基线（λ=1）保持值,0.001,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Hoppy：列独立基线（λ=1）保持值,0.007,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Stout/Porter：列独立基线（λ=1）保持值,-0.002,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Amber：列独立基线（λ=1）保持值,0.003,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Brown：列独立基线（λ=1）保持值,0.001,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Wheat：列独立基线（λ=1）保持值,-0.004,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Blond：均值噪声基线保持值,-0.003,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Tripel：均值噪声基线保持值,-0.009,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Strong ale：均值噪声基线保持值,-0.001,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Hoppy：均值噪声基线保持值,0.008,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Stout/Porter：均值噪声基线保持值,-0.004,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Amber：均值噪声基线保持值,0.006,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Brown：均值噪声基线保持值,-0.004,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,Wheat：均值噪声基线保持值,0.003,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）
+全图,基线参照带下界（indep/meannoise 最小）,-0.009,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）（全值域〔派生〕）
+全图,基线参照带上界（indep/meannoise 最大）,0.008,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）（全值域〔派生〕）
+全图,对半分裂参照区间下/上界（8 风格 min/max）,0.125 / 0.365,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）（全值域〔派生〕）
+全图,real_self 自比恒等参照（8 风格恒 1.0，图内不绘）,1.0,工作\results\问题3_相关结构保真对照.csv（v2，由 论文v4_全流程\code\make_fidelity_table.py 再生）

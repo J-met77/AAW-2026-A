@@ -1,0 +1,11 @@
+{
+  "membership_rows": 2250,
+  "n_splits": 9,
+  "each_split_unique250": true,
+  "each_beer_C_count": 3,
+  "role_counts": {
+    "A_generator": 750,
+    "B_recognizer": 750,
+    "C_real_holdout": 750
+  }
+}

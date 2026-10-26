@@ -1,0 +1,338 @@
+% !TeX program = xelatex
+% 主文档（L15 组版）：导言区逐行照模板母本《A题解法2.0\论文v4_全流程\paper.tex》体例；
+% 正文各章以 \input 载入 ../chapters/（唯一权威源文件=chapters 各 .tex，本文件不改正文一字）；
+% 图件在上一级 figures\（chapters 内路径为 figures/figNN_xxx），故 \graphicspath={{../}}；
+% 参考文献=../refs_thebibliography.tex（L11 产出，内嵌 thebibliography）；无 .bib 编译环节。
+% 编译：xelatex ×3，工作目录 = 本目录（paper\）。
+\documentclass[12pt,a4paper]{ctexart}
+
+% ==================== 页面与宏包 ====================
+\usepackage[left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm,footskip=1.9cm,headheight=15pt]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\thepage}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{rotating}
+\usepackage{hyperref}
+\usepackage{setspace}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue
+}
+
+\lstset{
+    basicstyle=\ttfamily\footnotesize,
+    keywordstyle=\color{blue!70!black},
+    commentstyle=\color{green!50!black},
+    stringstyle=\color{red!70!black},
+    numbers=left,
+    numberstyle=\tiny,
+    frame=single,
+    breaklines=true,
+    breakatwhitespace=false,
+    showstringspaces=false,
+    tabsize=4,
+    % L15：listings 1.11b 无 breakanywhere；长 snake_case 字符串内无空格、breaklines 断不开，
+    % 以 literate 在 _ 与 . 后插 \allowbreak（纯断点，字形不变）——实测清零附录 B 全部 Overfull
+    literate={\_}{{\_\allowbreak}}1 {.}{{.\allowbreak}}1,
+    language=Python
+}
+% 附录 B 全量源码等宽字体族——JuliaMono（希腊/箭头/数学符号等字形全覆盖，
+% texlive 自带 juliamono 包；中文注释仍由 xeCJK 经中文字体渲染；同模板母本备案）
+\newfontfamily\codemono{JuliaMono}
+
+\onehalfspacing
+% L15：emergencystretch 允许 TeX 在长英文 token（如 phenethyl_acetate）前自然换行，
+% 消除正文 Overfull \hbox（纯排版参数，不改动任何文字）
+\setlength{\emergencystretch}{1.5em}
+
+\newcommand{\keywords}[1]{
+    \vspace{0.4em}
+    \noindent\textbf{关键词：}#1
+}
+
+\graphicspath{{../}}
+
+\begin{document}
+
+% ==================== 标题与摘要 ====================
+% 队伍信息表（官方模板体例：队伍编号/赛道；队号为占位符，真实队号待用户核实后替换）
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|l|}
+\hline
+队伍编号 & XXXXXXX \\
+\hline
+赛道 & A \\
+\hline
+\end{tabular}
+\end{center}
+\vspace{0.8em}
+\begin{center}
+{\heiti\zihao{2} 化学谱驱动的啤酒感官预测与\\约束风味指纹生成\par}
+\end{center}
+\vspace{-0.4em}
+\thispagestyle{empty}% 摘要页不编页码
+
+\input{../chapters/s0_摘要.tex}
+
+% ==================== 目录（官方模板体例：标题居中、三级条目） ====================
+\newpage
+\pagestyle{empty}% 目录节（可能多页）均不编页码
+\setcounter{tocdepth}{3}
+\begingroup
+\ctexset{section/format+={\centering}}
+\renewcommand{\contentsname}{目\hspace{1em}录}
+\tableofcontents
+\endgroup
+\newpage
+\pagestyle{fancy}
+\setcounter{page}{1}% 页码自正文（一 问题重述）起编
+
+% ==================== 正文 ====================
+\input{../chapters/s1_问题重述.tex}
+
+\input{../chapters/s2_问题分析.tex}
+
+\input{../chapters/s3_假设与符号.tex}
+
+\section{模型建立与求解}
+
+\input{../chapters/s4a_问题一.tex}
+
+\input{../chapters/s4b_问题二.tex}
+
+\input{../chapters/s4c_问题三.tex}
+
+\section{模型检验}
+
+\input{../chapters/s5_模型检验.tex}
+
+\section{模型评价与推广}
+
+\input{../chapters/s6_评价与推广.tex}
+
+% ==================== 参考文献（L11 产出，内嵌 thebibliography，自动出「参考文献」标题） ====================
+\input{../refs_thebibliography}
+
+% ==================== 附录 ====================
+\clearpage
+\appendix
+\ctexset{section/name={附录,}}
+\setcounter{table}{0}
+\renewcommand{\thetable}{A\arabic{table}}% 附录表编号 A1 体例
+
+% —— 附录 B 代码排版局部设置（不影响正文）：等宽字体换 JuliaMono ——
+% L15 页数收敛：scriptsize + \linespread{1}（正文 onehalfspacing 不再放大代码行距），
+% 收紧文件标题与浮动间距；breakanywhere 使长字符串/中文注释行内可断（Overfull 清零）
+\lstset{
+    basicstyle=\codemono\scriptsize\linespread{1}\selectfont,
+    aboveskip=0.55\baselineskip,
+    belowskip=0.55\baselineskip
+}
+\ctexset{
+    subsection/beforeskip={0.6ex plus 0.2ex},
+    subsection/afterskip={0.5ex plus 0.1ex}
+}
+
+% ==================== 附录A：全部50维Top3（附表A-1） ====================
+\section{全部50维Top3}
+\label{app:top3}
+\sloppy
+
+附表A-1按真实150行结果生成，保留原目标顺序、共识名次与精确字段名，括号内为200次风格分层bootstrap入选频率。低频项仍保留，频率不是因果概率；名称与化学类别可通过字段映射核对。此表整体替换首轮候选，不混入历史Top3。
+
+% 附表A-1：50 行三线化 longtable；数据零改动转录自主稿附录 A.1（转义仅 \% \_ 与不可见断行点，
+% 逐格校验一致：paper\verify_a1.py）
+% L15：tabcolsep 必须置于 \begin{longtable} 之前才参与列宽计算（原置于表内致 20.35pt Overfull ×4）；
+% 列宽 2.35+3×4.32=15.31cm + 6×3pt≈0.63cm = 15.94cm ≤ 版心 16cm
+{\setlength{\tabcolsep}{3pt}%
+\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.35cm}>{\raggedright\arraybackslash}p{4.32cm}>{\raggedright\arraybackslash}p{4.32cm}>{\raggedright\arraybackslash}p{4.32cm}@{}}
+\caption{全部50维Top3候选（括号内为200次风格分层bootstrap入选频率）}
+\label{tab:appendixA1}\\
+\toprule
+目标 & Top-1（频率） & Top-2（频率） & Top-3（频率） \\
+\midrule
+\endfirsthead
+\toprule
+目标 & Top-1（频率） & Top-2（频率） & Top-3（频率） \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\input{appendixA1_rows.tex}
+\end{longtable}
+\normalsize}% L15 end：tabcolsep/footnotesize 分组结束
+
+% ==================== 附录B：全部源程序 ====================
+\clearpage
+\section{全部源程序}
+\label{app:src}
+
+本附录给出参赛者实际编写的全部计算机源程序，共49件，均自提交源盘零改动原样直引排版（经逐字节校验一致，无任何手工转写）：其中45件对应原附录B条目B.1--B.45并保持原顺序——\texttt{code/}根目录20个Python模块、\texttt{code/research\_v2/}下23个Python模块、附件核查脚本\texttt{inspect\_attachments.py}与冻结机器评价协议\texttt{protocol.json}；另按全部收录口径补入4件依赖与说明文件（\texttt{package\_submission.py}、两份\texttt{requirements}清单与\texttt{research\_v2/README.md}）。一键复现入口为根目录\texttt{run\_all.py}（顺序执行主线，不访问网络、不改原始数据，需官方八附件置于原始数据位置）；\texttt{research\_v2/run\_all.py}为独立研究分支入口（\texttt{-{}-verify-only}仅重跑独立审计，\texttt{-{}-check-integrity}仅校验冻结协议与原始文件）。数值环境为Python 3.9.6，主随机种子20261023（见2.2.3节），实际依赖以两份requirements文件锁定。文件名与路径均沿用源盘原名（映射表见附件\texttt{codeprint/MAPPING.md}）。
+
+\subsection*{01\_eda.py}
+\lstinputlisting{codeprint/01_eda.py}
+
+\subsection*{check\_main\_v2.py}
+\lstinputlisting{codeprint/check_main_v2.py}
+
+\subsection*{package\_draft.py}
+\lstinputlisting{codeprint/package_draft.py}
+
+\subsection*{plot\_main\_v2.py}
+\lstinputlisting{codeprint/plot_main_v2.py}
+
+\subsection*{q1\_interface.py}
+\lstinputlisting{codeprint/q1_interface.py}
+
+\subsection*{q1\_sensitivity.py}
+\lstinputlisting{codeprint/q1_sensitivity.py}
+
+\subsection*{q1\_train.py}
+\lstinputlisting{codeprint/q1_train.py}
+
+\subsection*{q1\_validate.py}
+\lstinputlisting{codeprint/q1_validate.py}
+
+\subsection*{q2\_network.py}
+\lstinputlisting{codeprint/q2_network.py}
+
+\subsection*{q2\_publication\_figures.py}
+\lstinputlisting{codeprint/q2_publication_figures.py}
+
+\subsection*{q2\_validate.py}
+\lstinputlisting{codeprint/q2_validate.py}
+
+\subsection*{q3\_model.py}
+\lstinputlisting{codeprint/q3_model.py}
+
+\subsection*{q3\_publication\_figures.py}
+\lstinputlisting{codeprint/q3_publication_figures.py}
+
+\subsection*{q3\_sensory.py}
+\lstinputlisting{codeprint/q3_sensory.py}
+
+\subsection*{q3\_verify.py}
+\lstinputlisting{codeprint/q3_verify.py}
+
+\subsection*{render\_ai\_record.py}
+\lstinputlisting{codeprint/render_ai_record.py}
+
+\subsection*{render\_main\_v2.py}
+\lstinputlisting{codeprint/render_main_v2.py}
+
+\subsection*{render\_paper.py}
+\lstinputlisting{codeprint/render_paper.py}
+
+\subsection*{research\_v2/audit\_common.py}
+\lstinputlisting{codeprint/research_v2/audit_common.py}
+
+\subsection*{research\_v2/audit\_evidence.py}
+\lstinputlisting{codeprint/research_v2/audit_evidence.py}
+
+\subsection*{research\_v2/audit\_q1.py}
+\lstinputlisting{codeprint/research_v2/audit_q1.py}
+
+\subsection*{research\_v2/audit\_q2.py}
+\lstinputlisting{codeprint/research_v2/audit_q2.py}
+
+\subsection*{research\_v2/audit\_q3.py}
+\lstinputlisting{codeprint/research_v2/audit_q3.py}
+
+\subsection*{research\_v2/audit\_q3\_checks.py}
+\lstinputlisting{codeprint/research_v2/audit_q3_checks.py}
+
+\subsection*{research\_v2/audit\_q3\_summaries.py}
+\lstinputlisting{codeprint/research_v2/audit_q3_summaries.py}
+
+\subsection*{research\_v2/audit\_verify.py}
+\lstinputlisting{codeprint/research_v2/audit_verify.py}
+
+\subsection*{research\_v2/build\_report.py}
+\lstinputlisting{codeprint/research_v2/build_report.py}
+
+\subsection*{research\_v2/evidence\_audit.py}
+\lstinputlisting{codeprint/research_v2/evidence_audit.py}
+
+\subsection*{research\_v2/evidence\_extra\_audit.py}
+\lstinputlisting{codeprint/research_v2/evidence_extra_audit.py}
+
+\subsection*{research\_v2/evidence\_extra\_fetch.py}
+\lstinputlisting{codeprint/research_v2/evidence_extra_fetch.py}
+
+\subsection*{research\_v2/evidence\_fetch.py}
+\lstinputlisting{codeprint/research_v2/evidence_fetch.py}
+
+\subsection*{research\_v2/q1\_interface\_v2.py}
+\lstinputlisting{codeprint/research_v2/q1_interface_v2.py}
+
+\subsection*{research\_v2/q1\_models.py}
+\lstinputlisting{codeprint/research_v2/q1_models.py}
+
+\subsection*{research\_v2/q1\_research.py}
+\lstinputlisting{codeprint/research_v2/q1_research.py}
+
+\subsection*{research\_v2/q1\_validate.py}
+\lstinputlisting{codeprint/research_v2/q1_validate.py}
+
+\subsection*{research\_v2/q2\_research.py}
+\lstinputlisting{codeprint/research_v2/q2_research.py}
+
+\subsection*{research\_v2/q2\_validate.py}
+\lstinputlisting{codeprint/research_v2/q2_validate.py}
+
+\subsection*{research\_v2/q3\_diagnostics.py}
+\lstinputlisting{codeprint/research_v2/q3_diagnostics.py}
+
+\subsection*{research\_v2/q3\_research.py}
+\lstinputlisting{codeprint/research_v2/q3_research.py}
+
+\subsection*{research\_v2/run\_all.py}
+\lstinputlisting{codeprint/research_v2/run_all.py}
+
+\subsection*{research\_v2/test\_integration.py}
+\lstinputlisting{codeprint/research_v2/test_integration.py}
+
+\subsection*{run\_all.py}
+\lstinputlisting{codeprint/run_all.py}
+
+\subsection*{verify\_outputs.py}
+\lstinputlisting{codeprint/verify_outputs.py}
+
+\subsection*{package\_submission.py}
+\lstinputlisting{codeprint/package_submission.py}
+
+\subsection*{inspect\_attachments.py}
+\lstinputlisting{codeprint/inspect_attachments.py}
+
+\subsection*{research\_v2/protocol.json（冻结机器评价协议）}
+\lstinputlisting[language={}]{codeprint/research_v2/protocol.json}
+
+% ---- 补入 4 件（源盘在文件、超出主稿附录 B 45 条目；依赖清单与说明） ----
+\subsection*{requirements-model.txt（主线依赖锁定清单）}
+\lstinputlisting[language={}]{codeprint/requirements-model.txt}
+
+\subsection*{research\_v2/requirements.txt（v2 分支依赖锁定清单）}
+\lstinputlisting[language={}]{codeprint/research_v2/requirements.txt}
+
+\subsection*{research\_v2/README.md（v2 复现入口说明）}
+\lstinputlisting[language={}]{codeprint/research_v2/README.md}
+
+\end{document}

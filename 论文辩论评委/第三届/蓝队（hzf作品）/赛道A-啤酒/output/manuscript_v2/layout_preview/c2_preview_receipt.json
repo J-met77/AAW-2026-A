@@ -1,0 +1,27 @@
+{
+  "version": "C2 final enlarged flow and X-only network labels",
+  "rendered_pages": 109,
+  "saved_preview_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    109
+  ],
+  "main_source_sha256": "1ce0eefa12b67e3b622ff2bbf7ba9cbecc4be7a8a16417264cebc232ba4c63d1",
+  "full_pdf_sha256": "168446830d449ccf07053e86f25eed7f28bbb8516f5c4ec1b211f4b98d35884e",
+  "preview_pattern": "c2_page_%03d.png"
+}

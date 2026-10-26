@@ -1,0 +1,232 @@
+﻿name_2csv,col_1csv,match_type,match_type_终版,复核结论,证据
+Acetaldehyde,acetaldehyde,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行0 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl_hexanoate 偏差 5.40e-02，差距 972693665475220 倍，排他）
+Carbon disulfide,CS2,chemrow,chemrow,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行1 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 propylene.glycol 偏差 5.85e-02，差距 1405794320385250 倍，排他）
+Diethyl sulfide,DES,chemrow,chemrow,通过,逐格偏差 中位=8.33e-17 最大=5.27e-16（行2 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 CO2.PSI. 偏差 4.86e-02，差距 583810946795606 倍，排他）
+Dimethyl sulfide,DMS,chemrow,chemrow,通过,逐格偏差 中位=5.55e-17 最大=5.00e-16（行3 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 sulfur_sum 偏差 5.94e-02，差距 1070517580767100 倍，排他）
+Ethyl 2-methylbutyrate,ethyl_2.methyl_butyrate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行4 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl_isovalerate 偏差 4.37e-02，差距 393450566948925 倍，排他）
+Ethyl acetate,ethyl_acetate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行5 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl_hexanoate 偏差 4.83e-02，差距 579658812568119 倍，排他）
+Ethyl decanoate,ethyl_decanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行6 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl_octanoate 偏差 5.31e-02，差距 478683511731735 倍，排他）
+Ethyl hexanoate,ethyl_hexanoate,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行7 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethanol..v.v. 偏差 4.81e-02，差距 866315252205361 倍，排他）
+Ethyl 3-methylbutyrate,ethyl_isovalerate,chemrow,chemrow,通过,逐格偏差 中位=8.33e-17 最大=5.27e-16（行8 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl_2.methyl_butyrate 偏差 4.37e-02，差距 484246851629445 倍，排他）
+Ethyl octanoate,ethyl_octanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行9 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl_decanoate 偏差 5.31e-02，差距 478683511731737 倍，排他）
+Ethyl propionate,ethyl_propionate,direct,direct,通过,逐格偏差 中位=3.47e-17 最大=5.27e-16（行10 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 phenethyl_alcohol 偏差 7.26e-02，差距 2091156295730047 倍，排他）
+Hydrogen sulfide,H2S,chemrow,chemrow,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行11 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 sulfur_sum 偏差 5.35e-02，差距 963948884317277 倍，排他）
+Isoamyl alcohol,isoamyl_alcohol,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.00e-16（行12 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isobutyl_acetate 偏差 5.33e-02，差距 960887714239186 倍，排他）
+Isobutanol,isobutanol,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.27e-16（行13 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 glycerol 偏差 5.02e-02，差距 556418554849073 倍，排他）
+Isobutyl acetate,isobutyl_acetate,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行14 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 esters_sum 偏差 3.44e-02，差距 619074438255764 倍，排他）
+Isoamyl acetate,isopentyl_acetate,chemrow,chemrow,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行15 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 esters_sum 偏差 4.75e-02，差距 570338414687389 倍，排他）
+Methanethiol,MeSH,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.27e-16（行16 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 DES 偏差 5.40e-02，差距 486234454937578 倍，排他）
+Octyl acetate,octyl_acetate,direct,direct,通过,逐格偏差 中位=4.86e-17 最大=5.55e-16（行17 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 furfural 偏差 5.38e-02，差距 1106749675280105 倍，排他）
+Phenethyl acetate,phenethyl_acetate,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行18 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopentyl_acetate 偏差 7.30e-02，差距 1314770465670832 倍，排他）
+Phenethyl alcohol,phenethyl_alcohol,direct,direct,通过,逐格偏差 中位=2.78e-17 最大=5.13e-16（行19 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl_propionate 偏差 7.26e-02，差距 2613945369662561 倍，排他）
+4-vinylguaiacol,X4VG,manual,manual,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行20 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 alpha.phellandrene 偏差 8.59e-02，差距 2062154689127521 倍，排他）
+Sulfur dioxide,SO2.mg.L.,chemrow,chemrow,通过,逐格偏差 中位=3.12e-17 最大=5.13e-16（行21 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.lactate 偏差 8.30e-02，差距 2657406016230158 倍，排他）
+Acetic acid,acetic_acid.g.L.,chemrow,chemrow,通过,逐格偏差 中位=4.16e-17 最大=5.55e-16（行22 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 acids_sum 偏差 1.78e-02，差距 410438559930167 倍，排他）
+Ammonia,ammonia.mg.L.,manual,manual,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行23 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 acetic_acid.g.L. 偏差 8.06e-02，差距 1936378027631420 倍，排他）
+Color,color.EBC.,chemrow,chemrow,通过,逐格偏差 中位=4.86e-17 最大=6.66e-16（行24 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 protein.g.L. 偏差 6.36e-02，差距 1309767361205942 倍，排他）
+Betaglucan,betaglucan.mg.L.,manual,manual,通过,逐格偏差 中位=4.34e-17 最大=5.55e-16（行25 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 CO2.PSI. 偏差 6.38e-02，差距 1442254439095052 倍，排他）
+Lactic acid,lactic_acid.mg.L.,manual,manual,通过,逐格偏差 中位=4.51e-17 最大=5.55e-16（行26 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 acids_sum 偏差 5.10e-02，差距 1129678563285040 倍，排他）
+Glycerol,glycerol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.27e-16（行27 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isobutanol 偏差 5.02e-02，差距 301393383876583 倍，排他）
+Iron,iron,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.27e-16（行28 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 furfural 偏差 7.55e-02，差距 680274967667077 倍，排他）
+pH,pH,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.00e-16（行29 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 bitterness 偏差 6.50e-02，差距 1171553351637677 倍，排他）
+Protein,protein.g.L.,chemrow,chemrow,通过,逐格偏差 中位=4.16e-17 最大=5.55e-16（行30 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 color.EBC. 偏差 6.36e-02，差距 1466939444550654 倍，排他）
+Iso-alpha acids,bitterness,chemrow,chemrow,通过,逐格偏差 中位=1.25e-16 最大=5.55e-16（行31 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 pH 偏差 6.50e-02，差距 520690378505635 倍，排他）
+Sugars,GFS,chemrow,chemrow,通过,逐格偏差 中位=3.82e-17 最大=5.27e-16（行32 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 octyl_acetate 偏差 8.08e-02，差距 2024307810961896 倍，排他）
+Ethanol,ethanol..v.v.,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行33 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl_hexanoate 偏差 4.81e-02，差距 433157626102684 倍，排他）
+Carbon dioxide,CO2.PSI.,chemrow,chemrow,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行34 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 DES 偏差 4.86e-02，差距 583810946795608 倍，排他）
+Unfermentables,unfermentables,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行35 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopentyl_acetate 偏差 7.49e-02，差距 1080091728030268 倍，排他）
+Caloric value,kcalperc,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行36 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethanol..v.v. 偏差 5.05e-02，差距 454939108160844 倍，排他）
+1-propanol,X1.propanol,direct,direct,通过,逐格偏差 中位=1.25e-16 最大=5.55e-16（行37 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopentyl.formate 偏差 5.63e-02，差距 427020588464607 倍，排他）
+Diacetyl,X2.3.butanedione,chemrow,chemrow,通过,逐格偏差 中位=4.86e-17 最大=5.00e-16（行38 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.E.E..2.4.decadienal 偏差 6.77e-02，差距 1300193186332859 倍，排他）
+3-methylbutanal,X3.methylbutanal,direct,direct,通过,逐格偏差 中位=6.25e-17 最大=5.00e-16（行39 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.hexanol 偏差 9.42e-02，差距 1292697139383960 倍，排他）
+Propylene glycol,propylene.glycol,direct,direct,通过,逐格偏差 中位=3.12e-17 最大=5.27e-16（行40 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 CS2 偏差 5.85e-02，差距 1775740194170842 倍，排他）
+N-propyl acetate,propyl.acetate,chemrow,chemrow,通过,逐格偏差 中位=4.86e-17 最大=5.55e-16（行41 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X3.methyl.2.butenal 偏差 4.97e-02，差距 1005415740389531 倍，排他）
+N-pentanol,n.pentanol,direct,direct,通过,逐格偏差 中位=6.94e-17 最大=5.27e-16（行42 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.methyl.1.butanol 偏差 5.72e-02，差距 823718214800880 倍，排他）
+2-methyl-1-butanol,X2.methyl.1.butanol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.27e-16（行43 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopentyl.formate 偏差 4.73e-02，差距 426209560473832 倍，排他）
+Isopentyl formate,isopentyl.formate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行44 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.methyl.1.butanol 偏差 4.73e-02，差距 426209560473835 倍，排他）
+Ethyl isobutyrate,ethyl.isobutyrate,direct,direct,通过,逐格偏差 中位=1.25e-16 最大=5.55e-16（行45 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 esters_sum 偏差 1.12e-01，差距 850237166550720 倍，排他）
+3-methyl-2-butenal,X3.methyl.2.butenal,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行46 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 propyl.acetate 偏差 4.97e-02，差距 895448393784431 倍，排他）
+2-methyltetrahydrofuran-3-one,X2.methyltetrahydrofuran.3.one,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行47 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 styrene 偏差 7.68e-02，差距 1843483751146640 倍，排他）
+Ethyl butyrate,ethyl.butyrate,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行48 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 acetaldehyde 偏差 6.08e-02，差距 1095130266200764 倍，排他）
+Butyl acetate,butyl.acetate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.83e-16（行49 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 spathulenol 偏差 8.98e-02，差距 809101853823509 倍，排他）
+Methylpyrazine,methylpyrazine,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=6.66e-16（行50 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 CS2 偏差 7.66e-02，差距 1839312575931930 倍，排他）
+Furfural,furfural,direct,direct,通过,逐格偏差 中位=9.71e-17 最大=5.00e-16（行51 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 octyl_acetate 偏差 5.38e-02，差距 516483181797380 倍，排他）
+Ethyl lactate,ethyl.lactate,direct,direct,通过,逐格偏差 中位=2.78e-17 最大=5.00e-16（行52 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 foeniculin 偏差 7.28e-02，差距 2622744004273777 倍，排他）
+Cis-3-hexenol,X3Z.hexenol,chemrow,chemrow,通过,逐格偏差 中位=8.33e-17 最大=5.27e-16（行53 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.E..beta.damascenone 偏差 7.39e-02，差距 887451954377490 倍，排他）
+N-hexanol,n.hexanol,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.13e-16（行54 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isobutyl_acetate 偏差 6.92e-02，差距 498309160963243 倍，排他）
+Styrene,styrene,direct,direct,通过,逐格偏差 中位=3.47e-17 最大=4.86e-16（行55 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 DMS 偏差 7.10e-02，差距 1949068533088853 倍，排他）
+Furfuryl alcohol,X2.furanmethanol,chemrow,chemrow,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行56 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 caryophyllene.acetate 偏差 8.38e-02，差距 1208189991970678 倍，排他）
+3-methyl-2-hexanol,X3.methyl.2.hexanol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行57 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X4.methyl.1.pentanol 偏差 6.34e-02，差距 380652577387959 倍，排他）
+3-furanmethanol,X3.furanmethanol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行58 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ortho.cresol 偏差 6.69e-02，差距 401491085606027 倍，排他）
+2-acetylfuran,X2.acetylfuran,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=6.66e-16（行59 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.furoate 偏差 7.02e-02，差距 505666622720433 倍，排他）
+"2,6-dimethylpyrazine",X2.6.dimethyl.pyrazine,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行60 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 benzyl.alcohol 偏差 7.65e-02，差距 688933784346754 倍，排他）
+Amyl acetate,amyl.acetate,direct,direct,通过,逐格偏差 中位=4.51e-17 最大=5.27e-16（行61 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 benzaldehyde 偏差 6.46e-02，差距 1405159335552452 倍，排他）
+Ethyl tiglate,ethyl.tiglate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行62 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 Z.Z.geranyl.linalool 偏差 7.64e-02，差距 917265486867824 倍，排他）
+Benzaldehyde,benzaldehyde,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.27e-16（行63 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 amyl.acetate 偏差 6.46e-02，差距 1551530099672503 倍，排他）
+5-methylfurfural,X5.methylfurfural,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.00e-16（行64 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 methylpyrazine 偏差 8.11e-02，差距 1461169468366028 倍，排他）
+N-heptanol,n.heptanol,direct,direct,通过,逐格偏差 中位=1.80e-16 最大=5.55e-16（行65 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.nonanol 偏差 5.89e-02，差距 314243994785673 倍，排他）
+1-octen-3-ol,X1.octen.3.ol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=6.11e-16（行66 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 alpha.calacorene 偏差 5.11e-02，差距 307059533236922 倍，排他）
+Methionol,X3.methylthio.propanol,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行67 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.decanol 偏差 6.86e-02，差距 617678466916770 倍，排他）
+Isomaltol,isomaltol,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行68 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 perillyl.acetate 偏差 6.84e-02，差距 469139972960243 倍，排他）
+Methyl heptenone,X6.methyl.5.hepten.2.one,chemrow,chemrow,通过,逐格偏差 中位=4.51e-17 最大=5.00e-16（行69 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopentyl.butanoate 偏差 6.32e-02，差距 1349453405389560 倍，排他）
+2-pentyl furan,X2.pentyl.furan,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.27e-16（行70 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.methyl.benzofuran 偏差 8.03e-02，差距 723607872404083 倍，排他）
+Ethyl 3-hexanoate,ethyl.hex..3E..enoate,chemrow,chemrow,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行71 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X4.methoxysalicylaldehyde 偏差 6.60e-02，差距 396334991201179 倍，排他）
+α-phellandrene,alpha.phellandrene,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行72 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 limonene 偏差 7.02e-02，差距 1685380225795202 倍，排他）
+Dehydroxy-cis-linalool oxide,dehydroxy.cis.linalool.oxide,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行73 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X4.ethyl.guaiacol 偏差 7.06e-02，差距 1271622244353664 倍，排他）
+Hexyl acetate,hexyl.acetate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.27e-16（行74 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 geosmin 偏差 8.79e-02，差距 1055309348349306 倍，排他）
+Isopentyl butanoate,isopentyl.butanoate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行75 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X6.methyl.5.hepten.2.one 偏差 6.32e-02，差距 700677729721502 倍，排他）
+2-ethyl-1-hexanol,X2.ethyl.1.hexanol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行76 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl..E..cinnamate 偏差 6.56e-02，差距 378346260091378 倍，排他）
+Beta-phellandrene,beta.phellandrene,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行77 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 limonene 偏差 7.11e-02，差距 1708126500825425 倍，排他）
+Limonene,limonene,direct,direct,通过,逐格偏差 中位=2.78e-17 最大=5.00e-16（行78 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 alpha.phellandrene 偏差 7.02e-02，差距 2528070338692810 倍，排他）
+Eucalyptol,eucalyptol,direct,direct,通过,逐格偏差 中位=4.51e-17 最大=5.00e-16（行79 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.methyl.benzofuran 偏差 7.61e-02，差距 1686924330969421 倍，排他）
+Benzyl alcohol,benzyl.alcohol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行80 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.6.dimethyl.pyrazine 偏差 7.65e-02，差距 688933784346756 倍，排他）
+Ethyl 2-hexenoate,ethyl.hex..2E..enoate,chemrow,chemrow,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行81 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 alpha.calacorene 偏差 6.07e-02，差距 364332951404451 倍，排他）
+Phenylacetaldehyde,phenylacetaldehyde,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.00e-16（行82 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.methyltetrahydrofuran.3.one 偏差 8.76e-02，差距 1578049576443827 倍，排他）
+E-β-ocimene,X.E..beta.ocimene,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=4.16e-17 最大=5.55e-16（行83 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 limonene 偏差 9.29e-02，差距 2231618657978326 倍，排他）
+Prenyl isobutyrate,prenyl.isobutyrate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行84 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.phenylacetate 偏差 5.13e-02，差距 462038460186367 倍，排他）
+Ethyl furoate,ethyl.furoate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行85 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.acetylfuran 偏差 7.02e-02，差距 842777704534053 倍，排他）
+O-cresol,ortho.cresol,chemrow,chemrow,通过,逐格偏差 中位=1.67e-16 最大=6.66e-16（行86 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.octanol 偏差 6.64e-02，差距 399016939181395 倍，排他）
+Ethyl 5-methylhexanoate,ethyl.5.methylhexanoate,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行87 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.hex..3E..enoate 偏差 7.00e-02，差距 504437486889055 倍，排他）
+2-acetylpyrrole,X2.acetylpyrrole,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行88 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.hydrocinnamate 偏差 6.49e-02，差距 584205339072531 倍，排他）
+Isoamyl lactate,isoamyl.lactate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行89 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 perillyl.acetate 偏差 7.57e-02，差距 908555753099634 倍，排他）
+N-octanol,n.octanol,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.00e-16（行90 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ortho.cresol 偏差 6.64e-02，差距 478820327017671 倍，排他）
+Cis-linalool oxide,cis.linalool.oxide,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.00e-16（行91 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 eucalyptol 偏差 8.30e-02，差距 498415360468890 倍，排他）
+Meta-cymenene,meta.cymenene,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.00e-16（行92 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 gamma.eudesmol 偏差 7.39e-02，差距 1330497808785080 倍，排他）
+Terpinolene,terpinolene,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行93 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 alpha.eudesmol 偏差 6.50e-02，差距 780893974978122 倍，排他）
+Linalool,linalool,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行94 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 aroma_hops_sum 偏差 3.19e-02，差距 287080105344483 倍，排他）
+2-nonanol,nonan.2.ol,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行95 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 germacrene.D 偏差 5.72e-02，差距 515544240716511 倍，排他）
+N-nonanal,n.nonanal,direct,direct,通过,逐格偏差 中位=4.86e-17 最大=5.27e-16（行96 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X6.methyl.5.hepten.2.one 偏差 7.65e-02，差距 1574543172895095 倍，排他）
+2-methyl-benzofuran,X2.methyl.benzofuran,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行97 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 terpinen.4.ol 偏差 7.25e-02，差距 653315307194258 倍，排他）
+Heptyl acetate,heptyl.acetate,direct,direct,通过,逐格偏差 中位=4.51e-17 最大=5.55e-16（行98 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 beta.humulene 偏差 7.20e-02，差距 1537775831174489 倍，排他）
+4-methyl-1-pentanol,X4.methyl.1.pentanol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行99 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X3.methyl.2.hexanol 偏差 6.34e-02，差距 380652577387960 倍，排他）
+Neo-allo-ocimene,neo.allo.ocimene,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行100 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X13.epi.manool.oxide 偏差 6.35e-02，差距 1143874546639535 倍，排他）
+X-methyl-1-octanol,x.methyl.1.octanol,direct,direct,通过,逐格偏差 中位=9.71e-17 最大=5.55e-16（行101 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X9.epi..E..caryophyllene 偏差 6.72e-02，差距 691583428818399 倍，排他）
+Trans-dihydro-β-terpineol,trans.dihydro.beta.terpineol,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行102 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 vanillin 偏差 6.01e-02，差距 432940564502282 倍，排他）
+Cis-β-terpineol,cis.beta.terpineol,direct,direct,通过,逐格偏差 中位=4.51e-17 最大=5.27e-16（行103 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X4.8.alpha.epoxy.caryophyllane 偏差 8.78e-02，差距 1874303534052403 倍，排他）
+Y-methyl-1-octanol,y.methyl.1.octanol,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行104 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 cis.dihydro.beta.terpineol 偏差 5.68e-02，差距 909358574541170 倍，排他）
+Camphor,camphor,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行105 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 limonene 偏差 7.74e-02，差距 1858544143533003 倍，排他）
+Isobutyl hexanoate,isobutyl.hexanoate,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=6.11e-16（行106 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.methylbutyl.octanoate 偏差 5.43e-02，差距 391448944094383 倍，排他）
+Nerol oxide,nerol.oxide,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行107 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isobutyl.hexanoate 偏差 5.47e-02，差距 328557901725684 倍，排他）
+E-2-nonenal,X.E..2.nonenal,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行108 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.butyloctanoate 偏差 6.79e-02，差距 407527223161305 倍，排他）
+Cis-dihydro-β-terpineol,cis.dihydro.beta.terpineol,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行109 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 y.methyl.1.octanol 偏差 5.68e-02，差距 682018930905870 倍，排他）
+4-ethyl-phenol,X4.ethyl.phenol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行110 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X4.ethyl.guaiacol 偏差 3.97e-02，差距 357600337845584 倍，排他）
+Isoborneol,isoborneol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行111 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl..E..linalool 偏差 5.96e-02，差距 358150631380477 倍，排他）
+Ethyl benzoate,ethyl.benzoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行112 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.phenylacetate 偏差 5.52e-02，差距 496944833950632 倍，排他）
+N-nonanol,n.nonanol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行113 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 caryophyllene.alcohol 偏差 5.38e-02，差距 323350083735579 倍，排他）
+Terpinen-4-ol,terpinen.4.ol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行114 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.methyl.benzofuran 偏差 7.25e-02，差距 653315307194257 倍，排他）
+Diethyl succinate,diethyl.succinate,direct,direct,通过,逐格偏差 中位=4.86e-17 最大=5.55e-16（行115 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.nicotinate 偏差 6.06e-02，差距 1248370205916443 倍，排他）
+Vinyl caprylate,vinyl.caprylate,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行116 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopropyl.laurate 偏差 8.42e-02，差距 1941813842233775 倍，排他）
+Alpha-terpineol,X1.alpha.terpineol,chemrow,chemrow,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行117 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 amyl.acetate 偏差 6.58e-02，差距 1579523649523008 倍，排他）
+Ethyl linalool,ethyl..E..linalool,chemrow,chemrow,通过,逐格偏差 中位=1.94e-16 最大=5.55e-16（行118 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 E.ocimenone 偏差 5.95e-02，差距 306433086606735 倍，排他）
+Ethyl nicotinate,ethyl.nicotinate,direct,direct,通过,逐格偏差 中位=4.34e-17 最大=5.13e-16（行119 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 diethyl.succinate 偏差 6.06e-02，差距 1398174630626422 倍，排他）
+Citronellol,citronellol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行120 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 aroma_hops_sum 偏差 5.96e-02，差距 536914345272580 倍，排他）
+Nerol,nerol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行121 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 terpinolene 偏差 7.49e-02，差距 674537451188495 倍，排他）
+5-hydroxymethylfurfural,hydroxy.methyl.furfural,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行122 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 E.ocimenone 偏差 4.98e-02，差距 448541567689591 倍，排他）
+Ocimenone,E.ocimenone,chemrow,chemrow,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行123 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 hydroxy.methyl.furfural 偏差 4.98e-02，差距 299027711793060 倍，排他）
+Cumin aldehyde,cumin.aldehyde,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行124 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2Z.6Z.farnesol 偏差 6.23e-02，差距 561306549704278 倍，排他）
+Ethyl phenylacetate,ethyl.phenylacetate,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行125 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 prenyl.isobutyrate 偏差 5.13e-02，差距 308025640124245 倍，排他）
+Isopentyl hexanoate,isopentyl.hexanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行126 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 pentyl.octanoate 偏差 3.62e-02，差距 326505432077274 倍，排他）
+Geraniol,geraniol,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行127 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 citronellol 偏差 7.82e-02，差距 1409547893947456 倍，排他）
+β-cyclohomocitral,beta.cyclohomocitral,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=6.66e-16（行128 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X3.methylthio.propanol 偏差 7.35e-02，差距 529312794195315 倍，排他）
+Cinnamaldehyde,E.cinnamaldehyde,chemrow,chemrow,通过,逐格偏差 中位=5.03e-17 最大=5.55e-16（行129 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 betaglucan.mg.L. 偏差 8.14e-02，差距 1539267359315616 倍，排他）
+N-decanol,n.decanol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=6.66e-16（行130 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X3.methylthio.propanol 偏差 6.86e-02，差距 581344439451080 倍，排他）
+Neryl formate,neryl.formate,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行131 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X4.ethyl.guaiacol 偏差 5.40e-02，差距 353851947094088 倍，排他）
+4-ethyl-guaiacol,X4.ethyl.guaiacol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.00e-16（行132 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X4.ethyl.phenol 偏差 3.97e-02，差距 238400225230389 倍，排他）
+2-undecanone,X2.undecanone,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.13e-16（行133 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 tau.cadinol 偏差 8.47e-02，差距 1525808824464972 倍，排他）
+Trans-dihydro-α-terpinyl acetate,trans.dihydro.alpha.terpinyl.acetate,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行134 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.Z..beta.farnesene 偏差 4.13e-02，差距 248084941177494 倍，排他）
+Terpinen-4-ol acetate,terpinen.4.ol.acetate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=6.66e-16（行135 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 selin.11.en.4.alpha.ol 偏差 5.28e-02，差距 475839064620824 倍，排他）
+2-undecanol,X2.undecanol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=6.66e-16（行136 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 caryophylla.4.12..8.13..dien.5.alpha.ol 偏差 5.88e-02，差距 353091870050263 倍，排他）
+Terpiryl acetate,delta.terpinyl.acetate,chemrow,chemrow,通过,逐格偏差 中位=1.53e-16 最大=5.55e-16（行137 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 valencene 偏差 9.11e-02，差距 570955512434630 倍，排他）
+"E,E-2,4-decadienal",X.E.E..2.4.decadienal,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=8.33e-17 最大=5.27e-16（行138 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.3.butanedione 偏差 6.77e-02，差距 812620741458034 倍，排他）
+Methyl geranate,methyl.geranate,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行139 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 cis.dihydro.beta.terpineol 偏差 6.44e-02，差距 1159697431741236 倍，排他）
+Car-3-en-2-one,car.3.en.2.one,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行140 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 dimethoxy..E..citral 偏差 5.13e-02，差距 923666737870519 倍，排他）
+Dimethoxy-E-citral,dimethoxy..E..citral,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行141 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 car.3.en.2.one 偏差 5.13e-02，差距 923666737870516 倍，排他）
+2-butyl octanoate,X2.butyloctanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行142 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 pentyl.octanoate 偏差 5.01e-02，差距 451446865332118 倍，排他）
+4-methoxysalicylaldehyde,X4.methoxysalicylaldehyde,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.00e-16（行143 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 methyl.para.anisate 偏差 6.19e-02，差距 343214598243110 倍，排他）
+Ethyl hydrocinnamate,ethyl.hydrocinnamate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行144 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.acetylpyrrole 偏差 6.49e-02，差距 584205339072532 倍，排他）
+Eugenol,eugenol,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行145 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 E.caryophyllene 偏差 5.73e-02，差距 1031808732993762 倍，排他）
+Gamma-nonalactone,gamma.nonalactone,direct,direct,通过,逐格偏差 中位=4.51e-17 最大=5.27e-16（行146 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.E..beta.damascenone 偏差 5.61e-02，差距 1244052363436724 倍，排他）
+Methyl para-anisate,methyl.para.anisate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行147 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X4.methoxysalicylaldehyde 偏差 6.19e-02，差距 557723722145054 倍，排他）
+E-β-damascenone,X.E..beta.damascenone,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=4.16e-17 最大=5.27e-16（行148 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 gamma.nonalactone 偏差 5.61e-02，差距 1347723393723117 倍，排他）
+Ethyl 9-decenoate,ethyl..9..decenoate,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行149 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 neryl.isovalerate 偏差 5.85e-02，差距 351317227254571 倍，排他）
+Vanillin,vanillin,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.13e-16（行150 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 trans.dihydro.beta.terpineol 偏差 6.01e-02，差距 360783803751902 倍，排他）
+Geosmin,geosmin,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行151 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.phenyl.ethyl.butyrate 偏差 7.94e-02，差距 715313741162462 倍，排他）
+Dodecanal,dodecanal,direct,direct,通过,逐格偏差 中位=4.86e-17 最大=5.55e-16（行152 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 E.methyl.isoeugenol 偏差 7.30e-02，差距 1502289141994746 倍，排他）
+"4,8-α-epoxy-caryophyllane",X4.8.alpha.epoxy.caryophyllane,direct,direct,通过,逐格偏差 中位=4.86e-17 最大=5.00e-16（行153 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2E.6Z.farnesal 偏差 7.05e-02，差距 1451979518257590 倍，排他）
+Caryophyllene,E.caryophyllene,chemrow,chemrow,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行154 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 eugenol 偏差 5.73e-02，差距 1375744977325018 倍，排他）
+E-α-ionone,X.E..alpha.ionone,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=1.25e-16 最大=5.55e-16（行155 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.acetylfuran 偏差 7.24e-02，差距 548893989679206 倍，排他）
+Perillyl acetate,perillyl.acetate,direct,direct,通过,逐格偏差 中位=1.94e-16 最大=5.27e-16（行156 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 prenyl.isobutyrate 偏差 5.43e-02，差距 279701955663838 倍，排他）
+β-humulene,beta.humulene,direct,direct,通过,逐格偏差 中位=3.82e-17 最大=5.00e-16（行157 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 heptyl.acetate 偏差 7.20e-02，差距 1805215106161355 倍，排他）
+2-phenyl ethyl butyrate,X2.phenyl.ethyl.butyrate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行158 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.Z..beta.farnesene 偏差 3.01e-02，差距 270841304678976 倍，排他）
+Z-β-farnesene,X.Z..beta.farnesene,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行159 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.phenyl.ethyl.butyrate 偏差 3.01e-02，差距 361121739571967 倍，排他）
+Pentyl octanoate,pentyl.octanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行160 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X1.2.dihydro.8.hydroxy..2E..linalool 偏差 3.39e-02，差距 305264340401830 倍，排他）
+E-β-farnesene,X.E..beta.farnesene,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行161 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.acetylpyrrole 偏差 6.74e-02，差距 693443237884986 倍，排他）
+2-methylbutyl octanoate,X2.methylbutyl.octanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行162 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.Z..beta.farnesene 偏差 3.66e-02，差距 310452199493739 倍，排他）
+Alpha-humulene,alpha.humulene,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.13e-16（行163 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 eugenol 偏差 7.61e-02，差距 1370918187412794 倍，排他）
+Neryl propanoate,neryl.propanoate,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行164 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 alpha.calacorene 偏差 6.07e-02，差距 364645515465110 倍，排他）
+9-epi-E-caryophyllene,X9.epi..E..caryophyllene,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行165 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 x.methyl.1.octanol 偏差 6.72e-02，差距 484108400172879 倍，排他）
+Ethyl cinnamate,ethyl..E..cinnamate,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行166 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.ethyl.1.hexanol 偏差 6.56e-02，差距 591166031392780 倍，排他）
+Linalool isovalerate,linalool.isovalerate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行167 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 spathulenol 偏差 7.46e-02，差距 896310256563120 倍，排他）
+α-terpinyl isobutanoate,alpha.terpinyl.isobutanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行168 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X9.epi..E..caryophyllene 偏差 7.92e-02，差距 713641427569031 倍，排他）
+N-dodecanol,n.dodecanol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行169 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 manool 偏差 5.46e-02，差距 491968800239485 倍，排他）
+Germacrene D,germacrene.D,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行170 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 nonan.2.ol 偏差 5.72e-02，差距 412435392573209 倍，排他）
+E-β-ionone,X.E..beta.ionone,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行171 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ambroxide 偏差 7.23e-02，差距 434231607258687 倍，排他）
+Valencene,valencene,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行172 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X14.hydroxy.9.epi..E..caryophyllene 偏差 7.89e-02，差距 1894156365416021 倍，排他）
+Neryl isobutanoate,neryl.isobutanoate,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行173 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 methyl.geranate 偏差 6.59e-02，差距 474524127641787 倍，排他）
+Methyl isoeugenol,E.methyl.isoeugenol,chemrow,chemrow,通过,逐格偏差 中位=2.78e-17 最大=5.00e-16（行174 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 butylated.hydroxytoluene 偏差 4.29e-02，差距 1546769993935270 倍，排他）
+Z-dihydro-apofarnesal,X.Z..dihydro.apofarnesal,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行175 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.E..dihydro.apofarnesal 偏差 7.09e-02，差距 638957648595408 倍，排他）
+Butylated hydroxytoluene,butylated.hydroxytoluene,direct,direct,通过,逐格偏差 中位=2.78e-17 最大=5.00e-16（行176 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 E.methyl.isoeugenol 偏差 4.29e-02，差距 1546769993935272 倍，排他）
+E-dihydro-apofarnesal,X.E..dihydro.apofarnesal,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行177 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X14.hydroxy.alpha.humulene 偏差 6.74e-02，差距 1213457869042116 倍，排他）
+Z-nerolidol,Z.nerolidol,direct,direct,通过,逐格偏差 中位=4.86e-17 最大=5.55e-16（行178 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 eugenol 偏差 6.28e-02，差距 1292018889079891 倍，排他）
+E-ortho-methoxy cinnamaldehyde,X.E..ortho.methoxy.cinnamaldehyde,fuzzy_待复核,fuzzy_已确认,通过,逐格偏差 中位=1.11e-16 最大=5.83e-16（行179 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ambroxide 偏差 6.14e-02，差距 553172956078636 倍，排他）
+α-calacorene,alpha.calacorene,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行180 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X1.octen.3.ol 偏差 5.11e-02，差距 307059533236926 倍，排他）
+E-nerolidol,E.nerolidol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行181 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 dihydroisocaryophyllene.epoxide 偏差 3.65e-02，差距 328932500924450 倍，排他）
+Tobacarol,dihydroisocaryophyllene.epoxide,chemrow,chemrow,通过,逐格偏差 中位=8.33e-17 最大=5.27e-16（行182 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 E.nerolidol 偏差 3.65e-02，差距 438576667899272 倍，排他）
+Caryophyllene alcohol,caryophyllene.alcohol,direct,direct,通过,逐格偏差 中位=1.53e-16 最大=5.55e-16（行183 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.nonanol 偏差 5.38e-02，差距 337408783028429 倍，排他）
+Neryl isovalerate,neryl.isovalerate,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行184 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl..9..decenoate 偏差 5.85e-02，差距 351317227254572 倍，排他）
+Spathulenol,spathulenol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行185 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X9.epi..E..caryophyllene 偏差 7.46e-02，差距 671829664578539 倍，排他）
+Caryophyllene oxide,caryophyllene.oxide,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行186 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 humulene.epoxide.II 偏差 4.22e-02，差距 253469049584872 倍，排他）
+Humulene epoxide II,humulene.epoxide.II,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=6.11e-16（行187 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 caryophyllene.oxide 偏差 4.22e-02，差距 253469049584871 倍，排他）
+Allo-aromadendrene epoxide,alloaromadendrene.epoxide,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=6.66e-16（行188 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X1.10.di.epi.cubenol 偏差 3.92e-02，差距 235106785878324 倍，排他）
+Epicubenol,X1.10.di.epi.cubenol,chemrow,chemrow,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行189 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 alloaromadendrene.epoxide 偏差 3.92e-02，差距 282128143053988 倍，排他）
+Isopropyl laurate,isopropyl.laurate,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.55e-16（行190 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 methyl.hexadecanoate 偏差 7.10e-02，差距 1704191373339099 倍，排他）
+"Caryophylla-4,8-dien-5-ol",caryophylla.4.12..8.13..dien.5.alpha.ol,chemrow,chemrow,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行191 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.undecanol 偏差 5.88e-02，差距 423710244060313 倍，排他）
+Gamma-eudesmol,gamma.eudesmol,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.00e-16（行192 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 meta.cymenene 偏差 7.39e-02，差距 1330497808785080 倍，排他）
+α-muurolol,alpha.muurolol,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=6.66e-16（行193 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 humulene.epoxide.II 偏差 4.70e-02，差距 281981432769204 倍，排他）
+"1,2-dihydro-8-hydroxy-2E-linalool",X1.2.dihydro.8.hydroxy..2E..linalool,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行194 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 pentyl.octanoate 偏差 3.39e-02，差距 305264340401829 倍，排他）
+Tau-cadinol,tau.cadinol,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行195 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.undecanone 偏差 8.47e-02，差距 2034411765953299 倍，排他）
+Kongol,selin.11.en.4.alpha.ol,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=6.11e-16（行196 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 terpinen.4.ol.acetate 偏差 5.28e-02，差距 475839064620824 倍，排他）
+α-eudesmol,alpha.eudesmol,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行197 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 terpinolene 偏差 6.50e-02，差距 1171340962467189 倍，排他）
+14-hydroxy-9-epi-(E)-caryophyllene,X14.hydroxy.9.epi..E..caryophyllene,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行198 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 valencene 偏差 7.89e-02，差距 710308637031007 倍，排他）
+Tau-muurolol,tau.muurolol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行199 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 alpha.muurolol 偏差 6.41e-02，差距 577722348351401 倍，排他）
+N-tetradecanol,n.tetradecanol,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行200 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopropyl.tetradecanoate 偏差 4.72e-02，差距 424875078432307 倍，排他）
+Eoeniculin,foeniculin,chemrow,chemrow,通过,逐格偏差 中位=2.78e-17 最大=4.58e-16（行201 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 propylene.glycol 偏差 6.56e-02，差距 2362917693083782 倍，排他）
+Cadalene,cadalene,direct,direct,通过,逐格偏差 中位=1.53e-16 最大=5.55e-16（行202 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.pentanol 偏差 7.55e-02，差距 494653343956409 倍，排他）
+"2,3-dihydro-farnesol",X2.3.dihydro.farnesol,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行203 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 E.nerolidol 偏差 5.74e-02，差距 413926179078150 倍，排他）
+"E,Z-farnesal",X2E.6Z.farnesal,chemrow,chemrow,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行204 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2Z.6E.farnesal 偏差 5.59e-02，差距 671525518343999 倍，排他）
+Caryophyllene acetate,caryophyllene.acetate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行205 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 benzyl.benzoate 偏差 6.26e-02，差距 752169408624658 倍，排他）
+14-hydroxy-α-humulene,X14.hydroxy.alpha.humulene,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行206 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.E..dihydro.apofarnesal 偏差 6.74e-02，差距 808971912694739 倍，排他）
+"Z,E-farnesal",X2Z.6E.farnesal,chemrow,chemrow,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行207 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2E.6Z.farnesal 偏差 5.59e-02，差距 1007288277515993 倍，排他）
+"Z,Z-farnesol",X2Z.6Z.farnesol,chemrow,chemrow,通过,逐格偏差 中位=5.55e-17 最大=5.27e-16（行208 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 benzyl.benzoate 偏差 6.17e-02，差距 1111122428095793 倍，排他）
+"Z,E-farnesol",X2Z.6E.farnesol,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行209 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2.3.dihydro.farnesol 偏差 5.75e-02，差距 517726938899356 倍，排他）
+Ambroxide,ambroxide,direct,direct,通过,逐格偏差 中位=1.67e-16 最大=5.55e-16（行210 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X.E..ortho.methoxy.cinnamaldehyde 偏差 6.14e-02，差距 368781970719090 倍，排他）
+Benzyl benzoate,benzyl.benzoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.00e-16（行211 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 X2Z.6Z.farnesol 偏差 6.17e-02，差距 555561214047895 倍，排他）
+"2E,6E-methyl farnesoate",X2E.6E.methyl.farnesoate,direct,direct,通过,逐格偏差 中位=8.33e-17 最大=5.55e-16（行212 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.pentanol 偏差 7.57e-02，差距 908920482351967 倍，排他）
+Ethyl tetradecanoate,ethyl.tetradecanoate,direct,direct,通过,逐格偏差 中位=1.25e-16 最大=5.55e-16（行213 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.pentadecanoate 偏差 2.87e-02，差距 217715040180980 倍，排他）
+2-ethylhexyl acrylate,X2.ethylhexylsalicylate,chemrow,chemrow,通过,逐格偏差 中位=4.16e-17 最大=5.00e-16（行214 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.lactate 偏差 7.76e-02，差距 1864754473837511 倍，排他）
+Isopropyl tetradecanoate,isopropyl.tetradecanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行215 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.tetradecanol 偏差 4.72e-02，差距 424875078432308 倍，排他）
+Ethyl pentadecanoate,ethyl.pentadecanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行216 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.tetradecanoate 偏差 2.87e-02，差距 258536610214914 倍，排他）
+Methyl hexadecanoate,methyl.hexadecanoate,direct,direct,通过,逐格偏差 中位=4.86e-17 最大=5.27e-16（行217 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopropyl.laurate 偏差 7.10e-02，差距 1460735462862089 倍，排他）
+"Z,Z-geranyl linalool",Z.Z.geranyl.linalool,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行218 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.hexadecanoate 偏差 5.44e-02，差距 489857292562965 倍，排他）
+Ethyl hexadecanoate,ethyl.hexadecanoate,direct,direct,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行219 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 ethyl.tetradecanoate 偏差 3.63e-02，差距 327291791668296 倍，排他）
+Manool oxide,manool.oxide,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.55e-16（行220 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isopropyl.hexadecanoate 偏差 5.23e-02，差距 1256353221273023 倍，排他）
+13-epi manool oxide,X13.epi.manool.oxide,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.55e-16（行221 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 neo.allo.ocimene 偏差 6.35e-02，差距 1525166062186056 倍，排他）
+Isopropyl hexadecanoate,isopropyl.hexadecanoate,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.55e-16（行222 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 manool.oxide 偏差 5.23e-02，差距 1256353221273024 倍，排他）
+Manool,manool,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.55e-16（行223 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 n.dodecanol 偏差 5.46e-02，差距 393575040191588 倍，排他）
+Ethyl octadecanoate,ethyl.octadecanoate,direct,direct,通过,逐格偏差 中位=1.39e-16 最大=5.27e-16（行224 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 Z.Z.geranyl.linalool 偏差 6.42e-02，差距 462656888224996 倍，排他）
+Ethyl pentanoate,ethyl.pentanoate,direct,direct,通过,逐格偏差 中位=4.16e-17 最大=5.27e-16（行225 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 diethyl.succinate 偏差 8.06e-02，差距 1935762536693050 倍，排他）
+2-ethyl-3-methylpyrazine,X2.ethyl.3.methylpyrazine,direct,direct,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行226 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 eugenol 偏差 7.16e-02，差距 1289995215901452 倍，排他）
+Total ester compounds,esters_sum,chemrow,chemrow,通过,逐格偏差 中位=1.11e-16 最大=5.55e-16（行227 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 isobutyl_acetate 偏差 3.44e-02，差距 291329147414476 倍，排他）
+Total hop aroma compounds,aroma_hops_sum,chemrow,chemrow,通过,逐格偏差 中位=9.71e-17 最大=5.55e-16（行228 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 linalool 偏差 3.19e-02，差距 328091548965124 倍，排他）
+Total acids,acids_sum,chemrow,chemrow,通过,逐格偏差 中位=4.86e-17 最大=5.55e-16（行229 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 acetic_acid.g.L. 偏差 1.78e-02，差距 342032133275139 倍，排他）
+Total sulfur compounds,sulfur_sum,chemrow,chemrow,通过,逐格偏差 中位=5.55e-17 最大=5.55e-16（行230 vs 2.csv 全 230 格）；全列扫描 argmin=映射列且唯一最优（次优 H2S 偏差 5.35e-02，差距 963948884317277 倍，排他）

@@ -1,0 +1,31 @@
+{
+  "original_0_6_identified": false,
+  "original_score_output": null,
+  "processed_sensory_training_permitted": true,
+  "proxy_0_6_permitted_if_explicit": true,
+  "external_validation_new_sample_claim_permitted": false,
+  "original_data_processing": "Original paper: mean-center and SD-scale per taster; average across panelists; participation varies. Not a single beer-level/attribute-level z inverse.",
+  "necessary_missing_information": [
+    "per-taster original scores or identified raw anchors",
+    "taster/attribute normalization domain and ddof/parameters",
+    "beer-session-taster mapping, exclusions and aggregation weights",
+    "confirmed 50 target spelling/formula corrections"
+  ],
+  "raw_score_search_result": "Not located within the finite sources inspected; not a claim that no public raw scores exist anywhere.",
+  "aggregate_hard_equalities_permitted": false,
+  "stale_hops_chemical_nonincrease_verifiable": false,
+  "stale_hops_reason": "Sensory attribute; no one-to-one chemical concentration/threshold established in the inspected sources.",
+  "all_unknown_lod_and_thresholds_remain_null": true,
+  "checks": {
+    "python_3_9_compatible_runtime": true,
+    "dictionary_exact_231_unique_fields": true,
+    "50_trained_panel_semantic_targets": true,
+    "all_input_hashes_match_v1_audit": true,
+    "all_37_positive_pair_log10_errors_below_tolerance": true,
+    "all_public_feature_tables_match_to_tolerance": true,
+    "all_local_tables_join_by_unique_beer_and_matching_style": true,
+    "all_12_cards_have_no_score_selection": true,
+    "all_600_cached_card_scores_are_zero_not_raw_truth": true,
+    "q1_ratio_units_verified": true
+  }
+}

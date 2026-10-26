@@ -1,0 +1,380 @@
+[
+  {
+    "locator": "10653704_Jupyter Notebook for training machine learning models.ipynb / cell 9 / line 1",
+    "line": "# chem_dataset_ratebeer = pd.read_csv('chem_dataset_ratebeer.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Jupyter%20Notebook%20for%20training%20machine%20learning%20models.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Jupyter Notebook for training machine learning models.ipynb / cell 9 / line 10",
+    "line": "chem_dataset = pd.read_csv('Supplemental File S1.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Jupyter%20Notebook%20for%20training%20machine%20learning%20models.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Jupyter Notebook for training machine learning models.ipynb / cell 9 / line 11",
+    "line": "trained_panel_dataset = pd.read_csv('Supplemental File S4.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Jupyter%20Notebook%20for%20training%20machine%20learning%20models.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Jupyter Notebook for training machine learning models.ipynb / cell 33 / line 1",
+    "line": "# chem_dataset_ratebeer = pd.read_csv('chem_dataset_complete_log_ratebeer.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Jupyter%20Notebook%20for%20training%20machine%20learning%20models.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Jupyter Notebook for training machine learning models.ipynb / cell 33 / line 11",
+    "line": "chem_dataset_expertpanel = pd.read_csv('chem_dataset_complete_log_expertpanel.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Jupyter%20Notebook%20for%20training%20machine%20learning%20models.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_SHAP analysis.ipynb / cell 6 / line 1",
+    "line": "# chem_dataset_ratebeer = pd.read_csv('chem_dataset_ratebeer.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/SHAP%20analysis.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_SHAP analysis.ipynb / cell 6 / line 10",
+    "line": "chem_dataset = pd.read_csv('Supplemental File S1.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/SHAP%20analysis.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_SHAP analysis.ipynb / cell 6 / line 11",
+    "line": "trained_panel_dataset = pd.read_csv('Supplemental File S4.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/SHAP%20analysis.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 30",
+    "line": "data_RB <- read.csv('Supplemental File S1.csv') %>% ",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 129",
+    "line": "prices <- read.csv('Beer Prices.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 130",
+    "line": "# data_RB <- read.csv('Submission data final/chem_dataset_complete_log_ratebeer.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 131",
+    "line": "data_EP <-  read.csv('Supplemental File S4.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 262",
+    "line": "chem_calibrated = read.csv('Calibrated chemical dataset.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 264",
+    "line": "sensory_data = read.csv(\"Supplemental File S4.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 266",
+    "line": "mapping_columnnames <- read.csv(\"Sensory names.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 268",
+    "line": "thresholds <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 674",
+    "line": "chem_data = read.csv('Calibrated chemical dataset.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 675",
+    "line": "sensory_data = read.csv(\"Supplemental File S4.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 676",
+    "line": "thresholds <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 677",
+    "line": "clean_names <- read.csv(\"Sensory names.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 780",
+    "line": "Style_importance <- read.csv(\"GBM model with style information.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 781",
+    "line": "clean_names <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 921",
+    "line": "performance <- read.csv(\"Performance of 100 models.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 922",
+    "line": "importance <- read.csv(\"100 models feature importance.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Supplemental Figure generator.Rmd / file / line 923",
+    "line": "clean_names <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Sensory data quality control - ANOVA on repeated samples.Rmd / file / line 22",
+    "line": "rawdata = read.csv('Raw_Sensory_data_Trained_panel.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Sensory%20data%20quality%20control%20-%20ANOVA%20on%20repeated%20samples.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Sensory data quality control - ANOVA on repeated samples.Rmd / file / line 23",
+    "line": "name_mappings = read.csv('Mapping_ColumnNames_short.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Sensory%20data%20quality%20control%20-%20ANOVA%20on%20repeated%20samples.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Machine learning models transcript.py / file / line 63",
+    "line": "# chem_dataset_ratebeer = pd.read_csv('chem_dataset_ratebeer.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Machine%20learning%20models%20transcript.py/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Machine learning models transcript.py / file / line 73",
+    "line": "chem_dataset = pd.read_csv('Supplemental File S1.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Machine%20learning%20models%20transcript.py/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Machine learning models transcript.py / file / line 74",
+    "line": "trained_panel_dataset = pd.read_csv('Supplemental File S4.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Machine%20learning%20models%20transcript.py/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Machine learning models transcript.py / file / line 596",
+    "line": "# chem_dataset_ratebeer = pd.read_csv('chem_dataset_complete_log_ratebeer.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Machine%20learning%20models%20transcript.py/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Machine learning models transcript.py / file / line 606",
+    "line": "chem_dataset_expertpanel = pd.read_csv('chem_dataset_complete_log_expertpanel.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Machine%20learning%20models%20transcript.py/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Partial Dependence Plots with SHAP.ipynb / cell 10 / line 1",
+    "line": "# dataset = pd.read_csv(os.path.join(root, 'BeerAromas', 'Figures', 'FinalFigures', 'SHAP plot for final model', \"chem_dataset_ratebeer.csv\")).set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Partial%20Dependence%20Plots%20with%20SHAP.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Partial Dependence Plots with SHAP.ipynb / cell 10 / line 3",
+    "line": "chem_dataset = pd.read_csv('Supplemental File S1.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Partial%20Dependence%20Plots%20with%20SHAP.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Partial Dependence Plots with SHAP.ipynb / cell 10 / line 4",
+    "line": "trained_panel_dataset = pd.read_csv('Supplemental File S4.csv').set_index('beer')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Partial%20Dependence%20Plots%20with%20SHAP.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Partial Dependence Plots with SHAP.ipynb / cell 10 / line 7",
+    "line": "compounds_clean = (pd.read_csv(os.path.join(root,'BeerAromas','Data','compounds.csv'),",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Partial%20Dependence%20Plots%20with%20SHAP.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "10653704_Partial Dependence Plots with SHAP.ipynb / cell 10 / line 16",
+    "line": "# mapping_columnnames = pd.read_csv(os.path.join(root,\"BeerPanel\",\"DataProcessing\",\"Mapping_ColumnNames.csv\"))",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Partial%20Dependence%20Plots%20with%20SHAP.ipynb/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 70",
+    "line": "data_heatmap <- read.csv('Supplemental File S1.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 72",
+    "line": "thresholds <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 270",
+    "line": "data_heatmap <- read.csv('Supplemental File S4.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 272",
+    "line": "sensory_names <- read.csv('Sensory names.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 416",
+    "line": "data_heatmap <- read.csv('Supplemental File S1.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 417",
+    "line": "thresholds <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 418",
+    "line": "data_sensory <- read.csv('Supplemental File S4.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 419",
+    "line": "sensory_names <- read.csv('Sensory names.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 718",
+    "line": "validation_200713 <- read.csv(\"Validation Results 1.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 719",
+    "line": "validation_200803 <- read.csv(\"Validation Results 2.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 720",
+    "line": "validation_200805 <- read.csv(\"Validation Results 3.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 722",
+    "line": "beer_names <- read.csv(\"Validation Details.csv\") ",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 723",
+    "line": "spiking_concentrations <- read.csv(\"Validation Concentrations.csv\") #%>%",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 727",
+    "line": "thresholds <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1221",
+    "line": "sensory_scores <- read.csv(\"Supplemental File S4.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1223",
+    "line": "sensory_ratebeer_tfidf <- read.csv(\"Supplemental File S7.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1225",
+    "line": "sensory_names <- read.csv(\"Sensory names.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1227",
+    "line": "# ep_rbtfidf_colpairs <- read.csv(\"Submission data final/expertpanel_ratebeer-tfidf_columnpairs.csv\",",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1441",
+    "line": "feature_importance <- read.csv('GBM importance MDI.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1443",
+    "line": "thresholds <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1527",
+    "line": "SHAP <- read.csv('GBM SHAP Values.csv')",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1529",
+    "line": "thresholds <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1646",
+    "line": "calibrated_data <- read.csv(\"Calibrated chemical dataset.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1647",
+    "line": "peak_areas <- read.csv(\"Supplemental File S1.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1649",
+    "line": "thresholds <- read.csv(\"Sensory thresholds.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  },
+  {
+    "locator": "Main Figure Generator.Rmd / file / line 1650",
+    "line": "#### sensdata <- read.csv(\"Sensory_panel_and_ratebeer.csv\")",
+    "source_url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content",
+    "date": "2026-10-23"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "retrieval_date": "2026-10-23",
+  "endpoint": "https://zenodo.org/api/records/10653704/versions",
+  "total_reported": 2,
+  "records": [
+    {
+      "record_id": 10653704,
+      "access_right": "open",
+      "public_files_count": 12,
+      "created": "2024-02-13T16:31:08.367415+00:00",
+      "modified": "2024-03-27T12:30:59.095745+00:00",
+      "url": "https://zenodo.org/records/10653704",
+      "action": "inspect publicly offered files only; no request for restricted access"
+    },
+    {
+      "record_id": 10441669,
+      "access_right": "restricted",
+      "public_files_count": 0,
+      "created": "2024-01-15T13:55:40.017934+00:00",
+      "modified": "2024-03-27T12:30:16.895329+00:00",
+      "url": "https://zenodo.org/records/10441669",
+      "action": "inspect publicly offered files only; no request for restricted access"
+    }
+  ]
+}

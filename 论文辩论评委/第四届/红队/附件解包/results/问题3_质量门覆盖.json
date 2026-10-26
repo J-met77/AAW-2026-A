@@ -1,0 +1,222 @@
+{
+  "Blond": {
+    "n": 31,
+    "lam_default": 0.5,
+    "lam_used": 0.5,
+    "nn_ratio": 1.038,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Tripel": {
+    "n": 28,
+    "lam_default": 0.5,
+    "lam_used": 0.5,
+    "nn_ratio": 0.932,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Strong ale": {
+    "n": 18,
+    "lam_default": 0.5,
+    "lam_used": 0.5,
+    "nn_ratio": 0.83,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Hoppy": {
+    "n": 17,
+    "lam_default": 0.5,
+    "lam_used": 0.5,
+    "nn_ratio": 0.79,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Stout/Porter": {
+    "n": 13,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.945,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Amber": {
+    "n": 12,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.871,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Brown": {
+    "n": 12,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.756,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Wheat": {
+    "n": 12,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.937,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Lambic": {
+    "n": 11,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.697,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Pils/Lager": {
+    "n": 11,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.757,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Dubbel": {
+    "n": 10,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.858,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Kriek": {
+    "n": 10,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.764,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Saison": {
+    "n": 10,
+    "lam_default": 0.7,
+    "lam_used": 0.7,
+    "nn_ratio": 0.713,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Christmas": {
+    "n": 9,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 0.748,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Fruitbeer": {
+    "n": 8,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 0.798,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Low/No alcohol": {
+    "n": 8,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 0.859,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "West Flanders ale": {
+    "n": 7,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 0.7,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Brett/cofermented": {
+    "n": 6,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 0.939,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Flanders old brown": {
+    "n": 5,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 0.803,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Scotch": {
+    "n": 5,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 0.85,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Brut": {
+    "n": 4,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 1.178,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  },
+  "Faro": {
+    "n": 3,
+    "lam_default": 0.85,
+    "lam_used": 0.85,
+    "nn_ratio": 0.611,
+    "retries": 0,
+    "lam_tuned": false,
+    "ks_pass_ratio": 1.0,
+    "passed": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "scope": "Offline computation/artifact replay; not new external validation.",
+  "created_utc": "2026-10-23T15:54:39.965991+00:00",
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "mode": "verify_only",
+  "status": "pass",
+  "seconds": 45.509596708000004,
+  "initial_integrity": {
+    "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+    "files_checked": 206,
+    "official_input_count": 8,
+    "stage_one_gates_checked": 4,
+    "baseline_commit": "ad3cc7ae1434359e6e50e60fa81386ce24f8f739",
+    "status": "pass"
+  },
+  "final_integrity": {
+    "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+    "files_checked": 206,
+    "official_input_count": 8,
+    "stage_one_gates_checked": 4,
+    "baseline_commit": "ad3cc7ae1434359e6e50e60fa81386ce24f8f739",
+    "status": "pass"
+  },
+  "steps": [
+    {
+      "module": "audit",
+      "status": "pass",
+      "seconds": 45.467074000000004,
+      "script_sha256": "bb9edf63f2fd53d4e075ca265380842baa54eba9d9861c8b4c3dfe50ed66418c"
+    }
+  ],
+  "source_tree_sha256": {
+    "audit_common.py": "f89a1e903113ce5298fb6a6ab0b5325a23dfc9eb214ab1309a4bf0de1abdeffb",
+    "audit_evidence.py": "c64af8f16c6ec7d2953444b5ff366dc59746b74c1d008bd10d5d43bde8b5e83c",
+    "audit_q1.py": "d44dc28c1d7f6889f95e2f053450dba54ffb724fbc4c4fe9071cb4b92722ee7d",
+    "audit_q2.py": "a3898e7777bfdb95f115549b1d27af23bd4bdb1f4d767b0cc632162c48c4de60",
+    "audit_q3.py": "3403465f2b9b5204323a902dfe44b1d11effcbe50b965eeb7fdda0776ff01c9d",
+    "audit_q3_checks.py": "16324b66633919e8f8b075166fff54a506b52f0afd335e98c010b8b34780c24d",
+    "audit_q3_summaries.py": "3a310e6dc6269dc166291076a16bce1765bb3688b4c704f4a47a601d31f2317b",
+    "audit_verify.py": "bb9edf63f2fd53d4e075ca265380842baa54eba9d9861c8b4c3dfe50ed66418c",
+    "build_report.py": "7669dfac61de6377a092838e327f9957925ce03755746f036e2a113ff836ca48",
+    "evidence_audit.py": "52f18edd26600859f27be9505004a3872536a73ae56d89c3943d8c7de8b9c4a8",
+    "evidence_extra_audit.py": "c5f06e22c7a93f2fe0dc3981652d31f3078fe970079c4bb486c06d0bea59a78f",
+    "evidence_extra_fetch.py": "1291a54b4c209603e2b6f5fe7cea08b98125548dd968e85f25b7c3a0363f6917",
+    "evidence_fetch.py": "5bbc9986b543eb1166f26a883f80e7b98ec28cc999f5aea5c7130e84b528f172",
+    "q1_interface_v2.py": "3e1f719235e6128a3dbeb303f9be0f365982211aebe43c560ad33396f07420c5",
+    "q1_models.py": "1c04149b7965becbf83cceb22c57b40f5b5e0249445085bad1396e1c3555ccd1",
+    "q1_research.py": "b133ca6cb78531ecf41d389d4fa14fcdb94a45f7641d0226fd378c2d58602d58",
+    "q1_validate.py": "125707a82675e2dc81aaee64710e00b48336fabf26e3c70704ef7e5ea8754828",
+    "q2_research.py": "fba731d0442c90ffd132dd9629a9e75f0c0041b6dd21abf5b1e53c3ba509bfa9",
+    "q2_validate.py": "0408790c7be50d9bc425566bd457f392a04a94c6297b8ba44942b9d8757a9ff3",
+    "q3_diagnostics.py": "675987e5710bc20ca11c5323f5b1df4de2338c902184af729252ef6c16e45bfb",
+    "q3_research.py": "d23d5023ebb9bd37d6730f33582875304efffb5d2533280e8ad59571649eec34",
+    "run_all.py": "96a427e208303759a1e209fe0c826707deb2a9136a7ef7aea4662ca657b9b44c",
+    "test_integration.py": "1d42e8cbfbe498bccb067229f21527998e12886cc7e9fa177c58c13985affa10"
+  },
+  "scientific_replay": {
+    "status": "not_requested_verify_only"
+  }
+}

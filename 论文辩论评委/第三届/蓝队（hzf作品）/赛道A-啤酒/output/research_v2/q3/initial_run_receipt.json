@@ -1,0 +1,145 @@
+{
+  "scientific_fingerprints": {
+    "evaluation_by_style.csv": "b90b6671e9dc7959e80ac40f908e504cbceb18a0a9457b71494fd28c883edae7",
+    "evaluation_splits.csv": "e2b914663356a1e1a96aa972acacf1f3e8b8916f81cf3ef8b5f8b0a2b9d74d1c",
+    "generation_blocks.csv": "204a91444e59712a698e846666a529e694f91c63059c683538c7547b4e04551e",
+    "matched_mc.csv.gz": "5da67b0d3be50261bac0a6e0aa7451f3c2c224b78a95f3e4095f87293686bf67",
+    "final_generated_profiles.npz:native": "b59afb0a7d02b93455fd12dc699aa0aca6fa7696b57cdeede8422eb0c75835d3",
+    "migration_profiles.npz:unprojected": "9cd5dc76229ec34f31490726e186477d951b2b486d3dc78d62639ee9c71a22bb",
+    "migration_profiles.npz:conditioned": "3254236e1b382afe5c6bc8770424c83f7e3ecc03349d8625a0fd8b0deb342686",
+    "migration_profiles.npz:repaired": "8e54fd24f8ccacc13c0893e58c20654cee2519aee16740e9e4f172a7e043a791",
+    "evaluation_samples.npz:native": "a26da965638ea05a4f7553f16834737b1943ca5f8ddab370b62a361966f917b1"
+  },
+  "note": "Original successful execution retained before adding diagnostics. No scientific specification changed.",
+  "run_manifest.json": {
+    "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+    "source_sha256": "2951084cadf7a92dea14e7448bdc554348d6e522cc387863f4051d423c4d34cd",
+    "source_path": "赛道A-啤酒/code/research_v2/q3_research.py",
+    "input_sha256": {
+      "题目/初赛赛题/赛道A/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+      "赛道A-啤酒/output/q3/split_membership.csv": "68c7b39ed594fea1e1bd8d288203061e8149272f19937969cc8fb8b2b4db66b6",
+      "赛道A-啤酒/output/q3/scale_threshold_audit.csv": "4b65cf67eae5b15511c09ff1874f1113b637a1a02349edce003eee625f66e4b3",
+      "赛道A-啤酒/output/research_v2/evidence/aggregate_formula_gate.csv": "3c0975c8bb850515d9bc79eddb15aba27d2a5fe6cc0045482b65d9d33bb7238a",
+      "赛道A-啤酒/output/research_v2/evidence/protected_defect_units_thresholds.csv": "5ec3495a9e3a510ed918e54521e00df40cfb9edfd9e4933742d1b832866c5532",
+      "赛道A-啤酒/output/q1/model.joblib": "4eee16c2c29480100dfd7b34ab9e90414a533b0e1eff63a8ddab3debf7069ef0"
+    },
+    "versions": {
+      "python": "3.9.6",
+      "numpy": "2.0.2",
+      "pandas": "2.3.3",
+      "scipy": "1.13.1",
+      "sklearn": "1.6.1",
+      "matplotlib": "3.9.4"
+    },
+    "threads": 1,
+    "seed": 20261023,
+    "generated_seed_rule": "SEED+split, reset per config; final SEED; sequential style order",
+    "matched_seed_rule": "SEED+200000+split*1000+np.unique_style_index; 20 draws/config",
+    "aggregate_fold_seed_rule": "SEED+30000+split; KFold3 shuffled",
+    "command": "/usr/bin/python3 赛道A-啤酒/code/research_v2/q3_research.py",
+    "baseline_before": {
+      "file_count": 206,
+      "unchanged": true,
+      "changed": []
+    },
+    "baseline_after": {
+      "file_count": 206,
+      "unchanged": true,
+      "changed": []
+    },
+    "elapsed_seconds": 10.742626905441284,
+    "n_generation_blocks": 1980,
+    "n_evaluation_generated": 79200,
+    "n_final_generated": 6000,
+    "n_migration_candidates": 2816,
+    "n_migration_source_occurrences": 44,
+    "migration_model": "main, fixed before execution; all-data split=-1 descriptive only",
+    "sensory_status": "Q1 v1 all250 deployment projections; diagnostic only, not independent sensory evaluation",
+    "retained_real_boundaries": [
+      "all five aggregate formulas unverified",
+      "stale hops chemical map unknown",
+      "two Pils/Lager Diacetyl baselines unknown",
+      "nonenal/MeSH thresholds unknown",
+      "original0-6 unidentified",
+      "no external validation or brewing experiment"
+    ]
+  },
+  "warnings.json": {
+    "total": 41292,
+    "events": [
+      {
+        "category": "RuntimeWarning",
+        "message": "divide by zero encountered in matmul",
+        "count": 13764
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "overflow encountered in matmul",
+        "count": 13764
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "invalid value encountered in matmul",
+        "count": 13764
+      }
+    ]
+  },
+  "failure_log.json": {
+    "failed_fit_blocks": [],
+    "solver_or_constraint_events": [
+      {
+        "candidate_id": "1_119_19",
+        "solver_status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+        "rejection_reason": "",
+        "retained": true
+      },
+      {
+        "candidate_id": "7_230_57",
+        "solver_status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+        "rejection_reason": "",
+        "retained": true
+      },
+      {
+        "candidate_id": "7_209_54",
+        "solver_status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+        "rejection_reason": "",
+        "retained": true
+      }
+    ],
+    "policy": "Every candidate retained. A solver warning is not hidden, or automatically a chemical failure."
+  },
+  "checks.json": {
+    "checks": {
+      "protocol_hash": true,
+      "baseline_206_unchanged": true,
+      "split_partition_unique": true,
+      "each_beer_C_three": true,
+      "all_ten_configs_and_1980_style_rows": true,
+      "all20_MC_per_block": true,
+      "matched_ED_recomputed": true,
+      "primary_macro_recomputed": true,
+      "final6000_231": true,
+      "nonbootstrap_outputs_finite": true,
+      "all2816_migration_rows_profiles": true,
+      "all64_per_source": true,
+      "all_observed_candidate_defects_nonincrease": true,
+      "unknown_certificate_stays_NA": true,
+      "unknown_positive_outputs_zero": true,
+      "unknown_thresholds_stay_NA": true,
+      "all_objectives_recomputed_from_profiles": true,
+      "all_Pareto_recomputed": true,
+      "all_fixed_budget_choices_recomputed": true,
+      "exact_source_fallback_including_NA": true,
+      "physical_defect_logs_match_profiles": true,
+      "final_unknown_sources_two": true,
+      "final_full_observation_nine": true
+    },
+    "all_passed": true,
+    "n_checks": 23,
+    "max_objective_abs_error": 2.220446049250313e-16,
+    "artifact_bytes_at_check": 32298545,
+    "under50MB_target": true,
+    "replay_requested": false,
+    "boundary": "Computational checks only; no real sensory/physical composition/brewing guarantee."
+  }
+}

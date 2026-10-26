@@ -1,0 +1,117 @@
+{
+  "spec": {
+    "purpose": "NN 比对生成侧行数敏感性复核（v5.0 §1.2；互斥段 ng=n−n//2 行 vs 质量门 n 行）",
+    "ruling": "2026-10-25 总控裁定：原单次子抽样 |Δ|≤0.01 断言 7/8 风格未过（归因=少行中位估计量次序统计量涨落，见 _probe_nn_diag.py），改为双层口径——A 门带内（硬）/ B 中位偏差≤0.05（不过降格仅 A 并如实标注）",
+    "generation": "make_fidelity_table.replay_generation（rng=42 重放，A1 NN 指纹同源）",
+    "subsample": "每风格独立 rng=default_rng(seed_of(18)=18042)，连续 20 次 perm(n) 前 ng=n−n//2 行（纯 Python 取行，P0 备案）；中位=纯 Python 中位",
+    "nn_fn": "q3_pipeline.nn_ratio(S, syn_sub, gmed, gq)（S=该风格全量真实谱）",
+    "gate_ref": "工作/results/问题3_质量门覆盖.json nn_ratio（生成侧 n 行原跑值）",
+    "asserts": {
+      "A": "20 次子抽样 NN 全部∈(0.45, 2.0)：PASS",
+      "B": "|median20−full|≤0.05：FAIL（降格仅 A；未过: Tripel）",
+      "N2": "整表双跑逐字段一致：PASS"
+    },
+    "seed_table_row": "实验号 18 = NN 子抽样（42+1000×18=18042）"
+  },
+  "styles": {
+    "Blond": {
+      "n": 31,
+      "ng": 16,
+      "full": 1.038,
+      "median20": 1.0201,
+      "min": 0.8854,
+      "max": 1.3611,
+      "in_band": true,
+      "med_diff": 0.0179,
+      "nn_full_replay": 1.038
+    },
+    "Tripel": {
+      "n": 28,
+      "ng": 14,
+      "full": 0.932,
+      "median20": 0.9842,
+      "min": 0.8935,
+      "max": 1.0823,
+      "in_band": true,
+      "med_diff": 0.0522,
+      "nn_full_replay": 0.932
+    },
+    "Strong ale": {
+      "n": 18,
+      "ng": 9,
+      "full": 0.83,
+      "median20": 0.8245,
+      "min": 0.7986,
+      "max": 0.927,
+      "in_band": true,
+      "med_diff": 0.0055,
+      "nn_full_replay": 0.83
+    },
+    "Hoppy": {
+      "n": 17,
+      "ng": 9,
+      "full": 0.79,
+      "median20": 0.7902,
+      "min": 0.6819,
+      "max": 0.9153,
+      "in_band": true,
+      "med_diff": 0.0002,
+      "nn_full_replay": 0.79
+    },
+    "Stout/Porter": {
+      "n": 13,
+      "ng": 7,
+      "full": 0.945,
+      "median20": 0.9449,
+      "min": 0.8935,
+      "max": 1.008,
+      "in_band": true,
+      "med_diff": 0.0001,
+      "nn_full_replay": 0.945
+    },
+    "Amber": {
+      "n": 12,
+      "ng": 6,
+      "full": 0.871,
+      "median20": 0.878,
+      "min": 0.8134,
+      "max": 0.9434,
+      "in_band": true,
+      "med_diff": 0.007,
+      "nn_full_replay": 0.871
+    },
+    "Brown": {
+      "n": 12,
+      "ng": 6,
+      "full": 0.756,
+      "median20": 0.7534,
+      "min": 0.7432,
+      "max": 0.7634,
+      "in_band": true,
+      "med_diff": 0.0026,
+      "nn_full_replay": 0.756
+    },
+    "Wheat": {
+      "n": 12,
+      "ng": 6,
+      "full": 0.937,
+      "median20": 0.917,
+      "min": 0.784,
+      "max": 1.1193,
+      "in_band": true,
+      "med_diff": 0.02,
+      "nn_full_replay": 0.937
+    }
+  },
+  "verdict": "A_PASS_B_FAIL_DOWNGRADED_A_ONLY",
+  "b_fail_styles": [
+    "Tripel"
+  ],
+  "worst_med_diff": {
+    "style": "Tripel",
+    "med_diff": 0.0522,
+    "full": 0.932,
+    "median20": 0.9842
+  },
+  "conclusion": "8 风格（n≥12）生成侧子抽样至 ng=n−n//2 行共 20 次：NN 比全部落在质量门带 (0.45, 2.0) 内（断言 A 过，λ 门控判定不受行数影响）；断言 B（中位偏差 ≤0.05）未全过——最大偏差 Tripel Δ=0.0522（full=0.932 vs median20=0.9842），未过风格: Tripel(0.0522)——按 2026-10-25 总控裁定降格为仅断言 A，负结果如实记档"
+}

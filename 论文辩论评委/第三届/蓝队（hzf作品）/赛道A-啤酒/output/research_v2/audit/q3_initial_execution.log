@@ -1,0 +1,6 @@
+Independent audit section: integrity
+Independent audit section: evidence
+Independent audit section: q3
+FAIL q3 manifest_source_sha256 ['赛道A-啤酒/code/research_v2/q3_research.py']
+FAIL q3 section_completed_without_exception {'type': 'NameError', 'message': "name 'pdist' is not defined", 'traceback': 'Traceback (most recent call last):\n  File "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/audit_verify.py", line 73, in main\n    try:dispatch[section](checks)\n  File "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/audit_q3.py", line 151, in run\n    return run_impl(c)\n  File "/Users/b612-lp/Documents/mathorcup/2026初赛/赛道A-啤酒/code/research_v2/audit_q3_checks.py", line 45, in run_impl\n    pred,_=numeric.classifier(clf,zg);nearest=distance(zg,za).min(1);div=pdist(zg).mean()/np.sqrt(231);realdiv=pdist(cc).mean()/np.sqrt(231) if len(cc)>1 else np.nan;support=gen.transform(native)\nNameError: name \'pdist\' is not defined\n'}
+{"status": "failed", "complete_audit": false, "checks": 79, "failed": 2, "seconds": 1.22242475}

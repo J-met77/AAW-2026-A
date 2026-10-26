@@ -1,0 +1,105 @@
+{
+  "review_date": "2026-10-23",
+  "purpose": "Original-research provenance and data-processing audit; no competition solutions read, no private files uploaded, no external contacts made.",
+  "claims": [
+    {
+      "id": "E01",
+      "claim": "The original study covers 250 commercial Belgian beers, 226 measured chemical/physicochemical properties plus five calculated attributes, and 50 trained-panel sensory attributes.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec3",
+      "date": "2026-10-23",
+      "locator": "Results / Extensive analysis identifies relationships between chemical compounds in beer; first two paragraphs; Sensory panel Results section",
+      "support": "For each beer, we measured 226 different chemical properties ... Five attributes (caloric value, total acids and total ester, hop aroma and sulfur compounds) are calculated ...",
+      "boundary": "231 fields are not 231 distinct directly measured molecules. 226 is not the sample count."
+    },
+    {
+      "id": "E02",
+      "claim": "Trained-panel ratings use a seven-point scale, are SD-scaled and mean-centered per taster, then averaged across panelists; attendance is incomplete.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec21",
+      "date": "2026-10-23",
+      "locator": "Methods / Sensory dataset / Trained panel; plus following paragraph beginning The sex of the tasting subject",
+      "support": "Not all panelists were present at every tasting. Scores were scaled by standard deviation and mean-centered per taster. ... results from different panelists were averaged ...",
+      "boundary": "The text does not supply each taster's normalization parameters, precise normalization domain/ddof, beer-session-participation weights, or individual original 250-beer scores. Cannot replace this process with one global per-target inverse z transform."
+    },
+    {
+      "id": "E03",
+      "claim": "The author Zenodo record contains a 5,261,473-byte public workbook; its MD5 matches the repository checksum. S1/S4/S7 feature values match contest 1/4/7 under unique beer alignment to floating precision.",
+      "url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Files%20and%20Figure%20source%20files.xlsx/content",
+      "date": "2026-10-23",
+      "locator": "Workbook Supplementary File S1, S4, S7; public_attachment_alignment.csv; download_manifest.json",
+      "support": "MD5 52645e38d90aafda272532e19e2fea1c; empirical local comparison excludes numeric identifiers from feature error.",
+      "boundary": "Same underlying 250-beer data, not a new external validation set. Rounded contest beer_id values must not be used as keys."
+    },
+    {
+      "id": "E04",
+      "claim": "The published ANOVA script refers to Raw_Sensory_data_Trained_panel.csv and Mapping_ColumnNames_short.csv; these exact files are not entries in the inspected 10653704 manifest, and the inspected public workbook did not supply an identified individual-score table for all 250 x 50 endpoints.",
+      "url": "https://zenodo.org/api/records/10653704/files/Sensory%20data%20quality%20control%20-%20ANOVA%20on%20repeated%20samples.Rmd/content",
+      "date": "2026-10-23",
+      "locator": "Rmd lines 22-26, 42-54; Zenodo API files list; public_workbook_inventory.csv",
+      "support": "rawdata = read.csv('Raw_Sensory_data_Trained_panel.csv'); group_by(beer, taster); note that tasters differ across sessions.",
+      "boundary": "Finite retrieval result, not a universal assertion that no public or author-held raw sensory data exist."
+    },
+    {
+      "id": "E05",
+      "claim": "The public workbook includes separate Validation Results 1-3 and validation details, while Supplementary Table S2 lists repeated-panel beers 23,37,75,114,127,139,185,202,214,219,224,238.",
+      "url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Files%20and%20Figure%20source%20files.xlsx/content",
+      "date": "2026-10-23",
+      "locator": "Sheet names; Validation Results headers; Supplementary Table S2!B1:M1; article Methods / Validation of causal chemical properties",
+      "support": "The validation sheets have Malt/Sweetness/Hops/Bitterness/Esters/Fullness/Alcohol/Overall appreciation, not the full 50 trained-panel endpoints.",
+      "boundary": "Do not use separate spiked-beer ratings as paired original 250 x 50 anchors, or misidentify blank beer_1..beer_12 forms as those 12 repeated beers. No personal validation-subject metadata are exported to derived tables."
+    },
+    {
+      "id": "E06",
+      "claim": "Assays report means of biological duplicates; GC-MS batch correction uses the internal standard 4-fluorobenzaldehyde, and uncalibrated signals cannot all be called mg/L concentrations.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec13",
+      "date": "2026-10-23",
+      "locator": "Methods / Chemical dataset / Sample preparation and HS-SPME-GC-MS",
+      "support": "The mean values of biological duplicates are reported ... peak areas were integrated ... Batch effect correction was performed by normalizing against ... 4-fluorobenzaldehyde.",
+      "boundary": "No compound-specific LOD/LOQ or native-signal inverse formula is inferred from a repeated floor, empirical quantile, or sensory threshold."
+    },
+    {
+      "id": "E07",
+      "claim": "Original modeling describes log transforms for log-normal chemical properties and training-set normalization; exact positive calibration pairs empirically identify log10 for the first 37 fields in 1.csv.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/#Sec26",
+      "date": "2026-10-23",
+      "locator": "Methods / Predictive modeling of sensory profiles from chemical data; combined with author Calibrated chemical dataset and local transform_evidence_70.csv",
+      "support": "Chemical properties with log-normal distributions ... were log-transformed. Chemical measurements (p=231) were normalized based on the training set average and standard deviation.",
+      "boundary": "The paper alone does not state the log base for every field. The log10 conclusion is paired numerical evidence, not a universal exponential conversion rule for all 231 fields."
+    },
+    {
+      "id": "E08",
+      "claim": "Units and mean/median sensory thresholds are available from the author's Sensory thresholds sheet. All six ingredients of the three prespecified Q1 log ratios have mg/L metadata.",
+      "url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Files%20and%20Figure%20source%20files.xlsx/content",
+      "date": "2026-10-23",
+      "locator": "Sensory thresholds rows located separately in chemical_dictionary_231.csv, protected_defect_units_thresholds.csv and q1_log_ratio_gate.csv",
+      "support": "DMS/DES/H2S/MeSH ug/L; acetaldehyde/diacetyl/4VG/nonenal/SO2 mg/L; ethyl hexanoate/octanoate, ethyl acetate/isopentyl acetate, isoamyl alcohol/isobutanol mg/L.",
+      "boundary": "Sensory threshold references are not analytical detection limits, universal defect acceptability limits or safety standards. MeSH and nonenal threshold NA remains unknown."
+    },
+    {
+      "id": "E09",
+      "claim": "Exact composition/weights/units for four *_sum attributes and kcalperc were not established within the inspected original-source corpus.",
+      "url": "https://zenodo.org/records/10653704",
+      "date": "2026-10-23",
+      "locator": "Article Results/Methods, every author workbook formula/text cell, Main Figure Generator.Rmd, Supplemental Figure generator.Rmd, sensory QC Rmd and record file inventory",
+      "support": "The paper labels five calculated attributes; inspected figure Rmd code imports already-preprocessed S1 and calibrated tables rather than documenting their construction.",
+      "boundary": "Finite-search negative result. May describe composition inconsistency as unverifiable, but cannot invent sum membership/weights, fit weights and claim a source-established identity, or require an unsupported hard equality."
+    },
+    {
+      "id": "E10",
+      "claim": "RateBeer numerical scores are explicitly restricted by the original article, although supplementary text-mined descriptors and author processed tables are public.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/",
+      "date": "2026-10-23",
+      "locator": "Data availability and Code availability",
+      "support": "RateBeer scores data are under restricted access ... property of RateBeer ... permission required.",
+      "boundary": "No contact or permission request was sent. Forum descriptors and trained-panel intensity are different targets and cannot share an original 0-6 interpretation."
+    }
+  ],
+  "search_log": [
+    {
+      "query": "\"Predicting and improving complex beer flavor through machine learning\" data availability supplementary GitHub",
+      "date": "2026-10-23",
+      "result": "Located original PMC/Nature article and author Zenodo 10653704. Followed only original-study sources; did not open contest solution sites.",
+      "next": "Downloaded verified author workbook, README and three original data-handling Rmd files. Read original article Methods and relevant supplements' headers/formulas."
+    }
+  ],
+  "finite_negative_scope": "This investigation is limited to the original paper, Zenodo record 10653704 and the downloaded author workbook/data-handling files. Publisher Source Data and all historical author repositories/versions were not exhaustively searched; no universal absence claims are made."
+}

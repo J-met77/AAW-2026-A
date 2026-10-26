@@ -1,0 +1,22 @@
+{
+  "top3_rows": 150,
+  "n_targets": 50,
+  "all_evidence_rows": 10850,
+  "candidate_count": 217,
+  "bootstrap_rows": 120000,
+  "frequency_recount": "PASS_all_methods_all_candidates",
+  "mean_top3_frequency": 0.3751333333333333,
+  "median_top3_frequency": 0.33,
+  "frequency_ge_half": 33,
+  "feature_types": {
+    "individual_compound": 150
+  },
+  "within_style_sign_flips": 2,
+  "cross_method_jaccard": {
+    "spearman_ridge": 0.068,
+    "spearman_graph_ridge": 0.07600000000000001,
+    "ridge_graph_ridge": 0.6759999999999999,
+    "bootstrap_mean_jaccard": 0.26544999999999996,
+    "bootstrap_mean_crossmethod_jaccard": 0.2819
+  }
+}

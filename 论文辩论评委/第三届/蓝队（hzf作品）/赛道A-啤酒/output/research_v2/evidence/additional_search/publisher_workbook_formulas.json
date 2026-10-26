@@ -1,0 +1,6305 @@
+{
+  "41467_2024_46346_MOESM12_ESM.xlsx": [],
+  "41467_2024_46346_MOESM6_ESM.xlsx": [
+    {
+      "sheet": "beer_1",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_1",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_2",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_3",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_4",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_5",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_6",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_7",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_8",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_9",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_10",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_11",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q7",
+      "formula": "=IF(ISBLANK(O7),IF(ISBLANK(M7),IF(ISBLANK(K7),IF(ISBLANK(I7),IF(ISBLANK(G7),IF(ISBLANK(E7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG7",
+      "formula": "=IF(ISBLANK(AE7),IF(ISBLANK(AC7),IF(ISBLANK(AA7),IF(ISBLANK(Y7),IF(ISBLANK(W7),IF(ISBLANK(U7),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q10",
+      "formula": "=IF(ISBLANK(C10),0,Q7)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG10",
+      "formula": "=IF(ISBLANK(S10),0,AG7)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q12",
+      "formula": "=IF(ISBLANK(C12),0,Q7)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG12",
+      "formula": "=IF(ISBLANK(S12),0,AG7)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q14",
+      "formula": "=IF(ISBLANK(C14),0,Q7)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG14",
+      "formula": "=IF(ISBLANK(S14),0,AG7)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q16",
+      "formula": "=IF(ISBLANK(C16),0,Q7)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG16",
+      "formula": "=IF(ISBLANK(S16),0,AG7)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q20",
+      "formula": "=IF(ISBLANK(O20),IF(ISBLANK(M20),IF(ISBLANK(K20),IF(ISBLANK(I20),IF(ISBLANK(G20),IF(ISBLANK(E20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG20",
+      "formula": "=IF(ISBLANK(AE20),IF(ISBLANK(AC20),IF(ISBLANK(AA20),IF(ISBLANK(Y20),IF(ISBLANK(W20),IF(ISBLANK(U20),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q23",
+      "formula": "=IF(ISBLANK(C23),0,Q20)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG23",
+      "formula": "=IF(ISBLANK(S23),0,AG20)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q25",
+      "formula": "=IF(ISBLANK(C25),0,Q20)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG25",
+      "formula": "=IF(ISBLANK(S25),0,AG20)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q27",
+      "formula": "=IF(ISBLANK(C27),0,Q20)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG27",
+      "formula": "=IF(ISBLANK(S27),0,AG20)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q29",
+      "formula": "=IF(ISBLANK(C29),0,Q20)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG29",
+      "formula": "=IF(ISBLANK(S29),0,AG20)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q33",
+      "formula": "=IF(ISBLANK(O33),IF(ISBLANK(M33),IF(ISBLANK(K33),IF(ISBLANK(I33),IF(ISBLANK(G33),IF(ISBLANK(E33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG33",
+      "formula": "=IF(ISBLANK(AE33),IF(ISBLANK(AC33),IF(ISBLANK(AA33),IF(ISBLANK(Y33),IF(ISBLANK(W33),IF(ISBLANK(U33),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q36",
+      "formula": "=IF(ISBLANK(C36),0,Q33)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG36",
+      "formula": "=IF(ISBLANK(S36),0,AG33)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q38",
+      "formula": "=IF(ISBLANK(C38),0,Q33)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG38",
+      "formula": "=IF(ISBLANK(S38),0,AG33)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q40",
+      "formula": "=IF(ISBLANK(C40),0,Q33)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG40",
+      "formula": "=IF(ISBLANK(S40),0,AG33)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q42",
+      "formula": "=IF(ISBLANK(C42),0,Q33)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG42",
+      "formula": "=IF(ISBLANK(S42),0,AG33)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q45",
+      "formula": "=IF(ISBLANK(O45),IF(ISBLANK(M45),IF(ISBLANK(K45),IF(ISBLANK(I45),IF(ISBLANK(G45),IF(ISBLANK(E45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG45",
+      "formula": "=IF(ISBLANK(AE45),IF(ISBLANK(AC45),IF(ISBLANK(AA45),IF(ISBLANK(Y45),IF(ISBLANK(W45),IF(ISBLANK(U45),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q50",
+      "formula": "=IF(ISBLANK(O50),IF(ISBLANK(M50),IF(ISBLANK(K50),IF(ISBLANK(I50),IF(ISBLANK(G50),IF(ISBLANK(E50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG50",
+      "formula": "=IF(ISBLANK(AE50),IF(ISBLANK(AC50),IF(ISBLANK(AA50),IF(ISBLANK(Y50),IF(ISBLANK(W50),IF(ISBLANK(U50),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q54",
+      "formula": "=IF(ISBLANK(O54),IF(ISBLANK(M54),IF(ISBLANK(K54),IF(ISBLANK(I54),IF(ISBLANK(G54),IF(ISBLANK(E54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG54",
+      "formula": "=IF(ISBLANK(AE54),IF(ISBLANK(AC54),IF(ISBLANK(AA54),IF(ISBLANK(Y54),IF(ISBLANK(W54),IF(ISBLANK(U54),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q58",
+      "formula": "=IF(ISBLANK(O58),IF(ISBLANK(M58),IF(ISBLANK(K58),IF(ISBLANK(I58),IF(ISBLANK(G58),IF(ISBLANK(E58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG58",
+      "formula": "=IF(ISBLANK(AE58),IF(ISBLANK(AC58),IF(ISBLANK(AA58),IF(ISBLANK(Y58),IF(ISBLANK(W58),IF(ISBLANK(U58),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q62",
+      "formula": "=IF(ISBLANK(O62),IF(ISBLANK(M62),IF(ISBLANK(K62),IF(ISBLANK(I62),IF(ISBLANK(G62),IF(ISBLANK(E62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG62",
+      "formula": "=IF(ISBLANK(AE62),IF(ISBLANK(AC62),IF(ISBLANK(AA62),IF(ISBLANK(Y62),IF(ISBLANK(W62),IF(ISBLANK(U62),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q68",
+      "formula": "=IF(ISBLANK(O68),IF(ISBLANK(M68),IF(ISBLANK(K68),IF(ISBLANK(I68),IF(ISBLANK(G68),IF(ISBLANK(E68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG68",
+      "formula": "=IF(ISBLANK(AE68),IF(ISBLANK(AC68),IF(ISBLANK(AA68),IF(ISBLANK(Y68),IF(ISBLANK(W68),IF(ISBLANK(U68),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q72",
+      "formula": "=IF(ISBLANK(O72),IF(ISBLANK(M72),IF(ISBLANK(K72),IF(ISBLANK(I72),IF(ISBLANK(G72),IF(ISBLANK(E72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG72",
+      "formula": "=IF(ISBLANK(AE72),IF(ISBLANK(AC72),IF(ISBLANK(AA72),IF(ISBLANK(Y72),IF(ISBLANK(W72),IF(ISBLANK(U72),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q76",
+      "formula": "=IF(ISBLANK(O76),IF(ISBLANK(M76),IF(ISBLANK(K76),IF(ISBLANK(I76),IF(ISBLANK(G76),IF(ISBLANK(E76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG76",
+      "formula": "=IF(ISBLANK(AE76),IF(ISBLANK(AC76),IF(ISBLANK(AA76),IF(ISBLANK(Y76),IF(ISBLANK(W76),IF(ISBLANK(U76),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q82",
+      "formula": "=IF(ISBLANK(O82),IF(ISBLANK(M82),IF(ISBLANK(K82),IF(ISBLANK(I82),IF(ISBLANK(G82),IF(ISBLANK(E82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG82",
+      "formula": "=IF(ISBLANK(AE82),IF(ISBLANK(AC82),IF(ISBLANK(AA82),IF(ISBLANK(Y82),IF(ISBLANK(W82),IF(ISBLANK(U82),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q86",
+      "formula": "=IF(ISBLANK(O86),IF(ISBLANK(M86),IF(ISBLANK(K86),IF(ISBLANK(I86),IF(ISBLANK(G86),IF(ISBLANK(E86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG86",
+      "formula": "=IF(ISBLANK(AE86),IF(ISBLANK(AC86),IF(ISBLANK(AA86),IF(ISBLANK(Y86),IF(ISBLANK(W86),IF(ISBLANK(U86),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q90",
+      "formula": "=IF(ISBLANK(O90),IF(ISBLANK(M90),IF(ISBLANK(K90),IF(ISBLANK(I90),IF(ISBLANK(G90),IF(ISBLANK(E90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG90",
+      "formula": "=IF(ISBLANK(AE90),IF(ISBLANK(AC90),IF(ISBLANK(AA90),IF(ISBLANK(Y90),IF(ISBLANK(W90),IF(ISBLANK(U90),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "Q94",
+      "formula": "=IF(ISBLANK(O94),IF(ISBLANK(M94),IF(ISBLANK(K94),IF(ISBLANK(I94),IF(ISBLANK(G94),IF(ISBLANK(E94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "beer_12",
+      "cell": "AG94",
+      "formula": "=IF(ISBLANK(AE94),IF(ISBLANK(AC94),IF(ISBLANK(AA94),IF(ISBLANK(Y94),IF(ISBLANK(W94),IF(ISBLANK(U94),0,1),2),3),4),5),6)"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B2",
+      "formula": "=beer_1!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C2",
+      "formula": "=beer_1!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D2",
+      "formula": "=beer_1!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E2",
+      "formula": "=beer_1!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F2",
+      "formula": "=beer_1!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G2",
+      "formula": "=beer_1!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H2",
+      "formula": "=beer_1!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I2",
+      "formula": "=beer_1!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J2",
+      "formula": "=beer_1!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K2",
+      "formula": "=beer_1!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L2",
+      "formula": "=beer_1!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M2",
+      "formula": "=beer_1!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N2",
+      "formula": "=beer_1!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O2",
+      "formula": "=beer_1!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P2",
+      "formula": "=beer_1!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q2",
+      "formula": "=beer_1!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R2",
+      "formula": "=beer_1!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S2",
+      "formula": "=beer_1!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T2",
+      "formula": "=beer_1!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U2",
+      "formula": "=beer_1!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V2",
+      "formula": "=beer_1!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W2",
+      "formula": "=beer_1!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X2",
+      "formula": "=beer_1!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y2",
+      "formula": "=beer_1!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z2",
+      "formula": "=beer_1!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA2",
+      "formula": "=beer_1!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB2",
+      "formula": "=beer_1!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC2",
+      "formula": "=beer_1!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD2",
+      "formula": "=beer_1!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE2",
+      "formula": "=beer_1!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF2",
+      "formula": "=beer_1!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG2",
+      "formula": "=beer_1!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH2",
+      "formula": "=beer_1!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI2",
+      "formula": "=beer_1!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ2",
+      "formula": "=beer_1!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK2",
+      "formula": "=beer_1!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL2",
+      "formula": "=beer_1!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM2",
+      "formula": "=beer_1!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN2",
+      "formula": "=beer_1!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO2",
+      "formula": "=beer_1!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP2",
+      "formula": "=beer_1!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ2",
+      "formula": "=beer_1!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR2",
+      "formula": "=beer_1!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS2",
+      "formula": "=beer_1!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT2",
+      "formula": "=beer_1!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU2",
+      "formula": "=beer_1!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV2",
+      "formula": "=beer_1!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW2",
+      "formula": "=beer_1!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX2",
+      "formula": "=beer_1!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY2",
+      "formula": "=beer_1!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ2",
+      "formula": "=beer_1!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B3",
+      "formula": "=beer_2!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C3",
+      "formula": "=beer_2!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D3",
+      "formula": "=beer_2!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E3",
+      "formula": "=beer_2!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F3",
+      "formula": "=beer_2!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G3",
+      "formula": "=beer_2!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H3",
+      "formula": "=beer_2!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I3",
+      "formula": "=beer_2!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J3",
+      "formula": "=beer_2!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K3",
+      "formula": "=beer_2!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L3",
+      "formula": "=beer_2!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M3",
+      "formula": "=beer_2!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N3",
+      "formula": "=beer_2!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O3",
+      "formula": "=beer_2!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P3",
+      "formula": "=beer_2!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q3",
+      "formula": "=beer_2!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R3",
+      "formula": "=beer_2!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S3",
+      "formula": "=beer_2!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T3",
+      "formula": "=beer_2!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U3",
+      "formula": "=beer_2!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V3",
+      "formula": "=beer_2!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W3",
+      "formula": "=beer_2!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X3",
+      "formula": "=beer_2!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y3",
+      "formula": "=beer_2!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z3",
+      "formula": "=beer_2!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA3",
+      "formula": "=beer_2!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB3",
+      "formula": "=beer_2!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC3",
+      "formula": "=beer_2!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD3",
+      "formula": "=beer_2!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE3",
+      "formula": "=beer_2!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF3",
+      "formula": "=beer_2!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG3",
+      "formula": "=beer_2!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH3",
+      "formula": "=beer_2!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI3",
+      "formula": "=beer_2!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ3",
+      "formula": "=beer_2!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK3",
+      "formula": "=beer_2!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL3",
+      "formula": "=beer_2!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM3",
+      "formula": "=beer_2!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN3",
+      "formula": "=beer_2!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO3",
+      "formula": "=beer_2!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP3",
+      "formula": "=beer_2!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ3",
+      "formula": "=beer_2!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR3",
+      "formula": "=beer_2!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS3",
+      "formula": "=beer_2!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT3",
+      "formula": "=beer_2!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU3",
+      "formula": "=beer_2!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV3",
+      "formula": "=beer_2!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW3",
+      "formula": "=beer_2!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX3",
+      "formula": "=beer_2!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY3",
+      "formula": "=beer_2!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ3",
+      "formula": "=beer_2!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B4",
+      "formula": "=beer_3!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C4",
+      "formula": "=beer_3!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D4",
+      "formula": "=beer_3!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E4",
+      "formula": "=beer_3!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F4",
+      "formula": "=beer_3!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G4",
+      "formula": "=beer_3!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H4",
+      "formula": "=beer_3!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I4",
+      "formula": "=beer_3!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J4",
+      "formula": "=beer_3!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K4",
+      "formula": "=beer_3!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L4",
+      "formula": "=beer_3!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M4",
+      "formula": "=beer_3!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N4",
+      "formula": "=beer_3!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O4",
+      "formula": "=beer_3!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P4",
+      "formula": "=beer_3!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q4",
+      "formula": "=beer_3!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R4",
+      "formula": "=beer_3!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S4",
+      "formula": "=beer_3!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T4",
+      "formula": "=beer_3!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U4",
+      "formula": "=beer_3!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V4",
+      "formula": "=beer_3!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W4",
+      "formula": "=beer_3!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X4",
+      "formula": "=beer_3!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y4",
+      "formula": "=beer_3!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z4",
+      "formula": "=beer_3!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA4",
+      "formula": "=beer_3!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB4",
+      "formula": "=beer_3!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC4",
+      "formula": "=beer_3!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD4",
+      "formula": "=beer_3!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE4",
+      "formula": "=beer_3!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF4",
+      "formula": "=beer_3!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG4",
+      "formula": "=beer_3!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH4",
+      "formula": "=beer_3!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI4",
+      "formula": "=beer_3!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ4",
+      "formula": "=beer_3!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK4",
+      "formula": "=beer_3!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL4",
+      "formula": "=beer_3!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM4",
+      "formula": "=beer_3!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN4",
+      "formula": "=beer_3!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO4",
+      "formula": "=beer_3!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP4",
+      "formula": "=beer_3!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ4",
+      "formula": "=beer_3!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR4",
+      "formula": "=beer_3!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS4",
+      "formula": "=beer_3!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT4",
+      "formula": "=beer_3!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU4",
+      "formula": "=beer_3!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV4",
+      "formula": "=beer_3!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW4",
+      "formula": "=beer_3!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX4",
+      "formula": "=beer_3!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY4",
+      "formula": "=beer_3!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ4",
+      "formula": "=beer_3!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B5",
+      "formula": "=beer_4!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C5",
+      "formula": "=beer_4!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D5",
+      "formula": "=beer_4!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E5",
+      "formula": "=beer_4!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F5",
+      "formula": "=beer_4!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G5",
+      "formula": "=beer_4!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H5",
+      "formula": "=beer_4!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I5",
+      "formula": "=beer_4!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J5",
+      "formula": "=beer_4!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K5",
+      "formula": "=beer_4!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L5",
+      "formula": "=beer_4!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M5",
+      "formula": "=beer_4!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N5",
+      "formula": "=beer_4!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O5",
+      "formula": "=beer_4!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P5",
+      "formula": "=beer_4!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q5",
+      "formula": "=beer_4!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R5",
+      "formula": "=beer_4!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S5",
+      "formula": "=beer_4!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T5",
+      "formula": "=beer_4!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U5",
+      "formula": "=beer_4!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V5",
+      "formula": "=beer_4!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W5",
+      "formula": "=beer_4!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X5",
+      "formula": "=beer_4!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y5",
+      "formula": "=beer_4!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z5",
+      "formula": "=beer_4!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA5",
+      "formula": "=beer_4!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB5",
+      "formula": "=beer_4!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC5",
+      "formula": "=beer_4!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD5",
+      "formula": "=beer_4!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE5",
+      "formula": "=beer_4!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF5",
+      "formula": "=beer_4!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG5",
+      "formula": "=beer_4!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH5",
+      "formula": "=beer_4!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI5",
+      "formula": "=beer_4!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ5",
+      "formula": "=beer_4!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK5",
+      "formula": "=beer_4!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL5",
+      "formula": "=beer_4!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM5",
+      "formula": "=beer_4!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN5",
+      "formula": "=beer_4!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO5",
+      "formula": "=beer_4!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP5",
+      "formula": "=beer_4!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ5",
+      "formula": "=beer_4!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR5",
+      "formula": "=beer_4!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS5",
+      "formula": "=beer_4!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT5",
+      "formula": "=beer_4!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU5",
+      "formula": "=beer_4!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV5",
+      "formula": "=beer_4!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW5",
+      "formula": "=beer_4!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX5",
+      "formula": "=beer_4!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY5",
+      "formula": "=beer_4!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ5",
+      "formula": "=beer_4!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B6",
+      "formula": "=beer_5!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C6",
+      "formula": "=beer_5!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D6",
+      "formula": "=beer_5!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E6",
+      "formula": "=beer_5!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F6",
+      "formula": "=beer_5!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G6",
+      "formula": "=beer_5!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H6",
+      "formula": "=beer_5!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I6",
+      "formula": "=beer_5!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J6",
+      "formula": "=beer_5!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K6",
+      "formula": "=beer_5!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L6",
+      "formula": "=beer_5!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M6",
+      "formula": "=beer_5!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N6",
+      "formula": "=beer_5!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O6",
+      "formula": "=beer_5!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P6",
+      "formula": "=beer_5!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q6",
+      "formula": "=beer_5!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R6",
+      "formula": "=beer_5!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S6",
+      "formula": "=beer_5!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T6",
+      "formula": "=beer_5!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U6",
+      "formula": "=beer_5!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V6",
+      "formula": "=beer_5!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W6",
+      "formula": "=beer_5!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X6",
+      "formula": "=beer_5!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y6",
+      "formula": "=beer_5!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z6",
+      "formula": "=beer_5!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA6",
+      "formula": "=beer_5!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB6",
+      "formula": "=beer_5!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC6",
+      "formula": "=beer_5!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD6",
+      "formula": "=beer_5!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE6",
+      "formula": "=beer_5!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF6",
+      "formula": "=beer_5!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG6",
+      "formula": "=beer_5!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH6",
+      "formula": "=beer_5!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI6",
+      "formula": "=beer_5!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ6",
+      "formula": "=beer_5!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK6",
+      "formula": "=beer_5!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL6",
+      "formula": "=beer_5!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM6",
+      "formula": "=beer_5!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN6",
+      "formula": "=beer_5!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO6",
+      "formula": "=beer_5!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP6",
+      "formula": "=beer_5!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ6",
+      "formula": "=beer_5!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR6",
+      "formula": "=beer_5!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS6",
+      "formula": "=beer_5!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT6",
+      "formula": "=beer_5!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU6",
+      "formula": "=beer_5!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV6",
+      "formula": "=beer_5!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW6",
+      "formula": "=beer_5!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX6",
+      "formula": "=beer_5!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY6",
+      "formula": "=beer_5!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ6",
+      "formula": "=beer_5!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B7",
+      "formula": "=beer_6!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C7",
+      "formula": "=beer_6!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D7",
+      "formula": "=beer_6!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E7",
+      "formula": "=beer_6!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F7",
+      "formula": "=beer_6!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G7",
+      "formula": "=beer_6!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H7",
+      "formula": "=beer_6!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I7",
+      "formula": "=beer_6!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J7",
+      "formula": "=beer_6!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K7",
+      "formula": "=beer_6!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L7",
+      "formula": "=beer_6!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M7",
+      "formula": "=beer_6!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N7",
+      "formula": "=beer_6!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O7",
+      "formula": "=beer_6!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P7",
+      "formula": "=beer_6!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q7",
+      "formula": "=beer_6!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R7",
+      "formula": "=beer_6!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S7",
+      "formula": "=beer_6!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T7",
+      "formula": "=beer_6!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U7",
+      "formula": "=beer_6!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V7",
+      "formula": "=beer_6!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W7",
+      "formula": "=beer_6!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X7",
+      "formula": "=beer_6!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y7",
+      "formula": "=beer_6!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z7",
+      "formula": "=beer_6!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA7",
+      "formula": "=beer_6!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB7",
+      "formula": "=beer_6!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC7",
+      "formula": "=beer_6!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD7",
+      "formula": "=beer_6!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE7",
+      "formula": "=beer_6!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF7",
+      "formula": "=beer_6!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG7",
+      "formula": "=beer_6!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH7",
+      "formula": "=beer_6!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI7",
+      "formula": "=beer_6!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ7",
+      "formula": "=beer_6!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK7",
+      "formula": "=beer_6!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL7",
+      "formula": "=beer_6!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM7",
+      "formula": "=beer_6!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN7",
+      "formula": "=beer_6!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO7",
+      "formula": "=beer_6!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP7",
+      "formula": "=beer_6!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ7",
+      "formula": "=beer_6!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR7",
+      "formula": "=beer_6!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS7",
+      "formula": "=beer_6!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT7",
+      "formula": "=beer_6!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU7",
+      "formula": "=beer_6!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV7",
+      "formula": "=beer_6!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW7",
+      "formula": "=beer_6!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX7",
+      "formula": "=beer_6!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY7",
+      "formula": "=beer_6!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ7",
+      "formula": "=beer_6!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B8",
+      "formula": "=beer_7!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C8",
+      "formula": "=beer_7!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D8",
+      "formula": "=beer_7!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E8",
+      "formula": "=beer_7!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F8",
+      "formula": "=beer_7!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G8",
+      "formula": "=beer_7!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H8",
+      "formula": "=beer_7!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I8",
+      "formula": "=beer_7!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J8",
+      "formula": "=beer_7!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K8",
+      "formula": "=beer_7!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L8",
+      "formula": "=beer_7!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M8",
+      "formula": "=beer_7!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N8",
+      "formula": "=beer_7!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O8",
+      "formula": "=beer_7!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P8",
+      "formula": "=beer_7!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q8",
+      "formula": "=beer_7!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R8",
+      "formula": "=beer_7!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S8",
+      "formula": "=beer_7!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T8",
+      "formula": "=beer_7!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U8",
+      "formula": "=beer_7!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V8",
+      "formula": "=beer_7!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W8",
+      "formula": "=beer_7!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X8",
+      "formula": "=beer_7!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y8",
+      "formula": "=beer_7!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z8",
+      "formula": "=beer_7!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA8",
+      "formula": "=beer_7!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB8",
+      "formula": "=beer_7!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC8",
+      "formula": "=beer_7!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD8",
+      "formula": "=beer_7!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE8",
+      "formula": "=beer_7!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF8",
+      "formula": "=beer_7!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG8",
+      "formula": "=beer_7!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH8",
+      "formula": "=beer_7!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI8",
+      "formula": "=beer_7!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ8",
+      "formula": "=beer_7!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK8",
+      "formula": "=beer_7!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL8",
+      "formula": "=beer_7!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM8",
+      "formula": "=beer_7!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN8",
+      "formula": "=beer_7!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO8",
+      "formula": "=beer_7!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP8",
+      "formula": "=beer_7!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ8",
+      "formula": "=beer_7!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR8",
+      "formula": "=beer_7!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS8",
+      "formula": "=beer_7!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT8",
+      "formula": "=beer_7!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU8",
+      "formula": "=beer_7!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV8",
+      "formula": "=beer_7!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW8",
+      "formula": "=beer_7!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX8",
+      "formula": "=beer_7!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY8",
+      "formula": "=beer_7!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ8",
+      "formula": "=beer_7!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B9",
+      "formula": "=beer_8!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C9",
+      "formula": "=beer_8!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D9",
+      "formula": "=beer_8!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E9",
+      "formula": "=beer_8!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F9",
+      "formula": "=beer_8!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G9",
+      "formula": "=beer_8!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H9",
+      "formula": "=beer_8!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I9",
+      "formula": "=beer_8!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J9",
+      "formula": "=beer_8!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K9",
+      "formula": "=beer_8!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L9",
+      "formula": "=beer_8!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M9",
+      "formula": "=beer_8!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N9",
+      "formula": "=beer_8!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O9",
+      "formula": "=beer_8!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P9",
+      "formula": "=beer_8!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q9",
+      "formula": "=beer_8!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R9",
+      "formula": "=beer_8!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S9",
+      "formula": "=beer_8!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T9",
+      "formula": "=beer_8!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U9",
+      "formula": "=beer_8!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V9",
+      "formula": "=beer_8!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W9",
+      "formula": "=beer_8!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X9",
+      "formula": "=beer_8!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y9",
+      "formula": "=beer_8!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z9",
+      "formula": "=beer_8!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA9",
+      "formula": "=beer_8!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB9",
+      "formula": "=beer_8!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC9",
+      "formula": "=beer_8!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD9",
+      "formula": "=beer_8!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE9",
+      "formula": "=beer_8!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF9",
+      "formula": "=beer_8!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG9",
+      "formula": "=beer_8!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH9",
+      "formula": "=beer_8!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI9",
+      "formula": "=beer_8!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ9",
+      "formula": "=beer_8!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK9",
+      "formula": "=beer_8!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL9",
+      "formula": "=beer_8!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM9",
+      "formula": "=beer_8!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN9",
+      "formula": "=beer_8!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO9",
+      "formula": "=beer_8!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP9",
+      "formula": "=beer_8!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ9",
+      "formula": "=beer_8!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR9",
+      "formula": "=beer_8!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS9",
+      "formula": "=beer_8!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT9",
+      "formula": "=beer_8!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU9",
+      "formula": "=beer_8!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV9",
+      "formula": "=beer_8!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW9",
+      "formula": "=beer_8!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX9",
+      "formula": "=beer_8!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY9",
+      "formula": "=beer_8!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ9",
+      "formula": "=beer_8!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B10",
+      "formula": "=beer_9!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C10",
+      "formula": "=beer_9!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D10",
+      "formula": "=beer_9!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E10",
+      "formula": "=beer_9!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F10",
+      "formula": "=beer_9!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G10",
+      "formula": "=beer_9!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H10",
+      "formula": "=beer_9!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I10",
+      "formula": "=beer_9!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J10",
+      "formula": "=beer_9!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K10",
+      "formula": "=beer_9!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L10",
+      "formula": "=beer_9!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M10",
+      "formula": "=beer_9!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N10",
+      "formula": "=beer_9!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O10",
+      "formula": "=beer_9!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P10",
+      "formula": "=beer_9!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q10",
+      "formula": "=beer_9!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R10",
+      "formula": "=beer_9!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S10",
+      "formula": "=beer_9!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T10",
+      "formula": "=beer_9!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U10",
+      "formula": "=beer_9!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V10",
+      "formula": "=beer_9!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W10",
+      "formula": "=beer_9!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X10",
+      "formula": "=beer_9!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y10",
+      "formula": "=beer_9!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z10",
+      "formula": "=beer_9!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA10",
+      "formula": "=beer_9!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB10",
+      "formula": "=beer_9!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC10",
+      "formula": "=beer_9!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD10",
+      "formula": "=beer_9!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE10",
+      "formula": "=beer_9!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF10",
+      "formula": "=beer_9!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG10",
+      "formula": "=beer_9!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH10",
+      "formula": "=beer_9!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI10",
+      "formula": "=beer_9!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ10",
+      "formula": "=beer_9!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK10",
+      "formula": "=beer_9!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL10",
+      "formula": "=beer_9!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM10",
+      "formula": "=beer_9!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN10",
+      "formula": "=beer_9!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO10",
+      "formula": "=beer_9!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP10",
+      "formula": "=beer_9!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ10",
+      "formula": "=beer_9!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR10",
+      "formula": "=beer_9!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS10",
+      "formula": "=beer_9!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT10",
+      "formula": "=beer_9!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU10",
+      "formula": "=beer_9!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV10",
+      "formula": "=beer_9!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW10",
+      "formula": "=beer_9!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX10",
+      "formula": "=beer_9!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY10",
+      "formula": "=beer_9!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ10",
+      "formula": "=beer_9!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B11",
+      "formula": "=beer_10!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C11",
+      "formula": "=beer_10!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D11",
+      "formula": "=beer_10!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E11",
+      "formula": "=beer_10!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F11",
+      "formula": "=beer_10!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G11",
+      "formula": "=beer_10!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H11",
+      "formula": "=beer_10!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I11",
+      "formula": "=beer_10!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J11",
+      "formula": "=beer_10!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K11",
+      "formula": "=beer_10!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L11",
+      "formula": "=beer_10!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M11",
+      "formula": "=beer_10!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N11",
+      "formula": "=beer_10!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O11",
+      "formula": "=beer_10!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P11",
+      "formula": "=beer_10!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q11",
+      "formula": "=beer_10!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R11",
+      "formula": "=beer_10!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S11",
+      "formula": "=beer_10!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T11",
+      "formula": "=beer_10!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U11",
+      "formula": "=beer_10!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V11",
+      "formula": "=beer_10!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W11",
+      "formula": "=beer_10!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X11",
+      "formula": "=beer_10!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y11",
+      "formula": "=beer_10!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z11",
+      "formula": "=beer_10!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA11",
+      "formula": "=beer_10!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB11",
+      "formula": "=beer_10!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC11",
+      "formula": "=beer_10!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD11",
+      "formula": "=beer_10!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE11",
+      "formula": "=beer_10!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF11",
+      "formula": "=beer_10!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG11",
+      "formula": "=beer_10!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH11",
+      "formula": "=beer_10!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI11",
+      "formula": "=beer_10!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ11",
+      "formula": "=beer_10!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK11",
+      "formula": "=beer_10!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL11",
+      "formula": "=beer_10!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM11",
+      "formula": "=beer_10!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN11",
+      "formula": "=beer_10!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO11",
+      "formula": "=beer_10!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP11",
+      "formula": "=beer_10!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ11",
+      "formula": "=beer_10!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR11",
+      "formula": "=beer_10!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS11",
+      "formula": "=beer_10!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT11",
+      "formula": "=beer_10!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU11",
+      "formula": "=beer_10!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV11",
+      "formula": "=beer_10!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW11",
+      "formula": "=beer_10!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX11",
+      "formula": "=beer_10!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY11",
+      "formula": "=beer_10!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ11",
+      "formula": "=beer_10!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B12",
+      "formula": "=beer_11!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C12",
+      "formula": "=beer_11!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D12",
+      "formula": "=beer_11!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E12",
+      "formula": "=beer_11!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F12",
+      "formula": "=beer_11!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G12",
+      "formula": "=beer_11!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H12",
+      "formula": "=beer_11!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I12",
+      "formula": "=beer_11!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J12",
+      "formula": "=beer_11!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K12",
+      "formula": "=beer_11!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L12",
+      "formula": "=beer_11!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M12",
+      "formula": "=beer_11!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N12",
+      "formula": "=beer_11!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O12",
+      "formula": "=beer_11!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P12",
+      "formula": "=beer_11!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q12",
+      "formula": "=beer_11!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R12",
+      "formula": "=beer_11!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S12",
+      "formula": "=beer_11!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T12",
+      "formula": "=beer_11!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U12",
+      "formula": "=beer_11!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V12",
+      "formula": "=beer_11!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W12",
+      "formula": "=beer_11!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X12",
+      "formula": "=beer_11!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y12",
+      "formula": "=beer_11!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z12",
+      "formula": "=beer_11!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA12",
+      "formula": "=beer_11!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB12",
+      "formula": "=beer_11!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC12",
+      "formula": "=beer_11!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD12",
+      "formula": "=beer_11!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE12",
+      "formula": "=beer_11!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF12",
+      "formula": "=beer_11!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG12",
+      "formula": "=beer_11!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH12",
+      "formula": "=beer_11!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI12",
+      "formula": "=beer_11!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ12",
+      "formula": "=beer_11!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK12",
+      "formula": "=beer_11!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL12",
+      "formula": "=beer_11!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM12",
+      "formula": "=beer_11!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN12",
+      "formula": "=beer_11!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO12",
+      "formula": "=beer_11!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP12",
+      "formula": "=beer_11!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ12",
+      "formula": "=beer_11!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR12",
+      "formula": "=beer_11!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS12",
+      "formula": "=beer_11!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT12",
+      "formula": "=beer_11!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU12",
+      "formula": "=beer_11!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV12",
+      "formula": "=beer_11!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW12",
+      "formula": "=beer_11!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX12",
+      "formula": "=beer_11!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY12",
+      "formula": "=beer_11!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ12",
+      "formula": "=beer_11!$S$93"
+    },
+    {
+      "sheet": "summary",
+      "cell": "B13",
+      "formula": "=beer_12!$Q$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "C13",
+      "formula": "=beer_12!$Q$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "D13",
+      "formula": "=beer_12!$Q$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "E13",
+      "formula": "=beer_12!$Q$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "F13",
+      "formula": "=beer_12!$Q$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "G13",
+      "formula": "=beer_12!$Q$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "H13",
+      "formula": "=beer_12!$Q$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "I13",
+      "formula": "=beer_12!$Q$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "J13",
+      "formula": "=beer_12!$Q$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "K13",
+      "formula": "=beer_12!$Q$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "L13",
+      "formula": "=beer_12!$Q$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "M13",
+      "formula": "=beer_12!$Q$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "N13",
+      "formula": "=beer_12!$Q$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "O13",
+      "formula": "=beer_12!$Q$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "P13",
+      "formula": "=beer_12!$Q$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Q13",
+      "formula": "=beer_12!$AG$7"
+    },
+    {
+      "sheet": "summary",
+      "cell": "R13",
+      "formula": "=beer_12!$AG$10"
+    },
+    {
+      "sheet": "summary",
+      "cell": "S13",
+      "formula": "=beer_12!$AG$12"
+    },
+    {
+      "sheet": "summary",
+      "cell": "T13",
+      "formula": "=beer_12!$AG$14"
+    },
+    {
+      "sheet": "summary",
+      "cell": "U13",
+      "formula": "=beer_12!$AG$16"
+    },
+    {
+      "sheet": "summary",
+      "cell": "V13",
+      "formula": "=beer_12!$AG$20"
+    },
+    {
+      "sheet": "summary",
+      "cell": "W13",
+      "formula": "=beer_12!$AG$23"
+    },
+    {
+      "sheet": "summary",
+      "cell": "X13",
+      "formula": "=beer_12!$AG$25"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Y13",
+      "formula": "=beer_12!$AG$27"
+    },
+    {
+      "sheet": "summary",
+      "cell": "Z13",
+      "formula": "=beer_12!$AG$29"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AA13",
+      "formula": "=beer_12!$AG$33"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AB13",
+      "formula": "=beer_12!$AG$36"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AC13",
+      "formula": "=beer_12!$AG$38"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AD13",
+      "formula": "=beer_12!$AG$40"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AE13",
+      "formula": "=beer_12!$AG$42"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AF13",
+      "formula": "=beer_12!$Q$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AG13",
+      "formula": "=beer_12!$Q$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AH13",
+      "formula": "=beer_12!$Q$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AI13",
+      "formula": "=beer_12!$Q$62"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AJ13",
+      "formula": "=beer_12!$AG$50"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AK13",
+      "formula": "=beer_12!$AG$54"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AL13",
+      "formula": "=beer_12!$AG$58"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AM13",
+      "formula": "=beer_12!$Q$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AN13",
+      "formula": "=beer_12!$Q$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AO13",
+      "formula": "=beer_12!$Q$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AP13",
+      "formula": "=beer_12!$AG$68"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AQ13",
+      "formula": "=beer_12!$AG$72"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AR13",
+      "formula": "=beer_12!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AS13",
+      "formula": "=beer_12!$Q$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AT13",
+      "formula": "=beer_12!$Q$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AU13",
+      "formula": "=beer_12!$Q$90"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AV13",
+      "formula": "=beer_12!$AG$82"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AW13",
+      "formula": "=beer_12!$AG$86"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AX13",
+      "formula": "=beer_12!$AG$76"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AY13",
+      "formula": "=beer_12!$Q$94"
+    },
+    {
+      "sheet": "summary",
+      "cell": "AZ13",
+      "formula": "=beer_12!$S$93"
+    }
+  ]
+}

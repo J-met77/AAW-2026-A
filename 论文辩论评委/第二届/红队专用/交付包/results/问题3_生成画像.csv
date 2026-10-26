@@ -1,0 +1,1101 @@
+﻿style,dim,grade,s_hat,ci_lo,ci_hi
+Blond,A_malt_all,5,5.257,5,5
+Blond,A_malt_grain,1,1.173,0,2
+Blond,A_malt_bread,5,5.296,5,5
+Blond,A_malt_cara,5,5.252,5,5
+Blond,A_malt_burn,5,5.256,5,5
+Blond,A_hops_all,6,5.978,5,6
+Blond,A_hops_citrus,6,5.992,6,6
+Blond,A_hops_tropical,6,6.0,6,6
+Blond,A_hops_noble,6,5.992,6,6
+Blond,A_hops_woody,3,2.73,2,4
+Blond,A_esters_all,2,2.101,0,4
+Blond,A_esters_ethac,4,3.514,2,5
+Blond,A_esters_isoaa,5,4.891,4,6
+Blond,A_esters_flower,6,6.0,6,6
+Blond,A_esters_fruity,2,1.669,1,3
+Blond,F_malt_all,5,5.286,5,5
+Blond,F_malt_grain,1,1.191,0,2
+Blond,F_malt_bread,3,2.604,1,4
+Blond,F_malt_cara,5,5.267,5,5
+Blond,F_malt_burn,4,4.049,2,6
+Blond,F_hops_all,6,5.973,5,6
+Blond,F_hops_citrus,6,6.0,6,6
+Blond,F_hops_tropical,6,6.0,6,6
+Blond,F_hops_noble,6,6.0,6,6
+Blond,F_hops_woody,6,6.0,6,6
+Blond,F_esters_all,2,1.72,0,3
+Blond,F_esters_ethac,1,1.26,0,2
+Blond,F_esters_isoaa,4,3.554,2,5
+Blond,F_esters_flower,2,2.16,1,3
+Blond,F_esters_fruity,2,1.492,0,3
+Blond,acidity,2,2.186,0,4
+Blond,bitternes,3,2.996,2,4
+Blond,sweetness,2,1.712,0,4
+Blond,X4vg,0,0.0,0,0
+Blond,diacetyl,0,0.017,0,0
+Blond,dms,3,2.675,2,3
+Blond,metallic,0,0.0,0,0
+Blond,stale_hops,3,2.508,2,3
+Blond,t2n,5,4.806,4,6
+Blond,orange,0,0.0,0,0
+Blond,coriander,6,6.0,6,6
+Blond,clove,0,0.0,0,0
+Blond,lactic,0,0.0,0,0
+Blond,acetic,1,0.859,1,1
+Blond,barnyard,2,2.472,2,3
+Blond,alcohol,3,3.394,3,4
+Blond,aftertaste,2,2.547,0,5
+Blond,body,1,1.269,0,3
+Blond,co2,4,4.088,2,6
+Blond,overall,2,1.596,0,3
+Tripel,A_malt_all,5,5.277,5,5
+Tripel,A_malt_grain,1,1.242,0,2
+Tripel,A_malt_bread,5,5.305,5,5
+Tripel,A_malt_cara,5,5.298,5,5
+Tripel,A_malt_burn,5,5.251,5,5
+Tripel,A_hops_all,6,6.0,6,6
+Tripel,A_hops_citrus,6,6.0,6,6
+Tripel,A_hops_tropical,6,6.0,6,6
+Tripel,A_hops_noble,6,6.0,6,6
+Tripel,A_hops_woody,3,2.622,2,3
+Tripel,A_esters_all,4,3.903,3,5
+Tripel,A_esters_ethac,5,4.498,4,5
+Tripel,A_esters_isoaa,5,5.484,5,6
+Tripel,A_esters_flower,6,6.0,6,6
+Tripel,A_esters_fruity,2,2.204,1,4
+Tripel,F_malt_all,5,5.308,5,5
+Tripel,F_malt_grain,2,1.674,1,2
+Tripel,F_malt_bread,3,3.284,2,4
+Tripel,F_malt_cara,5,5.31,5,5
+Tripel,F_malt_burn,4,4.187,2,6
+Tripel,F_hops_all,6,6.0,6,6
+Tripel,F_hops_citrus,6,6.0,6,6
+Tripel,F_hops_tropical,6,6.0,6,6
+Tripel,F_hops_noble,6,6.0,6,6
+Tripel,F_hops_woody,6,6.0,6,6
+Tripel,F_esters_all,4,3.721,2,5
+Tripel,F_esters_ethac,3,2.493,1,3
+Tripel,F_esters_isoaa,5,4.563,3,6
+Tripel,F_esters_flower,3,2.714,2,3
+Tripel,F_esters_fruity,2,2.267,1,3
+Tripel,acidity,2,2.423,1,4
+Tripel,bitternes,3,3.128,3,4
+Tripel,sweetness,2,2.337,1,4
+Tripel,X4vg,0,0.0,0,0
+Tripel,diacetyl,0,0.018,0,0
+Tripel,dms,2,2.282,1,3
+Tripel,metallic,0,0.0,0,0
+Tripel,stale_hops,3,2.601,2,3
+Tripel,t2n,4,4.292,3,5
+Tripel,orange,0,0.0,0,0
+Tripel,coriander,6,6.0,6,6
+Tripel,clove,0,0.0,0,0
+Tripel,lactic,0,0.0,0,0
+Tripel,acetic,1,0.925,1,1
+Tripel,barnyard,3,2.531,2,3
+Tripel,alcohol,4,3.736,3,4
+Tripel,aftertaste,4,4.175,2,6
+Tripel,body,3,3.214,1,5
+Tripel,co2,6,5.596,4,6
+Tripel,overall,3,2.783,2,4
+Strong ale,A_malt_all,5,5.593,5,6
+Strong ale,A_malt_grain,2,2.244,1,3
+Strong ale,A_malt_bread,5,5.334,5,5
+Strong ale,A_malt_cara,5,5.609,5,6
+Strong ale,A_malt_burn,5,5.435,5,6
+Strong ale,A_hops_all,6,5.992,6,6
+Strong ale,A_hops_citrus,6,5.96,5,6
+Strong ale,A_hops_tropical,6,6.0,6,6
+Strong ale,A_hops_noble,6,6.0,6,6
+Strong ale,A_hops_woody,3,3.011,2,4
+Strong ale,A_esters_all,5,4.948,3,6
+Strong ale,A_esters_ethac,6,5.577,5,6
+Strong ale,A_esters_isoaa,6,5.687,5,6
+Strong ale,A_esters_flower,6,6.0,6,6
+Strong ale,A_esters_fruity,2,2.213,1,3
+Strong ale,F_malt_all,5,5.408,5,5
+Strong ale,F_malt_grain,2,1.893,1,3
+Strong ale,F_malt_bread,5,4.997,4,6
+Strong ale,F_malt_cara,5,5.451,5,5
+Strong ale,F_malt_burn,6,5.968,5,6
+Strong ale,F_hops_all,6,6.0,6,6
+Strong ale,F_hops_citrus,6,5.932,5,6
+Strong ale,F_hops_tropical,6,6.0,6,6
+Strong ale,F_hops_noble,6,6.0,6,6
+Strong ale,F_hops_woody,6,6.0,6,6
+Strong ale,F_esters_all,6,5.405,4,6
+Strong ale,F_esters_ethac,4,3.77,3,5
+Strong ale,F_esters_isoaa,5,5.271,4,6
+Strong ale,F_esters_flower,3,2.799,2,3
+Strong ale,F_esters_fruity,3,2.741,2,4
+Strong ale,acidity,2,1.567,0,3
+Strong ale,bitternes,3,3.163,3,4
+Strong ale,sweetness,4,3.927,2,6
+Strong ale,X4vg,0,0.0,0,0
+Strong ale,diacetyl,0,0.02,0,0
+Strong ale,dms,1,1.018,0,2
+Strong ale,metallic,0,0.0,0,0
+Strong ale,stale_hops,2,2.089,1,3
+Strong ale,t2n,4,3.815,3,4
+Strong ale,orange,0,0.0,0,0
+Strong ale,coriander,6,6.0,6,6
+Strong ale,clove,0,0.0,0,0
+Strong ale,lactic,0,0.0,0,0
+Strong ale,acetic,1,0.914,1,1
+Strong ale,barnyard,2,1.849,1,3
+Strong ale,alcohol,4,4.039,4,4
+Strong ale,aftertaste,6,5.654,3,6
+Strong ale,body,6,5.465,4,6
+Strong ale,co2,6,5.71,4,6
+Strong ale,overall,3,3.034,2,4
+Hoppy,A_malt_all,5,5.261,5,5
+Hoppy,A_malt_grain,1,0.542,0,1
+Hoppy,A_malt_bread,5,5.299,5,5
+Hoppy,A_malt_cara,5,5.264,5,5
+Hoppy,A_malt_burn,5,5.307,5,5
+Hoppy,A_hops_all,6,6.0,6,6
+Hoppy,A_hops_citrus,6,6.0,6,6
+Hoppy,A_hops_tropical,6,6.0,6,6
+Hoppy,A_hops_noble,6,6.0,6,6
+Hoppy,A_hops_woody,4,3.837,3,5
+Hoppy,A_esters_all,3,2.648,1,4
+Hoppy,A_esters_ethac,4,3.753,2,4
+Hoppy,A_esters_isoaa,5,4.81,4,6
+Hoppy,A_esters_flower,6,6.0,6,6
+Hoppy,A_esters_fruity,2,2.117,1,3
+Hoppy,F_malt_all,5,5.297,5,5
+Hoppy,F_malt_grain,0,0.323,0,1
+Hoppy,F_malt_bread,2,2.334,1,3
+Hoppy,F_malt_cara,5,5.284,5,5
+Hoppy,F_malt_burn,6,5.445,4,6
+Hoppy,F_hops_all,6,6.0,6,6
+Hoppy,F_hops_citrus,6,6.0,6,6
+Hoppy,F_hops_tropical,6,6.0,6,6
+Hoppy,F_hops_noble,6,6.0,6,6
+Hoppy,F_hops_woody,6,6.0,6,6
+Hoppy,F_esters_all,2,2.301,1,4
+Hoppy,F_esters_ethac,1,1.302,0,2
+Hoppy,F_esters_isoaa,4,3.764,3,5
+Hoppy,F_esters_flower,3,2.473,2,3
+Hoppy,F_esters_fruity,2,2.027,1,3
+Hoppy,acidity,2,1.542,0,3
+Hoppy,bitternes,4,3.588,3,4
+Hoppy,sweetness,1,1.11,0,3
+Hoppy,X4vg,0,0.0,0,0
+Hoppy,diacetyl,0,0.01,0,0
+Hoppy,dms,1,1.376,1,2
+Hoppy,metallic,0,0.0,0,0
+Hoppy,stale_hops,4,3.475,3,4
+Hoppy,t2n,4,3.552,3,4
+Hoppy,orange,0,0.0,0,0
+Hoppy,coriander,6,6.0,6,6
+Hoppy,clove,0,0.0,0,0
+Hoppy,lactic,0,0.0,0,0
+Hoppy,acetic,1,0.779,1,1
+Hoppy,barnyard,3,3.355,2,4
+Hoppy,alcohol,4,3.586,3,4
+Hoppy,aftertaste,6,5.513,3,6
+Hoppy,body,3,2.658,1,4
+Hoppy,co2,5,5.345,4,6
+Hoppy,overall,2,2.394,1,3
+Stout/Porter,A_malt_all,6,5.806,5,6
+Stout/Porter,A_malt_grain,2,1.974,1,3
+Stout/Porter,A_malt_bread,5,5.337,5,5
+Stout/Porter,A_malt_cara,5,5.606,5,6
+Stout/Porter,A_malt_burn,6,5.862,5,6
+Stout/Porter,A_hops_all,6,6.0,6,6
+Stout/Porter,A_hops_citrus,6,5.96,5,6
+Stout/Porter,A_hops_tropical,6,6.0,6,6
+Stout/Porter,A_hops_noble,6,6.0,6,6
+Stout/Porter,A_hops_woody,4,3.644,3,4
+Stout/Porter,A_esters_all,3,2.66,1,4
+Stout/Porter,A_esters_ethac,4,4.528,4,5
+Stout/Porter,A_esters_isoaa,4,4.34,3,5
+Stout/Porter,A_esters_flower,6,6.0,6,6
+Stout/Porter,A_esters_fruity,2,1.773,1,3
+Stout/Porter,F_malt_all,5,5.451,5,5
+Stout/Porter,F_malt_grain,1,0.896,0,2
+Stout/Porter,F_malt_bread,5,4.771,4,6
+Stout/Porter,F_malt_cara,5,5.436,5,5
+Stout/Porter,F_malt_burn,6,6.0,6,6
+Stout/Porter,F_hops_all,6,6.0,6,6
+Stout/Porter,F_hops_citrus,6,5.867,5,6
+Stout/Porter,F_hops_tropical,6,6.0,6,6
+Stout/Porter,F_hops_noble,6,6.0,6,6
+Stout/Porter,F_hops_woody,6,6.0,6,6
+Stout/Porter,F_esters_all,3,3.185,1,5
+Stout/Porter,F_esters_ethac,3,2.627,2,3
+Stout/Porter,F_esters_isoaa,4,3.747,2,5
+Stout/Porter,F_esters_flower,2,2.345,2,3
+Stout/Porter,F_esters_fruity,2,2.031,1,3
+Stout/Porter,acidity,2,2.052,0,4
+Stout/Porter,bitternes,3,3.245,3,4
+Stout/Porter,sweetness,2,2.455,1,4
+Stout/Porter,X4vg,0,0.0,0,0
+Stout/Porter,diacetyl,0,0.015,0,0
+Stout/Porter,dms,0,0.301,0,1
+Stout/Porter,metallic,0,0.0,0,0
+Stout/Porter,stale_hops,3,2.841,2,4
+Stout/Porter,t2n,4,3.665,3,4
+Stout/Porter,orange,0,0.0,0,0
+Stout/Porter,coriander,6,6.0,6,6
+Stout/Porter,clove,0,0.0,0,0
+Stout/Porter,lactic,0,0.0,0,0
+Stout/Porter,acetic,1,0.932,1,1
+Stout/Porter,barnyard,3,2.558,2,3
+Stout/Porter,alcohol,4,3.746,3,4
+Stout/Porter,aftertaste,6,5.879,5,6
+Stout/Porter,body,5,4.669,3,6
+Stout/Porter,co2,4,4.191,3,5
+Stout/Porter,overall,2,1.76,1,3
+Amber,A_malt_all,5,5.344,5,5
+Amber,A_malt_grain,2,1.55,1,2
+Amber,A_malt_bread,5,5.311,5,5
+Amber,A_malt_cara,5,5.339,5,5
+Amber,A_malt_burn,5,5.329,5,5
+Amber,A_hops_all,6,5.955,5,6
+Amber,A_hops_citrus,6,5.966,5,6
+Amber,A_hops_tropical,6,5.99,6,6
+Amber,A_hops_noble,6,5.989,6,6
+Amber,A_hops_woody,3,2.974,2,4
+Amber,A_esters_all,3,2.651,1,4
+Amber,A_esters_ethac,4,3.951,3,5
+Amber,A_esters_isoaa,5,4.807,4,6
+Amber,A_esters_flower,6,6.0,6,6
+Amber,A_esters_fruity,2,2.029,1,3
+Amber,F_malt_all,5,5.329,5,5
+Amber,F_malt_grain,1,1.329,1,2
+Amber,F_malt_bread,3,3.371,2,4
+Amber,F_malt_cara,5,5.323,5,5
+Amber,F_malt_burn,6,5.577,4,6
+Amber,F_hops_all,6,5.964,5,6
+Amber,F_hops_citrus,6,5.979,5,6
+Amber,F_hops_tropical,6,6.0,6,6
+Amber,F_hops_noble,6,6.0,6,6
+Amber,F_hops_woody,6,6.0,6,6
+Amber,F_esters_all,3,2.701,1,5
+Amber,F_esters_ethac,2,2.019,1,3
+Amber,F_esters_isoaa,4,3.903,3,5
+Amber,F_esters_flower,3,2.509,2,3
+Amber,F_esters_fruity,2,2.101,1,3
+Amber,acidity,3,2.538,1,4
+Amber,bitternes,3,2.935,2,3
+Amber,sweetness,2,2.237,0,4
+Amber,X4vg,0,0.0,0,0
+Amber,diacetyl,0,0.018,0,0
+Amber,dms,2,1.916,1,3
+Amber,metallic,0,0.0,0,0
+Amber,stale_hops,3,2.84,2,4
+Amber,t2n,4,4.367,4,5
+Amber,orange,0,0.0,0,0
+Amber,coriander,6,6.0,6,6
+Amber,clove,0,0.0,0,0
+Amber,lactic,0,0.0,0,0
+Amber,acetic,1,0.945,1,1
+Amber,barnyard,3,2.759,2,4
+Amber,alcohol,3,3.496,3,4
+Amber,aftertaste,4,3.575,1,5
+Amber,body,2,2.373,0,4
+Amber,co2,4,4.13,2,6
+Amber,overall,2,1.649,0,3
+Brown,A_malt_all,5,5.468,5,6
+Brown,A_malt_grain,2,2.007,1,3
+Brown,A_malt_bread,5,5.323,5,5
+Brown,A_malt_cara,5,5.438,5,5
+Brown,A_malt_burn,5,5.413,5,5
+Brown,A_hops_all,6,5.863,5,6
+Brown,A_hops_citrus,6,5.791,5,6
+Brown,A_hops_tropical,6,5.968,5,6
+Brown,A_hops_noble,6,5.956,5,6
+Brown,A_hops_woody,3,2.969,2,4
+Brown,A_esters_all,3,3.09,2,4
+Brown,A_esters_ethac,5,4.586,4,5
+Brown,A_esters_isoaa,5,4.82,4,6
+Brown,A_esters_flower,6,6.0,6,6
+Brown,A_esters_fruity,2,1.86,1,3
+Brown,F_malt_all,5,5.385,5,5
+Brown,F_malt_grain,2,1.545,1,2
+Brown,F_malt_bread,4,4.218,3,5
+Brown,F_malt_cara,5,5.399,5,5
+Brown,F_malt_burn,6,5.981,6,6
+Brown,F_hops_all,6,5.944,5,6
+Brown,F_hops_citrus,6,5.815,5,6
+Brown,F_hops_tropical,6,5.979,5,6
+Brown,F_hops_noble,6,5.989,6,6
+Brown,F_hops_woody,6,6.0,6,6
+Brown,F_esters_all,3,3.446,2,5
+Brown,F_esters_ethac,3,2.555,2,3
+Brown,F_esters_isoaa,4,4.199,3,5
+Brown,F_esters_flower,2,2.451,2,3
+Brown,F_esters_fruity,2,2.272,2,3
+Brown,acidity,2,2.347,0,4
+Brown,bitternes,3,2.875,3,3
+Brown,sweetness,3,3.312,1,5
+Brown,X4vg,0,0.0,0,0
+Brown,diacetyl,0,0.021,0,0
+Brown,dms,1,1.284,1,2
+Brown,metallic,0,0.0,0,0
+Brown,stale_hops,2,2.431,2,3
+Brown,t2n,4,4.398,4,5
+Brown,orange,0,0.0,0,0
+Brown,coriander,6,6.0,6,6
+Brown,clove,0,0.0,0,0
+Brown,lactic,0,0.0,0,0
+Brown,acetic,1,0.99,1,1
+Brown,barnyard,2,2.248,1,3
+Brown,alcohol,4,3.637,3,4
+Brown,aftertaste,4,4.309,3,6
+Brown,body,4,3.543,2,5
+Brown,co2,4,4.031,3,5
+Brown,overall,2,1.803,1,3
+Wheat,A_malt_all,5,5.113,5,5
+Wheat,A_malt_grain,0,0.161,0,1
+Wheat,A_malt_bread,5,5.27,5,5
+Wheat,A_malt_cara,5,5.141,5,5
+Wheat,A_malt_burn,5,5.144,5,5
+Wheat,A_hops_all,6,5.989,6,6
+Wheat,A_hops_citrus,6,6.0,6,6
+Wheat,A_hops_tropical,6,6.0,6,6
+Wheat,A_hops_noble,6,5.975,5,6
+Wheat,A_hops_woody,3,2.906,2,3
+Wheat,A_esters_all,1,1.078,0,2
+Wheat,A_esters_ethac,2,1.838,1,3
+Wheat,A_esters_isoaa,4,4.22,3,5
+Wheat,A_esters_flower,6,6.0,6,6
+Wheat,A_esters_fruity,3,2.649,2,3
+Wheat,F_malt_all,5,5.201,5,5
+Wheat,F_malt_grain,1,0.882,0,1
+Wheat,F_malt_bread,1,0.952,0,2
+Wheat,F_malt_cara,5,5.184,5,5
+Wheat,F_malt_burn,2,1.553,0,3
+Wheat,F_hops_all,6,5.935,5,6
+Wheat,F_hops_citrus,6,6.0,6,6
+Wheat,F_hops_tropical,6,6.0,6,6
+Wheat,F_hops_noble,6,5.937,5,6
+Wheat,F_hops_woody,6,6.0,6,6
+Wheat,F_esters_all,1,0.917,0,2
+Wheat,F_esters_ethac,0,0.106,0,1
+Wheat,F_esters_isoaa,3,3.214,2,4
+Wheat,F_esters_flower,3,2.983,2,3
+Wheat,F_esters_fruity,2,2.174,1,3
+Wheat,acidity,3,2.582,0,4
+Wheat,bitternes,3,2.54,2,3
+Wheat,sweetness,2,1.762,0,3
+Wheat,X4vg,0,0.0,0,0
+Wheat,diacetyl,0,0.013,0,0
+Wheat,dms,3,3.22,3,4
+Wheat,metallic,0,0.0,0,0
+Wheat,stale_hops,3,3.447,3,4
+Wheat,t2n,5,4.728,4,5
+Wheat,orange,0,0.0,0,0
+Wheat,coriander,6,6.0,6,6
+Wheat,clove,0,0.0,0,0
+Wheat,lactic,0,0.0,0,0
+Wheat,acetic,1,0.832,1,1
+Wheat,barnyard,3,3.443,3,4
+Wheat,alcohol,3,2.978,3,3
+Wheat,aftertaste,0,0.389,0,2
+Wheat,body,0,0.005,0,0
+Wheat,co2,4,3.707,2,5
+Wheat,overall,0,0.465,0,1
+Lambic,A_malt_all,5,5.149,5,5
+Lambic,A_malt_grain,1,0.942,0,2
+Lambic,A_malt_bread,5,5.271,5,5
+Lambic,A_malt_cara,5,5.167,5,5
+Lambic,A_malt_burn,5,5.157,5,5
+Lambic,A_hops_all,5,5.411,5,6
+Lambic,A_hops_citrus,5,5.574,5,6
+Lambic,A_hops_tropical,5,5.698,5,6
+Lambic,A_hops_noble,6,5.9,5,6
+Lambic,A_hops_woody,3,2.816,2,3
+Lambic,A_esters_all,3,2.794,2,4
+Lambic,A_esters_ethac,3,3.382,3,4
+Lambic,A_esters_isoaa,4,3.74,3,4
+Lambic,A_esters_flower,6,6.0,6,6
+Lambic,A_esters_fruity,3,3.405,3,4
+Lambic,F_malt_all,5,5.19,5,5
+Lambic,F_malt_grain,1,0.865,0,1
+Lambic,F_malt_bread,0,0.453,0,1
+Lambic,F_malt_cara,5,5.183,5,5
+Lambic,F_malt_burn,1,1.0,0,2
+Lambic,F_hops_all,5,5.204,5,5
+Lambic,F_hops_citrus,6,5.867,5,6
+Lambic,F_hops_tropical,6,5.778,5,6
+Lambic,F_hops_noble,5,5.573,5,6
+Lambic,F_hops_woody,6,5.81,5,6
+Lambic,F_esters_all,2,2.312,1,3
+Lambic,F_esters_ethac,1,1.299,1,2
+Lambic,F_esters_isoaa,3,3.055,2,4
+Lambic,F_esters_flower,3,2.618,2,3
+Lambic,F_esters_fruity,4,3.576,3,4
+Lambic,acidity,6,6.0,6,6
+Lambic,bitternes,2,1.917,2,2
+Lambic,sweetness,2,2.601,1,5
+Lambic,X4vg,0,0.0,0,0
+Lambic,diacetyl,0,0.02,0,0
+Lambic,dms,2,1.903,1,2
+Lambic,metallic,0,0.0,0,0
+Lambic,stale_hops,4,3.542,3,4
+Lambic,t2n,5,5.035,5,5
+Lambic,orange,0,0.0,0,0
+Lambic,coriander,6,6.0,6,6
+Lambic,clove,0,0.0,0,0
+Lambic,lactic,1,1.46,1,2
+Lambic,acetic,3,2.625,2,3
+Lambic,barnyard,4,3.67,3,4
+Lambic,alcohol,3,2.763,3,3
+Lambic,aftertaste,4,3.645,2,5
+Lambic,body,0,0.031,0,0
+Lambic,co2,2,1.772,0,3
+Lambic,overall,1,1.152,0,2
+Pils/Lager,A_malt_all,5,5.208,5,5
+Pils/Lager,A_malt_grain,1,1.477,1,2
+Pils/Lager,A_malt_bread,5,5.279,5,5
+Pils/Lager,A_malt_cara,5,5.208,5,5
+Pils/Lager,A_malt_burn,5,5.189,5,5
+Pils/Lager,A_hops_all,5,5.398,5,6
+Pils/Lager,A_hops_citrus,6,5.84,5,6
+Pils/Lager,A_hops_tropical,6,5.941,5,6
+Pils/Lager,A_hops_noble,5,5.499,5,6
+Pils/Lager,A_hops_woody,2,2.041,2,2
+Pils/Lager,A_esters_all,0,0.033,0,0
+Pils/Lager,A_esters_ethac,1,1.413,1,2
+Pils/Lager,A_esters_isoaa,4,3.67,3,4
+Pils/Lager,A_esters_flower,6,6.0,6,6
+Pils/Lager,A_esters_fruity,1,1.178,0,2
+Pils/Lager,F_malt_all,5,5.247,5,5
+Pils/Lager,F_malt_grain,1,1.524,1,2
+Pils/Lager,F_malt_bread,1,1.41,1,2
+Pils/Lager,F_malt_cara,5,5.221,5,5
+Pils/Lager,F_malt_burn,2,1.892,1,3
+Pils/Lager,F_hops_all,5,5.329,5,5
+Pils/Lager,F_hops_citrus,6,6.0,6,6
+Pils/Lager,F_hops_tropical,6,5.965,5,6
+Pils/Lager,F_hops_noble,5,5.611,5,6
+Pils/Lager,F_hops_woody,6,5.916,5,6
+Pils/Lager,F_esters_all,0,0.0,0,0
+Pils/Lager,F_esters_ethac,0,0.0,0,0
+Pils/Lager,F_esters_isoaa,3,2.716,1,3
+Pils/Lager,F_esters_flower,2,1.839,1,2
+Pils/Lager,F_esters_fruity,2,1.554,1,2
+Pils/Lager,acidity,2,1.911,1,3
+Pils/Lager,bitternes,2,2.322,2,3
+Pils/Lager,sweetness,2,2.447,0,3
+Pils/Lager,X4vg,0,0.0,0,0
+Pils/Lager,diacetyl,0,0.023,0,0
+Pils/Lager,dms,3,3.294,3,4
+Pils/Lager,metallic,0,0.0,0,0
+Pils/Lager,stale_hops,3,2.592,2,3
+Pils/Lager,t2n,6,5.976,6,6
+Pils/Lager,orange,0,0.0,0,0
+Pils/Lager,coriander,6,6.0,6,6
+Pils/Lager,clove,0,0.0,0,0
+Pils/Lager,lactic,0,0.0,0,0
+Pils/Lager,acetic,1,0.845,1,1
+Pils/Lager,barnyard,3,2.602,2,3
+Pils/Lager,alcohol,3,2.611,2,3
+Pils/Lager,aftertaste,0,0.0,0,0
+Pils/Lager,body,0,0.0,0,0
+Pils/Lager,co2,0,0.372,0,1
+Pils/Lager,overall,0,0.0,0,0
+Dubbel,A_malt_all,5,5.447,5,5
+Dubbel,A_malt_grain,2,1.813,1,2
+Dubbel,A_malt_bread,5,5.326,5,5
+Dubbel,A_malt_cara,5,5.405,5,5
+Dubbel,A_malt_burn,5,5.419,5,5
+Dubbel,A_hops_all,6,5.848,5,6
+Dubbel,A_hops_citrus,6,5.837,5,6
+Dubbel,A_hops_tropical,6,5.947,5,6
+Dubbel,A_hops_noble,6,6.0,6,6
+Dubbel,A_hops_woody,3,2.831,2,3
+Dubbel,A_esters_all,3,2.656,2,3
+Dubbel,A_esters_ethac,4,4.286,3,5
+Dubbel,A_esters_isoaa,4,4.476,4,5
+Dubbel,A_esters_flower,6,6.0,6,6
+Dubbel,A_esters_fruity,1,1.359,0,2
+Dubbel,F_malt_all,5,5.377,5,5
+Dubbel,F_malt_grain,1,1.282,0,2
+Dubbel,F_malt_bread,4,4.275,3,5
+Dubbel,F_malt_cara,5,5.373,5,5
+Dubbel,F_malt_burn,6,6.0,6,6
+Dubbel,F_hops_all,6,5.947,5,6
+Dubbel,F_hops_citrus,6,5.895,5,6
+Dubbel,F_hops_tropical,6,5.959,5,6
+Dubbel,F_hops_noble,6,6.0,6,6
+Dubbel,F_hops_woody,6,6.0,6,6
+Dubbel,F_esters_all,3,2.771,2,4
+Dubbel,F_esters_ethac,2,2.248,1,3
+Dubbel,F_esters_isoaa,4,3.566,3,4
+Dubbel,F_esters_flower,3,2.539,2,3
+Dubbel,F_esters_fruity,2,1.842,1,3
+Dubbel,acidity,2,2.437,1,4
+Dubbel,bitternes,3,2.858,3,3
+Dubbel,sweetness,3,2.889,2,4
+Dubbel,X4vg,0,0.0,0,0
+Dubbel,diacetyl,0,0.019,0,0
+Dubbel,dms,1,1.335,0,2
+Dubbel,metallic,0,0.0,0,0
+Dubbel,stale_hops,2,2.356,2,3
+Dubbel,t2n,5,4.488,4,5
+Dubbel,orange,0,0.0,0,0
+Dubbel,coriander,6,6.0,6,6
+Dubbel,clove,0,0.0,0,0
+Dubbel,lactic,0,0.0,0,0
+Dubbel,acetic,1,0.96,1,1
+Dubbel,barnyard,2,2.214,2,3
+Dubbel,alcohol,4,3.54,3,4
+Dubbel,aftertaste,4,3.893,3,5
+Dubbel,body,3,2.831,1,4
+Dubbel,co2,4,3.815,3,5
+Dubbel,overall,1,1.518,1,2
+Kriek,A_malt_all,5,5.179,5,5
+Kriek,A_malt_grain,1,0.639,0,1
+Kriek,A_malt_bread,5,5.276,5,5
+Kriek,A_malt_cara,5,5.189,5,5
+Kriek,A_malt_burn,5,5.219,5,5
+Kriek,A_hops_all,5,5.06,5,5
+Kriek,A_hops_citrus,5,5.326,5,5
+Kriek,A_hops_tropical,5,5.702,5,6
+Kriek,A_hops_noble,5,5.315,5,5
+Kriek,A_hops_woody,2,2.515,2,3
+Kriek,A_esters_all,5,4.462,3,5
+Kriek,A_esters_ethac,3,3.062,2,4
+Kriek,A_esters_isoaa,5,4.863,4,6
+Kriek,A_esters_flower,6,6.0,6,6
+Kriek,A_esters_fruity,6,5.689,5,6
+Kriek,F_malt_all,5,5.192,5,5
+Kriek,F_malt_grain,0,0.088,0,0
+Kriek,F_malt_bread,0,0.22,0,1
+Kriek,F_malt_cara,5,5.2,5,5
+Kriek,F_malt_burn,2,1.869,0,3
+Kriek,F_hops_all,5,4.982,5,5
+Kriek,F_hops_citrus,5,5.566,5,6
+Kriek,F_hops_tropical,6,5.919,5,6
+Kriek,F_hops_noble,5,5.222,5,5
+Kriek,F_hops_woody,5,5.666,5,6
+Kriek,F_esters_all,4,3.93,3,5
+Kriek,F_esters_ethac,1,1.125,0,2
+Kriek,F_esters_isoaa,4,4.126,3,5
+Kriek,F_esters_flower,4,4.377,4,5
+Kriek,F_esters_fruity,6,5.687,5,6
+Kriek,acidity,6,6.0,6,6
+Kriek,bitternes,2,1.563,1,2
+Kriek,sweetness,4,4.467,2,6
+Kriek,X4vg,0,0.0,0,0
+Kriek,diacetyl,0,0.014,0,0
+Kriek,dms,0,0.16,0,1
+Kriek,metallic,0,0.0,0,0
+Kriek,stale_hops,3,3.143,2,4
+Kriek,t2n,4,3.945,3,4
+Kriek,orange,0,0.0,0,0
+Kriek,coriander,6,6.0,6,6
+Kriek,clove,0,0.0,0,0
+Kriek,lactic,1,1.322,1,2
+Kriek,acetic,3,2.513,2,3
+Kriek,barnyard,3,3.144,2,4
+Kriek,alcohol,3,2.619,2,3
+Kriek,aftertaste,3,3.252,2,5
+Kriek,body,0,0.0,0,0
+Kriek,co2,0,0.603,0,2
+Kriek,overall,0,0.48,0,1
+Saison,A_malt_all,5,5.197,5,5
+Saison,A_malt_grain,0,0.22,0,1
+Saison,A_malt_bread,5,5.288,5,5
+Saison,A_malt_cara,5,5.186,5,5
+Saison,A_malt_burn,5,5.268,5,5
+Saison,A_hops_all,6,6.0,6,6
+Saison,A_hops_citrus,6,6.0,6,6
+Saison,A_hops_tropical,6,6.0,6,6
+Saison,A_hops_noble,6,6.0,6,6
+Saison,A_hops_woody,4,3.978,3,4
+Saison,A_esters_all,1,1.089,0,2
+Saison,A_esters_ethac,3,2.972,2,3
+Saison,A_esters_isoaa,4,3.906,3,4
+Saison,A_esters_flower,6,6.0,6,6
+Saison,A_esters_fruity,2,1.87,1,2
+Saison,F_malt_all,5,5.253,5,5
+Saison,F_malt_grain,0,0.061,0,0
+Saison,F_malt_bread,1,1.54,1,2
+Saison,F_malt_cara,5,5.216,5,5
+Saison,F_malt_burn,4,4.499,3,6
+Saison,F_hops_all,6,6.0,6,6
+Saison,F_hops_citrus,6,6.0,6,6
+Saison,F_hops_tropical,6,6.0,6,6
+Saison,F_hops_noble,6,6.0,6,6
+Saison,F_hops_woody,6,6.0,6,6
+Saison,F_esters_all,1,0.605,0,2
+Saison,F_esters_ethac,1,0.544,0,1
+Saison,F_esters_isoaa,3,2.625,2,4
+Saison,F_esters_flower,2,2.292,2,3
+Saison,F_esters_fruity,2,1.645,1,2
+Saison,acidity,3,2.807,1,4
+Saison,bitternes,3,3.402,3,4
+Saison,sweetness,0,0.17,0,1
+Saison,X4vg,0,0.0,0,0
+Saison,diacetyl,0,0.009,0,0
+Saison,dms,2,2.182,2,3
+Saison,metallic,0,0.0,0,0
+Saison,stale_hops,4,3.887,3,4
+Saison,t2n,4,3.879,3,4
+Saison,orange,0,0.0,0,0
+Saison,coriander,6,6.0,6,6
+Saison,clove,0,0.0,0,0
+Saison,lactic,0,0.0,0,0
+Saison,acetic,1,0.882,1,1
+Saison,barnyard,4,3.846,3,4
+Saison,alcohol,3,3.271,3,3
+Saison,aftertaste,4,4.214,3,5
+Saison,body,0,0.571,0,1
+Saison,co2,4,4.259,4,5
+Saison,overall,2,1.544,1,2
+Christmas,A_malt_all,5,5.475,5,6
+Christmas,A_malt_grain,2,1.992,1,3
+Christmas,A_malt_bread,5,5.329,5,5
+Christmas,A_malt_cara,5,5.461,5,5
+Christmas,A_malt_burn,5,5.454,5,6
+Christmas,A_hops_all,6,6.0,6,6
+Christmas,A_hops_citrus,6,5.975,5,6
+Christmas,A_hops_tropical,6,6.0,6,6
+Christmas,A_hops_noble,6,6.0,6,6
+Christmas,A_hops_woody,3,3.313,3,4
+Christmas,A_esters_all,4,4.134,3,5
+Christmas,A_esters_ethac,5,4.908,4,6
+Christmas,A_esters_isoaa,5,5.223,4,6
+Christmas,A_esters_flower,6,6.0,6,6
+Christmas,A_esters_fruity,3,2.535,1,3
+Christmas,F_malt_all,5,5.394,5,5
+Christmas,F_malt_grain,1,1.435,1,2
+Christmas,F_malt_bread,4,4.355,4,5
+Christmas,F_malt_cara,5,5.418,5,5
+Christmas,F_malt_burn,6,6.0,6,6
+Christmas,F_hops_all,6,6.0,6,6
+Christmas,F_hops_citrus,6,5.961,5,6
+Christmas,F_hops_tropical,6,6.0,6,6
+Christmas,F_hops_noble,6,6.0,6,6
+Christmas,F_hops_woody,6,6.0,6,6
+Christmas,F_esters_all,5,4.755,4,6
+Christmas,F_esters_ethac,3,3.105,2,4
+Christmas,F_esters_isoaa,5,4.777,4,6
+Christmas,F_esters_flower,3,3.015,2,4
+Christmas,F_esters_fruity,3,3.015,2,4
+Christmas,acidity,2,2.01,0,4
+Christmas,bitternes,3,2.989,3,3
+Christmas,sweetness,4,3.996,2,6
+Christmas,X4vg,0,0.0,0,0
+Christmas,diacetyl,0,0.018,0,0
+Christmas,dms,1,0.564,0,1
+Christmas,metallic,0,0.0,0,0
+Christmas,stale_hops,3,2.579,2,3
+Christmas,t2n,4,3.71,3,4
+Christmas,orange,0,0.0,0,0
+Christmas,coriander,6,6.0,6,6
+Christmas,clove,0,0.0,0,0
+Christmas,lactic,0,0.0,0,0
+Christmas,acetic,1,0.945,1,1
+Christmas,barnyard,2,2.31,2,3
+Christmas,alcohol,4,3.803,4,4
+Christmas,aftertaste,5,5.375,4,6
+Christmas,body,5,4.738,3,6
+Christmas,co2,5,4.991,4,6
+Christmas,overall,2,2.155,1,3
+Fruitbeer,A_malt_all,5,5.156,5,5
+Fruitbeer,A_malt_grain,1,0.649,0,1
+Fruitbeer,A_malt_bread,5,5.27,5,5
+Fruitbeer,A_malt_cara,5,5.244,5,5
+Fruitbeer,A_malt_burn,5,5.198,5,5
+Fruitbeer,A_hops_all,5,4.938,5,5
+Fruitbeer,A_hops_citrus,5,5.243,5,5
+Fruitbeer,A_hops_tropical,6,6.0,6,6
+Fruitbeer,A_hops_noble,5,5.039,5,5
+Fruitbeer,A_hops_woody,2,2.266,2,3
+Fruitbeer,A_esters_all,5,5.03,4,6
+Fruitbeer,A_esters_ethac,2,1.633,0,3
+Fruitbeer,A_esters_isoaa,6,5.994,6,6
+Fruitbeer,A_esters_flower,6,6.0,6,6
+Fruitbeer,A_esters_fruity,6,5.793,5,6
+Fruitbeer,F_malt_all,5,5.18,5,5
+Fruitbeer,F_malt_grain,0,0.0,0,0
+Fruitbeer,F_malt_bread,0,0.058,0,0
+Fruitbeer,F_malt_cara,5,5.253,5,5
+Fruitbeer,F_malt_burn,1,1.043,0,2
+Fruitbeer,F_hops_all,5,4.919,5,5
+Fruitbeer,F_hops_citrus,5,5.563,5,6
+Fruitbeer,F_hops_tropical,6,6.0,6,6
+Fruitbeer,F_hops_noble,5,5.035,5,5
+Fruitbeer,F_hops_woody,5,5.495,5,6
+Fruitbeer,F_esters_all,5,4.641,3,6
+Fruitbeer,F_esters_ethac,0,0.0,0,0
+Fruitbeer,F_esters_isoaa,6,5.869,5,6
+Fruitbeer,F_esters_flower,5,4.693,4,5
+Fruitbeer,F_esters_fruity,6,5.995,6,6
+Fruitbeer,acidity,6,6.0,6,6
+Fruitbeer,bitternes,1,1.148,1,2
+Fruitbeer,sweetness,6,6.0,6,6
+Fruitbeer,X4vg,0,0.0,0,0
+Fruitbeer,diacetyl,0,0.019,0,0
+Fruitbeer,dms,0,0.19,0,1
+Fruitbeer,metallic,0,0.0,0,0
+Fruitbeer,stale_hops,2,1.889,1,3
+Fruitbeer,t2n,5,4.652,4,5
+Fruitbeer,orange,0,0.0,0,0
+Fruitbeer,coriander,6,6.0,6,6
+Fruitbeer,clove,0,0.0,0,0
+Fruitbeer,lactic,0,0.352,0,1
+Fruitbeer,acetic,2,1.83,1,2
+Fruitbeer,barnyard,2,1.613,1,2
+Fruitbeer,alcohol,2,2.234,2,3
+Fruitbeer,aftertaste,0,0.415,0,1
+Fruitbeer,body,0,0.0,0,0
+Fruitbeer,co2,0,0.046,0,0
+Fruitbeer,overall,0,0.0,0,0
+Low/No alcohol,A_malt_all,5,5.241,5,5
+Low/No alcohol,A_malt_grain,2,2.15,1,3
+Low/No alcohol,A_malt_bread,5,5.27,5,5
+Low/No alcohol,A_malt_cara,5,5.199,5,5
+Low/No alcohol,A_malt_burn,5,5.223,5,5
+Low/No alcohol,A_hops_all,5,4.904,5,5
+Low/No alcohol,A_hops_citrus,5,5.381,5,6
+Low/No alcohol,A_hops_tropical,6,5.733,5,6
+Low/No alcohol,A_hops_noble,5,4.97,5,5
+Low/No alcohol,A_hops_woody,2,1.608,1,2
+Low/No alcohol,A_esters_all,0,0.0,0,0
+Low/No alcohol,A_esters_ethac,0,0.003,0,0
+Low/No alcohol,A_esters_isoaa,2,2.069,0,3
+Low/No alcohol,A_esters_flower,6,6.0,6,6
+Low/No alcohol,A_esters_fruity,2,1.706,0,3
+Low/No alcohol,F_malt_all,5,5.228,5,5
+Low/No alcohol,F_malt_grain,1,1.118,0,2
+Low/No alcohol,F_malt_bread,0,0.452,0,1
+Low/No alcohol,F_malt_cara,5,5.186,5,5
+Low/No alcohol,F_malt_burn,2,1.576,0,3
+Low/No alcohol,F_hops_all,5,4.888,4,5
+Low/No alcohol,F_hops_citrus,6,5.948,5,6
+Low/No alcohol,F_hops_tropical,6,5.947,5,6
+Low/No alcohol,F_hops_noble,5,5.08,5,5
+Low/No alcohol,F_hops_woody,5,5.509,5,6
+Low/No alcohol,F_esters_all,0,0.0,0,0
+Low/No alcohol,F_esters_ethac,0,0.0,0,0
+Low/No alcohol,F_esters_isoaa,2,2.157,0,4
+Low/No alcohol,F_esters_flower,2,2.272,1,3
+Low/No alcohol,F_esters_fruity,3,2.898,1,4
+Low/No alcohol,acidity,1,1.532,0,5
+Low/No alcohol,bitternes,1,1.501,1,2
+Low/No alcohol,sweetness,5,4.989,3,6
+Low/No alcohol,X4vg,0,0.0,0,0
+Low/No alcohol,diacetyl,0,0.026,0,0
+Low/No alcohol,dms,2,1.921,1,3
+Low/No alcohol,metallic,0,0.0,0,0
+Low/No alcohol,stale_hops,2,1.885,1,3
+Low/No alcohol,t2n,6,5.958,5,6
+Low/No alcohol,orange,0,0.0,0,0
+Low/No alcohol,coriander,6,6.0,6,6
+Low/No alcohol,clove,0,0.0,0,0
+Low/No alcohol,lactic,0,0.0,0,0
+Low/No alcohol,acetic,1,0.849,1,1
+Low/No alcohol,barnyard,2,1.868,1,3
+Low/No alcohol,alcohol,2,1.647,1,2
+Low/No alcohol,aftertaste,0,0.0,0,0
+Low/No alcohol,body,0,0.0,0,0
+Low/No alcohol,co2,0,0.0,0,0
+Low/No alcohol,overall,0,0.0,0,0
+West Flanders ale,A_malt_all,5,5.363,5,5
+West Flanders ale,A_malt_grain,2,2.175,1,3
+West Flanders ale,A_malt_bread,5,5.306,5,5
+West Flanders ale,A_malt_cara,5,5.372,5,5
+West Flanders ale,A_malt_burn,5,5.314,5,5
+West Flanders ale,A_hops_all,5,5.114,5,5
+West Flanders ale,A_hops_citrus,5,5.218,5,5
+West Flanders ale,A_hops_tropical,5,5.482,5,6
+West Flanders ale,A_hops_noble,5,5.388,5,5
+West Flanders ale,A_hops_woody,3,2.76,2,3
+West Flanders ale,A_esters_all,4,3.876,3,5
+West Flanders ale,A_esters_ethac,4,4.101,3,5
+West Flanders ale,A_esters_isoaa,4,4.362,4,5
+West Flanders ale,A_esters_flower,6,6.0,6,6
+West Flanders ale,A_esters_fruity,3,3.258,3,4
+West Flanders ale,F_malt_all,5,5.3,5,5
+West Flanders ale,F_malt_grain,2,1.502,1,2
+West Flanders ale,F_malt_bread,2,2.456,1,3
+West Flanders ale,F_malt_cara,5,5.331,5,5
+West Flanders ale,F_malt_burn,4,4.106,3,5
+West Flanders ale,F_hops_all,5,5.089,5,5
+West Flanders ale,F_hops_citrus,5,5.348,5,5
+West Flanders ale,F_hops_tropical,5,5.699,5,6
+West Flanders ale,F_hops_noble,5,5.325,5,5
+West Flanders ale,F_hops_woody,6,5.897,5,6
+West Flanders ale,F_esters_all,4,4.3,3,5
+West Flanders ale,F_esters_ethac,2,2.284,2,3
+West Flanders ale,F_esters_isoaa,4,4.285,3,5
+West Flanders ale,F_esters_flower,3,3.07,3,4
+West Flanders ale,F_esters_fruity,4,4.17,3,5
+West Flanders ale,acidity,6,6.0,6,6
+West Flanders ale,bitternes,2,1.765,2,2
+West Flanders ale,sweetness,6,5.416,4,6
+West Flanders ale,X4vg,0,0.0,0,0
+West Flanders ale,diacetyl,0,0.028,0,0
+West Flanders ale,dms,1,0.633,0,1
+West Flanders ale,metallic,0,0.0,0,0
+West Flanders ale,stale_hops,3,2.55,2,3
+West Flanders ale,t2n,5,4.728,4,5
+West Flanders ale,orange,0,0.0,0,0
+West Flanders ale,coriander,6,6.0,6,6
+West Flanders ale,clove,0,0.0,0,0
+West Flanders ale,lactic,1,0.573,0,1
+West Flanders ale,acetic,2,2.267,2,3
+West Flanders ale,barnyard,2,2.507,2,3
+West Flanders ale,alcohol,3,3.009,3,3
+West Flanders ale,aftertaste,3,3.4,2,4
+West Flanders ale,body,1,1.364,0,2
+West Flanders ale,co2,2,1.714,1,2
+West Flanders ale,overall,1,0.775,0,1
+Brett/cofermented,A_malt_all,5,5.278,5,5
+Brett/cofermented,A_malt_grain,1,0.73,0,2
+Brett/cofermented,A_malt_bread,5,5.299,5,5
+Brett/cofermented,A_malt_cara,5,5.25,5,5
+Brett/cofermented,A_malt_burn,5,5.329,5,5
+Brett/cofermented,A_hops_all,6,6.0,6,6
+Brett/cofermented,A_hops_citrus,6,6.0,6,6
+Brett/cofermented,A_hops_tropical,6,6.0,6,6
+Brett/cofermented,A_hops_noble,6,6.0,6,6
+Brett/cofermented,A_hops_woody,4,4.081,4,4
+Brett/cofermented,A_esters_all,1,1.16,0,2
+Brett/cofermented,A_esters_ethac,4,3.735,3,4
+Brett/cofermented,A_esters_isoaa,3,3.001,2,4
+Brett/cofermented,A_esters_flower,6,6.0,6,6
+Brett/cofermented,A_esters_fruity,2,1.714,1,2
+Brett/cofermented,F_malt_all,5,5.3,5,5
+Brett/cofermented,F_malt_grain,0,0.406,0,1
+Brett/cofermented,F_malt_bread,2,2.352,2,3
+Brett/cofermented,F_malt_cara,5,5.266,5,5
+Brett/cofermented,F_malt_burn,6,5.853,5,6
+Brett/cofermented,F_hops_all,6,6.0,6,6
+Brett/cofermented,F_hops_citrus,6,6.0,6,6
+Brett/cofermented,F_hops_tropical,6,6.0,6,6
+Brett/cofermented,F_hops_noble,6,6.0,6,6
+Brett/cofermented,F_hops_woody,6,6.0,6,6
+Brett/cofermented,F_esters_all,1,1.036,0,2
+Brett/cofermented,F_esters_ethac,1,1.337,0,2
+Brett/cofermented,F_esters_isoaa,2,2.049,1,3
+Brett/cofermented,F_esters_flower,2,2.28,2,3
+Brett/cofermented,F_esters_fruity,2,1.746,1,2
+Brett/cofermented,acidity,5,5.216,3,6
+Brett/cofermented,bitternes,3,3.462,3,4
+Brett/cofermented,sweetness,0,0.163,0,1
+Brett/cofermented,X4vg,0,0.0,0,0
+Brett/cofermented,diacetyl,0,0.01,0,0
+Brett/cofermented,dms,1,1.395,1,2
+Brett/cofermented,metallic,0,0.0,0,0
+Brett/cofermented,stale_hops,4,4.043,3,5
+Brett/cofermented,t2n,4,3.869,3,4
+Brett/cofermented,orange,0,0.0,0,0
+Brett/cofermented,coriander,6,6.0,6,6
+Brett/cofermented,clove,0,0.0,0,0
+Brett/cofermented,lactic,0,0.0,0,0
+Brett/cofermented,acetic,1,1.232,1,1
+Brett/cofermented,barnyard,4,3.989,3,5
+Brett/cofermented,alcohol,3,3.435,3,4
+Brett/cofermented,aftertaste,6,5.757,4,6
+Brett/cofermented,body,2,2.34,1,3
+Brett/cofermented,co2,4,4.402,3,6
+Brett/cofermented,overall,2,1.704,1,2
+Flanders old brown,A_malt_all,5,5.345,5,5
+Flanders old brown,A_malt_grain,2,2.244,2,3
+Flanders old brown,A_malt_bread,5,5.301,5,5
+Flanders old brown,A_malt_cara,5,5.36,5,5
+Flanders old brown,A_malt_burn,5,5.299,5,5
+Flanders old brown,A_hops_all,5,4.919,5,5
+Flanders old brown,A_hops_citrus,5,5.119,5,5
+Flanders old brown,A_hops_tropical,5,5.405,5,5
+Flanders old brown,A_hops_noble,5,5.22,5,5
+Flanders old brown,A_hops_woody,3,2.543,2,3
+Flanders old brown,A_esters_all,3,3.458,2,5
+Flanders old brown,A_esters_ethac,4,3.691,3,4
+Flanders old brown,A_esters_isoaa,4,4.482,4,5
+Flanders old brown,A_esters_flower,6,6.0,6,6
+Flanders old brown,A_esters_fruity,3,3.325,3,4
+Flanders old brown,F_malt_all,5,5.282,5,5
+Flanders old brown,F_malt_grain,1,1.302,1,2
+Flanders old brown,F_malt_bread,2,2.044,2,3
+Flanders old brown,F_malt_cara,5,5.314,5,5
+Flanders old brown,F_malt_burn,3,3.295,2,4
+Flanders old brown,F_hops_all,5,4.899,5,5
+Flanders old brown,F_hops_citrus,5,5.296,5,5
+Flanders old brown,F_hops_tropical,6,5.736,5,6
+Flanders old brown,F_hops_noble,5,5.19,5,5
+Flanders old brown,F_hops_woody,5,5.693,5,6
+Flanders old brown,F_esters_all,4,3.941,3,5
+Flanders old brown,F_esters_ethac,2,1.771,1,2
+Flanders old brown,F_esters_isoaa,4,4.411,4,5
+Flanders old brown,F_esters_flower,3,3.269,3,4
+Flanders old brown,F_esters_fruity,4,4.402,4,5
+Flanders old brown,acidity,6,6.0,6,6
+Flanders old brown,bitternes,1,1.49,1,2
+Flanders old brown,sweetness,6,5.839,5,6
+Flanders old brown,X4vg,0,0.0,0,0
+Flanders old brown,diacetyl,0,0.03,0,0
+Flanders old brown,dms,1,0.611,0,1
+Flanders old brown,metallic,0,0.0,0,0
+Flanders old brown,stale_hops,3,2.542,2,3
+Flanders old brown,t2n,5,5.198,5,6
+Flanders old brown,orange,0,0.0,0,0
+Flanders old brown,coriander,6,6.0,6,6
+Flanders old brown,clove,0,0.0,0,0
+Flanders old brown,lactic,1,0.454,0,1
+Flanders old brown,acetic,2,2.127,2,2
+Flanders old brown,barnyard,3,2.514,2,3
+Flanders old brown,alcohol,3,2.749,3,3
+Flanders old brown,aftertaste,1,1.507,0,2
+Flanders old brown,body,0,0.142,0,1
+Flanders old brown,co2,0,0.309,0,1
+Flanders old brown,overall,0,0.158,0,1
+Scotch,A_malt_all,5,5.663,5,6
+Scotch,A_malt_grain,3,2.748,2,3
+Scotch,A_malt_bread,5,5.333,5,5
+Scotch,A_malt_cara,5,5.674,5,6
+Scotch,A_malt_burn,5,5.433,5,5
+Scotch,A_hops_all,5,5.673,5,6
+Scotch,A_hops_citrus,5,5.428,5,6
+Scotch,A_hops_tropical,6,6.0,6,6
+Scotch,A_hops_noble,6,5.921,5,6
+Scotch,A_hops_woody,2,2.369,2,3
+Scotch,A_esters_all,4,3.777,3,5
+Scotch,A_esters_ethac,4,4.198,3,5
+Scotch,A_esters_isoaa,5,5.466,5,6
+Scotch,A_esters_flower,6,6.0,6,6
+Scotch,A_esters_fruity,2,2.364,1,3
+Scotch,F_malt_all,5,5.412,5,5
+Scotch,F_malt_grain,2,1.787,1,2
+Scotch,F_malt_bread,5,4.621,4,5
+Scotch,F_malt_cara,5,5.458,5,5
+Scotch,F_malt_burn,6,6.0,6,6
+Scotch,F_hops_all,6,6.0,6,6
+Scotch,F_hops_citrus,5,5.47,5,6
+Scotch,F_hops_tropical,6,6.0,6,6
+Scotch,F_hops_noble,6,6.0,6,6
+Scotch,F_hops_woody,6,6.0,6,6
+Scotch,F_esters_all,5,4.666,3,6
+Scotch,F_esters_ethac,3,2.554,2,3
+Scotch,F_esters_isoaa,6,5.474,4,6
+Scotch,F_esters_flower,3,2.919,2,3
+Scotch,F_esters_fruity,3,3.378,2,4
+Scotch,acidity,1,1.119,0,2
+Scotch,bitternes,3,2.775,3,3
+Scotch,sweetness,5,5.14,3,6
+Scotch,X4vg,0,0.0,0,0
+Scotch,diacetyl,0,0.025,0,0
+Scotch,dms,0,0.464,0,1
+Scotch,metallic,0,0.0,0,0
+Scotch,stale_hops,2,1.647,1,2
+Scotch,t2n,4,4.167,4,5
+Scotch,orange,0,0.0,0,0
+Scotch,coriander,6,6.0,6,6
+Scotch,clove,0,0.0,0,0
+Scotch,lactic,0,0.0,0,0
+Scotch,acetic,1,0.908,1,1
+Scotch,barnyard,1,1.399,1,2
+Scotch,alcohol,4,3.582,3,4
+Scotch,aftertaste,4,4.012,3,5
+Scotch,body,4,3.996,3,5
+Scotch,co2,3,3.232,2,4
+Scotch,overall,1,1.238,0,2
+Brut,A_malt_all,5,5.22,5,5
+Brut,A_malt_grain,2,2.195,1,3
+Brut,A_malt_bread,5,5.298,5,5
+Brut,A_malt_cara,5,5.233,5,5
+Brut,A_malt_burn,5,5.175,5,5
+Brut,A_hops_all,6,6.0,6,6
+Brut,A_hops_citrus,6,6.0,6,6
+Brut,A_hops_tropical,6,5.987,5,6
+Brut,A_hops_noble,6,6.0,6,6
+Brut,A_hops_woody,3,2.98,2,4
+Brut,A_esters_all,4,4.045,2,6
+Brut,A_esters_ethac,4,4.246,4,5
+Brut,A_esters_isoaa,5,5.321,4,6
+Brut,A_esters_flower,6,6.0,6,6
+Brut,A_esters_fruity,3,3.392,2,5
+Brut,F_malt_all,5,5.269,5,5
+Brut,F_malt_grain,3,2.832,2,4
+Brut,F_malt_bread,3,2.667,2,3
+Brut,F_malt_cara,5,5.292,5,5
+Brut,F_malt_burn,3,2.714,1,4
+Brut,F_hops_all,6,5.987,5,6
+Brut,F_hops_citrus,6,6.0,6,6
+Brut,F_hops_tropical,6,6.0,6,6
+Brut,F_hops_noble,6,6.0,6,6
+Brut,F_hops_woody,6,6.0,6,6
+Brut,F_esters_all,4,4.204,2,6
+Brut,F_esters_ethac,3,2.699,2,3
+Brut,F_esters_isoaa,5,5.01,4,6
+Brut,F_esters_flower,3,2.839,2,4
+Brut,F_esters_fruity,3,3.171,2,4
+Brut,acidity,6,5.938,5,6
+Brut,bitternes,3,2.584,2,3
+Brut,sweetness,3,2.539,1,3
+Brut,X4vg,0,0.0,0,0
+Brut,diacetyl,0,0.019,0,0
+Brut,dms,3,3.446,2,4
+Brut,metallic,0,0.0,0,0
+Brut,stale_hops,2,2.228,2,3
+Brut,t2n,5,4.91,4,5
+Brut,orange,0,0.0,0,0
+Brut,coriander,6,6.0,6,6
+Brut,clove,0,0.0,0,0
+Brut,lactic,0,0.054,0,1
+Brut,acetic,2,1.68,1,2
+Brut,barnyard,2,2.236,2,3
+Brut,alcohol,3,3.496,3,4
+Brut,aftertaste,4,4.5,3,6
+Brut,body,3,2.627,1,4
+Brut,co2,5,5.057,4,6
+Brut,overall,2,2.092,1,3
+Faro,A_malt_all,5,5.261,5,5
+Faro,A_malt_grain,2,2.089,2,2
+Faro,A_malt_bread,5,5.287,5,5
+Faro,A_malt_cara,5,5.305,5,5
+Faro,A_malt_burn,5,5.212,5,5
+Faro,A_hops_all,5,5.04,5,5
+Faro,A_hops_citrus,5,5.205,5,5
+Faro,A_hops_tropical,6,5.949,5,6
+Faro,A_hops_noble,5,5.266,5,5
+Faro,A_hops_woody,3,2.56,2,3
+Faro,A_esters_all,4,3.7,3,4
+Faro,A_esters_ethac,3,2.909,2,3
+Faro,A_esters_isoaa,5,4.694,4,5
+Faro,A_esters_flower,6,6.0,6,6
+Faro,A_esters_fruity,4,3.718,3,4
+Faro,F_malt_all,5,5.242,5,5
+Faro,F_malt_grain,1,1.373,1,2
+Faro,F_malt_bread,1,1.082,1,1
+Faro,F_malt_cara,5,5.29,5,5
+Faro,F_malt_burn,2,1.644,1,2
+Faro,F_hops_all,5,4.998,5,5
+Faro,F_hops_citrus,5,5.383,5,5
+Faro,F_hops_tropical,6,6.0,6,6
+Faro,F_hops_noble,5,5.237,5,5
+Faro,F_hops_woody,5,5.547,5,6
+Faro,F_esters_all,4,4.103,3,5
+Faro,F_esters_ethac,1,0.579,0,1
+Faro,F_esters_isoaa,5,4.853,4,5
+Faro,F_esters_flower,3,3.187,3,3
+Faro,F_esters_fruity,5,5.151,4,6
+Faro,acidity,6,6.0,6,6
+Faro,bitternes,1,1.445,1,2
+Faro,sweetness,6,6.0,6,6
+Faro,X4vg,0,0.0,0,0
+Faro,diacetyl,0,0.028,0,0
+Faro,dms,1,0.646,0,1
+Faro,metallic,0,0.0,0,0
+Faro,stale_hops,2,2.498,2,3
+Faro,t2n,5,5.296,5,6
+Faro,orange,0,0.0,0,0
+Faro,coriander,6,6.0,6,6
+Faro,clove,0,0.0,0,0
+Faro,lactic,1,0.96,1,1
+Faro,acetic,2,2.253,2,2
+Faro,barnyard,2,2.445,2,3
+Faro,alcohol,3,2.578,2,3
+Faro,aftertaste,2,1.927,1,2
+Faro,body,0,0.009,0,0
+Faro,co2,0,0.266,0,1
+Faro,overall,0,0.008,0,0

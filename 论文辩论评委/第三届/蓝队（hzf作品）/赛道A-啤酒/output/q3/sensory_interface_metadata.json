@@ -1,0 +1,9 @@
+{
+  "interface": "q1_interface.predict_profiles",
+  "n_generated": 600,
+  "n_transferred": 11,
+  "sensory_dimensions": 50,
+  "scale": "50 centered/standardized attachment-4 target dimensions, not raw 0–6",
+  "validation_status": "Q1 predictor is separately cross-validated; Q3 images are model projections, not independent sensory measurements.",
+  "stale_hops_policy": "No measured chemical/threshold mapping exists. Predicted stale_hops deltas are diagnostic only, not a chemical guarantee."
+}

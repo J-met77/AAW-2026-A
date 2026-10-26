@@ -1,0 +1,20 @@
+{
+  "generated_rows": 600,
+  "transfer_rows": 11,
+  "chemical_features": 231,
+  "generated_all_finite": true,
+  "transfer_all_finite": true,
+  "observed_constraint_pairs": 97,
+  "observed_nonincrease_fraction": 1.0,
+  "unknown_constraint_pairs": 2,
+  "unknown_output_zero": true,
+  "unknown_certificate_remains_NA": true,
+  "covariance_min_eigenvalue": 0.1500658487636574,
+  "blas_vs_explicit_contraction_max_abs_error": 2.4424906541753444e-15,
+  "evaluation_rows": 54,
+  "evaluation_splits": 9,
+  "generated_unique_rows": 600,
+  "calibrated_columns": 70,
+  "calibration_disagreements_positive_pairs": 81,
+  "verification_passed": true
+}

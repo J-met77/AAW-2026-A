@@ -1,0 +1,110 @@
+﻿source,target,source_name,target_name,spearman_rho,source_type,target_type
+ethyl_2.methyl_butyrate,ethyl_isovalerate,Ethyl 2-methylbutyrate,Ethyl 3-methylbutyrate,0.737056676778286,individual_compound,individual_compound
+ethyl_acetate,ethanol..v.v.,Ethyl acetate,Ethanol,0.719391515847365,individual_compound,individual_compound
+ethyl_acetate,esters_sum,Ethyl acetate,Total ester compounds,0.767193203091249,individual_compound,aggregate
+ethyl_decanoate,ethyl_octanoate,Ethyl decanoate,Ethyl octanoate,0.85313084169571,individual_compound,individual_compound
+ethyl_hexanoate,ethyl_octanoate,Ethyl hexanoate,Ethyl octanoate,0.723697350107506,individual_compound,individual_compound
+ethyl_hexanoate,ethanol..v.v.,Ethyl hexanoate,Ethanol,0.740166747927893,individual_compound,individual_compound
+ethyl_hexanoate,esters_sum,Ethyl hexanoate,Total ester compounds,0.726433254932079,individual_compound,aggregate
+H2S,sulfur_sum,Hydrogen sulfide,Total sulfur compounds,0.775228131266335,individual_compound,aggregate
+isoamyl_alcohol,isobutanol,Isoamyl alcohol,Isobutanol,0.708955769806698,individual_compound,individual_compound
+isobutyl_acetate,isopentyl_acetate,Isobutyl acetate,Isoamyl acetate,0.826423735449258,individual_compound,individual_compound
+isobutyl_acetate,esters_sum,Isobutyl acetate,Total ester compounds,0.822047530849987,individual_compound,aggregate
+isopentyl_acetate,phenethyl_acetate,Isoamyl acetate,Phenethyl acetate,0.727000816013056,individual_compound,individual_compound
+isopentyl_acetate,esters_sum,Isoamyl acetate,Total ester compounds,0.922277924446791,individual_compound,aggregate
+acetic_acid.g.L.,acids_sum,Acetic acid,Total acids,0.96625558611341,individual_compound,aggregate
+color.EBC.,protein.g.L.,Color,Protein,0.788272799657229,physicochemical_or_pool,physicochemical_or_pool
+glycerol,ethanol..v.v.,Glycerol,Ethanol,0.733055998327051,individual_compound,individual_compound
+ethanol..v.v.,kcalperc,Ethanol,Caloric value,0.853566697739768,individual_compound,aggregate
+ethanol..v.v.,esters_sum,Ethanol,Total ester compounds,0.720357680685624,individual_compound,aggregate
+X1.propanol,n.pentanol,1-propanol,N-pentanol,0.712321008052783,individual_compound,individual_compound
+n.pentanol,X2.methyl.1.butanol,N-pentanol,2-methyl-1-butanol,0.745241107857726,individual_compound,individual_compound
+X2.methyl.1.butanol,isopentyl.formate,2-methyl-1-butanol,Isopentyl formate,0.922268708299333,individual_compound,individual_compound
+X3.methyl.2.hexanol,X3.furanmethanol,3-methyl-2-hexanol,3-furanmethanol,0.780257092113474,individual_compound,individual_compound
+X3.methyl.2.hexanol,ortho.cresol,3-methyl-2-hexanol,O-cresol,0.730453939510202,individual_compound,individual_compound
+X3.methyl.2.hexanol,n.octanol,3-methyl-2-hexanol,N-octanol,0.708217539480632,individual_compound,individual_compound
+X3.methyl.2.hexanol,X4.methyl.1.pentanol,3-methyl-2-hexanol,4-methyl-1-pentanol,0.754098889453489,individual_compound,individual_compound
+X3.furanmethanol,ortho.cresol,3-furanmethanol,O-cresol,0.746053040090839,individual_compound,individual_compound
+prenyl.isobutyrate,ethyl.phenylacetate,Prenyl isobutyrate,Ethyl phenylacetate,0.768752858448157,individual_compound,individual_compound
+linalool,aroma_hops_sum,Linalool,Total hop aroma compounds,0.958414990111041,individual_compound,aggregate
+X4.methyl.1.pentanol,x.methyl.1.octanol,4-methyl-1-pentanol,X-methyl-1-octanol,0.814038485603805,individual_compound,individual_compound
+isobutyl.hexanoate,nerol.oxide,Isobutyl hexanoate,Nerol oxide,0.71779178020688,individual_compound,individual_compound
+nerol.oxide,trans.dihydro.alpha.terpinyl.acetate,Nerol oxide,Trans-dihydro-α-terpinyl acetate,0.733845619823607,individual_compound,individual_compound
+X4.ethyl.phenol,X4.ethyl.guaiacol,4-ethyl-phenol,4-ethyl-guaiacol,0.808499330561867,individual_compound,individual_compound
+isoborneol,terpinen.4.ol,Isoborneol,Terpinen-4-ol,0.744630047771829,individual_compound,individual_compound
+isoborneol,ethyl..E..linalool,Isoborneol,Ethyl linalool,0.743513848221572,individual_compound,individual_compound
+ethyl.benzoate,ethyl.phenylacetate,Ethyl benzoate,Ethyl phenylacetate,0.764248643978304,individual_compound,individual_compound
+terpinen.4.ol,ethyl..E..linalool,Terpinen-4-ol,Ethyl linalool,0.758690459734437,individual_compound,individual_compound
+X1.alpha.terpineol,aroma_hops_sum,Alpha-terpineol,Total hop aroma compounds,0.714082886962981,individual_compound,aggregate
+citronellol,aroma_hops_sum,Citronellol,Total hop aroma compounds,0.731372789407546,individual_compound,aggregate
+isopentyl.hexanoate,trans.dihydro.alpha.terpinyl.acetate,Isopentyl hexanoate,Trans-dihydro-α-terpinyl acetate,0.756229959844706,individual_compound,individual_compound
+isopentyl.hexanoate,X2.butyloctanoate,Isopentyl hexanoate,2-butyl octanoate,0.799281461372655,individual_compound,individual_compound
+isopentyl.hexanoate,X2.phenyl.ethyl.butyrate,Isopentyl hexanoate,2-phenyl ethyl butyrate,0.812502354820692,individual_compound,individual_compound
+isopentyl.hexanoate,X.Z..beta.farnesene,Isopentyl hexanoate,Z-β-farnesene,0.820122100988928,individual_compound,individual_compound
+isopentyl.hexanoate,pentyl.octanoate,Isopentyl hexanoate,Pentyl octanoate,0.881558114797395,individual_compound,individual_compound
+isopentyl.hexanoate,X2.methylbutyl.octanoate,Isopentyl hexanoate,2-methylbutyl octanoate,0.815673299436617,individual_compound,individual_compound
+isopentyl.hexanoate,X1.2.dihydro.8.hydroxy..2E..linalool,Isopentyl hexanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.819916001864002,individual_compound,individual_compound
+isopentyl.hexanoate,ethyl.tetradecanoate,Isopentyl hexanoate,Ethyl tetradecanoate,0.773045581511866,individual_compound,individual_compound
+isopentyl.hexanoate,ethyl.pentadecanoate,Isopentyl hexanoate,Ethyl pentadecanoate,0.768867384210219,individual_compound,individual_compound
+neryl.formate,X4.ethyl.guaiacol,Neryl formate,4-ethyl-guaiacol,0.795887684625014,individual_compound,individual_compound
+trans.dihydro.alpha.terpinyl.acetate,X2.phenyl.ethyl.butyrate,Trans-dihydro-α-terpinyl acetate,2-phenyl ethyl butyrate,0.755396976423578,individual_compound,individual_compound
+trans.dihydro.alpha.terpinyl.acetate,X.Z..beta.farnesene,Trans-dihydro-α-terpinyl acetate,Z-β-farnesene,0.776270704851594,individual_compound,individual_compound
+trans.dihydro.alpha.terpinyl.acetate,pentyl.octanoate,Trans-dihydro-α-terpinyl acetate,Pentyl octanoate,0.798140197329457,individual_compound,individual_compound
+trans.dihydro.alpha.terpinyl.acetate,X2.methylbutyl.octanoate,Trans-dihydro-α-terpinyl acetate,2-methylbutyl octanoate,0.768078623537731,individual_compound,individual_compound
+trans.dihydro.alpha.terpinyl.acetate,X1.2.dihydro.8.hydroxy..2E..linalool,Trans-dihydro-α-terpinyl acetate,"1,2-dihydro-8-hydroxy-2E-linalool",0.752939826650142,individual_compound,individual_compound
+trans.dihydro.alpha.terpinyl.acetate,ethyl.tetradecanoate,Trans-dihydro-α-terpinyl acetate,Ethyl tetradecanoate,0.707262149109333,individual_compound,individual_compound
+X2.undecanol,methyl.geranate,2-undecanol,Methyl geranate,0.758953969289545,individual_compound,individual_compound
+methyl.geranate,alpha.muurolol,Methyl geranate,α-muurolol,0.715045114345337,individual_compound,individual_compound
+car.3.en.2.one,dimethoxy..E..citral,Car-3-en-2-one,Dimethoxy-E-citral,0.78069326829314,individual_compound,individual_compound
+X2.butyloctanoate,X2.phenyl.ethyl.butyrate,2-butyl octanoate,2-phenyl ethyl butyrate,0.795036897427137,individual_compound,individual_compound
+X2.butyloctanoate,X.Z..beta.farnesene,2-butyl octanoate,Z-β-farnesene,0.791732832994259,individual_compound,individual_compound
+X2.butyloctanoate,pentyl.octanoate,2-butyl octanoate,Pentyl octanoate,0.868351070107631,individual_compound,individual_compound
+X2.butyloctanoate,X2.methylbutyl.octanoate,2-butyl octanoate,2-methylbutyl octanoate,0.827173029926061,individual_compound,individual_compound
+X2.butyloctanoate,X1.2.dihydro.8.hydroxy..2E..linalool,2-butyl octanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.824173565530829,individual_compound,individual_compound
+X2.butyloctanoate,ethyl.tetradecanoate,2-butyl octanoate,Ethyl tetradecanoate,0.716152134122324,individual_compound,individual_compound
+X2.butyloctanoate,ethyl.pentadecanoate,2-butyl octanoate,Ethyl pentadecanoate,0.726462509047331,individual_compound,individual_compound
+X2.phenyl.ethyl.butyrate,X.Z..beta.farnesene,2-phenyl ethyl butyrate,Z-β-farnesene,0.893216232043497,individual_compound,individual_compound
+X2.phenyl.ethyl.butyrate,pentyl.octanoate,2-phenyl ethyl butyrate,Pentyl octanoate,0.904578913053143,individual_compound,individual_compound
+X2.phenyl.ethyl.butyrate,X2.methylbutyl.octanoate,2-phenyl ethyl butyrate,2-methylbutyl octanoate,0.873312970052574,individual_compound,individual_compound
+X2.phenyl.ethyl.butyrate,X1.2.dihydro.8.hydroxy..2E..linalool,2-phenyl ethyl butyrate,"1,2-dihydro-8-hydroxy-2E-linalool",0.855004373224859,individual_compound,individual_compound
+X2.phenyl.ethyl.butyrate,ethyl.tetradecanoate,2-phenyl ethyl butyrate,Ethyl tetradecanoate,0.735093521919562,individual_compound,individual_compound
+X2.phenyl.ethyl.butyrate,ethyl.pentadecanoate,2-phenyl ethyl butyrate,Ethyl pentadecanoate,0.752803725468319,individual_compound,individual_compound
+X.Z..beta.farnesene,pentyl.octanoate,Z-β-farnesene,Pentyl octanoate,0.916109088892997,individual_compound,individual_compound
+X.Z..beta.farnesene,X2.methylbutyl.octanoate,Z-β-farnesene,2-methylbutyl octanoate,0.898895838553528,individual_compound,individual_compound
+X.Z..beta.farnesene,X1.2.dihydro.8.hydroxy..2E..linalool,Z-β-farnesene,"1,2-dihydro-8-hydroxy-2E-linalool",0.864335197687539,individual_compound,individual_compound
+X.Z..beta.farnesene,ethyl.tetradecanoate,Z-β-farnesene,Ethyl tetradecanoate,0.761894062245609,individual_compound,individual_compound
+X.Z..beta.farnesene,ethyl.pentadecanoate,Z-β-farnesene,Ethyl pentadecanoate,0.754885502063584,individual_compound,individual_compound
+pentyl.octanoate,X2.methylbutyl.octanoate,Pentyl octanoate,2-methylbutyl octanoate,0.936618592377881,individual_compound,individual_compound
+pentyl.octanoate,X1.2.dihydro.8.hydroxy..2E..linalool,Pentyl octanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.911888558050563,individual_compound,individual_compound
+pentyl.octanoate,ethyl.tetradecanoate,Pentyl octanoate,Ethyl tetradecanoate,0.807922691630162,individual_compound,individual_compound
+pentyl.octanoate,ethyl.pentadecanoate,Pentyl octanoate,Ethyl pentadecanoate,0.809570369561552,individual_compound,individual_compound
+pentyl.octanoate,ethyl.hexadecanoate,Pentyl octanoate,Ethyl hexadecanoate,0.715869766064009,individual_compound,individual_compound
+X2.methylbutyl.octanoate,X1.2.dihydro.8.hydroxy..2E..linalool,2-methylbutyl octanoate,"1,2-dihydro-8-hydroxy-2E-linalool",0.877071043933526,individual_compound,individual_compound
+X2.methylbutyl.octanoate,ethyl.tetradecanoate,2-methylbutyl octanoate,Ethyl tetradecanoate,0.765441928549473,individual_compound,individual_compound
+X2.methylbutyl.octanoate,ethyl.pentadecanoate,2-methylbutyl octanoate,Ethyl pentadecanoate,0.770661415108523,individual_compound,individual_compound
+neryl.propanoate,alpha.calacorene,Neryl propanoate,α-calacorene,0.77535542896011,individual_compound,individual_compound
+n.dodecanol,n.tetradecanol,N-dodecanol,N-tetradecanol,0.72380654784761,individual_compound,individual_compound
+n.dodecanol,manool,N-dodecanol,Manool,0.713628371002376,individual_compound,individual_compound
+E.methyl.isoeugenol,butylated.hydroxytoluene,Methyl isoeugenol,Butylated hydroxytoluene,0.869216243551411,individual_compound,individual_compound
+alpha.calacorene,alloaromadendrene.epoxide,α-calacorene,Allo-aromadendrene epoxide,0.709781894551638,individual_compound,individual_compound
+alpha.calacorene,X1.10.di.epi.cubenol,α-calacorene,Epicubenol,0.717847385893079,individual_compound,individual_compound
+E.nerolidol,dihydroisocaryophyllene.epoxide,E-nerolidol,Tobacarol,0.885996531232457,individual_compound,individual_compound
+caryophyllene.oxide,humulene.epoxide.II,Caryophyllene oxide,Humulene epoxide II,0.818214977202108,individual_compound,individual_compound
+caryophyllene.oxide,alpha.muurolol,Caryophyllene oxide,α-muurolol,0.796535678451168,individual_compound,individual_compound
+caryophyllene.oxide,tau.muurolol,Caryophyllene oxide,Tau-muurolol,0.7253312009789,individual_compound,individual_compound
+humulene.epoxide.II,alpha.muurolol,Humulene epoxide II,α-muurolol,0.780177984146625,individual_compound,individual_compound
+alloaromadendrene.epoxide,X1.10.di.epi.cubenol,Allo-aromadendrene epoxide,Epicubenol,0.867056876558141,individual_compound,individual_compound
+alloaromadendrene.epoxide,caryophylla.4.12..8.13..dien.5.alpha.ol,Allo-aromadendrene epoxide,"Caryophylla-4,8-dien-5-ol",0.76393313401928,individual_compound,individual_compound
+X1.10.di.epi.cubenol,caryophylla.4.12..8.13..dien.5.alpha.ol,Epicubenol,"Caryophylla-4,8-dien-5-ol",0.702950042181148,individual_compound,individual_compound
+X1.10.di.epi.cubenol,alpha.muurolol,Epicubenol,α-muurolol,0.759218646417071,individual_compound,individual_compound
+X1.10.di.epi.cubenol,tau.muurolol,Epicubenol,Tau-muurolol,0.815442766786857,individual_compound,individual_compound
+alpha.muurolol,tau.muurolol,α-muurolol,Tau-muurolol,0.864114139930504,individual_compound,individual_compound
+X1.2.dihydro.8.hydroxy..2E..linalool,ethyl.tetradecanoate,"1,2-dihydro-8-hydroxy-2E-linalool",Ethyl tetradecanoate,0.750183936866183,individual_compound,individual_compound
+X1.2.dihydro.8.hydroxy..2E..linalool,ethyl.pentadecanoate,"1,2-dihydro-8-hydroxy-2E-linalool",Ethyl pentadecanoate,0.716210263932698,individual_compound,individual_compound
+ethyl.tetradecanoate,ethyl.pentadecanoate,Ethyl tetradecanoate,Ethyl pentadecanoate,0.821944387657734,individual_compound,individual_compound
+ethyl.tetradecanoate,ethyl.hexadecanoate,Ethyl tetradecanoate,Ethyl hexadecanoate,0.902564900076863,individual_compound,individual_compound
+ethyl.pentadecanoate,ethyl.hexadecanoate,Ethyl pentadecanoate,Ethyl hexadecanoate,0.803504607400514,individual_compound,individual_compound
+Z.Z.geranyl.linalool,ethyl.hexadecanoate,"Z,Z-geranyl linalool",Ethyl hexadecanoate,0.749589419860947,individual_compound,individual_compound
+Z.Z.geranyl.linalool,ethyl.octadecanoate,"Z,Z-geranyl linalool",Ethyl octadecanoate,0.707174705720264,individual_compound,individual_compound
+ethyl.hexadecanoate,ethyl.octadecanoate,Ethyl hexadecanoate,Ethyl octadecanoate,0.780626953904135,individual_compound,individual_compound
+manool.oxide,isopropyl.hexadecanoate,Manool oxide,Isopropyl hexadecanoate,0.735496780152608,individual_compound,individual_compound

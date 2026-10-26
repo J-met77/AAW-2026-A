@@ -1,0 +1,51 @@
+﻿dim,main_top1,sub_top1,top1_change,sub_top2,sub_top3,jaccard3,note
+A_malt_all,color.EBC.,X2.acetylfuran,True,X5.methylfurfural,ethanol..v.v.,0.0,主口径 Top-1 为非单分子节点
+A_malt_grain,Z.nerolidol,X5.methylfurfural,True,car.3.en.2.one,ethanol..v.v.,0.0,
+A_malt_bread,color.EBC.,ethyl.tiglate,True,X3.methyl.2.hexanol,X4.ethyl.guaiacol,0.2,主口径 Top-1 为非单分子节点
+A_malt_cara,color.EBC.,X4.ethyl.guaiacol,True,ethanol..v.v.,X5.methylfurfural,0.2,主口径 Top-1 为非单分子节点
+A_malt_burn,color.EBC.,X2.acetylfuran,True,ethanol..v.v.,X5.methylfurfural,0.0,主口径 Top-1 为非单分子节点
+A_hops_all,aroma_hops_sum,cis.dihydro.beta.terpineol,True,linalool,DMS,0.5,主口径 Top-1 为非单分子节点
+A_hops_citrus,cis.dihydro.beta.terpineol,cis.dihydro.beta.terpineol,False,linalool,acetic_acid.g.L.,0.2,
+A_hops_tropical,DMS,DMS,False,amyl.acetate,isopentyl.butanoate,0.2,
+A_hops_noble,ethyl_decanoate,cis.dihydro.beta.terpineol,True,ethanol..v.v.,pentyl.octanoate,0.0,
+A_hops_woody,iron,X.E..ortho.methoxy.cinnamaldehyde,True,car.3.en.2.one,ethyl.tiglate,0.0,主口径 Top-1 为非单分子节点
+A_esters_all,n.hexanol,isobutyl_acetate,True,X.E..alpha.ionone,ethanol..v.v.,0.0,
+A_esters_ethac,ethyl_decanoate,ethanol..v.v.,True,isobutyl_acetate,Z.Z.geranyl.linalool,0.2,
+A_esters_isoaa,n.hexanol,isobutyl_acetate,True,X.E..alpha.ionone,tau.cadinol,0.0,
+A_esters_flower,X.E..alpha.ionone,X.E..alpha.ionone,False,X2.acetylfuran,beta.phellandrene,0.2,
+A_esters_fruity,beta.phellandrene,X.E..alpha.ionone,True,beta.phellandrene,nerol,0.5,
+F_malt_all,color.EBC.,X.E..alpha.ionone,True,X2.acetylfuran,ethanol..v.v.,0.2,主口径 Top-1 为非单分子节点
+F_malt_grain,furfural,tau.cadinol,True,X3.methyl.2.hexanol,X.E..alpha.ionone,0.0,
+F_malt_bread,color.EBC.,ethyl.tiglate,True,X2.acetylfuran,beta.phellandrene,0.0,主口径 Top-1 为非单分子节点
+F_malt_cara,color.EBC.,ethanol..v.v.,True,X4.ethyl.guaiacol,octyl_acetate,0.2,主口径 Top-1 为非单分子节点
+F_malt_burn,color.EBC.,ethanol..v.v.,True,X2.acetylfuran,DES,0.0,主口径 Top-1 为非单分子节点
+F_hops_all,bitterness,cis.dihydro.beta.terpineol,True,ethanol..v.v.,DMS,0.5,主口径 Top-1 为非单分子节点
+F_hops_citrus,color.EBC.,cis.dihydro.beta.terpineol,True,X2.acetylfuran,nerol,0.2,主口径 Top-1 为非单分子节点
+F_hops_tropical,DMS,DMS,False,X6.methyl.5.hepten.2.one,geraniol,0.5,
+F_hops_noble,bitterness,cis.dihydro.beta.terpineol,True,ethanol..v.v.,X3.methyl.2.hexanol,0.0,主口径 Top-1 为非单分子节点
+F_hops_woody,bitterness,cis.dihydro.beta.terpineol,True,ethanol..v.v.,ethyl_2.methyl_butyrate,0.2,主口径 Top-1 为非单分子节点
+F_esters_all,n.hexanol,phenethyl_alcohol,True,X.E..alpha.ionone,isobutyl_acetate,0.2,
+F_esters_ethac,ethanol..v.v.,ethanol..v.v.,False,Z.Z.geranyl.linalool,isobutyl_acetate,0.5,
+F_esters_isoaa,n.hexanol,isobutyl_acetate,True,phenethyl_alcohol,heptyl.acetate,0.2,
+F_esters_flower,CO2.PSI.,beta.phellandrene,True,ethyl.lactate,heptyl.acetate,0.5,主口径 Top-1 为非单分子节点
+F_esters_fruity,acetic_acid.g.L.,acetic_acid.g.L.,False,X.E..alpha.ionone,phenethyl_alcohol,0.5,
+acidity,acetic_acid.g.L.,acetic_acid.g.L.,False,X4.ethyl.guaiacol,alpha.muurolol,0.5,
+bitternes,bitterness,cis.dihydro.beta.terpineol,True,ethanol..v.v.,butyl.acetate,0.2,主口径 Top-1 为非单分子节点
+sweetness,GFS,pentyl.octanoate,True,octyl_acetate,butyl.acetate,0.2,主口径 Top-1 为非单分子节点
+X4vg,X4VG,X4VG,False,X4.ethyl.guaiacol,ethyl.lactate,0.5,
+diacetyl,GFS,pentyl.octanoate,True,beta.phellandrene,octyl_acetate,0.5,主口径 Top-1 为非单分子节点
+dms,color.EBC.,SO2.mg.L.,True,diethyl.succinate,X.E.E..2.4.decadienal,0.0,主口径 Top-1 为非单分子节点
+metallic,iron,X.E.E..2.4.decadienal,True,Z.Z.geranyl.linalool,isopentyl.butanoate,0.2,主口径 Top-1 为非单分子节点
+stale_hops,X.E..beta.ionone,X.E..ortho.methoxy.cinnamaldehyde,True,DES,X.E..alpha.ionone,0.2,
+t2n,aroma_hops_sum,linalool,True,geraniol,beta.phellandrene,0.5,主口径 Top-1 为非单分子节点
+orange,aroma_hops_sum,ethyl..E..linalool,True,linalool,limonene,0.5,主口径 Top-1 为非单分子节点
+coriander,aroma_hops_sum,ethyl..E..linalool,True,linalool,geraniol,0.2,主口径 Top-1 为非单分子节点
+clove,aroma_hops_sum,linalool,True,limonene,X4VG,0.5,主口径 Top-1 为非单分子节点
+lactic,X.E..alpha.ionone,X.E..alpha.ionone,False,alpha.muurolol,butyl.acetate,0.2,
+acetic,acetic_acid.g.L.,acetic_acid.g.L.,False,X.E..alpha.ionone,geraniol,0.5,
+barnyard,GFS,X.E..ortho.methoxy.cinnamaldehyde,True,DES,diethyl.succinate,0.0,主口径 Top-1 为非单分子节点
+alcohol,ethanol..v.v.,ethanol..v.v.,False,pentyl.octanoate,X2.ethyl.1.hexanol,0.2,
+aftertaste,ethanol..v.v.,ethanol..v.v.,False,cis.dihydro.beta.terpineol,ethyl_2.methyl_butyrate,0.2,
+body,ethanol..v.v.,ethanol..v.v.,False,X3.methyl.2.hexanol,X2.ethyl.1.hexanol,0.5,
+co2,CO2.PSI.,ethanol..v.v.,True,nerol,pentyl.octanoate,0.2,主口径 Top-1 为非单分子节点
+overall,unfermentables,pentyl.octanoate,True,DMS,ethanol..v.v.,0.5,主口径 Top-1 为非单分子节点

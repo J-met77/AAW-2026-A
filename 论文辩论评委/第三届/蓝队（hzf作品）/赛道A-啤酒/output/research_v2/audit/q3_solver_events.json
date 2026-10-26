@@ -1,0 +1,29 @@
+[
+  {
+    "candidate_id": "1_119_19",
+    "selected": false,
+    "pareto": true,
+    "status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+    "projected_gradient_inf": 1.909983227132983e-09,
+    "upper_violation_max": 0.0,
+    "global_optimality_certified": false
+  },
+  {
+    "candidate_id": "7_230_57",
+    "selected": false,
+    "pareto": true,
+    "status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+    "projected_gradient_inf": 1.1265386956615941e-09,
+    "upper_violation_max": 2.220446049250313e-16,
+    "global_optimality_certified": false
+  },
+  {
+    "candidate_id": "7_209_54",
+    "selected": false,
+    "pareto": false,
+    "status": "ABNORMAL_TERMINATION_IN_LNSRCH",
+    "projected_gradient_inf": 1.0672471795203364e-09,
+    "upper_violation_max": 2.220446049250313e-16,
+    "global_optimality_certified": false
+  }
+]

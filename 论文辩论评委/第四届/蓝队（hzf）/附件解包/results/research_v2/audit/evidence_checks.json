@@ -1,0 +1,564 @@
+{
+  "section": "evidence",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "sample_schema",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "unique_beer_style_alignment",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "dictionary_exact_feature_order",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "dictionary_missing_counts",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          231
+        ],
+        "expected_shape": [
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "public_same_feature_values_1",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          231
+        ],
+        "expected_shape": [
+          250,
+          231
+        ],
+        "max_abs_error": 8.881784197001252e-16,
+        "rtol": 1e-09,
+        "atol": 5e-08
+      }
+    },
+    {
+      "check": "public_same_missing_mask_1",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          231
+        ],
+        "expected_shape": [
+          250,
+          231
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "public_same_style_1",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "public_same_feature_values_4",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 1.1102230246251565e-16,
+        "rtol": 1e-09,
+        "atol": 5e-08
+      }
+    },
+    {
+      "check": "public_same_missing_mask_4",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "public_same_style_4",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "public_same_feature_values_7",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          186
+        ],
+        "expected_shape": [
+          250,
+          186
+        ],
+        "max_abs_error": 8.881784197001252e-16,
+        "rtol": 1e-09,
+        "atol": 5e-08
+      }
+    },
+    {
+      "check": "public_same_missing_mask_7",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          186
+        ],
+        "expected_shape": [
+          250,
+          186
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "public_same_style_7",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "public_download_byte_hash_checks",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/publisher_article.html",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://www.nature.com/articles/s41467-024-46346-0"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/zenodo_versions.json",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/versions"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/41467_2024_46346_MOESM1_ESM.pdf",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM1_ESM.pdf"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/41467_2024_46346_MOESM2_ESM.pdf",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM2_ESM.pdf"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/41467_2024_46346_MOESM3_ESM.pdf",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM3_ESM.pdf"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/41467_2024_46346_MOESM6_ESM.xlsx",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM6_ESM.xlsx"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/41467_2024_46346_MOESM11_ESM.pdf",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM11_ESM.pdf"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/41467_2024_46346_MOESM12_ESM.xlsx",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM12_ESM.xlsx"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/10653704_Jupyter Notebook for training machine learning models.ipynb",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/Jupyter%20Notebook%20for%20training%20machine%20learning%20models.ipynb/content"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/10653704_SHAP analysis.ipynb",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/SHAP%20analysis.ipynb/content"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/public/README.txt",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/README.txt/content"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/public/Supplemental Figure generator.Rmd",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/Supplemental%20Figure%20generator.Rmd/content"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/public/Sensory data quality control - ANOVA on repeated samples.Rmd",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/Sensory%20data%20quality%20control%20-%20ANOVA%20on%20repeated%20samples.Rmd/content"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/10653704_init_modeling.py",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/init_modeling.py/content"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/10653704_Machine learning models transcript.py",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/Machine%20learning%20models%20transcript.py/content"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/additional_search/public/10653704_Partial Dependence Plots with SHAP.ipynb",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/Partial%20Dependence%20Plots%20with%20SHAP.ipynb/content"
+      }
+    },
+    {
+      "check": "additional_source_byte_hash/赛道A-啤酒/output/research_v2/evidence/public/Main Figure Generator.Rmd",
+      "status": "passed",
+      "details": {
+        "exists": true,
+        "url": "https://zenodo.org/api/records/10653704/files/Main%20Figure%20Generator.Rmd/content"
+      }
+    },
+    {
+      "check": "all37_log10_positive_pair_gate",
+      "status": "passed",
+      "details": {
+        "max_abs_error": 2.9231044816377164e-09
+      }
+    },
+    {
+      "check": "ratio_membership_units_and_scale",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/DMS",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/DMS",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/X2.3.butanedione",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/X2.3.butanedione",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/X4VG",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/X4VG",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/X.E..2.nonenal",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/X.E..2.nonenal",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/acetaldehyde",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/acetaldehyde",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/DES",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/DES",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/H2S",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/H2S",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/MeSH",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/MeSH",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "thresholds/SO2.mg.L.",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2
+        ],
+        "expected_shape": [
+          2
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "unit/SO2.mg.L.",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "unknown_MeSH_nonenal_thresholds",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "unknown_composition_formula_not_invented",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "12_cards_blank_and_600_zero_caches_not_truth",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "original_paper_per_taster_seven_point_evidence",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "score_and_external_validation_gate_remains_closed",
+      "status": "passed",
+      "details": null
+    }
+  ],
+  "check_count": 56,
+  "independent_numbers": {
+    "additional_source_files_byte_checked": 17,
+    "public_source_files_byte_checked": 7,
+    "public_max_abs_difference": {
+      "1": 8.881784197001252e-16,
+      "4": 1.1102230246251565e-16,
+      "7": 8.881784197001252e-16
+    },
+    "maximum_log10_error": 2.9231044816377164e-09,
+    "chemical_missing_cells": 73,
+    "panel_beer_id_unique": 96
+  }
+}

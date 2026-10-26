@@ -1,0 +1,1710 @@
+{
+  "section": "q2",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "manifest_protocol_hash",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "manifest_input_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_source_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_code_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_additional_source_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_artifact_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "manifest_scientific_artifact_sha256",
+      "status": "passed",
+      "details": []
+    },
+    {
+      "check": "217_compounds_not_metadata_or_aggregate",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "all10850_signed_effects_and_consensus_keys",
+      "status": "passed",
+      "details": {
+        "actual": 10850,
+        "expected": 10850
+      }
+    },
+    {
+      "check": "all10850_signed_effects_and_consensus/style_adjusted_rank_correlation",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10850
+        ],
+        "expected_shape": [
+          10850
+        ],
+        "max_abs_error": 9.974659986866641e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all10850_signed_effects_and_consensus/style_adjusted_rank_ridge_beta",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10850
+        ],
+        "expected_shape": [
+          10850
+        ],
+        "max_abs_error": 9.974659986866641e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all10850_signed_effects_and_consensus/imputed_marginal_rank_correlation",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10850
+        ],
+        "expected_shape": [
+          10850
+        ],
+        "max_abs_error": 9.93129189996722e-17,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all10850_signed_effects_and_consensus/mean_rank",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          10850
+        ],
+        "expected_shape": [
+          10850
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "150_full_candidate_Top3_keys",
+      "status": "passed",
+      "details": {
+        "actual": 150,
+        "expected": 150
+      }
+    },
+    {
+      "check": "150_full_candidate_Top3/feature",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          150
+        ],
+        "expected_shape": [
+          150
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all400_seeded_draws_and_stratification",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "all400_resampled_refits_all_candidate_selections",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "all1200_rebuilt_complete_link_groupings",
+      "status": "passed",
+      "details": null
+    },
+    {
+      "check": "all217x50x3x2_selection_counts",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2,
+          3,
+          217,
+          50
+        ],
+        "expected_shape": [
+          2,
+          3,
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all217x50x2x2_signed_frequencies",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          2,
+          2,
+          217,
+          50
+        ],
+        "expected_shape": [
+          2,
+          2,
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all180000_selection_log_rows_keys",
+      "status": "passed",
+      "details": {
+        "actual": 180000,
+        "expected": 180000
+      }
+    },
+    {
+      "check": "all180000_selection_log_rows/feature",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          180000
+        ],
+        "expected_shape": [
+          180000
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs_keys",
+      "status": "passed",
+      "details": {
+        "actual": 216400,
+        "expected": 216400
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/rebuilt_group_index_0_based",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/reference_size",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/rebuilt_size",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/intersection",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/jaccard",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 1.1102230246251565e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/best_tie_count",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/reference_split_count",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/rebuilt_merge_count",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/mutual_best",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_bootstrap_group_match_logs/exact_membership",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          216400
+        ],
+        "expected_shape": [
+          216400
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "complete_exported_frequency/stratified/style_rank_correlation",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217,
+          50
+        ],
+        "expected_shape": [
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "complete_exported_frequency/stratified/style_rank_ridge",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217,
+          50
+        ],
+        "expected_shape": [
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "complete_exported_frequency/stratified/consensus",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217,
+          50
+        ],
+        "expected_shape": [
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "complete_exported_frequency/ordinary/style_rank_correlation",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217,
+          50
+        ],
+        "expected_shape": [
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "complete_exported_frequency/ordinary/style_rank_ridge",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217,
+          50
+        ],
+        "expected_shape": [
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "complete_exported_frequency/ordinary/consensus",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217,
+          50
+        ],
+        "expected_shape": [
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/style_stratified_style_rank_correlation/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/style_stratified_style_rank_correlation/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/style_stratified_style_rank_ridge/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/style_stratified_style_rank_ridge/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/style_stratified_consensus/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/style_stratified_consensus/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/ordinary_pairs_style_rank_correlation/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/ordinary_pairs_style_rank_correlation/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/ordinary_pairs_style_rank_ridge/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/ordinary_pairs_style_rank_ridge/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/ordinary_pairs_consensus/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.6/ordinary_pairs_consensus/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          159,
+          50
+        ],
+        "expected_shape": [
+          159,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/style_stratified_style_rank_correlation/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/style_stratified_style_rank_correlation/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/style_stratified_style_rank_ridge/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/style_stratified_style_rank_ridge/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/style_stratified_consensus/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/style_stratified_consensus/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/ordinary_pairs_style_rank_correlation/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/ordinary_pairs_style_rank_correlation/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/ordinary_pairs_style_rank_ridge/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/ordinary_pairs_style_rank_ridge/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/ordinary_pairs_consensus/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.7/ordinary_pairs_consensus/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          182,
+          50
+        ],
+        "expected_shape": [
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/style_stratified_style_rank_correlation/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/style_stratified_style_rank_correlation/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/style_stratified_style_rank_ridge/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/style_stratified_style_rank_ridge/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/style_stratified_consensus/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/style_stratified_consensus/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/ordinary_pairs_style_rank_correlation/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/ordinary_pairs_style_rank_correlation/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/ordinary_pairs_style_rank_ridge/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/ordinary_pairs_style_rank_ridge/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/ordinary_pairs_consensus/fixed",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "group_frequency/0.8/ordinary_pairs_consensus/matched",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200,
+          50
+        ],
+        "expected_shape": [
+          200,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear1/train_only_X_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217
+        ],
+        "expected_shape": [
+          217
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear1/train_only_Y_sd",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear1/train_only_Y_mean",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear1/train_beer_roles",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear2/train_only_X_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217
+        ],
+        "expected_shape": [
+          217
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear2/train_only_Y_sd",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear2/train_only_Y_mean",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear2/train_beer_roles",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear3/train_only_X_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217
+        ],
+        "expected_shape": [
+          217
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear3/train_only_Y_sd",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear3/train_only_Y_mean",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear3/train_beer_roles",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear4/train_only_X_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217
+        ],
+        "expected_shape": [
+          217
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear4/train_only_Y_sd",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear4/train_only_Y_mean",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear4/train_beer_roles",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear5/train_only_X_median",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          217
+        ],
+        "expected_shape": [
+          217
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear5/train_only_Y_sd",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear5/train_only_Y_mean",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          50
+        ],
+        "expected_shape": [
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "nonlinear5/train_beer_roles",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          200
+        ],
+        "expected_shape": [
+          200
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_five_forest_OOF_predictions",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250,
+          50
+        ],
+        "expected_shape": [
+          250,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all54250_individual_permutation_losses",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          5,
+          217,
+          50
+        ],
+        "expected_shape": [
+          5,
+          217,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all45500_group_permutation_losses",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          5,
+          182,
+          50
+        ],
+        "expected_shape": [
+          5,
+          182,
+          50
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_permutation_row_mappings_keys",
+      "status": "passed",
+      "details": {
+        "actual": 99750,
+        "expected": 99750
+      }
+    },
+    {
+      "check": "all_permutation_row_mappings/source_beer",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          99750
+        ],
+        "expected_shape": [
+          99750
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_permutation_row_mappings/style",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          99750
+        ],
+        "expected_shape": [
+          99750
+        ],
+        "max_abs_error": null,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_permutation_row_mappings/assigned_row_moved",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          99750
+        ],
+        "expected_shape": [
+          99750
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_effective_perturbation_counts_keys",
+      "status": "passed",
+      "details": {
+        "actual": 39102,
+        "expected": 39102
+      }
+    },
+    {
+      "check": "all_effective_perturbation_counts/style_n",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          39102
+        ],
+        "expected_shape": [
+          39102
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_effective_perturbation_counts/n_columns",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          39102
+        ],
+        "expected_shape": [
+          39102
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_effective_perturbation_counts/assigned_rows_moved",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          39102
+        ],
+        "expected_shape": [
+          39102
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_effective_perturbation_counts/rows_with_changed_values",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          39102
+        ],
+        "expected_shape": [
+          39102
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_effective_perturbation_counts/changed_cells",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          39102
+        ],
+        "expected_shape": [
+          39102
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_effective_perturbation_counts/singleton_unperturbable",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          39102
+        ],
+        "expected_shape": [
+          39102
+        ],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_forest_baseline_fold_losses_keys",
+      "status": "passed",
+      "details": {
+        "actual": 250,
+        "expected": 250
+      }
+    },
+    {
+      "check": "all_forest_baseline_fold_losses/baseline_train_standardized_MSE",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "all_forest_baseline_fold_losses/mean_train_standardized_MSE",
+      "status": "passed",
+      "details": {
+        "actual_shape": [
+          250
+        ],
+        "expected_shape": [
+          250
+        ],
+        "max_abs_error": 2.220446049250313e-16,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "reported_summary/primary_top3_mean_frequency",
+      "status": "passed",
+      "details": {
+        "actual_shape": [],
+        "expected_shape": [],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "reported_summary/primary_top3_median_frequency",
+      "status": "passed",
+      "details": {
+        "actual_shape": [],
+        "expected_shape": [],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "reported_summary/primary_top3_frequency_ge_half",
+      "status": "passed",
+      "details": {
+        "actual_shape": [],
+        "expected_shape": [],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "reported_summary/all_sign_reversals",
+      "status": "passed",
+      "details": {
+        "actual_shape": [],
+        "expected_shape": [],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "negative_permutation_impacts_retained",
+      "status": "passed",
+      "details": {
+        "actual_shape": [],
+        "expected_shape": [],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    },
+    {
+      "check": "forest_RMSE",
+      "status": "passed",
+      "details": {
+        "actual_shape": [],
+        "expected_shape": [],
+        "max_abs_error": 0.0,
+        "rtol": 1e-09,
+        "atol": 1e-11
+      }
+    }
+  ],
+  "check_count": 118,
+  "independent_numbers": {
+    "primary_top3_mean_frequency": 0.3298666666666667,
+    "primary_top3_median_frequency": 0.255,
+    "primary_top3_frequency_ge_half": 28,
+    "all_sign_reversals": 2723,
+    "negative_mean_individual_impacts": 5478,
+    "independent_bootstrap_refits": 400,
+    "independent_nonlinear_refits": 5,
+    "independent_permutation_replays": 1995
+  }
+}

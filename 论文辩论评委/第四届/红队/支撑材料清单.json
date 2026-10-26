@@ -1,0 +1,674 @@
+{
+ "_说明": "支撑材料清单：zip 全部条目与提交 PDF 的逐件 SHA256/大小；本清单由 build_v4_zip.py 在打包最后一步自动生成（R10：任何文件改动后须重跑打包以刷新清单）。",
+ "zip_bytes": 2171795,
+ "zip_sha256": "2bb74ec455bdf45e32be47e20d2760f9878ccc3a566445e1d1dac56393d1c0fc",
+ "pdf_bytes": 2097529,
+ "pdf_sha256": "364d94760ce8481521703bd909b3418efcd87b2226950e9150d7dfdcb3195e67",
+ "entries": [
+  {
+   "path": "code/requirements.txt",
+   "bytes": 156,
+   "sha256": "0104749c07eea820029b92c9f6b981f33db027602799cf5efce852586047d7f3"
+  },
+  {
+   "path": "code/run.sh",
+   "bytes": 906,
+   "sha256": "53a1a689df8251eddd4ee6586d5f31e9b27ef3dffe12e6814baabe805acdc4e1"
+  },
+  {
+   "path": "code/src/_check_summary_map.py",
+   "bytes": 1324,
+   "sha256": "623b9cbb3141805c8e6174e31fd29ffd9f68553aa6704be876ce87bf1143c724"
+  },
+  {
+   "path": "code/src/_drift_check.py",
+   "bytes": 12288,
+   "sha256": "a97c643fa5bfb7d81130ac8340a29347c17c2ea9d1e91cc93a884c4244faa170"
+  },
+  {
+   "path": "code/src/_l13_p11_scan.py",
+   "bytes": 3446,
+   "sha256": "e225cd7ae7f3217d27086d06769c1cc8d0bed34ed182a776b2dca57abfeab9db"
+  },
+  {
+   "path": "code/src/_make_factsheet.py",
+   "bytes": 9925,
+   "sha256": "d4a0fd24fbd8331d1a2688a7c865a39a2c95617af6f1347f803c688cbb8a0a73"
+  },
+  {
+   "path": "code/src/_make_tex_tables.py",
+   "bytes": 2956,
+   "sha256": "0fc78be0a001fadac50dd79d0220109684edefe9cc2339087544a79310c8556f"
+  },
+  {
+   "path": "code/src/_mdi_probe.py",
+   "bytes": 2251,
+   "sha256": "b0d2adf1edb72c26603d6353e111493a3a4f6115315290f25ae9523c8d9cd149"
+  },
+  {
+   "path": "code/src/common.py",
+   "bytes": 6320,
+   "sha256": "ba1d5dd4691648428393685d47fa6261ecec1278a231d6d55b0561e060f7a4e1"
+  },
+  {
+   "path": "code/src/figures_deepen.py",
+   "bytes": 6994,
+   "sha256": "2c0c28f1c8c3423d0fd0082cdb283329942f66cd1440e8de333979b40f307cdc"
+  },
+  {
+   "path": "code/src/figures_export.py",
+   "bytes": 1864,
+   "sha256": "5c89fb20d9cbb41303754b47f345f1c20994503eb7a0687d062bc500e3f8b6cf"
+  },
+  {
+   "path": "code/src/figures_flow.py",
+   "bytes": 5917,
+   "sha256": "bef2855064c5c514b6fed6ae692a12ba0092144fd1df77e0984ae434fb820be4"
+  },
+  {
+   "path": "code/src/figures_render.py",
+   "bytes": 6722,
+   "sha256": "7cf96826c2bfecdd6b546bc0bd42ce21304e91728e68a565a1a772bf934f2a76"
+  },
+  {
+   "path": "code/src/m7_summary.py",
+   "bytes": 2602,
+   "sha256": "d8341c9efb850e12cf1c758edd7357e80224ca285392da4673fe38d56fdef494"
+  },
+  {
+   "path": "code/src/m9_materials.py",
+   "bytes": 4332,
+   "sha256": "d2d18fe4c06e7e753ba09e0282aab0d575c9174de8f4c42d0f7f4179b47e5942"
+  },
+  {
+   "path": "code/src/merge_tex.py",
+   "bytes": 8654,
+   "sha256": "3f51e0d772b863b612f8b22683ddb21f0b43c2f32b07bddf9e2b908e1f214009"
+  },
+  {
+   "path": "code/src/p_final_review.py",
+   "bytes": 2756,
+   "sha256": "b29a8eeebac856fcec6b8db7eaddca96f52ca2895474127e6fb5b94e614ecce2"
+  },
+  {
+   "path": "code/src/p_first_round.py",
+   "bytes": 13885,
+   "sha256": "b2648484ec16b5216becc5474547b814489b63b716e7c5270ae974fc91e601cd"
+  },
+  {
+   "path": "code/src/q1_card_delivery.py",
+   "bytes": 18024,
+   "sha256": "72a4c633aaa64670a08ee59af64bad271aaecf06f6e1a54863759a9812ce55da"
+  },
+  {
+   "path": "code/src/q1_deepen.py",
+   "bytes": 15173,
+   "sha256": "958774aed8231a53db31f2c678703474c3b5564a72168c042c288c9a53f7f589"
+  },
+  {
+   "path": "code/src/q1_delivery.py",
+   "bytes": 2825,
+   "sha256": "0ce1a7f18b6322be4d5f0f14ddd4e5c26e7022bcf76c9e4d9893bb6f30ac83a6"
+  },
+  {
+   "path": "code/src/q1_pipeline.py",
+   "bytes": 22906,
+   "sha256": "0550b77f7c86c1f06626746138371c6327d76ca990eedee098a80c6dbea1c210"
+  },
+  {
+   "path": "code/src/q2_pipeline.py",
+   "bytes": 18583,
+   "sha256": "013fe76530d1701b52048d9dc8f39bad542dbbc2d14ea7c1a4beafaf89318348"
+  },
+  {
+   "path": "code/src/q2_subgraph_sens.py",
+   "bytes": 4423,
+   "sha256": "044f6a7fba53e8eda9174137a34ccac0d05cbfb3d891c6e4f34b7cea407854e2"
+  },
+  {
+   "path": "code/src/q3_pipeline.py",
+   "bytes": 20634,
+   "sha256": "6153b978fb204c6df7174cd34b955069537f913af6b501d53e37b985bf836088"
+  },
+  {
+   "path": "code/src/review_fixes.py",
+   "bytes": 6839,
+   "sha256": "572b75f1c41ffb9c2ffb4b489a6bbe16a079a3f9580f46050cb41775ce0f3d12"
+  },
+  {
+   "path": "results/_q2_ckpt_freq_all.csv",
+   "bytes": 200857,
+   "sha256": "9c94e0e237131ab5de0849dab7787b6b3bec4f0cccccf113a3fee34a60be97a2"
+  },
+  {
+   "path": "results/_q2_ckpt_freq_reps.csv",
+   "bytes": 143074,
+   "sha256": "365c37bad283231217bf8d6360f33805bce40105ee8e14c910f7e34c7adc50b1"
+  },
+  {
+   "path": "results/_q2_ckpt_stage2.pkl",
+   "bytes": 1747,
+   "sha256": "a20fbd4d0ca0a0873e672a798a4b1a6972042e1874309058f2eb3168a4ddd3dd"
+  },
+  {
+   "path": "results/figures_data/D1_OAVref敏感性.csv",
+   "bytes": 1503,
+   "sha256": "01ea8c5a963666fd4f6b646224eae2e64f4c5789274163684ffbbd0aa42ebd32"
+  },
+  {
+   "path": "results/figures_data/D2_V3结构对比.csv",
+   "bytes": 40887,
+   "sha256": "f22bf9a45302ba7adb1936bee159a4df172dcee1487c268a9e4d214bedd5bfbc"
+  },
+  {
+   "path": "results/figures_data/D3_双轨对照.csv",
+   "bytes": 2688,
+   "sha256": "c4c7f9498d45cd08504157d220cb87f81b1d316b3aaaf1ae46215077ccd12a67"
+  },
+  {
+   "path": "results/figures_data/D4_断链OAV证据.csv",
+   "bytes": 289,
+   "sha256": "2b41a4e1c942e20a6c44060f5032281b4210dc56ef26c88017d5cfe0e77d84a4"
+  },
+  {
+   "path": "results/figures_data/D5_表面效度热图.csv",
+   "bytes": 278,
+   "sha256": "bedddceb3159e260e47b05113bd1d74a0ea58ae2bd2a8dfea939f76bf1ac83a5"
+  },
+  {
+   "path": "results/figures_data/D6_等级分布分锚.csv",
+   "bytes": 116,
+   "sha256": "a5d48144acb74f40311a96bba0707e3d29f1d0038542f5a498e4e36287f653c7"
+  },
+  {
+   "path": "results/figures_data/F1a_量纲全景.csv",
+   "bytes": 14163,
+   "sha256": "4f06f9d0d8329d5db0166a974d792fdc3681c9a1834993c473d8ac4c1493a888"
+  },
+  {
+   "path": "results/figures_data/F1b_校准对账.csv",
+   "bytes": 3735,
+   "sha256": "b4db9702966c8d1ace610965cde258409966d8bbabfa3a5d641165b97d06be0d"
+  },
+  {
+   "path": "results/figures_data/F2_网络节点.csv",
+   "bytes": 6882,
+   "sha256": "3c48d17442a12fce94fc13ca699d1a4f399a33bc9d8b6cc138d6c15a0f057d39"
+  },
+  {
+   "path": "results/figures_data/F2_网络边.csv",
+   "bytes": 87250,
+   "sha256": "38f29cbcbc6b42b908f78b53dea243833849b95460cdbafa6432098232365a99"
+  },
+  {
+   "path": "results/figures_data/F3_Jaccard.csv",
+   "bytes": 140,
+   "sha256": "4564c0ef217dfacc6c841320799093ddb54487be9229555612c0715e5ea73cd9"
+  },
+  {
+   "path": "results/figures_data/F3_稳定性频率.csv",
+   "bytes": 5535,
+   "sha256": "67d883226998cac981715ab213186f7cc62de4dde4089c50e44b901197c6cf68"
+  },
+  {
+   "path": "results/figures_data/F4_锚定分级表.csv",
+   "bytes": 6362,
+   "sha256": "877e694914c75774870e142358cac440f03cad335f328eb7039a31e8727786db"
+  },
+  {
+   "path": "results/figures_data/F5_四件套.csv",
+   "bytes": 967,
+   "sha256": "ac78b428edf1fcd1a854ab6a408d9d0632a90a497dd290b5ac817ad119b6ebf1"
+  },
+  {
+   "path": "results/figures_data/G_resolution三档.csv",
+   "bytes": 83,
+   "sha256": "e48fcd40959924e1cc7cb02e021642216e06938c228e65cb84ce2c55de26f832"
+  },
+  {
+   "path": "results/figures_data/J_random119对照.csv",
+   "bytes": 907,
+   "sha256": "378a4791f9e041e096c76e22d68057e67511e24b9af85ac6bdd579c597722605"
+  },
+  {
+   "path": "results/figures_data/J_随机子集对照.csv",
+   "bytes": 268,
+   "sha256": "420314187d562a95e14328a5e2cec8a0623d81114b0ab64b9dd384afa04ecd94"
+  },
+  {
+   "path": "results/figures_data/NN子抽样检验.csv",
+   "bytes": 230,
+   "sha256": "5b8bf17b43b2dba1f0fc2602c0a1fa638e94d1a69be16c90e2eed3a1bfbc71df"
+  },
+  {
+   "path": "results/figures_data/S1_层0逐维性能对S3.csv",
+   "bytes": 5890,
+   "sha256": "04a0b1daa4560522d1466e0e170093be83a1cd40631f95f69973a24705a1f435"
+  },
+  {
+   "path": "results/figures_data/S2_区间信息量.csv",
+   "bytes": 1088,
+   "sha256": "c5491e9fb796b989fb0882e51a46212eee25d877fe81f12bbc40e1d7ffd98e70"
+  },
+  {
+   "path": "results/figures_data/S4_质量门覆盖.csv",
+   "bytes": 1061,
+   "sha256": "47ac6159fd4509f0c86e08259e55547474b4765824dfb21f8de03ac79732d0a0"
+  },
+  {
+   "path": "results/nn_subsampling_check.json",
+   "bytes": 3698,
+   "sha256": "b7b91c3e327ea0e6839e468ffe4240e275eb536eb0efec5924c9baaf93bc44d4"
+  },
+  {
+   "path": "results/reproduction_consistency.json",
+   "bytes": 24285,
+   "sha256": "e37c65dc6b2d1674f387fd47aee1731111fc67cf131ff01b7818c72443e2108b"
+  },
+  {
+   "path": "results/V1_validation.json",
+   "bytes": 5235,
+   "sha256": "1bd70a91a8ca65e0c3775adf293bfbf512400e69348196c4a648c9709686c0bb"
+  },
+  {
+   "path": "results/审计汇总.md",
+   "bytes": 16206,
+   "sha256": "ffa3b612f078394aca6abc6692fdb99eec75a10fa1de4b637966e47b5a168e90"
+  },
+  {
+   "path": "results/评审补强汇总.json",
+   "bytes": 878,
+   "sha256": "f0ed719058ff69f907c650ed16f0ec564b2fab7e908b9c2099b10e56b73ee111"
+  },
+  {
+   "path": "results/问题1_内部_三列组.csv",
+   "bytes": 195488,
+   "sha256": "b9fae58e7a8f2433c169a7bb3df8bddde3dd51b4e250750aa1477d6751b44953"
+  },
+  {
+   "path": "results/问题1_感官评分表.csv",
+   "bytes": 26709,
+   "sha256": "8533e03f15c7a3d082c4ce9533282abb51fbab02bc174fccf0bddf795d5b513d"
+  },
+  {
+   "path": "results/问题1_感官评分表_卡片版.xlsx",
+   "bytes": 3107265,
+   "sha256": "4ec96a7c6f3a737de2495c818d880d5b7a08857fc4cd6b0f5db67bd9cee78ad2"
+  },
+  {
+   "path": "results/问题1_连续分与区间.csv",
+   "bytes": 169388,
+   "sha256": "b6055d47e796c7c96b9a606cc0a7cf83dc103e081c2718b1e7d628e3532fdb85"
+  },
+  {
+   "path": "results/问题1_锚定ρ_风格内敏感性.csv",
+   "bytes": 491,
+   "sha256": "3bbe1456068170da8f1c5f2883bed45d30a7bee4cdd877209c495c14ffc2d4c7"
+  },
+  {
+   "path": "results/问题1_验证族.json",
+   "bytes": 3298,
+   "sha256": "99a4bf57dec6e2ba3024798328b80de5b17d83c14c72760c9a256fa1ca0c0041"
+  },
+  {
+   "path": "results/问题2_6csv复算_原始值口径.json",
+   "bytes": 177,
+   "sha256": "aa72b8565eb482d3d3075d7704662c0a8b51a0b91b7f5493509cc4a52d458add"
+  },
+  {
+   "path": "results/问题2_6csv复算对照.csv",
+   "bytes": 216478,
+   "sha256": "651524f5d195b7f57717b21378dff330c280b9f0520f27a2fdc74995bf401331"
+  },
+  {
+   "path": "results/问题2_Top3回簇展开.csv",
+   "bytes": 7285,
+   "sha256": "c5cf661440ab1ad2bbd7927b4856bcd29b8308e68b0c82b8a31ec06da7f7e027"
+  },
+  {
+   "path": "results/问题2_Top3清单.csv",
+   "bytes": 2597,
+   "sha256": "3fd0f49c1f86ebe4c75e3cc7ad19e88aa9be8e888029312f6f200de37b7c1d75"
+  },
+  {
+   "path": "results/问题2_化合物子图敏感性.csv",
+   "bytes": 5181,
+   "sha256": "a51ea93dddafe7cf1bfb6ec2593b82ce36ea8ace4876e717c0d43c21f10f9e02"
+  },
+  {
+   "path": "results/问题2_化合物子图敏感性_汇总.json",
+   "bytes": 158,
+   "sha256": "4acf42d1771f06adac7ac1582a925bdb45001af098f66f25f29e2e71eb413981"
+  },
+  {
+   "path": "results/问题2_复现证明_原始值口径.json",
+   "bytes": 215,
+   "sha256": "c76f1ff1970a9d47a33047fcafd5509d1b09281cc3a01cdc8237ddc9f2d52d9f"
+  },
+  {
+   "path": "results/问题2_方法间Jaccard.csv",
+   "bytes": 140,
+   "sha256": "4564c0ef217dfacc6c841320799093ddb54487be9229555612c0715e5ea73cd9"
+  },
+  {
+   "path": "results/问题2_汇总.json",
+   "bytes": 907,
+   "sha256": "1eb454505b54e68e24b66c66956ea13b885321cd07de10572b9540bb03ed94e4"
+  },
+  {
+   "path": "results/问题2_稳定性表.csv",
+   "bytes": 5535,
+   "sha256": "67d883226998cac981715ab213186f7cc62de4dde4089c50e44b901197c6cf68"
+  },
+  {
+   "path": "results/问题2_论证层_维度Top3与origin.csv",
+   "bytes": 5096,
+   "sha256": "749661c0098ec56ad6eee76ecd9b98ed82aaa6f690ac3e342d16fe46922cab5d"
+  },
+  {
+   "path": "results/问题2_负强对披露.csv",
+   "bytes": 4754,
+   "sha256": "ec2852b857ab252b901dd388656555b699accde4a8741a4a728d9d07a6ce0092"
+  },
+  {
+   "path": "results/问题3_t2n阈值敏感性.csv",
+   "bytes": 339,
+   "sha256": "a1d7cdcfe8e1c1800dfca46c6f2f0ef15c60df27aba9b78dec293b736e414e54"
+  },
+  {
+   "path": "results/问题3_四件套评估.csv",
+   "bytes": 962,
+   "sha256": "a811d46cf8b3b39ac275e8b13006fb84ba749dda7d7b5931a94a12184b42fbca"
+  },
+  {
+   "path": "results/问题3_基线对照.csv",
+   "bytes": 268,
+   "sha256": "03d72c99049ebe7610c1b39d57bf9cd348ce23b026d31450c48e910eb97567a1"
+  },
+  {
+   "path": "results/问题3_汇总.json",
+   "bytes": 567,
+   "sha256": "a89f34cc08985167b5945ee50dd63392940d6c1c5e3a3ee28151c232e6fe2d66"
+  },
+  {
+   "path": "results/问题3_生成画像.csv",
+   "bytes": 36280,
+   "sha256": "5f11b8427d80158e7dd8e946461f28e6a121a12e2e141671fb839cb4fd76d7ff"
+  },
+  {
+   "path": "results/问题3_相关结构保真对照.csv",
+   "bytes": 603,
+   "sha256": "eb9ec43c2a6dc748efc7e4898cc281134131342d390d23f679a8ec574fa5314b"
+  },
+  {
+   "path": "results/问题3_缺陷约束严格口径.csv",
+   "bytes": 3934,
+   "sha256": "46c45f27ae741e66a71bdfb2ed9d49095a7880aad9fd7fdce990d9a83088a46d"
+  },
+  {
+   "path": "results/问题3_缺陷约束感官级stale_hops.csv",
+   "bytes": 661,
+   "sha256": "fc2989c1fa9661002fb8a9b0e1681515f0aa1fc0fbf7ee4b0f839f13c3412cad"
+  },
+  {
+   "path": "results/问题3_质量门覆盖.json",
+   "bytes": 4393,
+   "sha256": "05d1b3d04e4ab78e2d1e2daec1769f0e77dc408fe0712268962c1ad962f07205"
+  },
+  {
+   "path": "results/问题3_迁移结果.csv",
+   "bytes": 1618,
+   "sha256": "d3b58cd3f306b397d64b1153e245efe061e5537a2c232e86e56cb5e3a6f63d10"
+  },
+  {
+   "path": "results/问题3_迁移谱.csv",
+   "bytes": 49749,
+   "sha256": "227a9cd22cd7a1344df6bcf6baf7a819feaf76c9a1414e12db19e3de063dbf6d"
+  },
+  {
+   "path": "logs/figures_deepen.log",
+   "bytes": 191,
+   "sha256": "5ea10adf5426857931843a61fcc1b6ec880f82c68cd9ff04fb8dc222964365af"
+  },
+  {
+   "path": "logs/figures_export.log",
+   "bytes": 100,
+   "sha256": "06d32b5ae0ebf52c2b21910dd0ebbc663ca0e4fe88785cecc9a6d4a1bcf9e191"
+  },
+  {
+   "path": "logs/m7.log",
+   "bytes": 2327,
+   "sha256": "ffb56ad26c636ce473e6db11e966577cbcab6f94b08bddd32ba7e2538b74a0ca"
+  },
+  {
+   "path": "logs/p_first_round.log",
+   "bytes": 1216,
+   "sha256": "f2bd104ba339e3cd1da16229e050642ef3d7560d85d8f71951617c86e4c01766"
+  },
+  {
+   "path": "logs/p_first_round2.log",
+   "bytes": 1075,
+   "sha256": "db02031d128075b1c9a76837feaaa07a08207e72d488d59aef180340b362fa12"
+  },
+  {
+   "path": "logs/p_first_round3.log",
+   "bytes": 609,
+   "sha256": "1379ec7d2fce245c88fff38f6b4c445ea2310a7340087269a8031a6169c398ae"
+  },
+  {
+   "path": "logs/q1_card_delivery.log",
+   "bytes": 373,
+   "sha256": "b3c391242e4ee26b61f6fc3d7739fad3624485e3bc537b44bf5512e71724d899"
+  },
+  {
+   "path": "logs/q1_deepen.log",
+   "bytes": 31386,
+   "sha256": "cc63f352810bb7bde52fc47f97de1552c4c00ed0c5f6d7ddc4de91f0924141ab"
+  },
+  {
+   "path": "logs/q1_pipeline.log",
+   "bytes": 31709,
+   "sha256": "1e3ec443e5805ade8cfbef18c637ada1916e8bc9a23cfda8835f5a5f3e7a1c7c"
+  },
+  {
+   "path": "logs/q2_debug.log",
+   "bytes": 32031,
+   "sha256": "7bd7f0d6135dd47a9a946274da7fc14ea89ad005e3b8f68b23c6b806c3c73f3b"
+  },
+  {
+   "path": "logs/q2_final.log",
+   "bytes": 66558,
+   "sha256": "ec35edf550b556ad9dda952674cd4fdd7b2ffe223db12700ea4e9acff948304d"
+  },
+  {
+   "path": "logs/q2_pipeline.log",
+   "bytes": 32749,
+   "sha256": "81d9eb891f82d52962bb0868b392844139b921dd605228af7495f70c8ddfd784"
+  },
+  {
+   "path": "logs/q2_rerun_ckpt.log",
+   "bytes": 32031,
+   "sha256": "ef837343a05c8810bf18a65520b32ae4a44a7e1f1f38ee95e9d5e951b1336496"
+  },
+  {
+   "path": "logs/q2_subgraph.log",
+   "bytes": 32200,
+   "sha256": "0d827c7b9e427061dcbd5d9df8b4a6e4e62d02c33fbd7133aa50ceeb12792819"
+  },
+  {
+   "path": "logs/q3_pipeline.log",
+   "bytes": 35663,
+   "sha256": "d585907c81eeade685adc639bafafc2c9abaf924717c0ab343626cbb8525cfbb"
+  },
+  {
+   "path": "logs/review_fixes.log",
+   "bytes": 91048,
+   "sha256": "1eae6af5cd2bffa4158863940eb560d9122de62da0e18dd52862d48c3e708709"
+  },
+  {
+   "path": "data_derived/7csv_NaN处理报告.md",
+   "bytes": 6398,
+   "sha256": "91f627d14c018bf079600f5d4c6708eec2974943cefd0d56c21ae214a437b348"
+  },
+  {
+   "path": "data_derived/OAV_ref锚点表.csv",
+   "bytes": 924,
+   "sha256": "426a4c2036128b8d4b12c757a0e8e660f50a07e497fff773d63b1b56a4232743"
+  },
+  {
+   "path": "data_derived/OAV_ref锚点说明.md",
+   "bytes": 2291,
+   "sha256": "4d4374869f5d5369bdbdc9b6c121a38cb2e5f2bfba7041565f43cf60b470929f"
+  },
+  {
+   "path": "data_derived/scripts/_d7_tmp.pkl",
+   "bytes": 389397,
+   "sha256": "dd4f02b40db01937171a6721833ec205061863d40bb257249d0d298400fb75cc"
+  },
+  {
+   "path": "data_derived/scripts/_recon.npy",
+   "bytes": 3155,
+   "sha256": "1aa396df071d8c8fabcbdc85f7d2140cb48cee4bab80a0ad66456636f51e9f79"
+  },
+  {
+   "path": "data_derived/scripts/_recon_series.csv",
+   "bytes": 1539,
+   "sha256": "d5920150d7135c92d2c36d4d2797f80fe6789f3a65683911d6690848789a089d"
+  },
+  {
+   "path": "data_derived/scripts/task3_finalize.py",
+   "bytes": 2985,
+   "sha256": "7ef031bf2e7e79f18a05b114663d0cafa25115eb046852b03f1e6ea5f1f27629"
+  },
+  {
+   "path": "data_derived/scripts/task3_spearman_verify.py",
+   "bytes": 4505,
+   "sha256": "7e3af17b00ce13b550a29eba4aa9f3fdc346324c63c69a31704b18afb9e1b55c"
+  },
+  {
+   "path": "data_derived/scripts/task4_bridge.py",
+   "bytes": 4486,
+   "sha256": "fcc641c82e4fd991bde2bb82fba187f5b1939bbfaacd7998f699c535b6275da8"
+  },
+  {
+   "path": "data_derived/scripts/task5_7csv_nan.py",
+   "bytes": 2771,
+   "sha256": "f3f8604fb6afd713bab24966a7c9cda3ff2a785ad23d24155dd7fbf5822a05f1"
+  },
+  {
+   "path": "data_derived/scripts/task8_diag.py",
+   "bytes": 1891,
+   "sha256": "50b6b0cb50a1cc6ba2de7d140a700a7fd0fc8196a7698521aaf325eee67292a6"
+  },
+  {
+   "path": "data_derived/scripts/task8_dimension_dict.py",
+   "bytes": 3064,
+   "sha256": "59a0dd8d5d3e3bb16fd8c45e684709fd431efce147444195f1032be938ec5b8e"
+  },
+  {
+   "path": "data_derived/scripts/task8_finalize_dict.py",
+   "bytes": 7317,
+   "sha256": "f2adffef29806eb6da9207118f288ed00f430bc2a41cacc51665be76011796eb"
+  },
+  {
+   "path": "data_derived/命名映射-终版.csv",
+   "bytes": 46104,
+   "sha256": "f11cacb310b2ce60f24c31bc9b9e1556e09d3c6daa2203e8a9463226c1f502a3"
+  },
+  {
+   "path": "data_derived/感官标签桥接表.csv",
+   "bytes": 12358,
+   "sha256": "583abc31fa93eec083e2a718bae6caa8873ed227e8efb9d88fc4f3eae1f126a2"
+  },
+  {
+   "path": "data_derived/文献阈值表.csv",
+   "bytes": 3392,
+   "sha256": "ebce4ae14c8882be16f49e7fc07e9e372bfcf87f317fef711400373280b95d8f"
+  },
+  {
+   "path": "data_derived/映射复核_fuzzy全列扫描.csv",
+   "bytes": 1204,
+   "sha256": "40f32111ab4d79f9463bec74adbed75b55be668c3ee2bb433a368b4564e4be7a"
+  },
+  {
+   "path": "data_derived/映射复核_逐行偏差.csv",
+   "bytes": 20948,
+   "sha256": "8d8de0a469041003c02dc2e08beac51b476866c18aa0c13fb2ff54294f790985"
+  },
+  {
+   "path": "data_derived/映射复核报告.md",
+   "bytes": 3885,
+   "sha256": "2614c41eab0db79a3d13f4556cb009ae14927293fde94db6e6fa04fbf634ac82"
+  },
+  {
+   "path": "data_derived/桥接报告.md",
+   "bytes": 2553,
+   "sha256": "57ec2565a2b6e1db7d15a84f7d9595a5e2b5fb11027a335e033498e516a63e24"
+  },
+  {
+   "path": "data_derived/量纲字典-待检列.csv",
+   "bytes": 105,
+   "sha256": "7abcbbe8d54b5912915a0a9fd003a231666301a81ff89b5d9732e893cb16dec2"
+  },
+  {
+   "path": "data_derived/量纲字典-正式版.csv",
+   "bytes": 53477,
+   "sha256": "a44bedd8978a1489c50df54a65bd64f2a2749261a050192cbad227be88997757"
+  },
+  {
+   "path": "论文v4_全流程/code/make_figA_figB.py",
+   "bytes": 21811,
+   "sha256": "ccd10dce0efae2d1bce38ff6f19a30c726fa1a1efbb378641c75d94a0fc6c82f"
+  },
+  {
+   "path": "论文v4_全流程/code/make_fidelity_table.py",
+   "bytes": 33464,
+   "sha256": "361bd56600f1041914be15e3670f7607724fde8f97c9a719a39cc357c01775bf"
+  },
+  {
+   "path": "论文v4_全流程/code/make_jaccard_random119.py",
+   "bytes": 16816,
+   "sha256": "3d1ce48050cde446e1090ac28829493f532fcb8eef2930d577ec7188b4255acc"
+  },
+  {
+   "path": "论文v4_全流程/code/nn_subsampling_check.py",
+   "bytes": 10923,
+   "sha256": "f68162509b634a2850f842ce007e458f91c83ce0d60be0cb09366080c464d686"
+  },
+  {
+   "path": "论文v4_全流程/code/make_gamma_table.py",
+   "bytes": 5908,
+   "sha256": "c6adab1c7f5d8d8376f6e74ade5878e4afef9fcc16aee23e9a3e417bd8b16dd5"
+  },
+  {
+   "path": "论文v4_全流程/code/q2_repro_audit.py",
+   "bytes": 8297,
+   "sha256": "cc0ab8dc6fda09abe91f065f22d51f3184f99508aeeef29cf6e03b6421ebca03"
+  },
+  {
+   "path": "论文v4_全流程/code/repro_consistency.py",
+   "bytes": 22659,
+   "sha256": "20d00391aea17a1df73f5d47c3466a594e10624836be7a099953f5bd12968c9f"
+  },
+  {
+   "path": "论文v4_全流程/code/build_v4_zip.py",
+   "bytes": 4868,
+   "sha256": "9c48881538cf807accc84d4989dbd1155698f3d7f5c6b3b771561de64276c57a"
+  },
+  {
+   "path": "论文v4_全流程/figures_data/A_灵敏度全景.csv",
+   "bytes": 4132,
+   "sha256": "fd5c4636ece7d09e2822b4c702f117d7a30172c7f7ecea7574997253dc416082"
+  },
+  {
+   "path": "论文v4_全流程/figures_data/B_结构保真散点.csv",
+   "bytes": 7931,
+   "sha256": "8771f6effd77a4169a9ceb75824c2969312f375038b3202d8c4465da1be0d3ba"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4560,
+   "sha256": "c28475fe68adf474938788e1a4617549ff6e2ae331838046e842453b61f09639"
+  }
+ ]
+}

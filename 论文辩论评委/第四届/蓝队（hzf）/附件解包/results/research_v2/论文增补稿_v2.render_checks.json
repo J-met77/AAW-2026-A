@@ -1,0 +1,11 @@
+{
+  "pdf_pages": 12,
+  "nonempty_pages": 12,
+  "source": "output/research_v2/论文增补稿.md",
+  "source_sha256": "73e7ca8374714093c41ba7745646bf2e1500791ee48366fe87b763b8a7fc2022",
+  "renderer_sha256": "7669dfac61de6377a092838e327f9957925ce03755746f036e2a113ff836ca48",
+  "docx": "output/research_v2/论文增补稿_v2.docx",
+  "pdf": "output/research_v2/论文增补稿_v2.pdf",
+  "official_submission": false,
+  "note": "Research handoff, not the teammate manuscript or a signed/submitted competition paper."
+}

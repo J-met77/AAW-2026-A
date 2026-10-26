@@ -1,0 +1,151 @@
+﻿dim,rank,rep,community,expand
+A_malt_all,1,color.EBC.,3,protein.g.L.(+0.43); methylpyrazine(+0.35)
+A_malt_all,2,GFS,56,
+A_malt_all,3,furfural,42,
+A_malt_grain,1,Z.nerolidol,105,
+A_malt_grain,2,furfural,42,
+A_malt_grain,3,beta.phellandrene,20,terpinolene(-0.18); X2.methyl.benzofuran(-0.11)
+A_malt_bread,1,color.EBC.,3,protein.g.L.(+0.26); methylpyrazine(+0.20)
+A_malt_bread,2,X4.ethyl.guaiacol,12,neryl.formate(-0.23); X4.ethyl.phenol(-0.22)
+A_malt_bread,3,furfural,42,
+A_malt_cara,1,color.EBC.,3,protein.g.L.(+0.43); methylpyrazine(+0.29)
+A_malt_cara,2,GFS,56,
+A_malt_cara,3,X4.ethyl.guaiacol,12,neryl.formate(-0.15); X4.ethyl.phenol(-0.15)
+A_malt_burn,1,color.EBC.,3,protein.g.L.(+0.21); methylpyrazine(+0.16)
+A_malt_burn,2,bitterness,34,
+A_malt_burn,3,cis.dihydro.beta.terpineol,19,y.methyl.1.octanol(+0.23); X.E..2.nonenal(+0.10)
+A_hops_all,1,aroma_hops_sum,10,linalool(+0.41); citronellol(+0.35)
+A_hops_all,2,DMS,48,
+A_hops_all,3,cis.dihydro.beta.terpineol,19,X.E..2.nonenal(+0.43); y.methyl.1.octanol(+0.28)
+A_hops_citrus,1,cis.dihydro.beta.terpineol,19,X.E..2.nonenal(+0.31); y.methyl.1.octanol(+0.23)
+A_hops_citrus,2,aroma_hops_sum,10,citronellol(+0.37); linalool(+0.33)
+A_hops_citrus,3,color.EBC.,3,protein.g.L.(-0.26); ethyl.furoate(-0.23)
+A_hops_tropical,1,DMS,48,
+A_hops_tropical,2,n.hexanol,50,
+A_hops_tropical,3,bitterness,34,
+A_hops_noble,1,ethyl_decanoate,97,
+A_hops_noble,2,iron,55,
+A_hops_noble,3,color.EBC.,3,X2.acetylfuran(-0.21); protein.g.L.(-0.16)
+A_hops_woody,1,iron,55,
+A_hops_woody,2,alpha.muurolol,1,alpha.calacorene(+0.27); X2.undecanol(+0.26)
+A_hops_woody,3,color.EBC.,3,methylpyrazine(+0.11); X2.acetylfuran(+0.10)
+A_esters_all,1,n.hexanol,50,
+A_esters_all,2,color.EBC.,3,protein.g.L.(+0.31); X5.methylfurfural(+0.12)
+A_esters_all,3,iron,55,
+A_esters_ethac,1,ethyl_decanoate,97,
+A_esters_ethac,2,ethanol..v.v.,2,ethyl_acetate(+0.36); acetaldehyde(+0.34)
+A_esters_ethac,3,phenethyl_alcohol,51,
+A_esters_isoaa,1,n.hexanol,50,
+A_esters_isoaa,2,ethyl_decanoate,97,
+A_esters_isoaa,3,unfermentables,58,
+A_esters_flower,1,X.E..alpha.ionone,95,
+A_esters_flower,2,X.E..beta.ionone,99,
+A_esters_flower,3,n.hexanol,50,
+A_esters_fruity,1,beta.phellandrene,20,terpinolene(+0.09); X2.methyl.benzofuran(+0.03)
+A_esters_fruity,2,X.E..alpha.ionone,95,
+A_esters_fruity,3,iron,55,
+F_malt_all,1,color.EBC.,3,protein.g.L.(+0.33); methylpyrazine(+0.31)
+F_malt_all,2,X4.ethyl.guaiacol,12,X4.ethyl.phenol(-0.29); neryl.formate(-0.24)
+F_malt_all,3,X.E..alpha.ionone,95,
+F_malt_grain,1,furfural,42,
+F_malt_grain,2,bitterness,34,
+F_malt_grain,3,iron,55,
+F_malt_bread,1,color.EBC.,3,protein.g.L.(+0.21); methylpyrazine(+0.19)
+F_malt_bread,2,CO2.PSI.,57,
+F_malt_bread,3,n.hexanol,50,
+F_malt_cara,1,color.EBC.,3,protein.g.L.(+0.40); methylpyrazine(+0.26)
+F_malt_cara,2,GFS,56,
+F_malt_cara,3,ethanol..v.v.,2,kcalperc(+0.48); acetaldehyde(+0.43)
+F_malt_burn,1,color.EBC.,3,methylpyrazine(+0.23); protein.g.L.(+0.22)
+F_malt_burn,2,bitterness,34,
+F_malt_burn,3,ethyl_decanoate,97,
+F_hops_all,1,bitterness,34,
+F_hops_all,2,cis.dihydro.beta.terpineol,19,X.E..2.nonenal(+0.46); y.methyl.1.octanol(+0.30)
+F_hops_all,3,ethanol..v.v.,2,ethyl_octanoate(+0.50); glycerol(+0.40)
+F_hops_citrus,1,color.EBC.,3,protein.g.L.(-0.30); ethyl.furoate(-0.27)
+F_hops_citrus,2,furfural,42,
+F_hops_citrus,3,cis.dihydro.beta.terpineol,19,y.methyl.1.octanol(+0.19); X.E..2.nonenal(+0.18)
+F_hops_tropical,1,DMS,48,
+F_hops_tropical,2,X6.methyl.5.hepten.2.one,71,
+F_hops_tropical,3,n.hexanol,50,
+F_hops_noble,1,bitterness,34,
+F_hops_noble,2,ethyl_decanoate,97,
+F_hops_noble,3,iron,55,
+F_hops_woody,1,bitterness,34,
+F_hops_woody,2,cis.dihydro.beta.terpineol,19,X.E..2.nonenal(+0.30); y.methyl.1.octanol(+0.20)
+F_hops_woody,3,X.E..alpha.ionone,95,
+F_esters_all,1,n.hexanol,50,
+F_esters_all,2,GFS,56,
+F_esters_all,3,phenethyl_alcohol,51,
+F_esters_ethac,1,ethanol..v.v.,2,ethyl_acetate(+0.50); glycerol(+0.44)
+F_esters_ethac,2,n.hexanol,50,
+F_esters_ethac,3,Z.Z.geranyl.linalool,44,
+F_esters_isoaa,1,n.hexanol,50,
+F_esters_isoaa,2,ethyl_decanoate,97,
+F_esters_isoaa,3,phenethyl_alcohol,51,
+F_esters_flower,1,CO2.PSI.,57,
+F_esters_flower,2,beta.phellandrene,20,terpinolene(+0.18); X2.methyl.benzofuran(+0.05)
+F_esters_flower,3,heptyl.acetate,82,
+F_esters_fruity,1,acetic_acid.g.L.,45,
+F_esters_fruity,2,GFS,56,
+F_esters_fruity,3,X.E..alpha.ionone,95,
+acidity,1,acetic_acid.g.L.,45,
+acidity,2,X4.ethyl.guaiacol,12,X4.ethyl.phenol(+0.41); neryl.formate(+0.40)
+acidity,3,n.hexanol,50,
+bitternes,1,bitterness,34,
+bitternes,2,ethyl_decanoate,97,
+bitternes,3,ethanol..v.v.,2,ethyl_octanoate(+0.59); glycerol(+0.44)
+sweetness,1,GFS,56,
+sweetness,2,iron,55,
+sweetness,3,pentyl.octanoate,0,X1.2.dihydro.8.hydroxy..2E..linalool(-0.34); X2.methylbutyl.octanoate(-0.33)
+X4vg,1,X4VG,24,
+X4vg,2,X4.ethyl.guaiacol,12,neryl.formate(-0.38); X4.ethyl.phenol(-0.32)
+X4vg,3,CO2.PSI.,57,
+diacetyl,1,GFS,56,
+diacetyl,2,pentyl.octanoate,0,X2.methylbutyl.octanoate(-0.25); X1.2.dihydro.8.hydroxy..2E..linalool(-0.24)
+diacetyl,3,beta.phellandrene,20,terpinolene(-0.14); X2.methyl.benzofuran(-0.13)
+dms,1,color.EBC.,3,protein.g.L.(-0.32); X5.methylfurfural(-0.18)
+dms,2,unfermentables,58,
+dms,3,n.hexanol,50,
+metallic,1,iron,55,
+metallic,2,Z.Z.geranyl.linalool,44,
+metallic,3,X4.ethyl.guaiacol,12,neryl.formate(-0.23); X4.ethyl.phenol(-0.09)
+stale_hops,1,X.E..beta.ionone,99,
+stale_hops,2,GFS,56,
+stale_hops,3,X.E..ortho.methoxy.cinnamaldehyde,37,
+t2n,1,aroma_hops_sum,10,linalool(-0.18); X1.alpha.terpineol(-0.12)
+t2n,2,geraniol,87,
+t2n,3,beta.phellandrene,20,terpinolene(-0.17); X2.methyl.benzofuran(-0.10)
+orange,1,aroma_hops_sum,10,X1.alpha.terpineol(+0.21); linalool(+0.18)
+orange,2,ethyl..E..linalool,9,camphor(+0.37); terpinen.4.ol(+0.29)
+orange,3,limonene,76,
+coriander,1,aroma_hops_sum,10,linalool(+0.18); X1.alpha.terpineol(+0.16)
+coriander,2,ethyl..E..linalool,9,terpinen.4.ol(+0.23); camphor(+0.22)
+coriander,3,beta.phellandrene,20,X2.methyl.benzofuran(+0.24); terpinolene(+0.21)
+clove,1,aroma_hops_sum,10,linalool(+0.13); X1.alpha.terpineol(+0.10)
+clove,2,limonene,76,
+clove,3,X4VG,24,
+lactic,1,X.E..alpha.ionone,95,
+lactic,2,X4.ethyl.guaiacol,12,neryl.formate(+0.38); X4.ethyl.phenol(+0.36)
+lactic,3,bitterness,34,
+acetic,1,acetic_acid.g.L.,45,
+acetic,2,geraniol,87,
+acetic,3,X4.ethyl.guaiacol,12,neryl.formate(+0.37); X4.ethyl.phenol(+0.32)
+barnyard,1,GFS,56,
+barnyard,2,n.hexanol,50,
+barnyard,3,iron,55,
+alcohol,1,ethanol..v.v.,2,kcalperc(+0.73); esters_sum(+0.65)
+alcohol,2,ethyl_decanoate,97,
+alcohol,3,CO2.PSI.,57,
+aftertaste,1,ethanol..v.v.,2,ethyl_octanoate(+0.51); glycerol(+0.47)
+aftertaste,2,ethyl_decanoate,97,
+aftertaste,3,color.EBC.,3,protein.g.L.(+0.26); ethyl.furoate(+0.16)
+body,1,ethanol..v.v.,2,kcalperc(+0.69); glycerol(+0.57)
+body,2,color.EBC.,3,protein.g.L.(+0.27); X5.methylfurfural(+0.12)
+body,3,X3.methyl.2.hexanol,6,X4.methyl.1.pentanol(-0.47); n.octanol(-0.37)
+co2,1,CO2.PSI.,57,
+co2,2,ethanol..v.v.,2,ethyl_octanoate(+0.55); ethyl_hexanoate(+0.47)
+co2,3,X3.methyl.2.hexanol,6,ortho.cresol(-0.37); X3.furanmethanol(-0.34)
+overall,1,unfermentables,58,
+overall,2,pentyl.octanoate,0,X2.butyloctanoate(+0.22); ethyl.pentadecanoate(+0.20)
+overall,3,DMS,48,

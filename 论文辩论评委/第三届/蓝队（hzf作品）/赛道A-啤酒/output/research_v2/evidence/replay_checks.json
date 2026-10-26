@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "rerun_exit_zero": true,
+    "all_six_core_outputs_byte_identical": true,
+    "reference_261_unique_nonmissing_keys": true
+  },
+  "core_sha256": {
+    "chemical_dictionary_231.csv": "03b5fbf3be98e02be399ca64ca24b24446cb0a69e6a1dcdb1a74474a11a2ee75",
+    "transform_evidence_70.csv": "4263d4002247a9726f92dce6c029e14329aeac41fb5e16900c30175a9160eef4",
+    "anomaly_review_queue.csv": "06e30f1a33d554a649b498f701e61136db0cdbc0c66c2feec4313a0fd6bbdbc9",
+    "sample_alignment_250.csv": "ec46ae4792d93820a2d97f13dfd112e95b5a94b8f82c6e9c56a06ccd40516be6",
+    "score_identification_gate.json": "8129fdaa8353dc92d0162062b70a0ce6caf9c1d9e704850de0137497ea88deeb",
+    "checks.json": "ddff7b53be1d890fc98b7f648446664873d6deb20dc41d481c3288d5f83b2abf"
+  },
+  "subprocess_command": [
+    "/usr/bin/python3",
+    "赛道A-啤酒/code/research_v2/evidence_audit.py"
+  ],
+  "returncode": 0
+}

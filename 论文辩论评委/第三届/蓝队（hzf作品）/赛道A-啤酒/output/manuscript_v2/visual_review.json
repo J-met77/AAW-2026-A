@@ -1,0 +1,94 @@
+{
+  "status": "pass",
+  "reviewer": "Lead AI agent; not human signoff or external sensory validation",
+  "scope": "Viewed all 16 reading-PDF pages plus first and last source-appendix pages; did not visually inspect all 93 source pages or render in Microsoft Word.",
+  "source_sha256": "1ce0eefa12b67e3b622ff2bbf7ba9cbecc4be7a8a16417264cebc232ba4c63d1",
+  "full_pdf_sha256": "168446830d449ccf07053e86f25eed7f28bbb8516f5c4ec1b211f4b98d35884e",
+  "checked": [
+    "Title/abstract/keywords and unnumbered TOC",
+    "Body starts at centered footer 1",
+    "Native fractions/subscripts/superscripts, no bare TeX fallback",
+    "Larger flow labels and equal-size network with X-only labels",
+    "Six complete figures and three complete tables",
+    "Top3 spans PDF pages 14-15 with repeated header and uncut rows",
+    "Reading/source boundary pages 16-17 and final footer 107"
+  ],
+  "layout_notes": [
+    "Network figure moves as an intact block to the next page, leaving intentional white space on PDF page 7.",
+    "PDF page 16 contains final reproduction commands before the separate source appendix."
+  ],
+  "previews": [
+    {
+      "pdf_page": 1,
+      "preview_sha256": "99f301077aa5a3e42bbb2957a4e4739102efe2dc2d48521e2d98801cf370aef0"
+    },
+    {
+      "pdf_page": 2,
+      "preview_sha256": "f9d172aac8f908fef15fef3378d1044a05aac9e04467a86c3d235ad35869ad1c"
+    },
+    {
+      "pdf_page": 3,
+      "preview_sha256": "a43335333bf8d6014e90edf0ac3986c3948161fd0c7b25334945f8f239788a26"
+    },
+    {
+      "pdf_page": 4,
+      "preview_sha256": "c80b9ed7b53f0f8d2ff3ba8aaf99ba15fe7f1ad25926731a067b156c7efdf211"
+    },
+    {
+      "pdf_page": 5,
+      "preview_sha256": "92ef3e244cee78ebf9fdebe79cec95c0a9510b91979afae538d1936ee38916ba"
+    },
+    {
+      "pdf_page": 6,
+      "preview_sha256": "e7bda7085f6cf75a1f5c942180e2b0895e1b0fb868e0db530cb28c37bcad8e53"
+    },
+    {
+      "pdf_page": 7,
+      "preview_sha256": "b1bdaccd8b638dc63280ee3fac1e348872cab317f3b94f50146bbc3a7eb8d19d"
+    },
+    {
+      "pdf_page": 8,
+      "preview_sha256": "2193d77056c6bfb0fb274b6541006acfa0228347a645ec0a52d8826b84bd22bc"
+    },
+    {
+      "pdf_page": 9,
+      "preview_sha256": "d3c3c2cab60ceefa506e87534acc1cbe03ca9da129dfc6b3c4dffd1a3c12250c"
+    },
+    {
+      "pdf_page": 10,
+      "preview_sha256": "d32da4d57e47eabd585e05aff8df0f0bfe5f285d0315951f8ea887cee82c0b71"
+    },
+    {
+      "pdf_page": 11,
+      "preview_sha256": "a1739fa446920703f77efe1425b381b803c52a806c75f137fd17702cec80801c"
+    },
+    {
+      "pdf_page": 12,
+      "preview_sha256": "66be2d2668132b4fbbf0e71f48541655cb263f1aa80d2e46a1ef7adf75667104"
+    },
+    {
+      "pdf_page": 13,
+      "preview_sha256": "8fcf47c794d15967d74a4aad6219d3d78078184d8d00c19bbef09695d83a936e"
+    },
+    {
+      "pdf_page": 14,
+      "preview_sha256": "35e70b95e990d45ef120440c4a8fada24e76fa13f44eb22444147e28104972f5"
+    },
+    {
+      "pdf_page": 15,
+      "preview_sha256": "d831f3d7dcd8941b5011c89ecaae808d19a01862b2e1f2850c0b1b743dc82b90"
+    },
+    {
+      "pdf_page": 16,
+      "preview_sha256": "d5b628ecdd99e825160e5c429ad1b3c9da789b26c097425635510ad73ff540c0"
+    },
+    {
+      "pdf_page": 17,
+      "preview_sha256": "e013e5ebda71647e9ee79aaf95e66449a3d3967d279bc14f4a8062410eb50cf0"
+    },
+    {
+      "pdf_page": 109,
+      "preview_sha256": "417fc3ea6cda567b023448f1628852a06e173cbbd2215f6d33bb7609c3601172"
+    }
+  ]
+}

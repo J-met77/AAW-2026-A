@@ -1,0 +1,444 @@
+{
+  "tool": "论文v4_全流程\\code\\repro_consistency.py",
+  "tool_version": "1.0",
+  "spec": "论文B验证与审计升级方案 §2.2（重跑一致性报告）+ R8（不虚称；归因不了降级 rtol 命名）",
+  "generated_at": "2026-10-26T00:55:36",
+  "scope": {
+    "work_results": "C:\\Users\\21732\\Desktop\\mathorcup正赛\\A题解法2.0\\工作\\results",
+    "baseline_results": "C:\\Users\\21732\\Desktop\\mathorcup正赛\\A题解法2.0\\基线\\results",
+    "rule": "全部落盘件逐件 SHA256 对账；CSV/JSON/JSON 键豁免口径与 工作\\code\\src\\_drift_check.py 同源"
+  },
+  "comparison_rules": {
+    "IDENTICAL": "SHA256 相等（字节级）",
+    "VALUE-EQUAL": "字节不同、解析后数值全同（CSV 数值列 rtol=0 精确相等；JSON 逐字段双精度位级相等；xlsx 逐单元格）；附字节差逐项归因，未归因者如实标注 rtol-level-consistency",
+    "DIFF-DOCUMENTED": "内容级差异且有既有备案（DG-B2 备案 §三/§四/§六）",
+    "NEW-THIS-ROUND": "本轮 v5.0 审计扩展产物（注产生脚本与种子）",
+    "MISSING": "基线有、工作区缺",
+    "json_exempt_keys": "问题2_汇总.json 剔 spearman_repro_max_raw口径（DG-B2 §四 手工键）；V1_validation.json 剔 Q1 新增 schema 键（解法2.0 §3.1）与 Q2 手工键"
+  },
+  "summary": {
+    "total_files": 56,
+    "identical": 46,
+    "value_equal": 2,
+    "diff_documented": 2,
+    "new_this_round": 6,
+    "missing": 0,
+    "diff_undocumented": 0,
+    "excluded_self": [
+      "reproduction_consistency.json",
+      "审计汇总.md"
+    ],
+    "baseline_files": 51,
+    "work_files_after_exclusion": 56
+  },
+  "files": [
+    {
+      "path": "V1_validation.json",
+      "sha256": "1bd70a91a8ca65e0c3775adf293bfbf512400e69348196c4a648c9709686c0bb",
+      "baseline_sha256": "628bd1f440ad865fac26eb8c13e3de285dc77b7d92c0c93cacbaeeaf21af9dac",
+      "verdict": "DIFF-DOCUMENTED",
+      "attribution": "Q2 复现标签修复+画像区间 v2 口径（DG-B2 备案 §四/§六）：Q2_复现证明 基线[复现偏差异常]→重跑[Spearman 重算偏差≈0]（P0-2 修复本体，数值零变化）；Q3_画像区间中位宽度 基线 0.0（旧值）→重跑 1.0——问题3_生成画像.csv 同源修复的传导键，非漂移；实测字段差证据：.Q2_复现证明: 复现偏差异常 vs Spearman 重算偏差≈0; .Q3_画像区间中位宽度: 0.0 vs 1.0"
+    },
+    {
+      "path": "_q2_ckpt_freq_all.csv",
+      "sha256": "9c94e0e237131ab5de0849dab7787b6b3bec4f0cccccf113a3fee34a60be97a2",
+      "baseline_sha256": "9c94e0e237131ab5de0849dab7787b6b3bec4f0cccccf113a3fee34a60be97a2",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "_q2_ckpt_freq_reps.csv",
+      "sha256": "365c37bad283231217bf8d6360f33805bce40105ee8e14c910f7e34c7adc50b1",
+      "baseline_sha256": "365c37bad283231217bf8d6360f33805bce40105ee8e14c910f7e34c7adc50b1",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "_q2_ckpt_stage2.pkl",
+      "sha256": "a20fbd4d0ca0a0873e672a798a4b1a6972042e1874309058f2eb3168a4ddd3dd",
+      "baseline_sha256": "a20fbd4d0ca0a0873e672a798a4b1a6972042e1874309058f2eb3168a4ddd3dd",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\D1_OAVref敏感性.csv",
+      "sha256": "01ea8c5a963666fd4f6b646224eae2e64f4c5789274163684ffbbd0aa42ebd32",
+      "baseline_sha256": "01ea8c5a963666fd4f6b646224eae2e64f4c5789274163684ffbbd0aa42ebd32",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\D2_V3结构对比.csv",
+      "sha256": "f22bf9a45302ba7adb1936bee159a4df172dcee1487c268a9e4d214bedd5bfbc",
+      "baseline_sha256": "f22bf9a45302ba7adb1936bee159a4df172dcee1487c268a9e4d214bedd5bfbc",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\D3_双轨对照.csv",
+      "sha256": "c4c7f9498d45cd08504157d220cb87f81b1d316b3aaaf1ae46215077ccd12a67",
+      "baseline_sha256": "c4c7f9498d45cd08504157d220cb87f81b1d316b3aaaf1ae46215077ccd12a67",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\D4_断链OAV证据.csv",
+      "sha256": "2b41a4e1c942e20a6c44060f5032281b4210dc56ef26c88017d5cfe0e77d84a4",
+      "baseline_sha256": "2b41a4e1c942e20a6c44060f5032281b4210dc56ef26c88017d5cfe0e77d84a4",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\D5_表面效度热图.csv",
+      "sha256": "bedddceb3159e260e47b05113bd1d74a0ea58ae2bd2a8dfea939f76bf1ac83a5",
+      "baseline_sha256": "bedddceb3159e260e47b05113bd1d74a0ea58ae2bd2a8dfea939f76bf1ac83a5",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\D6_等级分布分锚.csv",
+      "sha256": "a5d48144acb74f40311a96bba0707e3d29f1d0038542f5a498e4e36287f653c7",
+      "baseline_sha256": "a5d48144acb74f40311a96bba0707e3d29f1d0038542f5a498e4e36287f653c7",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\F1a_量纲全景.csv",
+      "sha256": "4f06f9d0d8329d5db0166a974d792fdc3681c9a1834993c473d8ac4c1493a888",
+      "baseline_sha256": "4f06f9d0d8329d5db0166a974d792fdc3681c9a1834993c473d8ac4c1493a888",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\F1b_校准对账.csv",
+      "sha256": "b4db9702966c8d1ace610965cde258409966d8bbabfa3a5d641165b97d06be0d",
+      "baseline_sha256": "b4db9702966c8d1ace610965cde258409966d8bbabfa3a5d641165b97d06be0d",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\F2_网络节点.csv",
+      "sha256": "3c48d17442a12fce94fc13ca699d1a4f399a33bc9d8b6cc138d6c15a0f057d39",
+      "baseline_sha256": "3c48d17442a12fce94fc13ca699d1a4f399a33bc9d8b6cc138d6c15a0f057d39",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\F2_网络边.csv",
+      "sha256": "38f29cbcbc6b42b908f78b53dea243833849b95460cdbafa6432098232365a99",
+      "baseline_sha256": "38f29cbcbc6b42b908f78b53dea243833849b95460cdbafa6432098232365a99",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\F3_Jaccard.csv",
+      "sha256": "4564c0ef217dfacc6c841320799093ddb54487be9229555612c0715e5ea73cd9",
+      "baseline_sha256": "4564c0ef217dfacc6c841320799093ddb54487be9229555612c0715e5ea73cd9",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\F3_稳定性频率.csv",
+      "sha256": "67d883226998cac981715ab213186f7cc62de4dde4089c50e44b901197c6cf68",
+      "baseline_sha256": "67d883226998cac981715ab213186f7cc62de4dde4089c50e44b901197c6cf68",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\F4_锚定分级表.csv",
+      "sha256": "877e694914c75774870e142358cac440f03cad335f328eb7039a31e8727786db",
+      "baseline_sha256": "877e694914c75774870e142358cac440f03cad335f328eb7039a31e8727786db",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\F5_四件套.csv",
+      "sha256": "ac78b428edf1fcd1a854ab6a408d9d0632a90a497dd290b5ac817ad119b6ebf1",
+      "baseline_sha256": "ac78b428edf1fcd1a854ab6a408d9d0632a90a497dd290b5ac817ad119b6ebf1",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\G_resolution三档.csv",
+      "sha256": "e48fcd40959924e1cc7cb02e021642216e06938c228e65cb84ce2c55de26f832",
+      "baseline_sha256": null,
+      "verdict": "NEW-THIS-ROUND",
+      "attribution": "产生脚本 论文v4_全流程\\code\\make_gamma_table.py（探针 _probe_gamma.py 转正，逻辑与断言逐字不变）；γ 为确定性统计量，全程无随机流——不登记种子表行（可复现性由数据与口径不变性保证，幂等重跑逐位一致）"
+    },
+    {
+      "path": "figures_data\\J_random119对照.csv",
+      "sha256": "378a4791f9e041e096c76e22d68057e67511e24b9af85ac6bdd579c597722605",
+      "baseline_sha256": null,
+      "verdict": "NEW-THIS-ROUND",
+      "attribution": "产生脚本 论文v4_全流程\\code\\make_jaccard_random119.py；正式种子 seed_of(17)=17042（217 池随机 119 列子集 ×5 + full217 行，断言 B1–B4 守门）；--portcheck（种子 20261025，双池：r03 原池 a + 本方 217 池 b）已证与 r03 五值实现等价，portcheck 不写盘"
+    },
+    {
+      "path": "figures_data\\J_随机子集对照.csv",
+      "sha256": "420314187d562a95e14328a5e2cec8a0623d81114b0ab64b9dd384afa04ecd94",
+      "baseline_sha256": null,
+      "verdict": "NEW-THIS-ROUND",
+      "attribution": "产生脚本 论文v4_全流程\\code\\jaccard_pool_control.py；r03 种子 20261025 + 本方 217 池（v5.0 Day-1 B7 临时件，保留存档；正式件为 J_random119对照.csv）"
+    },
+    {
+      "path": "figures_data\\NN子抽样检验.csv",
+      "sha256": "5b8bf17b43b2dba1f0fc2602c0a1fa638e94d1a69be16c90e2eed3a1bfbc71df",
+      "baseline_sha256": null,
+      "verdict": "NEW-THIS-ROUND",
+      "attribution": "产生脚本 论文v4_全流程\\code\\nn_subsample_check.py；Brown 交付口径 1000 行子抽样至 {n_g, 6} 行 round2 不变（断言 N1–N3）；种子：生成 rng=default_rng(seed_of(18))=18042、子抽样 default_rng(seed_of(18,1))=18043"
+    },
+    {
+      "path": "figures_data\\S1_层0逐维性能对S3.csv",
+      "sha256": "04a0b1daa4560522d1466e0e170093be83a1cd40631f95f69973a24705a1f435",
+      "baseline_sha256": "04a0b1daa4560522d1466e0e170093be83a1cd40631f95f69973a24705a1f435",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\S2_区间信息量.csv",
+      "sha256": "c5491e9fb796b989fb0882e51a46212eee25d877fe81f12bbc40e1d7ffd98e70",
+      "baseline_sha256": "c5491e9fb796b989fb0882e51a46212eee25d877fe81f12bbc40e1d7ffd98e70",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "figures_data\\S4_质量门覆盖.csv",
+      "sha256": "47ac6159fd4509f0c86e08259e55547474b4765824dfb21f8de03ac79732d0a0",
+      "baseline_sha256": "47ac6159fd4509f0c86e08259e55547474b4765824dfb21f8de03ac79732d0a0",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "nn_subsampling_check.json",
+      "sha256": "b7b91c3e327ea0e6839e468ffe4240e275eb536eb0efec5924c9baaf93bc44d4",
+      "baseline_sha256": null,
+      "verdict": "NEW-THIS-ROUND",
+      "attribution": "产生脚本 论文v4_全流程\\code\\nn_subsampling_check.py；seed_of(18)=18042，每风格 20 次子抽样（ng=n−n//2 行）双层口径：A（硬断言）全部门带 [0.45,2.0] 内 通过；B（中位偏差≤0.05）仅 Tripel 0.0522 未过，按 2026-10-25 总控裁定降格为仅断言 A 并如实记档（verdict=A_PASS_B_FAIL_DOWNGRADED_A_ONLY）"
+    },
+    {
+      "path": "评审补强汇总.json",
+      "sha256": "f0ed719058ff69f907c650ed16f0ec564b2fab7e908b9c2099b10e56b73ee111",
+      "baseline_sha256": "f0ed719058ff69f907c650ed16f0ec564b2fab7e908b9c2099b10e56b73ee111",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题1_内部_三列组.csv",
+      "sha256": "b9fae58e7a8f2433c169a7bb3df8bddde3dd51b4e250750aa1477d6751b44953",
+      "baseline_sha256": "b9fae58e7a8f2433c169a7bb3df8bddde3dd51b4e250750aa1477d6751b44953",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题1_感官评分表.csv",
+      "sha256": "8533e03f15c7a3d082c4ce9533282abb51fbab02bc174fccf0bddf795d5b513d",
+      "baseline_sha256": "8533e03f15c7a3d082c4ce9533282abb51fbab02bc174fccf0bddf795d5b513d",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题1_感官评分表_卡片版.xlsx",
+      "sha256": "4ec96a7c6f3a737de2495c818d880d5b7a08857fc4cd6b0f5db67bd9cee78ad2",
+      "baseline_sha256": "eeb0fa8bccb3cf9b806959fc441968a0a3abe47c6d84990c3f023db22178d758",
+      "verdict": "VALUE-EQUAL",
+      "attribution": "字节差机制（已归因）：zip 共 1009 条目，其中 1008 条逐字节相同（含全部 sheet/样式/字符串表）；docProps/core.xml 仅时间戳差（dcterms:modified 基线 2026-10-24T05:20:15Z vs 工作 2026-10-24T05:49:06Z；即 openpyxl 重跑写盘时刻不同）；单元格值逐格精确一致（251 sheet 全过）"
+    },
+    {
+      "path": "问题1_连续分与区间.csv",
+      "sha256": "b6055d47e796c7c96b9a606cc0a7cf83dc103e081c2718b1e7d628e3532fdb85",
+      "baseline_sha256": "b6055d47e796c7c96b9a606cc0a7cf83dc103e081c2718b1e7d628e3532fdb85",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题1_锚定ρ_风格内敏感性.csv",
+      "sha256": "3bbe1456068170da8f1c5f2883bed45d30a7bee4cdd877209c495c14ffc2d4c7",
+      "baseline_sha256": "3bbe1456068170da8f1c5f2883bed45d30a7bee4cdd877209c495c14ffc2d4c7",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题1_验证族.json",
+      "sha256": "99a4bf57dec6e2ba3024798328b80de5b17d83c14c72760c9a256fa1ca0c0041",
+      "baseline_sha256": "99a4bf57dec6e2ba3024798328b80de5b17d83c14c72760c9a256fa1ca0c0041",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_6csv复算_原始值口径.json",
+      "sha256": "aa72b8565eb482d3d3075d7704662c0a8b51a0b91b7f5493509cc4a52d458add",
+      "baseline_sha256": "aa72b8565eb482d3d3075d7704662c0a8b51a0b91b7f5493509cc4a52d458add",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_6csv复算对照.csv",
+      "sha256": "651524f5d195b7f57717b21378dff330c280b9f0520f27a2fdc74995bf401331",
+      "baseline_sha256": "651524f5d195b7f57717b21378dff330c280b9f0520f27a2fdc74995bf401331",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_Top3回簇展开.csv",
+      "sha256": "c5cf661440ab1ad2bbd7927b4856bcd29b8308e68b0c82b8a31ec06da7f7e027",
+      "baseline_sha256": "c5cf661440ab1ad2bbd7927b4856bcd29b8308e68b0c82b8a31ec06da7f7e027",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_Top3清单.csv",
+      "sha256": "3fd0f49c1f86ebe4c75e3cc7ad19e88aa9be8e888029312f6f200de37b7c1d75",
+      "baseline_sha256": "3fd0f49c1f86ebe4c75e3cc7ad19e88aa9be8e888029312f6f200de37b7c1d75",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_化合物子图敏感性.csv",
+      "sha256": "a51ea93dddafe7cf1bfb6ec2593b82ce36ea8ace4876e717c0d43c21f10f9e02",
+      "baseline_sha256": "a51ea93dddafe7cf1bfb6ec2593b82ce36ea8ace4876e717c0d43c21f10f9e02",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_化合物子图敏感性_汇总.json",
+      "sha256": "4acf42d1771f06adac7ac1582a925bdb45001af098f66f25f29e2e71eb413981",
+      "baseline_sha256": "4acf42d1771f06adac7ac1582a925bdb45001af098f66f25f29e2e71eb413981",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_复现证明_原始值口径.json",
+      "sha256": "c76f1ff1970a9d47a33047fcafd5509d1b09281cc3a01cdc8237ddc9f2d52d9f",
+      "baseline_sha256": "c76f1ff1970a9d47a33047fcafd5509d1b09281cc3a01cdc8237ddc9f2d52d9f",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_方法间Jaccard.csv",
+      "sha256": "4564c0ef217dfacc6c841320799093ddb54487be9229555612c0715e5ea73cd9",
+      "baseline_sha256": "4564c0ef217dfacc6c841320799093ddb54487be9229555612c0715e5ea73cd9",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_汇总.json",
+      "sha256": "1eb454505b54e68e24b66c66956ea13b885321cd07de10572b9540bb03ed94e4",
+      "baseline_sha256": "7a6f20db8b1b38d52cb5a45e953501f7e1a6cda1893846bf085d81b84d9d6919",
+      "verdict": "VALUE-EQUAL",
+      "attribution": "字节差机制（已归因）：共享 13 键逐值位级相等（含浮点 repr 逐字符相同，rtol=0）；仅基线有的键：['spearman_repro_max_raw口径']（审计侧线手工加入，DG-B2 §四 备案：{'spearman_repro_max_raw口径': 6.66e-16}）；键序不同（如 ['note', 'mdi_note'] 的落位两侧不同——基线该键为审计侧线事后补写、居后；工作区为 q2_pipeline.py 重建版脚本输出序）"
+    },
+    {
+      "path": "问题2_稳定性表.csv",
+      "sha256": "67d883226998cac981715ab213186f7cc62de4dde4089c50e44b901197c6cf68",
+      "baseline_sha256": "67d883226998cac981715ab213186f7cc62de4dde4089c50e44b901197c6cf68",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_论证层_维度Top3与origin.csv",
+      "sha256": "749661c0098ec56ad6eee76ecd9b98ed82aaa6f690ac3e342d16fe46922cab5d",
+      "baseline_sha256": "749661c0098ec56ad6eee76ecd9b98ed82aaa6f690ac3e342d16fe46922cab5d",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题2_负强对披露.csv",
+      "sha256": "ec2852b857ab252b901dd388656555b699accde4a8741a4a728d9d07a6ce0092",
+      "baseline_sha256": "ec2852b857ab252b901dd388656555b699accde4a8741a4a728d9d07a6ce0092",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_t2n阈值敏感性.csv",
+      "sha256": "a1d7cdcfe8e1c1800dfca46c6f2f0ef15c60df27aba9b78dec293b736e414e54",
+      "baseline_sha256": "a1d7cdcfe8e1c1800dfca46c6f2f0ef15c60df27aba9b78dec293b736e414e54",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_四件套评估.csv",
+      "sha256": "a811d46cf8b3b39ac275e8b13006fb84ba749dda7d7b5931a94a12184b42fbca",
+      "baseline_sha256": "a811d46cf8b3b39ac275e8b13006fb84ba749dda7d7b5931a94a12184b42fbca",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_基线对照.csv",
+      "sha256": "03d72c99049ebe7610c1b39d57bf9cd348ce23b026d31450c48e910eb97567a1",
+      "baseline_sha256": "03d72c99049ebe7610c1b39d57bf9cd348ce23b026d31450c48e910eb97567a1",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_汇总.json",
+      "sha256": "a89f34cc08985167b5945ee50dd63392940d6c1c5e3a3ee28151c232e6fe2d66",
+      "baseline_sha256": "a89f34cc08985167b5945ee50dd63392940d6c1c5e3a3ee28151c232e6fe2d66",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_生成画像.csv",
+      "sha256": "5f11b8427d80158e7dd8e946461f28e6a121a12e2e141671fb839cb4fd76d7ff",
+      "baseline_sha256": "601b2bfb888e3d72abaca042c57ec1ab354824951c6a83faf94a0869e71f0fbb",
+      "verdict": "DIFF-DOCUMENTED",
+      "attribution": "画像区间中位 0→1.0 预期差异（DG-B2 §六；备案 §三 预期差异条款）：画像段 rng_big 种子修复（hash(st)→_style_ord，P0）后 grade/s_hat/ci_lo/ci_hi 全列重取；基线产生于单次进程的未知 PYTHONHASHSEED 盐、跨进程不可复现；1100 单元（22×50）结构不变，论文数字一律以重跑落盘件为准；实测字段差证据：grade: 最大差 1; s_hat: 最大差 0.484; ci_lo: 最大差 1; ci_hi: 最大差 1"
+    },
+    {
+      "path": "问题3_相关结构保真对照.csv",
+      "sha256": "eb9ec43c2a6dc748efc7e4898cc281134131342d390d23f679a8ec574fa5314b",
+      "baseline_sha256": "00c269836de8e46a78f61d0ec5067328d871ec1b706cf09fb95b20d840d1cb39",
+      "verdict": "NEW-THIS-ROUND",
+      "attribution": "v3 扩列（+copula_heldout/halfsplit_paired；既有 9 列自 v2 起不变）；产生脚本 论文v4_全流程\\code\\make_fidelity_table.py（A7 断言：前 9 列与 v2 落盘逐字段一致）；随机流：生成 rng=42、基线 seed_of(15)、半分裂参照 2026、互斥生成 20261025、互斥分裂 2026（双流例外按 R2 备案）；基线同名件为 v1（6 列）存档（sha256 见 baseline_sha256）+DG-B2 备案"
+    },
+    {
+      "path": "问题3_缺陷约束严格口径.csv",
+      "sha256": "46c45f27ae741e66a71bdfb2ed9d49095a7880aad9fd7fdce990d9a83088a46d",
+      "baseline_sha256": "46c45f27ae741e66a71bdfb2ed9d49095a7880aad9fd7fdce990d9a83088a46d",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_缺陷约束感官级stale_hops.csv",
+      "sha256": "fc2989c1fa9661002fb8a9b0e1681515f0aa1fc0fbf7ee4b0f839f13c3412cad",
+      "baseline_sha256": "fc2989c1fa9661002fb8a9b0e1681515f0aa1fc0fbf7ee4b0f839f13c3412cad",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_质量门覆盖.json",
+      "sha256": "05d1b3d04e4ab78e2d1e2daec1769f0e77dc408fe0712268962c1ad962f07205",
+      "baseline_sha256": "05d1b3d04e4ab78e2d1e2daec1769f0e77dc408fe0712268962c1ad962f07205",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_迁移结果.csv",
+      "sha256": "d3b58cd3f306b397d64b1153e245efe061e5537a2c232e86e56cb5e3a6f63d10",
+      "baseline_sha256": "d3b58cd3f306b397d64b1153e245efe061e5537a2c232e86e56cb5e3a6f63d10",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    },
+    {
+      "path": "问题3_迁移谱.csv",
+      "sha256": "227a9cd22cd7a1344df6bcf6baf7a819feaf76c9a1414e12db19e3de063dbf6d",
+      "baseline_sha256": "227a9cd22cd7a1344df6bcf6baf7a819feaf76c9a1414e12db19e3de063dbf6d",
+      "verdict": "IDENTICAL",
+      "attribution": "字节级一致（SHA256 相等）"
+    }
+  ],
+  "tool_versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "references": [
+    "DG-B2备案_种子可复现性修复与预期差异.md（§三 预期差异 / §四 对账豁免 / §六 执行结果回填）",
+    "工作\\code\\src\\_drift_check.py（51 件对账终态：IDENTICAL 46 / VALUE-EQUAL 2 / 备案差异 3（含本表 DIFF-DOCUMENTED 2）/ 登记 EXTRA 7（5 数据件 + 2 审计件：本件与 审计汇总.md））",
+    "论文B验证与审计升级方案.md §2.2/§2.4、风险条 R8"
+  ],
+  "notes": [
+    "本件与 审计汇总.md 为审计输出件，不参与对账（excluded_self）。",
+    "幂等性：判定/计数/归因对相同输入确定；仅 generated_at 与落盘字节随重跑更新。",
+    "VALUE-EQUAL 两件字节差机制均已逐项归因（时间戳 / 备案手工键+键序），无 rtol 级降格件。"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "publisher_source_sha256": "d883e83c862fd14b487375ddfbabd6260a4aafb6983460402d6f02f7be915d0e",
+  "author_source_sha256": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474",
+  "same_file_bytes": false,
+  "publisher_sheets": 23,
+  "author_sheets": 29,
+  "new_publisher_sheets": [
+    "Figure 5B data for plot",
+    "Sheet2"
+  ],
+  "new_sheet_schemas": {
+    "Figure 5B data for plot": {
+      "shape": [
+        27,
+        8
+      ],
+      "columns": [
+        "SetName",
+        "CleanName",
+        "y_position",
+        "pval",
+        "annotation",
+        "Control",
+        "Spiked",
+        "Style"
+      ],
+      "interpretation": "Figure 5B aggregated plot proportions/p-values; not individual 250-beer x 50-target original scores"
+    },
+    "Sheet2": {
+      "shape": [
+        0,
+        0
+      ],
+      "columns": [],
+      "interpretation": "manual review required"
+    }
+  },
+  "author_only_sheets": [
+    "Supplementary File S3",
+    "Supplementary Table S1",
+    "Supplementary Table S2",
+    "Supplementary Table S3",
+    "Supplementary Table S4",
+    "Supplementary Table S5",
+    "Supplementary Table S6",
+    "Supplementary Table S7"
+  ],
+  "core_comparisons": [
+    {
+      "sheet": "Supplementary File S1",
+      "shape_without_beer_key": [
+        250,
+        233
+      ],
+      "same_columns": true,
+      "same_numeric_missing_mask": true,
+      "max_numeric_abs_difference": 0.0,
+      "same_styles": true,
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM12_ESM.xlsx",
+      "date": "2026-10-23"
+    },
+    {
+      "sheet": "Supplementary File S4",
+      "shape_without_beer_key": [
+        250,
+        52
+      ],
+      "same_columns": true,
+      "same_numeric_missing_mask": true,
+      "max_numeric_abs_difference": 0.0,
+      "same_styles": true,
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM12_ESM.xlsx",
+      "date": "2026-10-23"
+    },
+    {
+      "sheet": "Supplementary File S7",
+      "shape_without_beer_key": [
+        250,
+        188
+      ],
+      "same_columns": true,
+      "same_numeric_missing_mask": true,
+      "max_numeric_abs_difference": 0.0,
+      "same_styles": true,
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM12_ESM.xlsx",
+      "date": "2026-10-23"
+    },
+    {
+      "sheet": "Calibrated chemical dataset",
+      "shape_without_beer_key": [
+        250,
+        72
+      ],
+      "same_columns": true,
+      "same_numeric_missing_mask": true,
+      "max_numeric_abs_difference": 0.0,
+      "same_styles": true,
+      "source_url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41467-024-46346-0/MediaObjects/41467_2024_46346_MOESM12_ESM.xlsx",
+      "date": "2026-10-23"
+    }
+  ]
+}

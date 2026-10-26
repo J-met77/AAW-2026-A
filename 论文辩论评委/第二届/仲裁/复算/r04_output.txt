@@ -1,0 +1,686 @@
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:239: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:240: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = np.power(10.0, v)
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:242: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[col] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\蓝队专用\交付包\code\src\common.py:248: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[col] = np.log10(np.maximum(arg, eps))
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:83: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = v            # 已在 log10 空间
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:84: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = 10.0 ** v    # 原生单位浓度
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:87: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xc[c] = v
+C:\Users\21732\Desktop\论文辩论评委\第二届\红队专用\交付包\code\src\common.py:88: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  Xn[c] = np.log10(v.clip(lower=0) + eps)
+[r04] A代表池 47 列；B代表池 119 列
+
+[#10] ENet–GBM Top-3 Jaccard（50维平均）：
+  ①A规格×A池47: 0.3080
+  ②A规格×B池119: 0.2420
+  ③B规格×B池119: 0.2360
+  ④B规格×A池47: 0.3060
+
+  对账：A落盘去共线后ENet_GBM=0.308；B落盘去共线后EN~MDI=0.238
+[r04] 用时 162.9s

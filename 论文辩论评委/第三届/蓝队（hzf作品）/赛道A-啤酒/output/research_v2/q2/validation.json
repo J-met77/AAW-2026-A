@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": [
+    "protocol_sources_inputs_and_scientific_artifact_hashes",
+    "all_frozen_legacy_paper_and_official_attachment_fingerprints_preserved",
+    "full_effects_independent_dummy_projection_normal_equations_all_50_top3_and_signs",
+    "all_400_bootstrap_indices_seeds_strata_and_180000_logged_selections_frequencies",
+    "six_bootstrap_fits_replayed_and_all_reference_complete_link_group_diameters",
+    "all_rebuilt_group_matches_uncertainty_fields_and_fixed_matched_any_member_frequencies",
+    "all_five_forests_train_preprocessing_oof_predictions_and_all_permutation_impacts_replayed",
+    "every_permutation_row_mapping_effective_counts_singletons_negative_impacts_and_exact_rng",
+    "nonlinear_long_tables_all_chemical_priors_source_urls_and_negative_results_retained"
+  ],
+  "n_checks": 9,
+  "n_candidates": 217,
+  "n_targets": 50,
+  "n_primary_top3": 150,
+  "bootstrap_selection_rows": 180000,
+  "bootstrap_fit_replays": 6,
+  "bootstrap_group_match_rows": 216400,
+  "permutation_mapping_rows": 99750,
+  "permutation_models_replayed": 5,
+  "permutation_items_replayed": 1995,
+  "independently_recounted_changed_cells": 61393,
+  "normal_equation_max_residual": 9.947598300641403e-14,
+  "group_matching_max_error": 1.1102230246251565e-16,
+  "permutation_impact_max_error": 0.0,
+  "protocol_sha256": "640a7fc1358b7b29383eef662b9b4d7bc993708601ef186be262856a5aa7a524",
+  "validator_sha256": "0408790c7be50d9bc425566bd457f392a04a94c6297b8ba44942b9d8757a9ff3",
+  "elapsed_seconds": 14.67991590499878,
+  "boundary": "Same-sample numerical validation only; not external, causal, chemical efficacy or sensory validation."
+}

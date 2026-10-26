@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-23",
+  "bounded_scope": "Original Nature Communications article DOI 10.1038/s41467-024-46346-0; exact supplement links from publisher page; six selected relevant assets; all public text/code files offered by linked Zenodo concept versions API. No unrestricted web crawling.",
+  "requests": [
+    {"url":"https://www.nature.com/articles/s41467-024-46346-0", "locator":"Supplementary information and Source Data exact links", "date":"2026-10-23"},
+    {"url":"https://zenodo.org/api/records/10653704/versions", "locator":"hits.total, records.id/access_right/files", "date":"2026-10-23"}
+  ],
+  "web_queries": [
+    {"query":"\"Raw_Sensory_data_Trained_panel.csv\"", "date":"2026-10-23", "outcome":"Bounded returned search results did not identify an additional exact-file source. Irrelevant sensory datasets were not opened. Not a universal absence claim."},
+    {"query":"\"Predicting and improving complex beer flavor\" \"github\" \"data\"", "date":"2026-10-23", "outcome":"Bounded returned results pointed to the original Zenodo/article or unrelated citations, not a newly verified author raw-panel repository. No contest-solution results were opened."}
+  ],
+  "restrictions": ["No author/organizer contact", "No private data upload or query string", "No restricted-access request or bypass for Zenodo 10441669", "No author code or pickle execution", "No task1 rerun, accepted-gate edit, or frozen-protocol edit"],
+  "run_history": [
+    {"command":"/usr/bin/python3 赛道A-啤酒/code/research_v2/evidence_extra_fetch.py", "exit":0},
+    {"command":"/usr/bin/python3 赛道A-啤酒/code/research_v2/evidence_extra_audit.py", "exit":1, "cause":"Publisher Source Data includes physically empty Sheet2; openpyxl read-only sheet[1] raised IndexError.", "resolution":"Use next(iter_rows(..., values_only=True), ()) for empty-safe header inspection; no scientific judgement changed."},
+    {"command":"/usr/bin/python3 赛道A-啤酒/code/research_v2/evidence_extra_audit.py", "exit":0, "result":"5/5 checks passed; accepted task1 artifacts and frozen protocol unchanged."}
+  ],
+  "remaining_scope_limits": ["PDF text extracted with pypdf; no exhaustive OCR of every embedded figure image", "No exhaustive search of every author account or unlinked repository", "Related older Zenodo record is restricted and exposes no public files in current API", "Numerical fit of aggregate membership/weights deliberately not treated as formula evidence"]
+}

@@ -1,0 +1,17 @@
+main 1 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8603161249640899}
+calibration 1 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8462545009582537}
+finished outer fold 1 elapsed 64.83
+main 2 winner {'candidate': 'GroupedET', 'leaf': 3, 'score': -0.8538716275845474}
+calibration 2 winner {'candidate': 'GroupedET', 'leaf': 3, 'score': -0.8871277332092875}
+finished outer fold 2 elapsed 118.32
+main 3 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8731685945792856}
+calibration 3 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8549096103092965}
+finished outer fold 3 elapsed 184.61
+main 4 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8212386384442126}
+calibration 4 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8330434577317133}
+finished outer fold 4 elapsed 251.28
+main 5 winner {'candidate': 'GroupedET', 'leaf': 3, 'score': -0.8598980674501627}
+calibration 5 winner {'candidate': 'ChemET', 'leaf': 3, 'score': -0.9262036725168388}
+finished outer fold 5 elapsed 304.92
+deployment 0 winner {'candidate': 'IndividualET', 'leaf': 3, 'score': -0.8223298300591759}
+Q1 DONE {"runtime_seconds": 349.48901104927063, "winners": ["IndividualET", "GroupedET", "IndividualET", "IndividualET", "GroupedET"], "primary": 0.8613761132473698, "coverage": 0.89104}

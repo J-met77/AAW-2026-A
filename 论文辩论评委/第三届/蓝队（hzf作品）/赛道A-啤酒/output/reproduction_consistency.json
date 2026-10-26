@@ -1,0 +1,55 @@
+{
+  "same_seed_reproduction": "passed",
+  "numeric_rtol": 1e-10,
+  "numeric_atol": 1e-12,
+  "artifacts": [
+    {
+      "artifact": "q1/metrics.csv",
+      "rows": 5,
+      "columns": 9,
+      "reproduced": true
+    },
+    {
+      "artifact": "q1/predictions_oof_standardized.csv",
+      "rows": 250,
+      "columns": 53,
+      "reproduced": true
+    },
+    {
+      "artifact": "q2/top3_all_50_dimensions.csv",
+      "rows": 150,
+      "columns": 26,
+      "reproduced": true
+    },
+    {
+      "artifact": "q3/generated_profiles.csv",
+      "rows": 600,
+      "columns": 233,
+      "reproduced": true
+    },
+    {
+      "artifact": "q3/transferred_profiles.csv",
+      "rows": 11,
+      "columns": 234,
+      "reproduced": true
+    },
+    {
+      "artifact": "q3/secondary_surrogate_safe_audit.csv",
+      "rows": 11,
+      "columns": 10,
+      "reproduced": true
+    },
+    {
+      "artifact": "q3/metrics_summary.csv",
+      "rows": 6,
+      "columns": 26,
+      "reproduced": true
+    },
+    {
+      "artifact": "q3/split_membership.csv",
+      "rows": 2250,
+      "columns": 6,
+      "reproduced": true
+    }
+  ]
+}

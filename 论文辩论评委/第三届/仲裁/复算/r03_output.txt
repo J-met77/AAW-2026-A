@@ -1,0 +1,6 @@
+random119 subset 0 EN~MDI Jaccard: 0.252
+random119 subset 1 EN~MDI Jaccard: 0.216
+random119 subset 2 EN~MDI Jaccard: 0.2
+random119 subset 3 EN~MDI Jaccard: 0.166
+random119 subset 4 EN~MDI Jaccard: 0.21
+random119 mean: 0.209 vs decorrelated119=0.238 vs full217=0.174

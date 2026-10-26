@@ -1,0 +1,336 @@
+===== 第214页 =====
+import zipfile
+src = zipfile.ZipFile(xlsx_path, "r")
+entries = {n: src.read(n) for n in src.namelist()}
+src.close()
+# sheet 名→序：openpyxl 按创建顺序写sheet1.xml..（夹具簿成立）
+wb_xml = entries["xl/workbook.xml"].decode("utf-8")
+order = re.findall(r'<sheet [^>]*?name="([^"]+)"[^>]*/>', wb_xml)
+by_sheet = {}
+for cell, val in cache.items():
+by_sheet.setdefault(cell[0], {})[cell[1]] = val
+for sheet_name, cells in by_sheet.items():
+idx = order.index(sheet_name) + 1
+key = f"xl/worksheets/sheet{idx}.xml"
+xml = entries[key].decode("utf-8")
+for ref, val in cells.items():
+if val is None:
+continue
+pat = re.compile(r'(<c r="%s"[^>]*>)(<f>[^<]*</f>)(?:<v></v>)?(</c>)' % ref)
+xml = pat.sub(lambda m: f"{m.group(1)}{m.group(2)}<v>{val}</v>{m.group(3)}", xml)
+entries[key] = xml.encode("utf-8")
+with zipfile.ZipFile(xlsx_path, "w", zipfile.ZIP_DEFLATED) as z:
+for n, data in entries.items():
+z.writestr(n, data)
+def _build_mini_template(path):
+"""迷你summary 模板：表头+一行公式（barnyard 故意错线$AG$76，复刻真实模板）。"""
+wb = openpyxl.Workbook()
+ws = wb.active
+ws.title = "summary"
+ws.cell(row=1, column=1, value="Beer")
+for j, (_, rownum, dim, _, disp) in enumerate(MINI_MAP, start=2):
+ws.cell(row=1, column=j, value=dim)
+ws.cell(row=1, column=len(MINI_MAP) + 2, value="comments")
+for j, (_, rownum, dim, _, disp) in enumerate(MINI_MAP, start=2):
+ref_row = 76 if dim == "barnyard" else rownum
+# 模板错线
+ws.cell(row=2, column=j, value=f"=beer_1!${disp}${ref_row}")
+ws.cell(row=2, column=len(MINI_MAP) + 2, value="=beer_1!$S$93")
+path = Path(path)
+path.parent.mkdir(parents=True, exist_ok=True)
+wb.save(path)
+return path
+def _mini_fixture(tmp, errors=None, n_cards=2):
+"""整套迷你夹具：machine/interval/card xlsx/template/card_map。"""
+import numpy as np
+import pandas as pd
+results = Path(tmp) / "results"
+results.mkdir(parents=True, exist_ok=True)
+rng = np.random.default_rng(2382)
+machine = pd.DataFrame(
+{d: rng.integers(0, 7, n_cards) for d in MINI_MACHINE_DIMS})
+machine.insert(0, "beer", [f"b{i}" for i in range(1, n_cards + 1)])
+fx.write_csv(machine, results / "问题1_感官评分表.csv")
+interval = pd.DataFrame({"beer": machine["beer"]})
+for d in MINI_MACHINE_DIMS:
+interval[f"{d}_s"] = machine[d].astype(float)
+interval[f"{d}_ci_lo"] = np.clip(machine[d] - 1, 0, 6)
+210
+
+===== 第215页 =====
+interval[f"{d}_ci_hi"] = np.clip(machine[d] + 1, 0, 6)
+for a in ("A_acetaldehyde", "F_acetaldehyde"):
+g = rng.integers(0, 7, n_cards)
+interval[f"{a}_等级"] = g
+interval[f"{a}_s"] = g.astype(float)
+interval[f"{a}_ci_lo"] = np.clip(g - 1, 0, 6)
+interval[f"{a}_ci_hi"] = np.clip(g + 1, 0, 6)
+interval[f"{a}_note"] = fx.APPENDIX_NOTE
+fx.write_csv(interval, results / "问题1_连续分与区间.csv")
+card_map = pd.DataFrame(MINI_MAP, columns=["块", "行号", "归一维度名", "行类型", "显示格列"])
+card = build_card_book(Path(tmp) / "card.xlsx", machine, interval,
+errors=errors, n_cards=n_cards)
+template = _build_mini_template(Path(tmp) / "template_mini.xlsx")
+return results, card, template, card_map
+class T31P06b(unittest.TestCase):
+"""T31 P06b：251 sheet/Beer# 序列/52 显示格/勾位/子项标记/summary 公式镜像+缓存值。"""
+def setUp(self):
+self.tmp = Path(tempfile.mkdtemp(prefix="p06b_t31_"))
+def _check(self, errors=None):
+import p_first_round as pfr
+results, card, template, card_map = _mini_fixture(self.tmp / _nk(errors), errors=errors)
+return pfr.check_p06b(card_path=card, results=results,
+card_map=card_map, template_path=template)
+def test_golden_pass(self):
+checks = self._check()
+fails = [c for c in checks if c["status"] != "PASS"]
+self.assertEqual(fails, [], f"好件不应FAIL: {fails}")
+def test_wrong_tick_fails(self):
+checks = self._check({"wrong_tick": (1, "body")})
+self.assertTrue(any("勾位" in c["check"] for c in checks if c["status"] == "FAIL"))
+def test_zero_grade_ticked_fails(self):
+# 造一张body=0 的卡（直接用错误注入：0 分勾0 格）
+checks = self._check({"tick_zero": (1, "body")})
+self.assertTrue(any("勾位" in c["check"] for c in checks if c["status"] == "FAIL"))
+def test_subitem_marker_fails(self):
+checks = self._check({"subitem_marker": (2, "A_malt_grain")})
+self.assertTrue(any("子项" in c["check"] for c in checks if c["status"] == "FAIL"))
+def test_cache_value_fails(self):
+checks = self._check({"cache": (1, "body", 9)})
+self.assertTrue(any("缓存" in c["check"] for c in checks if c["status"] == "FAIL"))
+def test_cache_zero_vs_display_none_passes(self):
+"""致命#4 回归：子项未出现格显示None、B2 注入缓存0 →判等PASS（Excel 空引用显示0）。"""
+checks = self._check({"cache_none": (1, "A_malt_grain", 0)})
+cache_checks = [c for c in checks if "缓存" in c["check"]]
+self.assertTrue(cache_checks)
+self.assertTrue(all(c["status"] == "PASS" for c in cache_checks),
+str(cache_checks))
+def test_missing_sheet_fails(self):
+211
+
+===== 第216页 =====
+checks = self._check({"missing_sheet": True})
+self.assertTrue(any("sheet" in c["check"].lower() for c in checks if c["status"] == "FAIL"))
+def test_barnyard_fix_enforced(self):
+"""summary barnyard 列公式必须=$AG$90（模板错线$AG$76 唯一修正）。"""
+import p_first_round as pfr
+results, card, template, card_map = _mini_fixture(self.tmp / "bf")
+checks = pfr.check_p06b(card_path=card, results=results,
+card_map=card_map, template_path=template)
+self.assertTrue(all(c["status"] == "PASS" for c in checks
+if "summary" in c["check"]))
+# 坏件：把barnyard 公式改回模板错线
+import openpyxl
+wb = openpyxl.load_workbook(card)
+wb["summary"].cell(row=2, column=1 + 1 + MINI_MAP.index(
+[m for m in MINI_MAP if m[2] == "barnyard"][0]) - 1 + 1,
+value="=beer_1!$AG$76")
+wb.save(card)
+checks2 = pfr.check_p06b(card_path=card, results=results,
+card_map=card_map, template_path=template)
+self.assertTrue(any("summary" in c["check"] and "公式" in c["check"]
+for c in checks2 if c["status"] == "FAIL"))
+class T31Run(unittest.TestCase):
+"""T31 P11+run 聚合：黄金好件全PASS 退出0；坏件逐项FAIL 退出1；报告JSON schema。"""
+def setUp(self):
+self.tmp = Path(tempfile.mkdtemp(prefix="run_t31_"))
+def _env(self, banned_word=None, m7_mismatch=False):
+"""黄金环境：results（Q1/Q2/Q3+m7）+迷你卡片+合规src。"""
+import m7_summary as m7
+results = self.tmp / ("results_" + _nk(banned_word) + str(m7_mismatch))
+fx.write_q1_results(results, n_beers=2, dims=MINI_MACHINE_DIMS)
+fx.write_q2_results(results)
+fx.write_q3_results(results)
+# 机读/区间层以迷你卡片同源夹具覆写（等级与卡片逐格一致）
+results2, card, template, card_map = _mini_fixture(self.tmp / ("cards_" + _nk(banned_word)))
+for f in ("问题1_感官评分表.csv", "问题1_连续分与区间.csv"):
+fx.write_csv(fx.read_csv(results2 / f), results / f)
+m7.run(results=results, out=results)
+if m7_mismatch:
+j = fx.read_json(results / "m7_关键数字底表.json")
+j["Q2"]["社区数"]["数值"] = 999
+# 与问题2_汇总.json 不符
+fx.write_json(j, results / "m7_关键数字底表.json")
+if banned_word:
+(results / "复盘.md").write_text("这里出现禁词：" + banned_word, encoding="utf-8")
+src = _write_p04_src(self.tmp / ("src_" + _nk(banned_word)), good=True)
+return results, card, template, card_map, src
+def test_golden_run_exit0_and_report_schema(self):
+import p_first_round as pfr
+results, card, template, card_map, src = self._env()
+code = pfr.run(results=results, src_dir=src, card_path=card,
+card_map=card_map, template_path=template,
+dims=MINI_MACHINE_DIMS, expected_rows=2,
+review_dir=self.tmp / "评审", out_report=None)
+self.assertEqual(code, 0)
+212
+
+===== 第217页 =====
+rep = fx.read_json(results / "P_first_round_校验报告.json")
+for k in ("P04", "P06", "P06b", "P11", "summary"):
+self.assertIn(k, rep)
+self.assertTrue(rep["summary"]["pass"])
+self.assertEqual(rep["summary"]["n_fail"], 0)
+v1 = self.tmp / "评审" / "V1_validation验证族总表.md"
+self.assertTrue(v1.exists() and v1.stat().st_size > 0)
+def test_banned_word_exit1(self):
+import p_first_round as pfr
+for w in fx.__dict__.get("BANNED", ["赛题错误", "题目错误", "声明错误", "不实"]):
+results, card, template, card_map, src = self._env(banned_word=w)
+code = pfr.run(results=results, src_dir=src, card_path=card,
+card_map=card_map, template_path=template,
+dims=MINI_MACHINE_DIMS, expected_rows=2,
+review_dir=self.tmp / "评审2", out_report=None)
+self.assertEqual(code, 1, f"禁词{w} 应退出1")
+rep = fx.read_json(results / "P_first_round_校验报告.json")
+self.assertFalse(rep["summary"]["pass"])
+def test_m7_mismatch_exit1(self):
+import p_first_round as pfr
+results, card, template, card_map, src = self._env(m7_mismatch=True)
+code = pfr.run(results=results, src_dir=src, card_path=card,
+card_map=card_map, template_path=template,
+dims=MINI_MACHINE_DIMS, expected_rows=2,
+review_dir=self.tmp / "评审3", out_report=None)
+self.assertEqual(code, 1)
+rep = fx.read_json(results / "P_first_round_校验报告.json")
+self.assertTrue(any(c["status"] == "FAIL" for c in rep["P11"]))
+def test_missing_inputs_exit2(self):
+import p_first_round as pfr
+empty = self.tmp / "empty_results"
+empty.mkdir()
+code = pfr.run(results=empty, src_dir=self.tmp / "no_src",
+card_path=self.tmp / "no_card.xlsx",
+card_map=self.tmp / "no_map.csv",
+template_path=self.tmp / "no_tpl.xlsx",
+review_dir=self.tmp / "评审4", out_report=None)
+self.assertEqual(code, 2)
+def _nk(obj) -> str:
+"""临时目录名键（避免重复setUp 覆盖）。"""
+import hashlib
+return hashlib.md5(repr(obj).encode("utf-8")).hexdigest()[:8]
+if __name__ == "__main__":
+unittest.main()
+代码27
+tests/test_p_first_round.py
+# -*- coding: utf-8 -*-
+"""MOD-09 §六测试seam：run.sh 语法/分段序+ requirements 版本一致性+ 测试库收集。
+T32：编排底座（S-1 bash -n+dry 分段序；S-2 requirements￿实装版本；S-3 全库收集过）。
+注：pytest 未装机（沙箱环境），S-3 以unittest TestLoader 等价实现（偏离登记于D7 报告）。
+213
+
+===== 第218页 =====
+"""
+import re
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+CODE = HERE.parent
+SRC = CODE / "src"
+if str(SRC) not in sys.path:
+sys.path.insert(0, str(SRC))
+RUN_SH = CODE / "run.sh"
+REQUIREMENTS = CODE / "requirements.txt"
+STAGE_ORDER = [
+"s1_量纲字典.py", "s2_命名映射终版.py", "s3_感官桥接.py",
+"s4_nan报告.py", "s5_常量表.py",
+"q1_pipeline.py", "q1_delivery.py", "q1_card_delivery.py", "q1_deepen.py",
+"q2_pipeline.py", "q3_pipeline.py",
+"figures_export.py", "figures_render.py", "figures_flow.py",
+"figures_deepen.py", "m7_summary.py", "p_first_round.py",
+]
+EXPECTED_REQUIREMENTS = """pandas==3.1.0
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+openpyxl==3.1.5
+networkx==3.7
+igraph==1.0.0
+leidenalg==0.12.0
+joblib==1.6.0
+matplotlib>=3.10,<3.11
+"""
+class T32RunSh(unittest.TestCase):
+"""T32 编排底座：run.sh 语法/序/续跑注释/引号纪律+ requirements 锁定+ 收集。"""
+def test_run_sh_exists_and_bash_n_passes(self):
+self.assertTrue(RUN_SH.exists(), "缺run.sh")
+r = subprocess.run(["bash", "-n", str(RUN_SH)], capture_output=True, text=True)
+self.assertEqual(r.returncode, 0, r.stderr)
+def test_step_order_and_set_euo(self):
+text = RUN_SH.read_text(encoding="utf-8")
+self.assertIn("set -euo pipefail", text)
+pos = -1
+for step in STAGE_ORDER:
+i = text.find(step)
+self.assertGreater(i, pos, f"{step} 未按执行序出现（或缺失）")
+pos = i
+def test_q2_checkpoint_note_and_quoting(self):
+text = RUN_SH.read_text(encoding="utf-8")
+self.assertIn("检查点", text)
+self.assertIn("问题2_bootstrap检查点.pkl", text)
+214
+
+===== 第219页 =====
+# 全角括号路径整体双引号（开工§五）：python 调用行必须带双引号
+for m in re.finditer(r"python\s+([^&|;]+)", text):
+arg = m.group(1).strip()
+self.assertTrue(arg.startswith('"'), f"python 参数未整体加双引号: {arg}")
+self.assertTrue(arg.endswith('"') or '"$' in arg or arg.count('"') >= 2,
+f"python 参数引号不闭合: {arg}")
+def test_requirements_exact_lock(self):
+self.assertEqual(REQUIREMENTS.read_text(encoding="utf-8").strip(),
+EXPECTED_REQUIREMENTS.strip())
+def test_requirements_match_installed_versions(self):
+import matplotlib
+import numpy
+import openpyxl
+import pandas
+import scipy
+import sklearn
+pins = dict(
+line.split("==") for line in
+REQUIREMENTS.read_text(encoding="utf-8").strip().splitlines() if "==" in line)
+self.assertEqual(pins["pandas"], pandas.__version__)
+self.assertEqual(pins["numpy"], numpy.__version__)
+self.assertEqual(pins["scipy"], scipy.__version__)
+self.assertEqual(pins["scikit-learn"], sklearn.__version__)
+self.assertEqual(pins["openpyxl"], openpyxl.__version__)
+self.assertGreaterEqual(matplotlib.__version__, "3.10")
+self.assertLess(matplotlib.__version__, "3.11")
+def test_unittest_library_collects(self):
+"""S-3 等价：unittest TestLoader 本包测试库可加载（全库收集归T35 集成门，
+B/C 在途件不作为本包底座的稳定性条件）。"""
+loader = unittest.TestLoader()
+suite = loader.discover(str(HERE), pattern="test_*.py")
+mine = ("test_figures", "test_m7_summary", "test_p_first_round", "test_run_sh")
+import importlib
+total = 0
+for name in mine:
+m = importlib.import_module(name)
+total += loader.loadTestsFromModule(m).countTestCases()
+self.assertGreaterEqual(total, 50)
+my_errors = [e for e in loader.errors if any(name in e for name in mine)]
+self.assertEqual(my_errors, [], str(my_errors))
+_ = suite
+if __name__ == "__main__":
+unittest.main()
+代码28
+tests/test_run_sh.py
+A8
+复现说明
+软件环境。Python 3，依赖锁定于code/requirements.txt：pandas 3.1.0、NumPy 2.5.4、
+SciPy 1.18.1、scikit-learn 1.9.1、openpyxl 3.1.5、NetworkX 3.7、igraph 1.0.0、leidenalg 0.12.0、
+215
+
+===== 第220页 =====
+joblib 1.6.0、matplotlib 3.10；编排用bash；论文排版用xelatex（TeX Live 2026）。
+执行命令。进入code/ 目录后：./run.sh 全序执行（阶段1 考据→阶段2 三问→阶段
+3 图表→阶段4 校验门）；./run.sh --stage n 单跑某阶段；--skip-stage1 跳过已完
+成的考据。问题2 中断后重跑自动从results/问题2_bootstrap 检查点.pkl 断点续
+跑（删去该件即全量重来）；任一步退出码非零即断流，不进入下一阶段。
+产物与对账。全序产出于data_derived/（考据六件）、results/（三问件族与
+figures_data/ 19 契约件）及论文/figures/（15 图，PDF+PNG）。论文正文一切数字
+以《数字底表》（240 条，每条含出处文件与字段路径）为唯一对账接口；首轮全序实测
+约1 小时46 分（表A2）。
+216

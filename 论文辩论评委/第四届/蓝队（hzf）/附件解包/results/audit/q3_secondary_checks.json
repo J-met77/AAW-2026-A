@@ -1,0 +1,8 @@
+{
+  "n_nonzero": 7,
+  "n_fallback": 4,
+  "proxy_nonincrease": 11,
+  "max_proxy_delta": 0.0,
+  "fallback_exact_original": true,
+  "stale_hops_oof_r2": 0.0129442782350134
+}

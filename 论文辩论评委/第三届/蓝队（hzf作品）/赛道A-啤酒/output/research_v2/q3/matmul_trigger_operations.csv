@@ -1,0 +1,5 @@
+operation,left_shape,right_shape,max_abs_left,max_abs_right,conservative_product_magnitude_bound,all_inputs_outputs_finite,passed,numpy_vs_einsum_max_abs_error,dgemm_vs_einsum_max_abs_error
+Logistic_B_C_retained_G_scores_split8,"[317, 231]","[231, 22]",23.59288701319738,0.12434866574708806,677.6948689001789,True,True,7.993605777301127e-15,7.993605777301127e-15
+LedoitWolf_residual_crossproduct_B_split8,"[231, 84]","[84, 231]",7.957697894706271,7.957697894706271,5319.29628580666,True,True,0.0,0.0
+LedoitWolf_squared_crossproduct_B_split8,"[231, 84]","[84, 231]",63.32495578341262,63.32495578341262,336844.20209757774,True,True,0.0,0.0
+Ridge_prediction_last_fullA_sulfur_sum_split8,"[83, 226]","[226, 1]",8.523104408266194,0.2331041095488126,449.0101699917818,True,True,2.6645352591003757e-15,0.0
