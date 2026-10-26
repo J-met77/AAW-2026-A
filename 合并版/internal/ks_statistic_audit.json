@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "source_sha256": "8c9908519345f563a138dea61a3ea2b5208f5d5b8bcb12ff34a073de1f719a16",
+  "run_manifest_sha256": "0969fe42414a1d4666e82d59b180cfeedfb3cd1aef66243ec01f7d34ff85b4d4",
+  "method": "Independent sorted right-continuous empirical CDF maximum distance; no KS p-value routine.",
+  "batches_independently_verified": 787,
+  "undefined_batches_left_unknown": 797,
+  "maximum_absolute_saved_statistic_difference": 2.220446049250313e-16,
+  "ks_p_value_fallback_warnings_retained": 567,
+  "all_other_warnings_count": 0,
+  "uses_ks_p_values_for_inference": false,
+  "external_validation": false
+}

@@ -1,0 +1,39 @@
+\section{模型假设、尺度与符号}
+\subsection{工作假设及失效边界}
+\begin{enumerate}
+\item 原始附件的啤酒编号和字段顺序可核对；不因统计离群而自动删除观测。缺失值与零值不同，局部中位数填补只服务于模型运算，不补成已测得的化学证据。
+\item 连续监督目标为附件中的处理后感官响应。等级展示依赖另加的单调假设；没有原始评分与处理公式，就不声明恢复原始0--6分。
+\item 随机折外评价描述这批商业啤酒所代表的内部任务。共形覆盖解释需交换性，且只针对单个目标的边际覆盖；风格条件覆盖、50目标联合覆盖及合成反事实覆盖不自动成立。
+\item 风格调整只是对已观测风格进行条件化。厂家、酒龄、测量批次和工艺等混杂仍可能存在；关联符号、组稳定性和预测增量均不能单独识别干预方向。
+\item 存储坐标上的可逆变换可以用于数值稳健性，但不恢复未经核实的物理单位。未确认计算公式的汇总字段不施加臆造的质量守恒或浓度投影。
+\item 迁移仅对预先核对为单调存储端点的九个化学字段检查逐坐标不增加，不以此推断通用安全阈值。任一源端点缺失即保留未知，阻断非零通过；stale hops为感官目标，不强行指定一一对应的化学浓度。
+\end{enumerate}
+
+\subsection{训练局部变换}
+对当前拟合角色$\mathcal R$及字段$j$，仅利用有限观测估计中位数$m_{j,\mathcal R}$和四分位距$a_{j,\mathcal R}$；四分位距退化时回退到训练标准差，再退化时取1。稳健坐标定义为
+\begin{equation}
+ z_j=T_{j,\mathcal R}(x_j)=\operatorname{asinh}\!\left(\frac{x_j-m_{j,\mathcal R}}{a_{j,\mathcal R}}\right),\qquad
+ x_j=m_{j,\mathcal R}+a_{j,\mathcal R}\sinh z_j.
+ \label{eq:transform}
+\end{equation}
+$z_j$为无量纲的存储尺度标准化坐标；逆式只返回原存储尺度。变换保留NaN，所需填补量也只在当前训练角色拟合。Q1附加训练局部的缺失指示；Q2不因此扩大217分子池。截尾变换仅用于预声明的Q1候选，训练分位点为0.005和0.995；因截尾不具有唯一逆，不用于生成逆变换。
+
+\begin{table}[htbp]\centering\small
+\caption{主要符号与统计单位}
+\begin{tabular}{p{.25\textwidth}p{.63\textwidth}}
+\toprule
+符号 & 含义\\
+\midrule
+$i,j,d,s$ & 啤酒、化学字段、感官目标、细分风格索引\\
+$\mathcal T_k,\mathcal E_k$ & 第$k$外折训练与测试啤酒集合\\
+$\mathcal P_k,\mathcal K_k$ & proper拟合与独立误差校准集合\\
+$\widehat f_{\mathcal R},q_d$ & 角色$\mathcal R$拟合的响应预测器、目标$d$误差分位数\\
+$A_{\mathrm{fit}},A_{\mathrm{cal}},B,C$ & 生成/几何拟合、门校准、独立参考、最终外评角色\\
+$\widehat\pi_{jd},p_{jd},q_{jd}^{\mathrm{BH}}$ & 入选频率、置换$p$值、全检验族BH调整值\\
+$D_E,D_{\mathrm{KS}},D_\rho$ & 能量距离、平均边际KS差异、相关矩阵差异\\
+$\alpha,\delta_d,\Delta$ & 迁移步长、预测响应改变量、标准化化学改动\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+计算重复的基本观测单位仍为原始啤酒；生成评价的汇总单位是“风格--拆分--配置批次”。同一啤酒在九次拆分中重复出现，不能把九次结果当作九套独立采样，也不能把每个生成点当作独立实验重复。

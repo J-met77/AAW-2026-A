@@ -1,0 +1,199 @@
+split,style,C_recognizer_accuracy,C_recognizer_coverage,C_recognizer_status,n_afit,n_acal,n_b,n_c,gate_calibrated,gate_status,C_status,B_available,B_drawn,B_count_matched
+0,Amber,0,0.5,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+0,Blond,0.5,0.66666666666666663,ok,13,6,6,6,True,calibrated,available,6,6,True
+0,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+0,Brown,0.5,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+0,Brut,0,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+0,Christmas,0,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+0,Dubbel,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+0,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+0,Flanders old brown,,0,nonfinite_or_empty_unknown,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+0,Fruitbeer,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+0,Hoppy,1,0.66666666666666663,ok,8,3,3,3,False,insufficient_finite_support,available,3,3,True
+0,Kriek,,0,nonfinite_or_empty_unknown,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+0,Lambic,1,0.5,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+0,Low/No alcohol,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+0,Pils/Lager,1,0.5,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+0,Saison,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+0,Scotch,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+0,Stout/Porter,0,1,ok,7,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+0,Strong ale,0.33333333333333331,1,ok,9,3,3,3,True,calibrated,available,3,3,True
+0,Tripel,0.40000000000000002,1,ok,13,5,5,5,True,calibrated,available,5,5,True
+0,West Flanders ale,0,1,ok,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+0,Wheat,0,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+1,Amber,0,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+1,Blond,0,0.83333333333333337,ok,13,6,6,6,True,calibrated,available,6,6,True
+1,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+1,Brown,0,1,ok,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+1,Brut,0,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+1,Christmas,0,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+1,Dubbel,0,1,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+1,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+1,Flanders old brown,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+1,Fruitbeer,,0,nonfinite_or_empty_unknown,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+1,Hoppy,0,0.33333333333333331,ok,8,3,3,3,True,calibrated,available,3,3,True
+1,Kriek,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+1,Lambic,1,0.5,ok,5,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+1,Low/No alcohol,1,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+1,Pils/Lager,1,1,ok,5,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+1,Saison,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+1,Scotch,1,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+1,Stout/Porter,0,0.5,ok,7,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+1,Strong ale,0,0.66666666666666663,ok,9,3,3,3,True,calibrated,available,3,3,True
+1,Tripel,0,0.80000000000000004,ok,13,5,5,5,True,calibrated,available,5,5,True
+1,West Flanders ale,0,1,ok,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+1,Wheat,0.5,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+2,Amber,0,1,ok,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+2,Blond,0,0.66666666666666663,ok,13,6,6,6,True,calibrated,available,6,6,True
+2,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+2,Brown,0.5,1,ok,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+2,Brut,0,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+2,Christmas,0,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+2,Dubbel,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+2,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+2,Flanders old brown,1,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+2,Fruitbeer,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+2,Hoppy,1,0.66666666666666663,ok,8,3,3,3,True,calibrated,available,3,3,True
+2,Kriek,1,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+2,Lambic,0.5,1,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+2,Low/No alcohol,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+2,Pils/Lager,1,1,ok,5,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+2,Saison,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+2,Scotch,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+2,Stout/Porter,0,1,ok,7,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+2,Strong ale,0.5,0.66666666666666663,ok,9,3,3,3,False,insufficient_finite_support,available,3,3,True
+2,Tripel,0.40000000000000002,1,ok,13,5,5,5,True,calibrated,available,5,5,True
+2,West Flanders ale,,0,nonfinite_or_empty_unknown,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+2,Wheat,1,0.5,ok,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+3,Amber,0,0.5,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+3,Blond,1,0.83333333333333337,ok,13,6,6,6,True,calibrated,available,6,6,True
+3,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+3,Brown,0,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+3,Brut,0,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+3,Christmas,0,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+3,Dubbel,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+3,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+3,Flanders old brown,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+3,Fruitbeer,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+3,Hoppy,0,0.33333333333333331,ok,8,3,3,3,True,calibrated,available,3,3,True
+3,Kriek,1,0.5,ok,4,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+3,Lambic,,0,nonfinite_or_empty_unknown,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+3,Low/No alcohol,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+3,Pils/Lager,1,1,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+3,Saison,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+3,Scotch,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+3,Stout/Porter,0.5,1,ok,7,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+3,Strong ale,0.33333333333333331,1,ok,9,3,3,3,True,calibrated,available,3,3,True
+3,Tripel,0.25,0.80000000000000004,ok,13,5,5,5,True,calibrated,available,5,5,True
+3,West Flanders ale,0,1,ok,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+3,Wheat,0,0.5,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+4,Amber,0,1,ok,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+4,Blond,0.25,0.66666666666666663,ok,13,6,6,6,True,calibrated,available,6,6,True
+4,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+4,Brown,0,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+4,Brut,0,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+4,Christmas,1,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+4,Dubbel,0,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+4,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+4,Flanders old brown,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+4,Fruitbeer,1,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+4,Hoppy,0,0.66666666666666663,ok,8,3,3,3,False,insufficient_finite_support,available,3,3,True
+4,Kriek,,0,nonfinite_or_empty_unknown,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+4,Lambic,1,1,ok,5,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+4,Low/No alcohol,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+4,Pils/Lager,1,1,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+4,Saison,0.5,1,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+4,Scotch,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+4,Stout/Porter,0.5,1,ok,7,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+4,Strong ale,0.66666666666666663,1,ok,9,3,3,3,True,calibrated,available,3,3,True
+4,Tripel,0.20000000000000001,1,ok,13,5,5,5,True,calibrated,available,5,5,True
+4,West Flanders ale,,0,nonfinite_or_empty_unknown,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+4,Wheat,1,1,ok,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+5,Amber,0,0.5,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+5,Blond,0,0.33333333333333331,ok,13,6,6,6,True,calibrated,available,6,6,True
+5,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+5,Brown,0,0.5,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+5,Brut,0,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+5,Christmas,0,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+5,Dubbel,0,0.5,ok,4,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+5,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+5,Flanders old brown,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+5,Fruitbeer,,0,nonfinite_or_empty_unknown,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+5,Hoppy,0.5,0.66666666666666663,ok,8,3,3,3,False,insufficient_finite_support,available,3,3,True
+5,Kriek,1,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+5,Lambic,1,0.5,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+5,Low/No alcohol,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+5,Pils/Lager,1,0.5,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+5,Saison,1,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+5,Scotch,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+5,Stout/Porter,0,1,ok,7,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+5,Strong ale,0,1,ok,9,3,3,3,True,calibrated,available,3,3,True
+5,Tripel,0.33333333333333331,0.59999999999999998,ok,13,5,5,5,True,calibrated,available,5,5,True
+5,West Flanders ale,,0,nonfinite_or_empty_unknown,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+5,Wheat,0,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+6,Amber,0.5,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+6,Blond,0.40000000000000002,0.83333333333333337,ok,13,6,6,6,True,calibrated,available,6,6,True
+6,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+6,Brown,0,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+6,Brut,0,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+6,Christmas,0,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+6,Dubbel,0,1,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+6,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+6,Flanders old brown,,0,nonfinite_or_empty_unknown,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+6,Fruitbeer,,0,nonfinite_or_empty_unknown,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+6,Hoppy,0.33333333333333331,1,ok,8,3,3,3,False,insufficient_finite_support,available,3,3,True
+6,Kriek,1,0.5,ok,4,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+6,Lambic,0.5,1,ok,5,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+6,Low/No alcohol,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+6,Pils/Lager,1,1,ok,5,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+6,Saison,,0,nonfinite_or_empty_unknown,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+6,Scotch,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+6,Stout/Porter,0,1,ok,7,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+6,Strong ale,0.66666666666666663,1,ok,9,3,3,3,True,calibrated,available,3,3,True
+6,Tripel,0,1,ok,13,5,5,5,True,calibrated,available,5,5,True
+6,West Flanders ale,0,1,ok,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+6,Wheat,0,0.5,ok,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+7,Amber,0,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+7,Blond,0.5,1,ok,13,6,6,6,True,calibrated,available,6,6,True
+7,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+7,Brown,0,1,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+7,Brut,1,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+7,Christmas,0,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+7,Dubbel,1,0.5,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+7,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+7,Flanders old brown,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+7,Fruitbeer,1,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+7,Hoppy,0,0.33333333333333331,ok,8,3,3,3,False,insufficient_finite_support,available,3,3,True
+7,Kriek,0.5,1,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+7,Lambic,1,0.5,ok,5,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+7,Low/No alcohol,,0,nonfinite_or_empty_unknown,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+7,Pils/Lager,1,0.5,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+7,Saison,0,0.5,ok,4,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+7,Scotch,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+7,Stout/Porter,0,1,ok,7,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+7,Strong ale,0.66666666666666663,1,ok,9,3,3,3,True,calibrated,available,3,3,True
+7,Tripel,0.25,0.80000000000000004,ok,13,5,5,5,True,calibrated,available,5,5,True
+7,West Flanders ale,0,1,ok,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+7,Wheat,,0,nonfinite_or_empty_unknown,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+8,Amber,1,0.5,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+8,Blond,0.66666666666666663,0.5,ok,13,6,6,6,True,calibrated,available,6,6,True
+8,Brett/cofermented,0,1,ok,3,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+8,Brown,0,1,ok,6,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+8,Brut,0,1,ok,1,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+8,Christmas,0,1,ok,6,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+8,Dubbel,0,1,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+8,Faro,,0,nonfinite_or_empty_unknown,1,1,1,0,False,afit_or_acal_n_lt_2,no_C_rows_unknown,1,0,True
+8,Flanders old brown,,0,nonfinite_or_empty_unknown,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+8,Fruitbeer,0,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+8,Hoppy,0,0.33333333333333331,ok,8,3,3,3,True,calibrated,available,3,3,True
+8,Kriek,1,0.5,ok,4,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+8,Lambic,1,1,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+8,Low/No alcohol,1,1,ok,5,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+8,Pils/Lager,1,0.5,ok,5,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+8,Saison,0,1,ok,4,2,2,2,False,insufficient_finite_support,n_lt_3_structure_unknown,2,2,True
+8,Scotch,0,1,ok,2,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+8,Stout/Porter,0.5,1,ok,7,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True
+8,Strong ale,0,1,ok,9,3,3,3,True,calibrated,available,3,3,True
+8,Tripel,0,1,ok,13,5,5,5,True,calibrated,available,5,5,True
+8,West Flanders ale,,0,nonfinite_or_empty_unknown,4,1,1,1,False,afit_or_acal_n_lt_2,n_lt_3_structure_unknown,1,1,True
+8,Wheat,0,0.5,ok,6,2,2,2,True,calibrated,n_lt_3_structure_unknown,2,2,True

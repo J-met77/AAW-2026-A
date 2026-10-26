@@ -2,7 +2,28 @@
 
 本目录整合队友仓库 d4d76f6 中的 B v5 与 hzf v3，原稿均保留。本文采用统一证据主线，不拼接不同协议成绩；当前同批250款啤酒已被探索，不是新外部验证。
 
-## 新研究主线：原始数据统一重训 v2（2026-10-27）
+## 当前唯一主线：联合全链 v3（2026-10-27）
+
+按[完整路线](internal/联合版优化路线_v2.md)推进的现有数据研究环节已全部实现并独立核验，详见[全计划验收](internal/全计划验收.md)。当前论文源码在 [paper_v3](paper_v3/main.tex)，旧 [paper](paper/main.tex) 与旧交付只作冻结历史；新版最终交付正在干净目录完整重训和构建，不将代码运行完等同于外部实验完成。
+
+- Q1：八候选、训练内稳健变换、proper自身中心区间、OOD及两等级构造；选择器只改善0.370%，未过升级门槛，接受244/250。
+- Q2：249999固定置换及10850对BH，250项达到阈值，150Top3中24项通过探索性筛查；来源旁表4精确描述/3家族/143未知，不作因果证明。
+- Q3：四角色/九拆分、正阴记忆对照、三种生成和多维比较；机械复制拦截不等于真实性，大量近复制仍通过。
+- 迁移：Pils/Lager→Tripel，主要6例及描述性11源全部精确回退，不把回退记成功。
+- [外部验证准备包](internal/external_validation/README.md)已备齐协议/空模板；真实外部数据与盲品尚未采集，不虚构原始0–6或实验结论。
+
+```sh
+# 官方八附件须原样置于inputs/；输出必须全新，不覆盖随包结果。
+python -B code/run_unified.py --output-root results/unified_v3_runs/new_run
+# 对主运行重核全部字节和独立数值，不重训：
+python -B code/run_unified.py --verify-only
+# 真正干净目录完整重训、附录PDF、评分卡、AI详情、白名单ZIP：
+python -B code/finalize_joint.py --delivery-dir 交付_v3_runs/new_release
+```
+
+[冻结协议](code/unified_protocol.json)、[主运行回执](results/unified_v3/run_manifest.json)、[独立检查](results/unified_v3/independent_checks.json)、[KS统计量独核](internal/ks_statistic_audit.json)均保留。首次解析精度失败记录归档，不改模型/阈值/预算掩盖失败。567条KS p算法回退警告未抹除，787个有定义KS统计批次已用独立经验CDF重算；未使用该p值推断。
+
+## 历史里程碑：原始数据统一重训 v2（冻结，不再单独推进）
 
 后续仅推进本联合版本；旧双稿和已交付联合稿保留为冻结基线，不再并行优化。完整路线及本轮边界见 [联合版优化路线 v2](internal/联合版优化路线_v2.md)。
 
@@ -28,7 +49,7 @@ python -B code/run_retrain.py --output-root results/retrain_v2_runs/run2
 - Q3：旧十配置加新逐风格copula及两阴性，共13配置、9轮ABC隔离。新copula未改善主分布距离；阴性同样过门，门控不是真实性认证。全量生成及画像按配置独立编号。
 - 迁移：保留原固定预算/Pareto证据；新增五感官预测代理筛查，5非零迁移、6精确回退。97个源化学观测端点不增、2个双乙酰原值未知；代理通过是内部选择结果，不是盲品成功。
 
-## 一键复跑（无网络）
+## v1历史回放入口（非当前主线，无网络）
 
 在Python 3.9环境安装 `code/requirements.txt` 中的依赖。其他环境可以试运行，但不能未经测试声称逐值等价。将本队已有的官方八附件原样放在 `inputs/`：1.csv、2.csv、3.xlsx、4.csv、5.csv、6.csv、7.csv、8.xlsx。源码包不重复装原始附件。
 
@@ -43,7 +64,7 @@ python -B code/run_all.py --verify-only
 
 随机种子、角色、单位/标尺边界及本轮算法合同见 `code/protocol.json`。所有输入在运行前后核对字节，不依赖作者私有绝对路径、未装的图社区包或外部模型文件。
 
-## 论文与交付构建
+## v1冻结论文与交付构建（当前v3用上方完整构建器）
 
 论文按队友的六章模板组织：A4、四边2.5cm、摘要和目录无页码、正文起1、正文含文献/声明保守计不超过30页；附录按实际源清单完整直引。当前构建使用Tectonic 0.17.0、Mac系统Songti SC/Heiti SC/Menlo。其他系统需等价可用字体替换并重新验页，不将字号边距偏好冒称官方硬指标。
 
