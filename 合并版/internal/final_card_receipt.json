@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "construction": "ecdf_midrank",
+  "beer_target_rows": 12500,
+  "unique_beers": 250,
+  "supervised_targets": 50,
+  "raw_0_6_recovered": false,
+  "original_scores_all_NA": true,
+  "external_validation": false,
+  "withheld_ood_rows": 300,
+  "template_sha256_unchanged": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+  "files": [
+    {
+      "path": "Beer1-12_模型构造等级_官方模板.xlsx",
+      "sha256": "2520caa806b6279041a802a366336ede66eb308fc9dc396e1325da01475b1553"
+    },
+    {
+      "path": "all250_模型构造_processed区间_原始评分NA.xlsx",
+      "sha256": "23ab85a908685bcf834f06446057cb7ec1253a6e58cc8d2a2f4a388c6fe4aa9c"
+    }
+  ]
+}

@@ -19,8 +19,13 @@ def tex(value):
     return str(value).replace('\\',r'\textbackslash{}').replace('_',r'\_\allowbreak{}').replace('&',r'\&').replace('%',r'\%').replace('#',r'\#').replace('.',r'.\allowbreak{}')
 
 
+def resolved_locations(root=None,paper=None):
+    return (Path(root or BASE/'results/unified_v3').resolve(),
+            Path(paper or BASE/'paper_v3').resolve())
+
+
 def generate(root=None,paper=None):
-    root=Path(root or BASE/'results/unified_v3');paper=Path(paper or BASE/'paper_v3')
+    root,paper=resolved_locations(root,paper)
     manifest=json.loads((root/'run_manifest.json').read_text())
     if manifest['status']!='completed':raise ValueError('No figures from incomplete science')
     figdir=paper/'figures';figdir.mkdir(parents=True,exist_ok=True)

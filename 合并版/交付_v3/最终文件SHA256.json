@@ -1,0 +1,36 @@
+{
+  "status": "prepared_not_uploaded",
+  "files": [
+    {
+      "path": "AI工具使用详情_2026-10-27.pdf",
+      "bytes": 89188,
+      "sha256": "b528eb7f8c56a4984738605d3191c3caaa1129dc71386cbf3542b6e687d6dd6b"
+    },
+    {
+      "path": "交付清单与回执.json",
+      "bytes": 2255,
+      "sha256": "453880d6b1503d9a261d0461e35ef556c3d51de3c0b59717595bd4a7b25287b1"
+    },
+    {
+      "path": "交付说明.md",
+      "bytes": 765,
+      "sha256": "c2ebad89e4b42d55fccda08e134f92f93a5749c6a43c2f210b011242a7c6c3d9"
+    },
+    {
+      "path": "联合v3_队号待核_审阅.pdf",
+      "bytes": 2521841,
+      "sha256": "2cdc2822d130789bd94894f77708995f431b8c4c640d11a0816c10347fa9d30c"
+    },
+    {
+      "path": "联合v3_队号待核_审阅_正文阅读_非正式.pdf",
+      "bytes": 530509,
+      "sha256": "493ae7b7a870137849abc2623fef32830b7d851ef561bd5aabab40c9cfa0f67f"
+    },
+    {
+      "path": "联合v3_队号待核_审阅附件.zip",
+      "bytes": 84422721,
+      "sha256": "8602f5e57299c8ab5bd00259e8b1aa756ec84ec7791d07dd11e914d46b3e6f9b"
+    }
+  ],
+  "note": "This checksum index excludes only itself; ZIP includes its own per-member inventory."
+}

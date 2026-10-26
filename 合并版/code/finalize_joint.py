@@ -5,6 +5,8 @@ Default performs a fresh full raw-input run, full --verify-only numerical replay
 scientific comparison, cards, figures and both paper builds. --prepare-only only
 stages inputs/sources and records its incomplete status; it is not a release.
 All staging (including the eight temporary raw attachments) stays outside repo.
+--resume-stage accepts an explicit absolute prior private support stage, verifies
+its completed scientific run and provenance, and resumes only post-training work.
 """
 import argparse
 import datetime as dt
@@ -26,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TITLE = '化学谱驱动的啤酒感官稳健推断与拒判约束风味生成'
 HELPERS = ('build_paper.py', 'make_complete_figures.py', 'finalize_joint.py',
            'audit_complete_replay.py', 'test_complete_release.py',
-           'audit_ks_statistic.py', 'test_ks_statistic.py')
+           'audit_ks_statistic.py', 'test_ks_statistic.py', 'test_complete_figures.py')
 CARD_ROWS = [
     (7,'A_malt_all','F_malt_all'), (10,'A_malt_grain','F_malt_grain'),
     (12,'A_malt_bread','F_malt_bread'), (14,'A_malt_cara','F_malt_cara'),
@@ -176,9 +178,116 @@ def create_stage(root, manifest):
     return stage, logs
 
 
+def validate_resume_stage(raw_stage, root, origin, canonical):
+    """Read-only validation before refreshing ANY helper or executing commands."""
+    raw_stage = Path(raw_stage).expanduser()
+    if not raw_stage.is_absolute():
+        raise ValueError('--resume-stage requires an explicit absolute support path')
+    root, origin = Path(root).resolve(), Path(origin).resolve()
+    stage = raw_stage.resolve()
+    if (not stage.is_dir() or raw_stage.is_symlink() or stage.name != 'support' or
+            not stage.parent.name.startswith('mathorcup-complete-v3-') or
+            stage == root or root in stage.parents or stage in root.parents):
+        raise ValueError('Not an existing private external complete-release support stage')
+    if stage.stat().st_mode & 0o077 or stage.parent.stat().st_mode & 0o077:
+        raise ValueError('Resume stage and parent must retain private 0700 permissions')
+    logs = stage.parent / 'logs'
+    if not logs.is_dir() or logs.is_symlink():
+        raise ValueError('Original private logs directory is missing/unsafe')
+    receipt = load_json(stage.parent / 'staging_receipt.json')
+    if (Path(receipt.get('clean_stage','')).resolve() != stage or
+            Path(receipt.get('logs','')).resolve() != logs or
+            receipt.get('origin_manifest_sha256') != sha256(origin / 'run_manifest.json') or
+            receipt.get('source_sha256') != canonical['source_sha256'] or
+            receipt.get('raw_inputs_temporary_only') is not True or
+            receipt.get('external_validation') is not False):
+        raise ValueError('Private staging receipt does not bind this stage and canonical run')
+    scientific = stage / 'results/unified_v3'
+    saved = validate_run(scientific)
+    for key in ('source_sha256','input_sha256','protocol_id','modules'):
+        if saved.get(key) != canonical.get(key):
+            raise ValueError('Resume stage differs from canonical ' + key)
+    for relative,digest in canonical['source_sha256'].items():
+        if sha256(inside(stage,relative)) != digest:
+            raise ValueError('Sealed scientific source changed in resume stage: ' + relative)
+    patterns = ('retrain_*.py','test_retrain_*.py','unified_*.py','test_unified_*.py')
+    discovered = {p.relative_to(stage).as_posix() for pattern in patterns for p in (stage/'code').glob(pattern)}
+    if not discovered.issubset(set(canonical['source_sha256'])):
+        raise ValueError('Resume stage added files to frozen scientific source globs')
+    rows = load_json(stage/'internal/official_input_hashes.json')['files']
+    if len(rows) != 8 or {r['name']:r['sha256'] for r in rows} != canonical['input_sha256']:
+        raise ValueError('Resume official input dictionary differs')
+    for row in rows:
+        if sha256(inside(stage/'inputs',row['name'])) != row['sha256']:
+            raise ValueError('Resume official input bytes differ: ' + row['name'])
+    prior = load_json(stage.parent/'complete_replay_audit.private.json')
+    if (prior.get('status') != 'pass' or prior.get('differences') != [] or
+            Path(prior.get('first_root','')).resolve() != origin or
+            Path(prior.get('second_root','')).resolve() != scientific or
+            prior.get('first_manifest_sha256') != sha256(origin/'run_manifest.json') or
+            prior.get('second_manifest_sha256') != sha256(scientific/'run_manifest.json') or
+            prior.get('source_sha256') != canonical['source_sha256'] or
+            prior.get('input_sha256') != canonical['input_sha256']):
+        raise ValueError('Previous complete scientific comparison receipt is missing/invalid')
+    check_placeholders(stage/'paper')
+    return stage,logs
+
+
+def sync_resume_helpers(root, stage, scientific_sources):
+    """Refresh only an explicitly enumerated non-scientific helper set."""
+    root,stage = Path(root).resolve(),Path(stage).resolve()
+    pending = []
+    for name in HELPERS:
+        relative = 'code/' + name
+        if relative in scientific_sources or name.startswith(('unified_','test_unified_','retrain_','test_retrain_')):
+            raise ValueError('Cannot refresh a sealed scientific source as a release helper: ' + relative)
+        source,destination = inside(root,relative),inside(stage,relative)
+        if not source.is_file() or source.is_symlink() or (destination.exists() and not destination.is_file()):
+            raise ValueError('Unsafe/missing resume helper: ' + relative)
+        pending.append((relative,source,destination))
+    changes=[]
+    # Preflight the whole list first: no partial source refresh on scope failure.
+    for relative,source,destination in pending:
+        before=sha256(destination) if destination.exists() else None
+        after=sha256(source)
+        if before != after:
+            destination.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(source,destination)
+        changes.append({'path':relative,'previous_sha256':before,'sha256':after})
+    return changes
+
+
+def ensure_delivery_cards(stage):
+    """Reuse complete byte-bound cards; never overwrite a partial/changed set."""
+    stage=Path(stage).resolve(); output=stage/'results/delivery'
+    if not output.exists():
+        return build_cards(stage)
+    if not output.is_dir() or output.is_symlink():
+        raise ValueError('Unsafe existing delivery-card directory')
+    receipt=load_json(output/'card_receipt.json')
+    expected={'Beer1-12_模型构造等级_官方模板.xlsx','all250_模型构造_processed区间_原始评分NA.xlsx'}
+    rows=receipt.get('files',[])
+    if (receipt.get('status') != 'pass' or receipt.get('construction') != 'ecdf_midrank' or
+            len(rows) != 2 or {row.get('path') for row in rows} != expected or
+            receipt.get('template_sha256_unchanged') != sha256(stage/'inputs/3.xlsx')):
+        raise ValueError('Existing cards are not a complete valid byte-bound delivery')
+    if receipt.get('training_manifest_sha256') not in (None,sha256(stage/'results/unified_v3/run_manifest.json')):
+        raise ValueError('Existing cards bind a different scientific run')
+    if {p.name for p in output.iterdir()} != expected | {'card_receipt.json'}:
+        raise ValueError('Unregistered files in existing card directory')
+    for row in rows:
+        if sha256(inside(output,row['path'])) != row['sha256']:
+            raise ValueError('Existing card bytes differ from receipt: ' + row['path'])
+    return output
+
+
 def run(command, stage, logs, name):
     logpath = Path(logs) / (name + '.log')
-    with logpath.open('w', encoding='utf-8') as handle:
+    suffix=0
+    while logpath.exists():
+        suffix+=1
+        logpath=Path(logs)/('%s.resume%d.log'%(name,suffix))
+    with logpath.open('x', encoding='utf-8') as handle:
         handle.write('COMMAND ' + json.dumps([str(x) for x in command], ensure_ascii=False) + '\n')
         handle.flush()
         completed = subprocess.run([str(x) for x in command], cwd=str(stage), stdout=handle,
@@ -343,8 +452,12 @@ def disclosure_tex():
 \begin{center}\Large 2026-10-27 AI工具使用详情\end{center}
 本说明记录联合版完整计划推进中的工具辅助范围，不是逐字对话轨迹，也不替代实际 Python 回执。
 \section*{工具及分工}
-使用 DeepSeek Harness 的 agent team 辅助代码实现、合成测试、独立审查、冻结协议整理与论文写作。
+使用 DeepSeek Harness 的 agent team 辅助代码实现、合成测试、独立审查、冻结协议整理与论文写作。本轮路由回执出现 gpt-6.1-sol 与 glm-5.3-flash，不声称每次使用同一模型，单次以平台日志为准。
+数值环境为 Python 3.9.6，主要库的具体版本以 run\_manifest.environment 为准；PDF 编译工具为 Tectonic 0.17.0。
 最终数值以附件中的完整运行清单、逐件哈希、独立检查及干净目录重训比对回执为准；AI文字输出不是实测证据。
+\section*{主要输入、输出与采纳}
+用户要求只推进联合版本并完成全计划。科研学习输入为官方附件 1、4 的原始观测、静态身份与冻结协议；其余官方附件用于哈希核验、模板和解释，不充当新增样本。
+输出包括完整源码、OOF 预测、置换计数与流摘要、门校准、迁移产物及论文。采纳的具体更正包括数学 ties 比较容差、17 位保存及 round\_trip 解析、unknown 与精确原样回退的边界；不把这些摘要编造成逐字全轨迹。
 \section*{本轮过程与人工要求}
 用户要求推进联合版及完成全计划，不仅形成研究报告。先冻结科学代码版本 819e28f，随后从八件官方原始附件重新训练完整 Q1、Q2、Q3 与迁移链。
 首跑暴露保存 CSV 的默认浮点解析末位改变 exact-threshold 核验判定，失败清单保留，不伪作完成。仅核验器与解析协议改为 round\_trip 后重新冻结为 f44fa2c，并重新完整运行；科学模型、阈值与固定预算未变。交付以最终 completed 清单中的实际逐件源码哈希为准。
@@ -448,21 +561,36 @@ def main(argv=None):
     parser.add_argument('--team-id',help='Only a verified real registration ID; omitted uses review names')
     parser.add_argument('--delivery-dir',type=Path,default=ROOT / '交付_v3')
     parser.add_argument('--prepare-only',action='store_true',help='Stage only: no training, PDF, ZIP or final delivery')
+    parser.add_argument('--resume-stage',type=Path,help='Explicit absolute private support path; reverify completed science, do not retrain')
     args = parser.parse_args(argv)
+    if args.resume_stage is not None and args.prepare_only:
+        raise ValueError('--resume-stage cannot be combined with --prepare-only')
     if args.team_id and (not re.fullmatch(r'MCB[A-Za-z0-9]+',args.team_id) or
                          args.team_id.upper() in {'MCB123','MCB123456','MCB000000','MCBEXAMPLE','MCBTEST'}):
         raise ValueError('Supply only the verified real MCB ID, never a sample or invented ID')
     delivery = check_delivery_dir(args.delivery_dir)
     origin, manifest = validate_origin()
-    stage, logs = create_stage(ROOT,manifest)
+    resume_token=None
+    if args.resume_stage is None:
+        stage, logs = create_stage(ROOT,manifest)
+    else:
+        stage,logs=validate_resume_stage(args.resume_stage,ROOT,origin,manifest)
+        refreshed=sync_resume_helpers(ROOT,stage,manifest['source_sha256'])
+        resume_token=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
+        save_json(stage.parent/('resume_helpers_'+resume_token+'.json'),{
+            'mode':'post_training_resume','new_training_by_this_invocation':False,
+            'clean_stage':str(stage),'scientific_manifest_sha256':sha256(stage/'results/unified_v3/run_manifest.json'),
+            'refreshed_non_scientific_helpers':refreshed})
     print('Retained private clean stage: ' + str(stage),flush=True)
     print('Retained private logs: ' + str(logs),flush=True)
     if args.prepare_only:
         print('staged_not_replayed: no training/build/package/upload performed.',flush=True)
         return 0
     py = sys.executable
-    # Deliberately no --skip-tests or reduced permutation/fit budgets.
-    run([py,'-B','code/run_unified.py'],stage,logs,'clean_replay')
+    # Default always retrains. Explicit resume reuses only a proven complete
+    # prior raw-input training run, and still recomputes full saved verification.
+    if args.resume_stage is None:
+        run([py,'-B','code/run_unified.py'],stage,logs,'clean_replay')
     run([py,'-B','code/run_unified.py','--verify-only'],stage,logs,'clean_verify')
     run([py,'-B','code/audit_ks_statistic.py','--results','results/unified_v3',
          '--output','internal/ks_statistic_audit.json'],stage,logs,'ks_statistic_audit')
@@ -475,14 +603,16 @@ def main(argv=None):
             ks_audit.get('batches_independently_verified', 0) <= 0):
         raise ValueError('Independent KS-statistic receipt is invalid or not bound to this clean run')
     audit = compare(origin,stage / 'results/unified_v3')
-    save_json(stage.parent / 'complete_replay_audit.private.json',audit)
+    private_audit_name=('complete_replay_audit.private.json' if resume_token is None else
+                        'complete_replay_audit.resume_'+resume_token+'.private.json')
+    save_json(stage.parent / private_audit_name,audit)
     if audit['status'] != 'pass':
         raise ValueError('Clean replay scientific differences; see retained private audit receipt')
     # Package receipt uses logical roots, while private receipt retains absolute
     # traceability. Neither scientific comparisons nor original runs are edited.
     public_audit = dict(audit,first_root='origin/results/unified_v3',second_root='results/unified_v3')
     save_json(stage / 'internal/complete_replay_audit.json',public_audit)
-    build_cards(stage)
+    ensure_delivery_cards(stage)
     run([py,'-B','code/make_complete_figures.py','--paper','paper','--results','results/unified_v3'],
         stage,logs,'figures_tables')
     check_placeholders(stage / 'paper')
@@ -517,6 +647,9 @@ def main(argv=None):
               'signature_supplied':False,'signature_pending':True,'uploaded':False,
               'external_validation':False,'new_external_samples_collected':False,
               'raw_0_6_recovered':False,'clean_retraining_and_full_saved_verification':True,
+              'build_mode':'fresh_full_chain' if args.resume_stage is None else 'resume_completed_clean_training',
+              'models_trained_by_this_invocation':args.resume_stage is None,
+              'complete_training_run_reused':args.resume_stage is not None,
               'clean_replay_audit_status':audit['status'],'formal_pdf_includes_full_source_appendix':True,
               'independent_ks_statistic_audit_status':ks_audit['status'],
               'ks_batches_independently_verified':ks_audit['batches_independently_verified'],

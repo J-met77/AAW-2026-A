@@ -1,0 +1,57 @@
+{
+  "status": "prepared_not_uploaded",
+  "team_id": null,
+  "team_id_pending": true,
+  "signature_supplied": false,
+  "signature_pending": true,
+  "uploaded": false,
+  "external_validation": false,
+  "new_external_samples_collected": false,
+  "raw_0_6_recovered": false,
+  "clean_retraining_and_full_saved_verification": true,
+  "build_mode": "resume_completed_clean_training",
+  "models_trained_by_this_invocation": false,
+  "complete_training_run_reused": true,
+  "clean_replay_audit_status": "pass",
+  "formal_pdf_includes_full_source_appendix": true,
+  "independent_ks_statistic_audit_status": "pass",
+  "ks_batches_independently_verified": 787,
+  "ks_p_value_fallback_warnings_retained": 567,
+  "uses_ks_p_values_for_inference": false,
+  "body_review_is_formal_submission": false,
+  "manual_pending": [
+    "真实队号与平台命名核验",
+    "承诺书及全员签名",
+    "匿名及页面视觉复核",
+    "平台赛道A和最终人工提交"
+  ],
+  "clean_stage": "/private/var/folders/rl/7n6h633s4c9dl69tvyb777000000gn/T/mathorcup-complete-v3-vo2047i8/support",
+  "logs": "/private/var/folders/rl/7n6h633s4c9dl69tvyb777000000gn/T/mathorcup-complete-v3-vo2047i8/logs",
+  "first_manifest_sha256": "0969fe42414a1d4666e82d59b180cfeedfb3cd1aef66243ec01f7d34ff85b4d4",
+  "clean_manifest_sha256": "28c754c70b48022695d797d537f0a66f76c71888d9a681ff0d3c45a5be4a0094",
+  "package_inventory_sha256": "3bbfa620e02dbfbceeafda3e99478fb892b34e8991b534ec6b85d007fad67364",
+  "package_file_count": 204,
+  "source_count": 80,
+  "artifacts": [
+    {
+      "path": "AI工具使用详情_2026-10-27.pdf",
+      "bytes": 89188,
+      "sha256": "b528eb7f8c56a4984738605d3191c3caaa1129dc71386cbf3542b6e687d6dd6b"
+    },
+    {
+      "path": "联合v3_队号待核_审阅.pdf",
+      "bytes": 2521841,
+      "sha256": "2cdc2822d130789bd94894f77708995f431b8c4c640d11a0816c10347fa9d30c"
+    },
+    {
+      "path": "联合v3_队号待核_审阅_正文阅读_非正式.pdf",
+      "bytes": 530509,
+      "sha256": "493ae7b7a870137849abc2623fef32830b7d851ef561bd5aabab40c9cfa0f67f"
+    },
+    {
+      "path": "联合v3_队号待核_审阅附件.zip",
+      "bytes": 84422721,
+      "sha256": "8602f5e57299c8ab5bd00259e8b1aa756ec84ec7791d07dd11e914d46b3e6f9b"
+    }
+  ]
+}

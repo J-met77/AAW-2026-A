@@ -330,7 +330,8 @@ class ReleaseSafetyTests(SyntheticCase):
 
     def test_factual_disclosure_is_current_not_fake_transcript(self):
         tex = release.disclosure_tex()
-        for phrase in ('2026-10-27','DeepSeek Harness','819e28f','JointBA','prepared\\_not\\_uploaded','尚未采集','不是逐字对话'):
+        for phrase in ('2026-10-27','DeepSeek Harness','819e28f','JointBA','prepared\\_not\\_uploaded','尚未采集','不是逐字对话',
+                       'gpt-6.1-sol','glm-5.3-flash','Python 3.9.6','Tectonic 0.17.0','主要输入、输出与采纳','round\\_trip'):
             self.assertIn(phrase,tex)
         self.assertNotIn('2026-10-26',tex)
 
@@ -383,6 +384,134 @@ class ReleaseSafetyTests(SyntheticCase):
         self.assertEqual(allwb['wide_交付等级'].max_row,251)
         self.assertTrue(all(value is None for row in allwb['原始评分全NA'].iter_rows(min_row=2,min_col=2,values_only=True) for value in row))
         allwb.close()
+
+
+class ResumeReleaseTests(SyntheticCase):
+    def fixture(self):
+        origin=self.make_run('repo/results/unified_v3')
+        science=self.make_run('mathorcup-complete-v3-synthetic/support/results/unified_v3',2)
+        repo=self.root/'repo';stage=science.parents[1]
+        stage.chmod(0o700);stage.parent.chmod(0o700)
+        logs=stage.parent/'logs';logs.mkdir(mode=0o700)
+        rows=[]
+        for number in range(1,9):
+            name=str(number)+('.xlsx' if number in (3,8) else '.csv')
+            data=('synthetic raw '+str(number)).encode()
+            for base in (repo,stage):
+                path=base/'inputs'/name;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+            rows.append({'name':name,'sha256':audit.sha256(stage/'inputs'/name)})
+        for base in (repo,stage):
+            audit.save_json(base/'internal/official_input_hashes.json',{'files':rows})
+            path=base/'code/unified_q1.py';path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_text('frozen scientific fixture',encoding='utf-8')
+            for name in release.HELPERS:
+                (base/'code'/name).write_text('new helper' if base==repo else 'old helper',encoding='utf-8')
+        sources={name:audit.sha256(repo/name) for name in ('code/unified_q1.py','internal/official_input_hashes.json')}
+        for path in (origin,science):
+            manifest=audit.load_json(path/'run_manifest.json')
+            manifest.update(source_sha256=sources,input_sha256={r['name']:r['sha256'] for r in rows})
+            self.seal(path,manifest)
+        canonical=audit.load_json(origin/'run_manifest.json')
+        audit.save_json(stage.parent/'staging_receipt.json',{
+            'clean_stage':str(stage),'logs':str(logs),'origin_manifest_sha256':audit.sha256(origin/'run_manifest.json'),
+            'source_sha256':sources,'raw_inputs_temporary_only':True,'external_validation':False})
+        audit.save_json(stage.parent/'complete_replay_audit.private.json',audit.compare(origin,science))
+        for relative in ['paper/main.tex']+['paper/sections/'+name+'.tex' for name in release.REQUIRED_SECTIONS]:
+            path=stage/relative;path.parent.mkdir(parents=True,exist_ok=True);path.write_text('complete chapter',encoding='utf-8')
+        return repo,origin,canonical,stage,logs
+
+    def test_resume_rejects_fake_relative_and_incomplete_stage(self):
+        repo,origin,canonical,stage,logs=self.fixture()
+        with self.assertRaises(ValueError):
+            release.validate_resume_stage(Path('relative/support'),repo,origin,canonical)
+        with self.assertRaises((ValueError,OSError)):
+            release.validate_resume_stage(self.root/'fake/support',repo,origin,canonical)
+        manifest=audit.load_json(stage/'results/unified_v3/run_manifest.json');manifest['status']='failed'
+        audit.save_json(stage/'results/unified_v3/run_manifest.json',manifest)
+        with self.assertRaises(ValueError):
+            release.validate_resume_stage(stage,repo,origin,canonical)
+
+    def test_resume_rejects_changed_scientific_source_input_and_artifact(self):
+        repo,origin,canonical,stage,logs=self.fixture()
+        source=stage/'code/unified_q1.py';before=source.read_bytes();source.write_bytes(b'changed science')
+        with self.assertRaises(ValueError):
+            release.validate_resume_stage(stage,repo,origin,canonical)
+        source.write_bytes(before)
+        raw=stage/'inputs/1.csv';before=raw.read_bytes();raw.write_bytes(b'changed raw')
+        with self.assertRaises(ValueError):
+            release.validate_resume_stage(stage,repo,origin,canonical)
+        raw.write_bytes(before)
+        (stage/'results/unified_v3/values.csv').write_text('changed science artifact',encoding='utf-8')
+        with self.assertRaises(ValueError):
+            release.validate_resume_stage(stage,repo,origin,canonical)
+
+    def test_resume_requires_prior_bound_pass_receipt(self):
+        repo,origin,canonical,stage,logs=self.fixture()
+        receipt=audit.load_json(stage.parent/'complete_replay_audit.private.json')
+        receipt['second_manifest_sha256']='not this stage'
+        audit.save_json(stage.parent/'complete_replay_audit.private.json',receipt)
+        with self.assertRaises(ValueError):
+            release.validate_resume_stage(stage,repo,origin,canonical)
+
+    def test_valid_resume_refreshes_only_helpers_and_preserves_science(self):
+        repo,origin,canonical,stage,logs=self.fixture()
+        science=stage/'results/unified_v3'
+        before={p.relative_to(stage).as_posix():audit.sha256(p) for p in science.rglob('*') if p.is_file()}
+        before.update({p:audit.sha256(stage/p) for p in canonical['source_sha256']})
+        self.assertEqual(release.validate_resume_stage(stage,repo,origin,canonical),(stage,logs))
+        changes=release.sync_resume_helpers(repo,stage,canonical['source_sha256'])
+        self.assertEqual(len(changes),len(release.HELPERS))
+        for name in release.HELPERS:
+            self.assertEqual((stage/'code'/name).read_text(encoding='utf-8'),'new helper')
+        for relative,digest in before.items():
+            self.assertEqual(audit.sha256(stage/relative),digest)
+
+    def test_helper_scope_violation_preflights_before_any_write(self):
+        repo,origin,canonical,stage,logs=self.fixture()
+        source=dict(canonical['source_sha256']);source['code/'+release.HELPERS[-1]]='sealed'
+        with self.assertRaises(ValueError):
+            release.sync_resume_helpers(repo,stage,source)
+        for name in release.HELPERS:
+            self.assertEqual((stage/'code'/name).read_text(encoding='utf-8'),'old helper')
+
+    def test_existing_cards_are_reused_only_when_both_hashes_match(self):
+        repo,origin,canonical,stage,logs=self.fixture()
+        output=stage/'results/delivery';output.mkdir()
+        names=('Beer1-12_模型构造等级_官方模板.xlsx','all250_模型构造_processed区间_原始评分NA.xlsx')
+        for name in names:
+            (output/name).write_bytes(('derived synthetic '+name).encode())
+        receipt={'status':'pass','construction':'ecdf_midrank',
+            'template_sha256_unchanged':audit.sha256(stage/'inputs/3.xlsx'),
+            'files':[{'path':name,'sha256':audit.sha256(output/name)} for name in names]}
+        audit.save_json(output/'card_receipt.json',receipt)
+        with patch.object(release,'build_cards',side_effect=AssertionError('Must not overwrite cards')):
+            self.assertEqual(release.ensure_delivery_cards(stage),output)
+        (output/names[0]).write_bytes(b'changed workbook')
+        with self.assertRaises(ValueError):
+            release.ensure_delivery_cards(stage)
+
+    def test_resume_main_never_calls_training_and_keeps_full_saved_verification(self):
+        repo,origin,canonical,stage,logs=self.fixture()
+        with patch.object(release,'validate_origin',return_value=(origin,canonical)), \
+             patch.object(release,'check_delivery_dir',return_value=repo/'new_delivery'), \
+             patch.object(release,'validate_resume_stage',return_value=(stage,logs)), \
+             patch.object(release,'sync_resume_helpers',return_value=[]), \
+             patch.object(release,'create_stage',side_effect=AssertionError('Do not create new stage')), \
+             patch.object(release,'save_json'), \
+             patch.object(release,'run',side_effect=RuntimeError('stop after saved verify')) as mocked:
+            with self.assertRaisesRegex(RuntimeError,'stop after saved verify'):
+                release.main(['--resume-stage',str(stage)])
+            self.assertEqual(len(mocked.call_args_list),1)
+            self.assertEqual(mocked.call_args.args[0],[release.sys.executable,'-B','code/run_unified.py','--verify-only'])
+
+    def test_resume_logs_never_overwrite_original_logs(self):
+        stage=self.root/'support';stage.mkdir();logs=self.root/'logs';logs.mkdir()
+        original=logs/'clean_verify.log';original.write_text('old proof',encoding='utf-8')
+        with patch.object(release.subprocess,'run') as mocked:
+            mocked.return_value.returncode=0
+            release.run(['synthetic-command'],stage,logs,'clean_verify')
+        self.assertEqual(original.read_text(encoding='utf-8'),'old proof')
+        self.assertTrue((logs/'clean_verify.resume1.log').is_file())
 
 
 if __name__ == '__main__':
