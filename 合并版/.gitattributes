@@ -1,0 +1,3 @@
+# Fingerprints bind exact scientific source/result bytes across checkouts.
+# Do not normalize CRLF or infer text conversions for frozen assets.
+* -text
