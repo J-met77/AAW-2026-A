@@ -1,0 +1,111 @@
+{
+  "checks": {
+    "q1": {
+      "calibration_quantiles_recomputed_from_saved_cal_predictions": true,
+      "interval_cells": 12500,
+      "marginal_cell_coverage": 0.90912,
+      "mean_interval_width": 1.6022413804372555,
+      "oof_cells": 112500,
+      "passed": true,
+      "per_model": {
+        "IndividualET_leaf3": {
+          "pooled_oof_macro_r2": 0.24136905245339463,
+          "pooled_oof_rmse": 0.4791454313420619,
+          "primary_macro_nrmse": 0.8594345753659118
+        },
+        "JointET_leaf3": {
+          "pooled_oof_macro_r2": 0.2276568627103557,
+          "pooled_oof_rmse": 0.48625884214169346,
+          "primary_macro_nrmse": 0.8681277189520967
+        },
+        "JointET_leaf8": {
+          "pooled_oof_macro_r2": 0.21065211596845462,
+          "pooled_oof_rmse": 0.49332591683899335,
+          "primary_macro_nrmse": 0.8782271996676929
+        },
+        "Mean": {
+          "pooled_oof_macro_r2": -0.007439431519578834,
+          "pooled_oof_rmse": 0.5793956043971152,
+          "primary_macro_nrmse": 1.001589882653435
+        },
+        "Ridge_a1": {
+          "pooled_oof_macro_r2": -788.4992899977784,
+          "pooled_oof_rmse": 16.072297661333035,
+          "primary_macro_nrmse": 12.777117575068788
+        },
+        "Ridge_a10": {
+          "pooled_oof_macro_r2": -212.0762960386668,
+          "pooled_oof_rmse": 8.68646157747014,
+          "primary_macro_nrmse": 6.269938127158758
+        },
+        "Ridge_a100": {
+          "pooled_oof_macro_r2": -48.958776706523054,
+          "pooled_oof_rmse": 4.241371804236623,
+          "primary_macro_nrmse": 3.254347201831853
+        },
+        "Selector": {
+          "pooled_oof_macro_r2": 0.23183953957742803,
+          "pooled_oof_rmse": 0.48306372907557665,
+          "primary_macro_nrmse": 0.865196460623352
+        },
+        "StyleMean": {
+          "pooled_oof_macro_r2": 0.15978696423189045,
+          "pooled_oof_rmse": 0.5102344119147735,
+          "primary_macro_nrmse": 0.9081656164300271
+        }
+      }
+    },
+    "q2": {
+      "fdr_discoveries": 0,
+      "mean_outer_nrmse": {
+        "Full217": 4.996570416841869,
+        "Full217MinusGroups": 5.295717948679667,
+        "SelectedTop3": 0.9364294164320601,
+        "StyleMean": 0.9081656164300272,
+        "Top3GroupUnion": 0.9369026536871552
+      },
+      "minimum_permutation_p": 0.005,
+      "null_statistics_recomputed": 2159150,
+      "oof_cells": 62500,
+      "pair_rows": 10850,
+      "passed": true,
+      "priority_screen_count": 0,
+      "top3_rows": 150
+    }
+  },
+  "created_utc": "2026-10-26T16:44:24.734275+00:00",
+  "external_validation": false,
+  "input_sha256": {
+    "1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "2.csv": "415709ac10f2f730d31f249bd6ac108250bdfbfd62e0055f4d8db9b41ec9cc4c",
+    "3.xlsx": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+    "4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "5.csv": "c512eed108de6f98e0c6ed66497ed2319745d30ca7f6f4acac4f175a4bdcde9a",
+    "6.csv": "a55004fb0390299a5c8089f0c37d3bfc006e7049963c84d7d9652affabe614ae",
+    "7.csv": "2083138df46640e20b46f7e76ec32cf9b380fd34e019269afd819edeb546ff5e",
+    "8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a"
+  },
+  "mode": "independent_saved_output_verification",
+  "modules": [
+    "q1",
+    "q2"
+  ],
+  "scope": "Internal exploratory retraining on the same already-explored 250 beers; not external validation. Historical scientific outputs are not training inputs.",
+  "source_sha256": {
+    "code/requirements.txt": "de7b1c8c8efac1e64b4e6a1ea4cce251f436cbb4f5a7f7836ac852ab5b361dd0",
+    "code/retrain_common.py": "d74071e36feb17609adb84da93fee617b1b99fd339b53b685ad228be72aa84d9",
+    "code/retrain_protocol.json": "fe3c59921502fe2153360479431a95eb2404e93bbb052b93d4b021dcd3b6765e",
+    "code/retrain_q1.py": "c788c203cfed069eb708acf76fb78c47b932923629ffc08b3f8fd6895125c084",
+    "code/retrain_q2.py": "8197d12211bc636f44dababa1eca66e6f8ffc9b86706452e42054894f822bf24",
+    "code/retrain_schema.json": "7f303599fb90b8d451c3c0f13afd768dbb9a53e3bc2a6ccc4de7f9f69d40db53",
+    "code/retrain_verify.py": "2ad56d50802ed65ec278e7346bde39806ff52256f4ee92752527ca87f959bf14",
+    "code/run_retrain.py": "f120f3ab50e197836038e028fd025fd4bce55ceab8de0514d4cf796e9b143c78",
+    "code/test_retrain_common.py": "93f49761a66ef4ad3b7201129725a43f22636000dcb11a06fdd017e3dd24021a",
+    "code/test_retrain_q1.py": "2b575614bfa677362a837afa319ad609bf2266585009e28665ecbf22409f63b0",
+    "code/test_retrain_q2.py": "99ac95dc990d5bd81a27ae0ee12b1122e9b12bada40cadd77f683a5192ac8168",
+    "code/test_retrain_runner.py": "8431e5fbdf86c37f03ac1e61e5f6b58a8ec47cc8e945a9366d7af4b9a0b34816",
+    "internal/official_input_hashes.json": "898720ebf5da74ea45e7d91d38eacc1077d6bfed77622e8f0db0f46720d75eec"
+  },
+  "status": "pass",
+  "this_command_retrained_models": false
+}
