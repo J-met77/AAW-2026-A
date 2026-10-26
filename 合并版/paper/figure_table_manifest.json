@@ -1,0 +1,15 @@
+{
+  "generated_from_results_not_manual_numbers": true,
+  "files": {
+    "paper/tables/q2_full.tex": "f56a06abf0b142c9bd79043beac322e1872a53adf539f6b8b66b1f87a9bb7d9e",
+    "paper/tables/migration_results.tex": "4a84e50ad6b5e2f2ae27da5b204241a852526cc11f275da5e1a87d3fe6012280",
+    "paper/tables/q3_results.tex": "565bee2fd067775d90690591fe1e75176aa45ce838d2a678212df7b00997729a",
+    "paper/tables/q1_results.tex": "7e8ca447a20353cf01cf864c24b8c571dd57a692e7978904f454a0eeb19d2baf",
+    "paper/figures/q2_network.pdf": "00cdec59d4bece67f897d87bc1d45141b0f4676fb5dc57b689b92b8c86cf0b8d",
+    "paper/figures/q3_comparison.pdf": "ded02ec29531b8c41a9df27f9f719c3b6e0cf5c399446033965fc8f5aa0cb591",
+    "paper/figures/q1_prediction_coverage.pdf": "633e4bde325bdf55bd311ec7706731ed9a2ba255dce9d92613813454d2650817",
+    "paper/figures/q2_network.png": "5d606edd3f8f6859e8e3e991033db814a8069e3d74d793f7f11bed44870f67d4",
+    "paper/figures/q3_comparison.png": "eb5b4457e267e25a6d7a8e271e70d05abc9192e368ff90b06f21f0de76e25cf7",
+    "paper/figures/q1_prediction_coverage.png": "c22e1e15eb4e920576e99e16344ef78f1d4f328cd2c5ef3d632ddfef38336f8f"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "status": "prepared_not_uploaded",
+  "team_id": null,
+  "signature_pending": true,
+  "team_id_pending": true,
+  "main_pdf": "交付/合并稿_队号待核.pdf",
+  "main_pdf_sha256": "3ddc7b3e5791a4c1d500f600d84cb112302a4eb8e7998208ec08e0ade20740b2",
+  "archive": "交付/合并稿_队号待核附件.zip",
+  "archive_sha256": "d4fe0059365ee5915b7146aaabe8d0336e91921e4d3228fca7c152e2c169147d",
+  "archive_files": 443,
+  "baseline_assets": 292,
+  "source_count": 32,
+  "clean_stage": ".build_submission/20261026-201017/support",
+  "clean_replay": {
+    "status": "pass",
+    "mode": "recompute_unified_additions",
+    "scope": "Same 250 already-explored beers; frozen historical OOF/CV outputs are inputs, not newly refitted by this entry.",
+    "created_utc": "2026-10-26T12:12:16.337873+00:00",
+    "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+    "steps": [
+      {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/.build_submission/20261026-201017/support/code/q1_anchor.py"
+        ],
+        "returncode": 0,
+        "seconds": 2.276274333
+      },
+      {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/.build_submission/20261026-201017/support/code/q2_evidence.py"
+        ],
+        "returncode": 0,
+        "seconds": 0.6194120829999998
+      },
+      {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/.build_submission/20261026-201017/support/code/q3_compare.py",
+          "--data-dir",
+          "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/.build_submission/20261026-201017/support/inputs"
+        ],
+        "returncode": 0,
+        "seconds": 84.667972583
+      },
+      {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/.build_submission/20261026-201017/support/code/project_sensory.py"
+        ],
+        "returncode": 0,
+        "seconds": 13.816486083000001
+      },
+      {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/.build_submission/20261026-201017/support/code/make_tables_figures.py"
+        ],
+        "returncode": 0,
+        "seconds": 1.1019863749999956
+      },
+      {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "code",
+          "-p",
+          "test_*.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "seconds": 1.2380929999999921
+      },
+      {
+        "command": [
+          "/Library/Developer/CommandLineTools/usr/bin/python3",
+          "-B",
+          "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/.build_submission/20261026-201017/support/code/q3_compare.py",
+          "--data-dir",
+          "/Users/b612-lp/Documents/mathorcup/联合研究/合并版/.build_submission/20261026-201017/support/inputs",
+          "--verify-only"
+        ],
+        "returncode": 0,
+        "seconds": 15.35059262499999
+      }
+    ],
+    "official_inputs_sha256": {
+      "1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+      "2.csv": "415709ac10f2f730d31f249bd6ac108250bdfbfd62e0055f4d8db9b41ec9cc4c",
+      "3.xlsx": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+      "4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+      "5.csv": "c512eed108de6f98e0c6ed66497ed2319745d30ca7f6f4acac4f175a4bdcde9a",
+      "6.csv": "a55004fb0390299a5c8089f0c37d3bfc006e7049963c84d7d9652affabe614ae",
+      "7.csv": "2083138df46640e20b46f7e76ec32cf9b380fd34e019269afd819edeb546ff5e",
+      "8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a"
+    },
+    "source_sha256": {
+      "build_paper.py": "9c6765ab310d9654057f1c9af03a091fb8d82c9d9536dc9a108a9635bc43460a",
+      "build_submission.py": "75db529872b52944a8005461767a2a35601064fbc788ff9384a8f97c332472fd",
+      "make_ai_record.py": "8b5d74e91df0c292e5de17f4df3a9c18ac49a57d106bc782667b9b0baccacd66",
+      "make_tables_figures.py": "0a1878b441f7a708220064123b16daf5777e471dd32325517a8edf572889c172",
+      "prepare_baseline.py": "a65bbbeac098c0b22d043a2a1877694aee5d0caa610365b8d6ed1202223aa475",
+      "prepare_inputs.py": "68f5558cdf8ef00a2f1686b90539cb861c9b2dd36e8b563d3326e1a06c918152",
+      "project_sensory.py": "bdbfe196ac3ed99dcaa67687e77c6b07f647a7b39be3c5ea00336604973f4fda",
+      "q1_anchor.py": "03dfc61f814ee08bb4f0d9a995b7db54b2400604109a4988d65a6b979b1af59e",
+      "q2_evidence.py": "7a0fa23d60a97fb4474ba1a937adcc846f17a277d91a12f26986b32c24e8bf2e",
+      "q3_compare.py": "e8b5891f5ffebc1e89ea1d26210f2ca6f235de184e998071f83e25a1c21870df",
+      "run_all.py": "3f6b50c24265028fbb1db3f70372d25b6e81a66592b902877f7990cac4335134",
+      "test_project_sensory.py": "cd7a331947c9509d12516ef9c714b88a5ab17879755ca30d8038de1147960abd",
+      "test_q1_anchor.py": "f26ce2c8fc68216137845242c647210a49bd832d81f0e9dcbdeb0583a7c47a6f",
+      "test_q2_evidence.py": "a222f7c167cf78dfae215edb572d564ef7f94a91a486d40c37b740f1e7063833",
+      "test_q3_compare.py": "98d11a3c0447bccec2490e166cde2b8b6a4f5117adfd7115e568b2a7b48dad1c"
+    },
+    "no_external_validation_or_submission": true
+  },
+  "paper_verification": {
+    "pdf": "paper/build/full/main.pdf",
+    "pdf_sha256": "3ddc7b3e5791a4c1d500f600d84cb112302a4eb8e7998208ec08e0ade20740b2",
+    "physical_pages": 144,
+    "main_start_physical": 3,
+    "appendix_start_physical": 16,
+    "main_pages_including_references_and_declarations": 13,
+    "body_only_review_copy": false,
+    "checks": {
+      "a4": true,
+      "first_page_has_keywords": true,
+      "toc_starts_physical_page_2": true,
+      "frontmatter_at_least_two_pages": true,
+      "main_pages_at_most_30": true,
+      "all_numbered_pages_have_centered_sequential_footer": true,
+      "no_header_region_text": true,
+      "no_frontmatter_standalone_footer_numbers": true,
+      "no_missing_glyph_warnings": true,
+      "no_undefined_reference_warnings": true,
+      "no_overfull_boxes": true,
+      "blank_author_metadata": true,
+      "no_personal_home_paths_in_main": true,
+      "sources_unchanged": true
+    },
+    "paper_mechanical_checks_passed": true,
+    "team_id_confirmed": false,
+    "baseline_source_list_supplied": true,
+    "submission_ready": false,
+    "manual_pending": [
+      "真实队号与平台命名口径",
+      "承诺书填写与全员签名",
+      "匿名和页面视觉复核",
+      "平台赛道A及最终提交确认"
+    ],
+    "footer_errors": [],
+    "frontmatter_number_flags": [],
+    "header_region_text": [],
+    "missing_glyph_warnings": [],
+    "undefined_reference_warnings": [],
+    "overfull_warnings_for_visual_review": []
+  }
+}
