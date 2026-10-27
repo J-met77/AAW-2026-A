@@ -1,0 +1,1582 @@
+{
+  "status": "protocol_ready_data_not_collected",
+  "observations_collected": 0,
+  "templates_are_header_only": true,
+  "tables": [
+    {
+      "name": "source_requests",
+      "path": "templates/source_requests.csv",
+      "purpose": "原资料请求和权利接收；不是已经发出的请求",
+      "columns": [
+        {
+          "name": "request_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "item_type",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的item_type；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "owner_role",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的owner_role；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "source_reference",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的source_reference；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "该表请求/审批的真实状态；不得用包ready冒充已接收/已批准",
+          "allowed_values": []
+        },
+        {
+          "name": "received_date",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        },
+        {
+          "name": "file_sha256",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        },
+        {
+          "name": "restriction_notes",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "使用许可/保密/再发布限制，不存个人隐私内容",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "original_scores",
+      "path": "templates/original_scores.csv",
+      "purpose": "授权原品评员逐人原分；不得以processed或构造等级填充",
+      "columns": [
+        {
+          "name": "record_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "beer_original_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "panelist_pseudo_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "session_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "replicate_id",
+          "type": "integer",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "attribute_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原属性静态ID或六终点ID；语义由所属表/量表版本区分，不按相关性重命名",
+          "allowed_values": []
+        },
+        {
+          "name": "raw_score",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "原品评员真实原分，非processed值；缺失留空并填missing_reason",
+          "allowed_values": []
+        },
+        {
+          "name": "raw_scale_min",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "当时真实原量表下界；未知留空，不能默认0",
+          "allowed_values": []
+        },
+        {
+          "name": "raw_scale_max",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "当时真实原量表上界；未知留空，不能默认6",
+          "allowed_values": []
+        },
+        {
+          "name": "missing_reason",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原评分缺失的原编码/解释，未知不造原因",
+          "allowed_values": []
+        },
+        {
+          "name": "source_row",
+          "type": "integer",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的source_row；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "source_file_sha256",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "aggregation_formulas",
+      "path": "templates/aggregation_formulas.csv",
+      "purpose": "逐属性缩放与聚合公式、拟合范围及责任签核",
+      "columns": [
+        {
+          "name": "formula_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "attribute_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原属性静态ID或六终点ID；语义由所属表/量表版本区分，不按相关性重命名",
+          "allowed_values": []
+        },
+        {
+          "name": "scaling_formula",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原分到公布坐标每一步顺序/参数/单位及可逆性",
+          "allowed_values": []
+        },
+        {
+          "name": "aggregation_formula",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按人/重复/场次的真实聚合公式与先后顺序",
+          "allowed_values": []
+        },
+        {
+          "name": "panelist_weight_rule",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "评分员权重及估计范围，若等权也需权利人证实",
+          "allowed_values": []
+        },
+        {
+          "name": "replicate_rule",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "重复测量合并与分母规则，非自拟贴合旧结果",
+          "allowed_values": []
+        },
+        {
+          "name": "missing_rule",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "缺失/删失编码、分母/删选/插补的实际规则",
+          "allowed_values": []
+        },
+        {
+          "name": "rounding_rule",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "实际舍入精度及在哪一步执行",
+          "allowed_values": []
+        },
+        {
+          "name": "scope_fit_role",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "缩放参数实际拟合人群/样本角色和时间，不得笼统写全数据",
+          "allowed_values": []
+        },
+        {
+          "name": "parameter_reference",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的parameter_reference；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "implementation_reference",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的implementation_reference；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "owner_signed_date",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "assays",
+      "path": "templates/assays.csv",
+      "purpose": "逐批化学观测/LOD/LOQ/不确定度；未检出与缺失分开",
+      "columns": [
+        {
+          "name": "assay_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "specimen_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "analyte_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "result_value",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "测得定量值；删失/未测不以0替代，单位见unit",
+          "allowed_values": []
+        },
+        {
+          "name": "unit",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原始测量单位及坐标定义；未知留空而非猜mg/L",
+          "allowed_values": []
+        },
+        {
+          "name": "lod_value",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "本analyte/批次/方法检出限，和result_value同unit",
+          "allowed_values": []
+        },
+        {
+          "name": "loq_value",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "本analyte/批次/方法定量限，和result_value同unit",
+          "allowed_values": []
+        },
+        {
+          "name": "censoring_status",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的censoring_status；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "quantified",
+            "below_lod",
+            "detected_below_loq",
+            "above_range",
+            "not_measured",
+            "missing"
+          ]
+        },
+        {
+          "name": "measurement_method",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的measurement_method；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "batch_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "lab_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "replicate_id",
+          "type": "integer",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "qc_status",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的qc_status；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "measurement_uncertainty",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "机构提供的测量不确定度；须方法说明和同unit",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "external_samples",
+      "path": "templates/external_samples.csv",
+      "purpose": "真正新来源样本及排重/储运记录",
+      "columns": [
+        {
+          "name": "specimen_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "beer_lot_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "producer_pseudo_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "style_declared",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的style_declared；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "collection_date",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        },
+        {
+          "name": "production_date",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        },
+        {
+          "name": "storage_condition",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的storage_condition；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "prior_exposure_check",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "独立保管人核查原250/训练/先前反馈交集的结果及依据",
+          "allowed_values": []
+        },
+        {
+          "name": "duplicate_check",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "产品/生产批次/技术重复排重证据，不仅查文件名",
+          "allowed_values": []
+        },
+        {
+          "name": "role_label",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的role_label；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "external_holdout",
+            "sensory_pilot",
+            "sensory_confirmatory",
+            "reference_training_only"
+          ]
+        },
+        {
+          "name": "blind_specimen_code",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "receipt_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "role_registry",
+      "path": "templates/role_registry.csv",
+      "purpose": "不可挪用的采集角色及标签访问权限",
+      "columns": [
+        {
+          "name": "specimen_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "role_label",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的role_label；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "external_holdout",
+            "sensory_pilot",
+            "sensory_confirmatory",
+            "reference_training_only"
+          ]
+        },
+        {
+          "name": "allocation_version",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的allocation_version；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "allocation_sha256",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        },
+        {
+          "name": "custodian_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "model_team_access_before_prediction_lock",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "标签在预测锁前是否对模型团队可见，真则重大盲态偏差",
+          "allowed_values": []
+        },
+        {
+          "name": "truth_release_allowed_date",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按授权可释放外部真值的日期，不以实际提前访问合理化",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "prediction_lock",
+      "path": "templates/prediction_lock.csv",
+      "purpose": "每个盲码/监督目标预测及失败的完整封存",
+      "columns": [
+        {
+          "name": "prediction_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "specimen_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "target_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "冻结监督目标身份，保持特征/目标顺序字典，不补造未监督A/F",
+          "allowed_values": []
+        },
+        {
+          "name": "model_version",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的model_version；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "source_hash",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        },
+        {
+          "name": "protocol_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "prediction_value",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "冻结模型processed尺度点预测，不是原感官分数",
+          "allowed_values": []
+        },
+        {
+          "name": "lower",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "prediction_lock中为同中心固定校准区间下端；不可用时空",
+          "allowed_values": []
+        },
+        {
+          "name": "upper",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "prediction_lock中为同中心固定校准区间上端；不可用时空",
+          "allowed_values": []
+        },
+        {
+          "name": "is_ood",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "按冻结proper-X guard判定；不是外部概率保证",
+          "allowed_values": []
+        },
+        {
+          "name": "prediction_status",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的prediction_status；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "predicted",
+            "failed",
+            "missing_input",
+            "interval_not_available"
+          ]
+        },
+        {
+          "name": "threshold_version",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的threshold_version；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "prediction_timestamp",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        },
+        {
+          "name": "lock_sha256",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "source_pairs",
+      "path": "templates/source_pairs.csv",
+      "purpose": "真实干预/sham来源对和合法制样；失败留行",
+      "columns": [
+        {
+          "name": "pair_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "source_specimen_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "target_style",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的target_style；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "intervention_recipe_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "sham_recipe_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "recipe_hash",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        },
+        {
+          "name": "manufacturing_batch_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "food_safety_release_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "有资质食品安全释放证明引用，未获准不得呈样",
+          "allowed_values": []
+        },
+        {
+          "name": "manufacturing_success",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "真实合法固定配方制造成功，不含回退原酒冒充成功",
+          "allowed_values": []
+        },
+        {
+          "name": "reason_not_served",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "因安全/制造/撤回等未呈样原因；仍保留流程分母",
+          "allowed_values": []
+        },
+        {
+          "name": "analysis_population",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "随机化/未呈样/完整/敏感性归属；不得隐去制造失败",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "blinded_assignments",
+      "path": "templates/blinded_assignments.csv",
+      "purpose": "发给服务员的盲态顺序；不包含真实condition",
+      "columns": [
+        {
+          "name": "allocation_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "pair_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "panelist_pseudo_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "session_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "period",
+          "type": "integer",
+          "empty_template_allowed": true,
+          "description": "同会话呈样次序的正整数，按随机平衡序列执行",
+          "allowed_values": []
+        },
+        {
+          "name": "blind_cup_code",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "sequence_block_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "allocation_commitment_sha256",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "unblinding_key",
+      "path": "templates/unblinding_key.csv",
+      "purpose": "仅密钥保管人持有；不得与评分/模型团队同步",
+      "columns": [
+        {
+          "name": "blind_cup_code",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "pair_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "condition",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实干预/sham钥匙，仅保管人可见至授权揭盲",
+          "allowed_values": [
+            "intervention",
+            "sham"
+          ]
+        },
+        {
+          "name": "recipe_hash",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        },
+        {
+          "name": "key_custodian_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "release_reason",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的release_reason；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "release_timestamp",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "sensory_scores",
+      "path": "templates/sensory_scores.csv",
+      "purpose": "新0–6锚定量表的真实逐人评分，缺失不补分",
+      "columns": [
+        {
+          "name": "rating_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "pair_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "panelist_pseudo_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "session_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "period",
+          "type": "integer",
+          "empty_template_allowed": true,
+          "description": "同会话呈样次序的正整数，按随机平衡序列执行",
+          "allowed_values": []
+        },
+        {
+          "name": "blind_cup_code",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "attribute_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原属性静态ID或六终点ID；语义由所属表/量表版本区分，不按相关性重命名",
+          "allowed_values": []
+        },
+        {
+          "name": "score",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "新研究逐人观察分；0–6锚在确认前签核，缺失留空，禁止模型/最差界伪观测",
+          "allowed_values": []
+        },
+        {
+          "name": "scale_min",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "本研究批准量表下界，拟0；不是旧分数恢复",
+          "allowed_values": []
+        },
+        {
+          "name": "scale_max",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "本研究批准量表上界，拟6；不是旧分数恢复",
+          "allowed_values": []
+        },
+        {
+          "name": "scale_version",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的scale_version；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "rating_status",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的rating_status；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "observed",
+            "declined",
+            "withdrawn",
+            "not_served_safety",
+            "missing",
+            "invalid_record"
+          ]
+        },
+        {
+          "name": "reason_missing",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "新评分为何空白；不将最差界写入观察分",
+          "allowed_values": []
+        },
+        {
+          "name": "carryover_flag",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的carryover_flag；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "endpoints_and_margins",
+      "path": "templates/endpoints_and_margins.csv",
+      "purpose": "六主终点有意义界值；观察条件效应之前签核",
+      "columns": [
+        {
+          "name": "attribute_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原属性静态ID或六终点ID；语义由所属表/量表版本区分，不按相关性重命名",
+          "allowed_values": []
+        },
+        {
+          "name": "endpoint_role",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的endpoint_role；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "primary_noninferiority",
+            "primary_improvement",
+            "exploratory"
+          ]
+        },
+        {
+          "name": "direction",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的direction；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "lower_is_better",
+            "higher_is_better"
+          ]
+        },
+        {
+          "name": "contrast",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的contrast；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "intervention_minus_sham"
+          ]
+        },
+        {
+          "name": "noninferiority_margin",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "M_j：缺陷Δ上界须严格小于此有意义界；不得从pilot效应设定",
+          "allowed_values": []
+        },
+        {
+          "name": "min_improvement",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "δ_min：典型性Δ下界须严格大于此最小改善",
+          "allowed_values": []
+        },
+        {
+          "name": "one_sided_alpha",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "主终点固定为0.025/6；不是双侧α或p值",
+          "allowed_values": []
+        },
+        {
+          "name": "scale_name",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的scale_name；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "scale_version",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的scale_version；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "justification_reference",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的justification_reference；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "margin_signoff_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "locked_at",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真正签名锁定时间，ISO8601带时区；模板不填当前时间",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "pilot_variance",
+      "path": "templates/pilot_variance.csv",
+      "purpose": "独立盲态pilot方差及其上界；不是功效或效应估计",
+      "columns": [
+        {
+          "name": "pilot_lock_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "attribute_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原属性静态ID或六终点ID；语义由所属表/量表版本区分，不按相关性重命名",
+          "allowed_values": []
+        },
+        {
+          "name": "source_pair_count",
+          "type": "integer",
+          "empty_template_allowed": true,
+          "description": "pilot独立来源对数量，不是瓶/杯/评级条数",
+          "allowed_values": []
+        },
+        {
+          "name": "panelist_count",
+          "type": "integer",
+          "empty_template_allowed": true,
+          "description": "固定面板人数，重复测量数量不能当独立来源N",
+          "allowed_values": []
+        },
+        {
+          "name": "variance_of_pair_mean_difference",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "按遮蔽规则计算的源对面板均值差方差，不能用评分员重复数充N",
+          "allowed_values": []
+        },
+        {
+          "name": "pair_mean_sd_upper",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "pilot源对均值差SD保守上界及来源，非已达功效",
+          "allowed_values": []
+        },
+        {
+          "name": "variance_estimator",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "方差/SD上界方法、独立单位、自由度/置信水平及程序引用",
+          "allowed_values": []
+        },
+        {
+          "name": "blinded_method",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "pilot如何遮蔽条件并仅估方差，附锁/访问说明",
+          "allowed_values": []
+        },
+        {
+          "name": "independent_pilot",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "pilot来源与确认队列是否不重叠；false不能称独立pilot",
+          "allowed_values": []
+        },
+        {
+          "name": "variance_lock_sha256",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "sample_size_inputs",
+      "path": "templates/sample_size_inputs.csv",
+      "purpose": "规划器的实际授权输入；缺方差/界值不得估计N",
+      "columns": [
+        {
+          "name": "attribute_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "原属性静态ID或六终点ID；语义由所属表/量表版本区分，不按相关性重命名",
+          "allowed_values": []
+        },
+        {
+          "name": "endpoint_type",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的endpoint_type；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "noninferiority",
+            "improvement"
+          ]
+        },
+        {
+          "name": "sigma_upper",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "独立源对面板均值差SD的pilot保守上界，正数；不是个人评分SD",
+          "allowed_values": []
+        },
+        {
+          "name": "boundary",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "样本量用界值；NI为M_j，improvement为δ_min；同新研究评分单位",
+          "allowed_values": []
+        },
+        {
+          "name": "anticipated_delta",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "预登记替代真差假设，须独立理由；不读取盲态pilot处理效应",
+          "allowed_values": []
+        },
+        {
+          "name": "one_sided_alpha",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "主终点固定为0.025/6；不是双侧α或p值",
+          "allowed_values": []
+        },
+        {
+          "name": "independent_source_pairs",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "只有主要一生产商一独立源批次且固定面板条件推断才为true；不满足不可用简单规划器",
+          "allowed_values": []
+        },
+        {
+          "name": "pilot_lock_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "margin_signoff_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "assumptions_reference",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "预期效应和独立设计假设的签核理由，不是观察结果",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "external_endpoints",
+      "path": "templates/external_endpoints.csv",
+      "purpose": "外部点预测/区间验收阈值和源簇统计规则；不填内部五折胜出数",
+      "columns": [
+        {
+          "name": "endpoint_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "estimand",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "预定义对象、人群、对比、尺度、时间与聚合单位",
+          "allowed_values": []
+        },
+        {
+          "name": "threshold_value",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "预登记外部工程验收阈值；未知不默认内部表现",
+          "allowed_values": []
+        },
+        {
+          "name": "threshold_unit",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "阈值量纲/尺度和方向，关联decision_rule",
+          "allowed_values": []
+        },
+        {
+          "name": "decision_rule",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "外部验收数值/不确定性/失败规则，须采标签前签核",
+          "allowed_values": []
+        },
+        {
+          "name": "analysis_program_sha256",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        },
+        {
+          "name": "cluster_unit",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "外部推断的生产商/源批次簇，不是杯/评分/目标数",
+          "allowed_values": []
+        },
+        {
+          "name": "locked_at",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真正签名锁定时间，ISO8601带时区；模板不填当前时间",
+          "allowed_values": []
+        },
+        {
+          "name": "signoff_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "deviations",
+      "path": "templates/deviations.csv",
+      "purpose": "不看效果的偏差、排除和停止决策日志",
+      "columns": [
+        {
+          "name": "deviation_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "event_date",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        },
+        {
+          "name": "stage",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的stage；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "pair_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "specimen_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "panelist_pseudo_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "rule_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的description；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "blinded_decision",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的blinded_decision；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "exclude_from_primary",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的exclude_from_primary；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "decision_signoff",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的decision_signoff；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "safety_events",
+      "path": "templates/safety_events.csv",
+      "purpose": "去标识安全事件；详细病史/PII单独机构保管",
+      "columns": [
+        {
+          "name": "event_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "event_date",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        },
+        {
+          "name": "participant_pseudo_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "severity",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的severity；未知/未发生留空，不填写虚构观察",
+          "allowed_values": [
+            "mild",
+            "moderate",
+            "serious",
+            "unknown"
+          ]
+        },
+        {
+          "name": "relationship_assessment",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的relationship_assessment；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "action_taken",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的action_taken；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "unblind_needed",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的unblind_needed；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "report_status",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的report_status；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "consent_status",
+      "path": "templates/consent_status.csv",
+      "purpose": "资格/同意的匿名证明，不收身份证/联系方式/诊断",
+      "columns": [
+        {
+          "name": "panelist_pseudo_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "eligibility_attested",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的eligibility_attested；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "adult_legal_eligibility",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的adult_legal_eligibility；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "consent_version",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的consent_version；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "consent_date",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        },
+        {
+          "name": "training_session_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "withdrawal_requested",
+          "type": "boolean",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的withdrawal_requested；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "approval_gates",
+      "path": "templates/approval_gates.csv",
+      "purpose": "G01至G10审批证据；不是本包已有批准",
+      "columns": [
+        {
+          "name": "gate_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "owner_role",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的owner_role；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "required_evidence",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的required_evidence；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "该表请求/审批的真实状态；不得用包ready冒充已接收/已批准",
+          "allowed_values": []
+        },
+        {
+          "name": "signed_at",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "真实事件日期/时间；时间含时区，未发生留空，不填示例",
+          "allowed_values": []
+        },
+        {
+          "name": "evidence_sha256",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "对应原文件/承诺对象的SHA-256，小写64位十六进制；不是同意或独立性证明",
+          "allowed_values": []
+        }
+      ]
+    },
+    {
+      "name": "blinding_checks",
+      "path": "templates/blinding_checks.csv",
+      "purpose": "结尾的条件猜测/原因，不作删样标准",
+      "columns": [
+        {
+          "name": "panelist_pseudo_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "session_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "pair_id",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "本表唯一或关联的去标识键/受控引用；不得含姓名、身份证、联系方式",
+          "allowed_values": []
+        },
+        {
+          "name": "guessed_intervention_cup",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的guessed_intervention_cup；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        },
+        {
+          "name": "confidence",
+          "type": "number",
+          "empty_template_allowed": true,
+          "description": "盲态猜测把握度，使用预注册量表；不作主要端点或删样条件",
+          "allowed_values": []
+        },
+        {
+          "name": "reason",
+          "type": "string",
+          "empty_template_allowed": true,
+          "description": "按该表用途记录的reason；未知/未发生留空，不填写虚构观察",
+          "allowed_values": []
+        }
+      ]
+    }
+  ]
+}

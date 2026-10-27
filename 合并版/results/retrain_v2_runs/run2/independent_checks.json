@@ -1,0 +1,74 @@
+{
+  "q1": {
+    "calibration_quantiles_recomputed_from_saved_cal_predictions": true,
+    "interval_cells": 12500,
+    "marginal_cell_coverage": 0.90912,
+    "mean_interval_width": 1.6022413804372555,
+    "oof_cells": 112500,
+    "passed": true,
+    "per_model": {
+      "IndividualET_leaf3": {
+        "pooled_oof_macro_r2": 0.24136905245339463,
+        "pooled_oof_rmse": 0.4791454313420619,
+        "primary_macro_nrmse": 0.8594345753659118
+      },
+      "JointET_leaf3": {
+        "pooled_oof_macro_r2": 0.2276568627103557,
+        "pooled_oof_rmse": 0.48625884214169346,
+        "primary_macro_nrmse": 0.8681277189520967
+      },
+      "JointET_leaf8": {
+        "pooled_oof_macro_r2": 0.21065211596845462,
+        "pooled_oof_rmse": 0.49332591683899335,
+        "primary_macro_nrmse": 0.8782271996676929
+      },
+      "Mean": {
+        "pooled_oof_macro_r2": -0.007439431519578834,
+        "pooled_oof_rmse": 0.5793956043971152,
+        "primary_macro_nrmse": 1.001589882653435
+      },
+      "Ridge_a1": {
+        "pooled_oof_macro_r2": -788.4992899977784,
+        "pooled_oof_rmse": 16.072297661333035,
+        "primary_macro_nrmse": 12.777117575068788
+      },
+      "Ridge_a10": {
+        "pooled_oof_macro_r2": -212.0762960386668,
+        "pooled_oof_rmse": 8.68646157747014,
+        "primary_macro_nrmse": 6.269938127158758
+      },
+      "Ridge_a100": {
+        "pooled_oof_macro_r2": -48.958776706523054,
+        "pooled_oof_rmse": 4.241371804236623,
+        "primary_macro_nrmse": 3.254347201831853
+      },
+      "Selector": {
+        "pooled_oof_macro_r2": 0.23183953957742803,
+        "pooled_oof_rmse": 0.48306372907557665,
+        "primary_macro_nrmse": 0.865196460623352
+      },
+      "StyleMean": {
+        "pooled_oof_macro_r2": 0.15978696423189045,
+        "pooled_oof_rmse": 0.5102344119147735,
+        "primary_macro_nrmse": 0.9081656164300271
+      }
+    }
+  },
+  "q2": {
+    "fdr_discoveries": 0,
+    "mean_outer_nrmse": {
+      "Full217": 4.996570416841869,
+      "Full217MinusGroups": 5.295717948679667,
+      "SelectedTop3": 0.9364294164320601,
+      "StyleMean": 0.9081656164300272,
+      "Top3GroupUnion": 0.9369026536871552
+    },
+    "minimum_permutation_p": 0.005,
+    "null_statistics_recomputed": 2159150,
+    "oof_cells": 62500,
+    "pair_rows": 10850,
+    "passed": true,
+    "priority_screen_count": 0,
+    "top3_rows": 150
+  }
+}

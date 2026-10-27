@@ -1,0 +1,56 @@
+test_asinh_roundtrip_and_clip_not_invertible (test_unified_common.UnifiedCommonTests) ... ok
+test_generation_roles_disjoint_deterministic_and_label_free (test_unified_common.UnifiedCommonTests) ... ok
+test_nonfinite_and_schema_changes_rejected (test_unified_common.UnifiedCommonTests) ... ok
+test_ood_training_only_and_extreme_diagnostic (test_unified_common.UnifiedCommonTests) ... ok
+test_protected_and_nested_runs_rejected (test_unified_common.UnifiedCommonTests) ... ok
+test_training_only_and_missing_preserved (test_unified_common.UnifiedCommonTests) ... ok
+test_csv_reader_preserves_exact_threshold_ties (test_unified_integration.CompleteIntegrationTests) ... ok
+test_synthetic_four_stage_chain_and_corruption_rejected (test_unified_integration.CompleteIntegrationTests) ... ok
+test_fallback_preserves_missingness_and_is_not_success (test_unified_migration.MigrationTests) ... ok
+test_large_calibration_uncertainty_rejects_improvement (test_unified_migration.MigrationTests) ... ok
+test_repair_respects_observed_endpoint_order_and_unknown (test_unified_migration.MigrationTests) ... ok
+test_safe_proxy_and_chemical_conjunction (test_unified_migration.MigrationTests) ... ok
+test_unknown_source_never_certified (test_unified_migration.MigrationTests) ... ok
+test_cal_test_perturbation_changes_q_not_proper_centers_or_ood (test_unified_q1.UnifiedQ1Tests) ... ok
+test_ecdf_and_quantile_hypotheses_are_monotone_and_bounded (test_unified_q1.UnifiedQ1Tests) ... ok
+test_empty_accepted_population_is_explicit_null_not_a_gain (test_unified_q1.UnifiedQ1Tests) ... ok
+test_feature_order_and_invalid_selection_indices_fail (test_unified_q1.UnifiedQ1Tests) ... ok
+test_inner_scores_use_inner_train_sd_and_global_tie_rule (test_unified_q1.UnifiedQ1Tests) ... ok
+test_nonempty_output_rejected_before_fit (test_unified_q1.UnifiedQ1Tests) ... ok
+test_nonfinite_response_and_interval_fail (test_unified_q1.UnifiedQ1Tests) ... ok
+test_predictor_all_eight_specs_and_target_scale (test_unified_q1.UnifiedQ1Tests) ... ok
+test_proper_fit_selected_does_not_use_outside_labels (test_unified_q1.UnifiedQ1Tests) ... ok
+test_run_complete_artifacts_and_ood_fit_role (test_unified_q1.UnifiedQ1Tests) ... ok
+test_style_unseen_fallback_and_no_diagnostic_selection (test_unified_q1.UnifiedQ1Tests) ... ok
+test_transform_fits_only_inner_training_and_preserves_nan (test_unified_q1.UnifiedQ1Tests) ... ok
+test_cached_rank_residual_permutation_equals_full_refit (test_unified_q2.UnifiedQ2Tests) ... ok
+test_outer_selection_groups_and_prediction_ignore_heldout_y (test_unified_q2.UnifiedQ2Tests) ... ok
+test_output_refuses_nonempty_and_symlink_without_writes (test_unified_q2.UnifiedQ2Tests) ... ok
+test_robust_numeric_training_only_and_unknown_global_fallback (test_unified_q2.UnifiedQ2Tests) ... ok
+test_roundoff_tied_nulls_count_conservatively_and_digest_is_unchanged (test_unified_q2.UnifiedQ2Tests) ... ok
+test_short_budget_counts_match_exact_integer_rank_ties (test_unified_q2.UnifiedQ2Tests) ... ok
+test_small_complete_run_retains_all_evidence_and_values (test_unified_q2.UnifiedQ2Tests) ... ok
+test_stream_counts_plus_one_bh_and_digest_replay (test_unified_q2.UnifiedQ2Tests) ... ok
+test_synthetic_shape_stream_benchmark_has_no_ridge_fits (test_unified_q2.UnifiedQ2Tests) ... ok
+test_ties_constants_singletons_and_invalid_budget (test_unified_q2.UnifiedQ2Tests) ... ok
+test_training_groups_are_not_groups_of_full_x (test_unified_q2.UnifiedQ2Tests) ... ok
+test_calibration_grid_ties_choose_first_and_roles_isolated (test_unified_q3.SyntheticQ3Tests) ... ok
+test_common_roles_stratified_reproducible_and_sparse_visible (test_unified_q3.SyntheticQ3Tests) ... ok
+test_fixed_configs_and_reproducibility (test_unified_q3.SyntheticQ3Tests) ... ok
+test_gate_exact_copy_nonfinite_and_unknown_style (test_unified_q3.SyntheticQ3Tests) ... ok
+test_insufficient_calibration_not_pass (test_unified_q3.SyntheticQ3Tests) ... ok
+test_memory_controls_native_units_and_single_budget (test_unified_q3.SyntheticQ3Tests) ... ok
+test_metrics_match_sample_counts_and_undefined_correlations (test_unified_q3.SyntheticQ3Tests) ... ok
+test_missing_scale_is_finite_only_and_unknown_is_not_imputed_pass (test_unified_q3.SyntheticQ3Tests) ... ok
+test_recognizer_no_target_style_is_unknown (test_unified_q3.SyntheticQ3Tests) ... ok
+test_reference_never_tops_up_and_roles_disjoint (test_unified_q3.SyntheticQ3Tests) ... ok
+test_run_never_reads_y_and_outputs_full_native_samples (test_unified_q3.SyntheticQ3Tests) ... ok
+test_run_sparse_style_without_C_has_explicit_unknown_rows (test_unified_q3.SyntheticQ3Tests) ... ok
+test_threshold_grid_optimizes_actual_joint_gate_not_geometry_only (test_unified_q3.SyntheticQ3Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 4.342s
+
+OK
+
+Synthetic 250x217x50, 22 styles, B=1000: 0.210s; naive B=249999 projection 52.5s (not real-data timing)

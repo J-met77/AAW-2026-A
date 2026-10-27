@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "path": "paper_v3/figures/q1_compare.pdf",
+      "sha256": "7af734639d6e613e4997b0b850fa5274b88a891d64ecde07a0cc148902d2e3aa"
+    },
+    {
+      "path": "paper_v3/figures/q1_compare.png",
+      "sha256": "42fcd0300c32a9e6bb5e892e384e8d44b8500f595fb2ff919b3e478cdc0c2152"
+    },
+    {
+      "path": "paper_v3/figures/q1_ood.pdf",
+      "sha256": "d87f744a730eb29e02aecbe0ba850cedc1cc166fd13c60a08bf4c0111876fb2b"
+    },
+    {
+      "path": "paper_v3/figures/q1_ood.png",
+      "sha256": "63dfc3ae2ae80be9fca07e44e4356c7643ab0cad90fb55697c12036ddfcd5cd9"
+    },
+    {
+      "path": "paper_v3/tables/q2_network_nodes.csv",
+      "sha256": "f5f604d23b6e54f10801f3e1042086a274927ffabb15ce4200728b9fe7e950f1"
+    },
+    {
+      "path": "paper_v3/tables/q2_network_edges.csv",
+      "sha256": "08beade83a71d5527236444f985f670ffa44d7543df9ea7bcbeed1faea634caf"
+    },
+    {
+      "path": "paper_v3/figures/q2_evidence.pdf",
+      "sha256": "9b2ba8b0364b67698e992521fafce3894a32d01768d274ee26ae8f963bdd08eb"
+    },
+    {
+      "path": "paper_v3/figures/q2_evidence.png",
+      "sha256": "c217034b932a6af9230081ceeff9988d1374c56b9e63822432c61596e99230d1"
+    },
+    {
+      "path": "paper_v3/figures/q3_gate.pdf",
+      "sha256": "3b2120ff06563390c668ed6348167c803b19238e3933e90b17f66c2829ef7a50"
+    },
+    {
+      "path": "paper_v3/figures/q3_gate.png",
+      "sha256": "93eaef436e7472d16bad26a6953538bcb395e748b47ffabeb8b2f0daaa5901e8"
+    },
+    {
+      "path": "paper_v3/figures/q3_distribution.pdf",
+      "sha256": "778b16c191c9df2a0d852672152ad29922c1795a936fe13a5ecefaa5de41a2c6"
+    },
+    {
+      "path": "paper_v3/figures/q3_distribution.png",
+      "sha256": "0bd5ba8e905298717d880ebe32bd8699fd13311b4b2bde01b9028cbe03e74aad"
+    },
+    {
+      "path": "paper_v3/figures/migration.pdf",
+      "sha256": "57a4c7d35ad8a436f9c0f9c5e9b6bcb9444786c294162c55826d5d2db11135a5"
+    },
+    {
+      "path": "paper_v3/figures/migration.png",
+      "sha256": "8fd62f113086c7f4032215677451956759608c5423ff1a60ad7914cf1a2ceefd"
+    },
+    {
+      "path": "paper_v3/tables/q2_full.tex",
+      "sha256": "3dc447b646f9c9a27f066aa9b2d7aa10e786d153a1700ef6cac0dd5b95564cd0"
+    }
+  ],
+  "fit_models": false,
+  "inferential_ci_from_generated_rows": false,
+  "main_figure_count": 6,
+  "source_sha256": "caf5b59b61acbb1eb23aef3c8e4c030fbbf81a39c8e63e25312a3caf40814825",
+  "status": "pass",
+  "training_manifest_sha256": "0969fe42414a1d4666e82d59b180cfeedfb3cd1aef66243ec01f7d34ff85b4d4"
+}

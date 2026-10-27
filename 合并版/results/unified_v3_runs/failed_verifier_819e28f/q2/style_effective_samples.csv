@@ -1,0 +1,23 @@
+style,sample_count,permutable_sample_count,within_style_residual_degrees_of_freedom,singleton_unpermuted
+Amber,12,12,11,False
+Blond,31,31,30,False
+Brett/cofermented,6,6,5,False
+Brown,12,12,11,False
+Brut,4,4,3,False
+Christmas,9,9,8,False
+Dubbel,10,10,9,False
+Faro,3,3,2,False
+Flanders old brown,5,5,4,False
+Fruitbeer,8,8,7,False
+Hoppy,17,17,16,False
+Kriek,10,10,9,False
+Lambic,11,11,10,False
+Low/No alcohol,8,8,7,False
+Pils/Lager,11,11,10,False
+Saison,10,10,9,False
+Scotch,5,5,4,False
+Stout/Porter,13,13,12,False
+Strong ale,18,18,17,False
+Tripel,28,28,27,False
+West Flanders ale,7,7,6,False
+Wheat,12,12,11,False

@@ -1,0 +1,34 @@
+{
+  "all_deployment_source_beers": [
+    124,
+    81,
+    218,
+    96,
+    230,
+    185,
+    139,
+    209,
+    119,
+    90,
+    28
+  ],
+  "candidate_budget_per_case": 4,
+  "deployment_cases": 11,
+  "deployment_exact_fallbacks": 11,
+  "deployment_nonzero": 0,
+  "fallback_counts_as_success": false,
+  "generation_outputs_are_recipes": false,
+  "primary_case_count": 6,
+  "primary_exact_fallbacks": 6,
+  "primary_nonzero": 0,
+  "q2_geometry_ranking_uses_only_afit": true,
+  "real_sensory_verified": false,
+  "risk_margin_is_joint_90pct_guarantee": false,
+  "scope": "Same already-explored 250 beers, internal exploratory reanalysis; not external validation, original-score identification, or causal verification.",
+  "selection_uses_c_response": false,
+  "source_styles": [
+    "Pils/Lager"
+  ],
+  "target_style": "Tripel",
+  "unknown_source_endpoint_can_pass_nonzero": false
+}

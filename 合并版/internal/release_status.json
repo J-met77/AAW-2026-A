@@ -1,0 +1,28 @@
+{
+  "status": "prepared_not_uploaded",
+  "team_id": null,
+  "team_id_pending": true,
+  "signature_supplied": false,
+  "signature_pending": true,
+  "uploaded": false,
+  "external_validation": false,
+  "new_external_samples_collected": false,
+  "raw_0_6_recovered": false,
+  "clean_retraining_and_full_saved_verification": true,
+  "build_mode": "resume_completed_clean_training",
+  "models_trained_by_this_invocation": false,
+  "complete_training_run_reused": true,
+  "clean_replay_audit_status": "pass",
+  "formal_pdf_includes_full_source_appendix": true,
+  "independent_ks_statistic_audit_status": "pass",
+  "ks_batches_independently_verified": 787,
+  "ks_p_value_fallback_warnings_retained": 567,
+  "uses_ks_p_values_for_inference": false,
+  "body_review_is_formal_submission": false,
+  "manual_pending": [
+    "真实队号与平台命名核验",
+    "承诺书及全员签名",
+    "匿名及页面视觉复核",
+    "平台赛道A和最终人工提交"
+  ]
+}

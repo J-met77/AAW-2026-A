@@ -1,0 +1,41 @@
+{
+  "pdf": "paper/build/full/main.pdf",
+  "pdf_sha256": "2cdc2822d130789bd94894f77708995f431b8c4c640d11a0816c10347fa9d30c",
+  "physical_pages": 238,
+  "main_start_physical": 4,
+  "appendix_start_physical": 22,
+  "main_pages_including_references_and_declarations": 18,
+  "body_only_review_copy": false,
+  "checks": {
+    "a4": true,
+    "first_page_has_keywords": true,
+    "toc_starts_physical_page_2": true,
+    "frontmatter_at_least_two_pages": true,
+    "main_pages_at_most_30": true,
+    "all_numbered_pages_have_centered_sequential_footer": true,
+    "no_header_region_text": true,
+    "no_frontmatter_standalone_footer_numbers": true,
+    "no_missing_glyph_warnings": true,
+    "no_undefined_reference_warnings": true,
+    "no_overfull_boxes": true,
+    "blank_author_metadata": true,
+    "no_personal_home_paths_in_main": true,
+    "sources_unchanged": true
+  },
+  "paper_mechanical_checks_passed": true,
+  "team_id_confirmed": false,
+  "baseline_source_list_supplied": true,
+  "submission_ready": false,
+  "manual_pending": [
+    "真实队号与平台命名口径",
+    "承诺书填写与全员签名",
+    "匿名和页面视觉复核",
+    "平台赛道A及最终提交确认"
+  ],
+  "footer_errors": [],
+  "frontmatter_number_flags": [],
+  "header_region_text": [],
+  "missing_glyph_warnings": [],
+  "undefined_reference_warnings": [],
+  "overfull_warnings_for_visual_review": []
+}

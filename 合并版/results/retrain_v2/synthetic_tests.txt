@@ -1,0 +1,51 @@
+test_duplicate_or_missing_key_rejected (test_retrain_common.DataContractTests) ... ok
+test_features_must_match_schema_and_no_infinity (test_retrain_common.DataContractTests) ... ok
+test_join_unique_beer_not_lossy_beer_id_and_keep_chemical_order (test_retrain_common.DataContractTests) ... ok
+test_molecule_pool_is_unique_subset (test_retrain_common.DataContractTests) ... ok
+test_style_mismatch_and_nonfinite_response_rejected (test_retrain_common.DataContractTests) ... ok
+test_insufficient_proper_training_rejected (test_retrain_common.RoleContractTests) ... ok
+test_output_cannot_touch_old_results_or_inputs (test_retrain_common.RoleContractTests) ... ok
+test_overlap_or_duplicate_fold_rejected (test_retrain_common.RoleContractTests) ... ok
+test_roles_reproducible_partition_and_labels_independent (test_retrain_common.RoleContractTests) ... ok
+test_strict_json_rejects_nonfinite (test_retrain_common.RoleContractTests) ... ok
+test_conformal_order_statistic_and_too_small_calibration (test_retrain_q1.Q1Tests) ... ok
+test_fit_warning_is_logged_and_reemitted (test_retrain_q1.Q1Tests) ... ok
+test_full_interval_center_ignores_calibration_and_test_labels (test_retrain_q1.Q1Tests) ... ok
+test_inner_metric_uses_inner_training_sd_and_macro_rmse (test_retrain_q1.Q1Tests) ... ok
+test_missing_imputation_and_target_scales_are_training_only (test_retrain_q1.Q1Tests) ... ok
+test_nonempty_output_is_rejected_before_any_fitting (test_retrain_q1.Q1Tests) ... ok
+test_nonfinite_predictions_or_responses_fail (test_retrain_q1.Q1Tests) ... ok
+test_output_symlink_protection_is_preserved (test_retrain_q1.Q1Tests) ... ok
+test_proper_selection_ignores_cal_and_test_labels (test_retrain_q1.Q1Tests) ... ok
+test_protected_output_directory_is_rejected_before_fit (test_retrain_q1.Q1Tests) ... ok
+test_ridge_primal_and_dual_match_augmented_least_squares (test_retrain_q1.Q1Tests) ... ok
+test_run_writes_complete_finite_artifacts_using_synthetic_only (test_retrain_q1.Q1Tests) ... ok
+test_style_unseen_uses_training_global_mean (test_retrain_q1.Q1Tests) ... ok
+test_target_scaling_and_constant_are_inverted (test_retrain_q1.Q1Tests) ... ok
+test_test_labels_cannot_influence_selection (test_retrain_q1.Q1Tests) ... ok
+test_tie_order_and_style_mean_exclusion (test_retrain_q1.Q1Tests) ... ok
+test_tie_tolerance_is_relative_to_global_minimum (test_retrain_q1.Q1Tests) ... ok
+test_fold_groups_are_rebuilt_not_full_x (test_retrain_q2.Q2SyntheticTests) ... ok
+test_joint_permutation_singleton_and_target_dependence (test_retrain_q2.Q2SyntheticTests) ... ok
+test_local_missing_medians_constants_and_invalid_infinity (test_retrain_q2.Q2SyntheticTests) ... ok
+test_numeric_out_of_sample_training_only (test_retrain_q2.Q2SyntheticTests) ... ok
+test_outer_groups_and_selection_do_not_read_test_xy (test_retrain_q2.Q2SyntheticTests) ... ok
+test_output_rejects_nonempty_or_symlink_without_any_writes (test_retrain_q2.Q2SyntheticTests) ... ok
+test_p_plus_one_and_global_bh (test_retrain_q2.Q2SyntheticTests) ... ok
+test_small_run_keeps_all_pairs_nulls_and_strict_json (test_retrain_q2.Q2SyntheticTests) ... ok
+test_ties_constants_and_finite_ranking (test_retrain_q2.Q2SyntheticTests) ... ok
+test_independent_verifier_reconstructs_synthetic_training_outputs (test_retrain_runner.IntegrationTests) ... ok
+test_joint_within_style_permutation_commutes_with_rank_residuals (test_retrain_runner.IntegrationTests) ... ok
+test_manifest_files_do_not_recurse_into_own_artifact_hash (test_retrain_runner.IntegrationTests) ... ok
+test_manifest_rejects_changed_missing_or_extra_artifact (test_retrain_runner.IntegrationTests) ... ok
+test_old_or_existing_run_is_never_overwritten (test_retrain_runner.IntegrationTests) ... ok
+test_source_change_inside_verifier_cannot_mark_run_completed (test_retrain_runner.IntegrationTests) ... Starting fresh q1 training from official raw inputs.
+Completed q1.
+Independently checking predictions, calibration and every saved null statistic.
+ok
+test_source_fingerprint_includes_protocol_schema_and_all_new_science (test_retrain_runner.IntegrationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 2.414s
+
+OK

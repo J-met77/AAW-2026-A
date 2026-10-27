@@ -1,0 +1,16 @@
+{
+  "B": 249999,
+  "audit_n": 199,
+  "bh_family_size": 10850,
+  "comparison": "absolute >= observed_absolute - comparison_atol; fixed conservative ties; no adaptive stopping",
+  "comparison_atol": 1e-12,
+  "comparison_rule": "absolute >= observed_absolute - comparison_atol",
+  "elapsed_seconds": 51.651458875,
+  "optimization": "cache rank/style residuals; permute complete Y rows within styles; no Ridge solves",
+  "p_formula": "(1+counts)/(B+1)",
+  "seed": 20262027,
+  "statistic": "absolute style-adjusted average-rank correlation",
+  "stream_bytes": 21699913200,
+  "stream_format": "permutation-major, feature-major, target-major; C-order IEEE754 little-endian float64; absolute style-adjusted rank correlation; no header",
+  "stream_sha256": "3ef0cc6bf67b8922a52ca0b2bc06eace4fd628faf475afe10588057061638756"
+}

@@ -17,3 +17,8 @@ A题/流水线/论文/模板版/paper.log
 # ===== 操作系统杂物 =====
 Thumbs.db
 Desktop.ini
+
+# v3 local preview products; formal PDFs/manifests are tracked in 交付_v3.
+/合并版/paper_v3/build/
+/合并版/paper_v3/generated_appendix.tex
+/合并版/paper_v3/source_manifest.json

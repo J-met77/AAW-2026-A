@@ -1,0 +1,35 @@
+{
+  "id": "beer-unified-retrain-v2-20261027",
+  "status": "frozen_before_first_run",
+  "scope": "Internal exploratory retraining on the same already-explored 250 beers; not external validation. Historical scientific outputs are not training inputs.",
+  "input_contract": {"official_manifest": "internal/official_input_hashes.json", "schema": "code/retrain_schema.json", "predictors": "1.csv numeric fields only", "responses": "4.csv processed continuous responses", "forbidden_learning_inputs": ["historical OOF/CV/predictions/rankings", "2.csv/5.csv/6.csv all-sample correlations", "8.xlsx published GBM/SHAP results"], "metadata_exception": "Static feature identity/type whitelist from audited mapping; no learned ranks, frequencies, correlations or fitted parameters."},
+  "roles": {"outer_seed": 20261023, "outer_folds": 5, "inner_folds": 3, "inner_seed_offset": 1000, "proper_seed_offset": 10000, "calibration_size": 40, "ordering": "Original 1.csv row order; join 4.csv by unique beer key; all roles saved by beer ID."},
+  "q1": {
+    "primary_metric": "Mean across outer folds of mean target RMSE / outer-training population SD; inner selection uses exactly the analogous inner-training-SD macro NRMSE.",
+    "selection_candidates": [{"id": "Mean"}, {"id": "Ridge_a1", "alpha": 1.0}, {"id": "Ridge_a10", "alpha": 10.0}, {"id": "Ridge_a100", "alpha": 100.0}, {"id": "JointET_leaf3", "leaf": 3}, {"id": "JointET_leaf8", "leaf": 8}, {"id": "IndividualET_leaf3", "leaf": 3}],
+    "diagnostic_baseline": "StyleMean: training style mean, unseen styles fall back to training global mean; not eligible for selector.",
+    "forest": {"n_estimators": 120, "max_features": 0.7, "random_state": 20261023, "n_jobs": 1},
+    "tie_tolerance": 1e-12,
+    "tie_rule": "Earlier selection_candidates entry wins within tolerance.",
+    "target_sd_floor": 1e-12,
+    "interval": {"alpha": 0.1, "method": "Per-target split conformal absolute residual, proper-only independently selected model, q is ceil((n_cal+1)*(1-alpha)) order statistic; cal used only for q.", "simultaneous_or_style_conditional_guarantee": false},
+    "promotion": {"relative_primary_improvement_vs_JointET_leaf3": 0.01, "minimum_better_outer_folds": 4, "max_worst_fold_relative_degradation": 0.02, "interpretation": "Predeclared internal engineering screen, not significance or external generalization. Failure retains existing delivery unchanged."},
+    "raw_0_6_identified": false,
+    "new_anchor_or_ood_method_in_this_milestone": false
+  },
+  "q2": {
+    "estimand": "Within-style observational association, not total effect or causality.",
+    "pool": "217 static individual-compound identities; no mixed-pool competition.",
+    "ranking": "Training-only median imputation, average ranks, population-SD standardization, within-style centering; average absolute-correlation and fixed-alpha rank-ridge ordinal ranks; original feature order resolves ties.",
+    "ridge_alpha": 25.0,
+    "complete_link_threshold": 0.7,
+    "bootstrap": {"style_stratified": 200, "ordinary_pairs": 200, "seed": 20261027},
+    "null": {"permutations": 199, "seed": 20262027, "method": "Joint Y-row permutation within training styles, preserving target dependence; full ranking refitted each time; singleton styles unpermutable.", "test_statistic": "Absolute style-adjusted rank correlation for each molecule-target pair.", "p_value": "(1+null_abs_correlation >= observed count)/(1+B); BH across all 217*50 pairs at q=0.05; low permutation resolution and nonexchangeable observational data explicitly disclosed.", "null_top3_frequency": "Descriptive null selection probability, not a p-value for bootstrap stability."},
+    "outer_validation": "Rebuild ranking and complete-link groups on outer training only. Fit numeric training-imputed/scaled, training-style-residualized fixed-alpha Ridge models: style-only, selected Top3, union of their replacement groups, full217, full217 without selected groups. Predict processed continuous test targets with training-only style means and global fallback. Use same outer folds as Q1.",
+    "priority_screen": {"stratified_frequency_min": 0.5, "fdr_max": 0.05, "mean_selected_top3_nrmse_better_than_style_only": true, "interpretation": "Exploratory prioritization only; always deliver all 150 Top3 rows even if none meet screen."},
+    "group_size_baseline": "Report group sizes and null any-member Top3 selection rates; do not equate larger group hit probability with mechanism.",
+    "chemical_source_enrichment_in_this_milestone": false
+  },
+  "reproducibility": {"python": "3.9", "threads": 1, "numeric_rtol": 1e-9, "numeric_atol": 1e-10, "repeat_seed_is_not_new_data": true, "frozen_inputs_before_and_after": true, "output_root": "results/retrain_v2", "overwrite_old_delivery": false},
+  "deferred": ["new anchor/interval adaptation and OOD rejection", "Q3 gate recalibration and hierarchical generation", "risk-constrained migration", "new real samples and blind sensory/intervention validation", "replacement of manuscript/delivery after separate acceptance"]
+}

@@ -1,0 +1,494 @@
+{
+  "status": "pass",
+  "meaning": "Independent complete raw-input retraining replay; not new external samples.",
+  "first_root": "origin/results/unified_v3",
+  "second_root": "results/unified_v3",
+  "first_manifest_sha256": "0969fe42414a1d4666e82d59b180cfeedfb3cd1aef66243ec01f7d34ff85b4d4",
+  "second_manifest_sha256": "28c754c70b48022695d797d537f0a66f76c71888d9a681ff0d3c45a5be4a0094",
+  "source_sha256": {
+    "code/requirements.txt": "de7b1c8c8efac1e64b4e6a1ea4cce251f436cbb4f5a7f7836ac852ab5b361dd0",
+    "code/retrain_common.py": "d74071e36feb17609adb84da93fee617b1b99fd339b53b685ad228be72aa84d9",
+    "code/retrain_protocol.json": "fe3c59921502fe2153360479431a95eb2404e93bbb052b93d4b021dcd3b6765e",
+    "code/retrain_q1.py": "c788c203cfed069eb708acf76fb78c47b932923629ffc08b3f8fd6895125c084",
+    "code/retrain_q2.py": "8197d12211bc636f44dababa1eca66e6f8ffc9b86706452e42054894f822bf24",
+    "code/retrain_schema.json": "7f303599fb90b8d451c3c0f13afd768dbb9a53e3bc2a6ccc4de7f9f69d40db53",
+    "code/retrain_verify.py": "2ad56d50802ed65ec278e7346bde39806ff52256f4ee92752527ca87f959bf14",
+    "code/run_retrain.py": "f120f3ab50e197836038e028fd025fd4bce55ceab8de0514d4cf796e9b143c78",
+    "code/run_unified.py": "9215c9b2be6bafdf359ab1a0a0e5209524d427a97e1e423e6cbcb98541f7a3e7",
+    "code/test_retrain_common.py": "93f49761a66ef4ad3b7201129725a43f22636000dcb11a06fdd017e3dd24021a",
+    "code/test_retrain_q1.py": "2b575614bfa677362a837afa319ad609bf2266585009e28665ecbf22409f63b0",
+    "code/test_retrain_q2.py": "99ac95dc990d5bd81a27ae0ee12b1122e9b12bada40cadd77f683a5192ac8168",
+    "code/test_retrain_runner.py": "8431e5fbdf86c37f03ac1e61e5f6b58a8ec47cc8e945a9366d7af4b9a0b34816",
+    "code/test_unified_common.py": "03900a97c667cc4ff429b6c33937fe0d31709176d5a770551211f8d7a639273d",
+    "code/test_unified_integration.py": "4121914bc2c4fa4fe4e6ed814a5d60c494dd459381df6f576912dd9751075bb1",
+    "code/test_unified_migration.py": "42965d5e3b0a740abab1247448530ce80d22b9ae145b5af1efaec468fffc808b",
+    "code/test_unified_q1.py": "19cab119b4ce4024b3ea635d4eae78754aa1b67d8a5760d46629b3f9e12a75f1",
+    "code/test_unified_q2.py": "e2885c8b73f26d3a2b8cb4f5d5b4d0e2fe97185bb1deb639d806491aaeda6614",
+    "code/test_unified_q3.py": "5deca563c586e45570bc3b9d0da8631e27d436dad75edf5a055da42d91cccdfb",
+    "code/unified_common.py": "21f739d4705fa6e9f891ae89736944e7f656de20d1d21c933766798c091db2d7",
+    "code/unified_migration.py": "bcd614d3820afc524c15561cf397f23c4851410463b07aec1cb92c077a7d157a",
+    "code/unified_protocol.json": "4df108eba301f2ff8c0a743eec223316bb1cf4fae4ff0047a48fe8d78d0f3804",
+    "code/unified_q1.py": "233565024b6cce989f0edd3c5b1a273af1d7e08562f1a78d9cb90c908fbff0c8",
+    "code/unified_q2.py": "d2d446eda8b0c390adee507bea5e7847f7274aa49445a46849bb068be3a6b2ce",
+    "code/unified_q3.py": "8ba6d6e38415e5e79274657cf6bab52af24cc6afc7260500b05dcdadcfe5b922",
+    "code/unified_verify.py": "5f1691eed5b032073b8e526d19b350361ba4373cef562d07ccf482b23537f49c",
+    "internal/official_input_hashes.json": "898720ebf5da74ea45e7d91d38eacc1077d6bfed77622e8f0db0f46720d75eec"
+  },
+  "input_sha256": {
+    "1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "2.csv": "415709ac10f2f730d31f249bd6ac108250bdfbfd62e0055f4d8db9b41ec9cc4c",
+    "3.xlsx": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+    "4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "5.csv": "c512eed108de6f98e0c6ed66497ed2319745d30ca7f6f4acac4f175a4bdcde9a",
+    "6.csv": "a55004fb0390299a5c8089f0c37d3bfc006e7049963c84d7d9652affabe614ae",
+    "7.csv": "2083138df46640e20b46f7e76ec32cf9b380fd34e019269afd819edeb546ff5e",
+    "8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a"
+  },
+  "comparison_source_sha256": "8f792d45c738e41b7f4670510042b79324d810fae170a6ba596d279fb0614c87",
+  "external_validation": false,
+  "new_external_samples": false,
+  "numeric_tolerance": {
+    "rtol": 1e-09,
+    "atol": 1e-10
+  },
+  "json_removed_keys_only": [
+    "elapsed_seconds",
+    "phase_seconds"
+  ],
+  "manifest_execution_fields": [
+    "created_utc",
+    "seconds",
+    "steps[].seconds",
+    "artifacts_sha256 (validated separately)"
+  ],
+  "verification_execution_fields": [
+    "created_utc"
+  ],
+  "text_execution_normalizations": [
+    "synthetic_tests.txt: only seconds in anchored Ran N tests in Xs summary",
+    "synthetic_tests.txt: only the two clocks in the exact 250x217x50 / 22 styles / B=1000 / B=249999 benchmark line",
+    "q2/report.md: only the leading Elapsed seconds numeric value; remainder retained"
+  ],
+  "files": [
+    {
+      "path": "independent_checks.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/calibration.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/candidate_checks.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/choices.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/chosen_profiles.npz",
+      "type": "npz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/fitting_audit.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/inner_roles.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/profile_index.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/q2_geometry_factors.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/report.md",
+      "type": "md",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/roles.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "migration/summary.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "module_summaries.json",
+      "type": "json",
+      "comparison": "json_explicit_timing_normalized"
+    },
+    {
+      "path": "outer_roles.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "protocol_snapshot.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/card_template_status.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/constructed_grades.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/fit_parameters.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/fit_predictions.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/fold_metrics.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/grade_sensitivity.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/grade_support.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/inner_roles.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/interval_metrics.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/intervals.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/ood.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/ood_fit_parameters.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/oof.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/report.md",
+      "type": "md",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/roles.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/selection.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/selective_metrics.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/style_metrics.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/summary.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/target_metrics.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/tuning.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/unsupported_af_template.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q1/warnings.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/all_pairs.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/bootstrap_draws.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/bootstrap_groups.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/bootstrap_selections.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/descriptive_null_permutations.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/fold_target_errors.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/fold_target_style_errors.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/full_groups.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/full_selections.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/group_null_frequencies.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/null_audit.npz",
+      "type": "npz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/null_selections.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/oof_predictions.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/outer_groups.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/outer_model_features.csv.gz",
+      "type": "csv.gz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/outer_roles.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/outer_selected_top3.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/permutation_evidence.npz",
+      "type": "npz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/permutation_metadata.json",
+      "type": "json",
+      "comparison": "json_explicit_timing_normalized"
+    },
+    {
+      "path": "q2/protocol_used.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/report.md",
+      "type": "md",
+      "comparison": "text_explicit_timing_normalized"
+    },
+    {
+      "path": "q2/source_identity_evidence.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/style_effective_samples.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/summary.json",
+      "type": "json",
+      "comparison": "json_explicit_timing_normalized"
+    },
+    {
+      "path": "q2/target_outer_comparisons.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q2/top3.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/aggregate_metrics.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/aggregate_rates.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/audit.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/control_provenance.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/distribution_metrics.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/gate_calibration_cases.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/gate_test_scores.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/gate_threshold_grid.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/roles.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/sample_index.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/samples_native.npz",
+      "type": "npz",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/style_split_rates.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/style_support.csv",
+      "type": "csv",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "q3/summary.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    },
+    {
+      "path": "synthetic_tests.txt",
+      "type": "txt",
+      "comparison": "text_explicit_timing_normalized"
+    },
+    {
+      "path": "warning_summary.json",
+      "type": "json",
+      "comparison": "exact_bytes"
+    }
+  ],
+  "differences": [],
+  "verification_receipts_present": [
+    false,
+    true
+  ],
+  "counts_by_comparison": {
+    "exact_bytes": 75,
+    "json_explicit_timing_normalized": 3,
+    "text_explicit_timing_normalized": 2
+  },
+  "counts_by_file_type": {
+    "json": 17,
+    "csv.gz": 15,
+    "csv": 40,
+    "npz": 4,
+    "md": 3,
+    "txt": 1
+  },
+  "compared_artifact_count": 80,
+  "difference_count": 0
+}
